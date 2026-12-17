@@ -25,4 +25,5 @@ jobs:
         run: ulimit -s unlimited; npm run typecheck
 
       - name: Test
-        run: npm test
+        # Parallel cold starts can exhaust the React Native render tests' timeout.
+        run: npm test -- --runInBand
