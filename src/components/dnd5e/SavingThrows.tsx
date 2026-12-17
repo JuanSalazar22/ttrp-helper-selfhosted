@@ -3,6 +3,7 @@ import { useTheme } from '@/hooks/useTheme';
 import { useTranslation } from '@/i18n';
 import { Section } from '@/components/ui/Section';
 import { ProficiencyDot } from '@/components/ui/ProficiencyDot';
+import { RollModifier } from './RollModifier';
 import { abilityModifier } from '@/types/dnd5e';
 import type { Dnd5eCharacter, AbilityKey } from '@/types/dnd5e';
 import type { TKey } from '@/i18n';
@@ -43,17 +44,12 @@ export function SavingThrows({ character, onChange, onRoll }: Props) {
         const proficient = character.saves[key].proficient;
         const base = abilityModifier(character.abilities[key]);
         const total = base + (proficient ? character.proficiencyBonus : 0);
-        const totalStr = total >= 0 ? `+${total}` : `${total}`;
         return (
           <View key={key} style={styles.row}>
             <TouchableOpacity onPress={() => toggleSave(key)} disabled={!onChange} activeOpacity={0.6}>
               <ProficiencyDot proficient={proficient} size={10} />
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => onRoll?.(total, label + ' Save')} disabled={!onRoll} activeOpacity={0.6} style={styles.bonusBtn}>
-              <Text style={[styles.bonus, { color: onRoll ? t.colors.accent : proficient ? t.colors.text : t.colors.textSecondary }]}>
-                {totalStr}
-              </Text>
-            </TouchableOpacity>
+            <RollModifier value={total} label={tr('roll.savingThrow', { label })} onRoll={onRoll} />
             <TouchableOpacity onPress={() => toggleSave(key)} disabled={!onChange} activeOpacity={0.6} style={{ flex: 1 }}>
               <Text style={[styles.name, { color: proficient ? t.colors.text : t.colors.textSecondary }]}>
                 {label}
@@ -67,8 +63,6 @@ export function SavingThrows({ character, onChange, onRoll }: Props) {
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 5 },
-  bonusBtn: { minWidth: 32 },
-  bonus: { fontSize: 14, fontWeight: '700', width: 32, textAlign: 'right' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   name: { fontSize: 14 },
 });

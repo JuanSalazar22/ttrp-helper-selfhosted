@@ -9,7 +9,7 @@ const DIST = join(process.cwd(), 'dist');
 const PORT = Number(process.env.PORT) || 8083;
 const MIME = {
   '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript',
-  '.wasm': 'application/wasm', '.json': 'application/json', '.css': 'text/css',
+  '.wasm': 'application/wasm', '.json': 'application/json', '.css': 'text/css', '.wav': 'audio/wav',
   '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon', '.map': 'application/json', '.ttf': 'font/ttf', '.woff2': 'font/woff2',
 };

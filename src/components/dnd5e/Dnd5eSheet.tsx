@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { ScrollView, View, StyleSheet } from 'react-native';
+import { Text } from 'react-native';
 import { useRoll } from '@/hooks/useRoll';
-import { useWideLayout } from '@/hooks/useWideLayout';
+import { useTheme } from '@/hooks/useTheme';
+import { useTranslation } from '@/i18n';
 import { RollModal } from '@/components/ui/RollModal';
-import { ResponsiveColumns } from '@/components/ui/ResponsiveColumns';
-import { CharacterPortrait } from '@/components/ui/CharacterPortrait';
+import { SheetLayout } from '@/components/ui/SheetLayout';
 import type { AdvantageMode } from '@/dice/types';
 import type { Dnd5eCharacter } from '@/types/dnd5e';
 
@@ -29,7 +29,8 @@ type Props = {
 export function Dnd5eSheet({ character, onChange, portraitUri, onPortraitChange }: Props) {
   const { result, rollCheck, rollExpression, reroll, dismiss } = useRoll();
   const [rollMode] = useState<AdvantageMode>('normal');
-  const { wide } = useWideLayout();
+  const { colors } = useTheme();
+  const tr = useTranslation();
 
   const s = {
     proficiency: <ProficiencyRow key="proficiency" character={character} />,
@@ -46,29 +47,28 @@ export function Dnd5eSheet({ character, onChange, portraitUri, onPortraitChange 
         onRollExpression={(expr, label) => rollExpression(expr, label)}
       />
     ),
-    spellcasting: <Spellcasting key="spellcasting" character={character} onChange={onChange} />,
+    spellcasting: character.spellcasting
+      ? <Spellcasting character={character} onChange={onChange} />
+      : <Text style={{ color: colors.textSecondary }}>{tr('dnd.spells.unavailable')}</Text>,
     inventory: <Inventory key="inventory" character={character} onChange={onChange} />,
     features: <FeaturesSection key="features" character={character} onChange={onChange} />,
   };
 
-  const single = [s.proficiency, s.ability, s.combat, s.saves, s.skills, s.attacks, s.spellcasting, s.inventory, s.features];
-  const left = [<CharacterPortrait key="portrait" portraitUri={portraitUri} onChange={onPortraitChange} />, s.ability, s.saves, s.skills, s.features];
-  const right = [s.proficiency, s.combat, s.attacks, s.spellcasting, s.inventory];
-
   return (
     <>
-      <CharacterHeader character={character} onChange={onChange} />
-      <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
-        <View style={styles.body}>
-          <ResponsiveColumns wide={wide} single={single} left={left} right={right} />
-        </View>
-      </ScrollView>
+      <SheetLayout
+        initialTab="abilities"
+        header={<CharacterHeader character={character} onChange={onChange} portraitUri={portraitUri} onPortraitChange={onPortraitChange} />}
+        groups={[
+          { id: 'overview', left: s.proficiency, right: s.features },
+          { id: 'abilities', left: s.ability, right: s.saves },
+          { id: 'skills', left: s.skills },
+          { id: 'combat', left: s.combat, right: s.attacks },
+          { id: 'spells', left: s.spellcasting },
+          { id: 'gear', left: s.inventory },
+        ]}
+      />
       <RollModal result={result} onClose={dismiss} onReroll={reroll} />
     </>
   );
 }
-
-const styles = StyleSheet.create({
-  scroll: { flexGrow: 1 },
-  body: { padding: 20, paddingBottom: 48 },
-});

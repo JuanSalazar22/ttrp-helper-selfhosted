@@ -1,4 +1,4 @@
-import { light, dark } from '../colors';
+import { light, dark, compactLight, compactDark } from '../colors';
 
 // WCAG 2.1 relative-luminance contrast ratio for two #rrggbb hexes.
 function channel(c: number): number {
@@ -22,7 +22,7 @@ function ratio(a: string, b: string): number {
 const AA = 4.5;
 
 describe('token contrast (WCAG AA, normal text)', () => {
-  for (const [name, scheme] of [['light', light], ['dark', dark]] as const) {
+  for (const [name, scheme] of Object.entries({ light, dark, compactLight, compactDark })) {
     const surfaces = [scheme.background, scheme.card, scheme.backgroundSecondary];
     it(`${name}: selected tabs and accent labels clear AA`, () => {
       expect(ratio(scheme.tabBarActive, scheme.tabBar)).toBeGreaterThanOrEqual(AA);

@@ -3,6 +3,7 @@ import { useTheme } from '@/hooks/useTheme';
 import { useTranslation } from '@/i18n';
 import { Section } from '@/components/ui/Section';
 import { ProficiencyDot } from '@/components/ui/ProficiencyDot';
+import { RollModifier } from './RollModifier';
 import { abilityModifier, DND5E_SKILLS } from '@/types/dnd5e';
 import type { Dnd5eCharacter } from '@/types/dnd5e';
 import type { TKey } from '@/i18n';
@@ -67,7 +68,6 @@ export function Skills({ character, onChange, onRoll }: Props) {
         const profBonus = skill.proficient ? character.proficiencyBonus : 0;
         const expBonus = skill.expertise ? character.proficiencyBonus : 0;
         const total = base + profBonus + expBonus + skill.miscBonus;
-        const totalStr = total >= 0 ? `+${total}` : `${total}`;
         const active = skill.proficient || skill.expertise;
         const skillLabel = SKILL_KEY_MAP[key] ? tr(SKILL_KEY_MAP[key]) : key;
         return (
@@ -75,11 +75,7 @@ export function Skills({ character, onChange, onRoll }: Props) {
             <TouchableOpacity onPress={() => toggleSkill(key)} disabled={!onChange}>
               <ProficiencyDot proficient={skill.proficient} expertise={skill.expertise} size={10} />
             </TouchableOpacity>
-            <TouchableOpacity onPress={() => onRoll?.(total, skillLabel)} disabled={!onRoll} activeOpacity={0.6}>
-              <Text style={[styles.bonus, { color: onRoll ? t.colors.accent : active ? t.colors.text : t.colors.textSecondary }]}>
-                {totalStr}
-              </Text>
-            </TouchableOpacity>
+            <RollModifier value={total} label={skillLabel} onRoll={onRoll} />
             <Text style={[styles.name, {
               color: active ? t.colors.text : t.colors.textSecondary,
               fontWeight: active ? '600' : '400',
@@ -94,7 +90,7 @@ export function Skills({ character, onChange, onRoll }: Props) {
                 <Text style={[
                   styles.expertiseBadge,
                   {
-                    color: skill.expertise ? t.colors.accent : t.colors.textMuted,
+                    color: skill.expertise ? t.colors.accentFg : t.colors.textMuted,
                     borderColor: skill.expertise ? t.colors.accent : t.colors.textMuted,
                   },
                 ]}>
@@ -115,8 +111,7 @@ export function Skills({ character, onChange, onRoll }: Props) {
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 3 },
-  bonus: { fontSize: 13, fontWeight: '700', width: 30, textAlign: 'right' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   name: { fontSize: 13, flex: 1 },
   ability: { fontSize: 11 },
   expertiseBadge: {

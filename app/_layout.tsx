@@ -8,7 +8,7 @@ import { StatusBar } from 'expo-status-bar';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { initDatabase, DB_NAME } from '@/db/schema';
 import { getSetting, setSetting, seedContentLibrary, seedWfrpContentTranslations } from '@/db/queries';
-import { ThemeProvider, useTheme, useThemeMode, type ThemeMode } from '@/hooks/useTheme';
+import { ThemeProvider, useTheme, resolveThemeStyle, type ThemeMode, type ThemeStyle } from '@/hooks/useTheme';
 import { setHapticsEnabled } from '@/lib/haptics';
 import { setSoundEnabled } from '@/lib/sound';
 import { LocaleProvider, resolveLocale, type Locale } from '@/i18n';
@@ -27,46 +27,47 @@ function AppContent() {
   );
 }
 
-function PrefLoader({ db }: { db: ReturnType<typeof useSQLiteContext> }) {
-  const { setMode } = useThemeMode();
+function ThemedApp() {
+  const db = useSQLiteContext();
+  const [initial, setInitial] = useState<{ locale: Locale; mode: ThemeMode; style: ThemeStyle } | null>(null);
+  const persist = useCallback((key: string, value: string) => {
+    setSetting(db, key, value).catch(error => console.warn(`Could not save ${key}`, error));
+  }, [db]);
+
+  // Restore preferences before presenting any roll buttons, including on a cold start.
   useEffect(() => {
+    let active = true;
+    const read = (key: string) => getSetting(db, key).catch(error => {
+      console.warn(`Could not read ${key}`, error);
+      return null;
+    });
     (async () => {
-      const m = await getSetting(db, 'theme_mode');
-      if (m === 'light' || m === 'dark' || m === 'system') setMode(m);
-      const h = await getSetting(db, 'haptics_enabled');
-      setHapticsEnabled(h !== 'false');
-      const snd = await getSetting(db, 'sound_enabled');
-      setSoundEnabled(snd !== 'false');
+      const [locale, mode, style, haptics, sound] = await Promise.all([
+        read('locale'), read('theme_mode'), read('theme_style'), read('haptics_enabled'), read('sound_enabled'),
+      ]);
+      if (!active) return;
+      setHapticsEnabled(haptics !== 'false');
+      setSoundEnabled(sound !== 'false');
+      setInitial({
+        locale: resolveLocale(locale),
+        mode: mode === 'light' || mode === 'dark' ? mode : 'system',
+        style: resolveThemeStyle(style),
+      });
       try { await seedContentLibrary(db); } catch (e) { console.warn('content seed failed', e); }
       try { await seedWfrpContentTranslations(db); } catch (e) { console.warn('es content seed failed', e); }
     })();
-  }, [db, setMode]);
-  return null;
-}
-
-function ThemedApp() {
-  const db = useSQLiteContext();
-  const [initialLocale, setInitialLocale] = useState<Locale | null>(null);
-  const persist = useCallback((m: ThemeMode) => { setSetting(db, 'theme_mode', m); }, [db]);
-  const persistLocale = useCallback((l: Locale) => { setSetting(db, 'locale', l); }, [db]);
-
-  // Restore before showing the UI, without writing the default over a saved choice.
-  useEffect(() => {
-    getSetting(db, 'locale')
-      .catch(error => { console.warn('Could not read locale', error); return null; })
-      .then(value => setInitialLocale(resolveLocale(value)));
+    return () => { active = false; };
   }, [db]);
 
+  if (!initial) return null;
   return (
-    <ThemeProvider onModeChange={persist}>
-      <PrefLoader db={db} />
-      {initialLocale !== null && (
-        <LocaleProvider initialLocale={initialLocale} onLocaleChange={persistLocale}>
-          <SyncProvider>
-            <AppContent />
-          </SyncProvider>
-        </LocaleProvider>
-      )}
+    <ThemeProvider initialMode={initial.mode} initialStyle={initial.style}
+      onModeChange={mode => persist('theme_mode', mode)} onStyleChange={style => persist('theme_style', style)}>
+      <LocaleProvider initialLocale={initial.locale} onLocaleChange={locale => persist('locale', locale)}>
+        <SyncProvider>
+          <AppContent />
+        </SyncProvider>
+      </LocaleProvider>
     </ThemeProvider>
   );
 }

@@ -117,6 +117,14 @@ export const es: DeepPartial<Messages> = {
     customPlaceholder: 'ej. 2d6+3',
   },
   roll: {
+    abilityCheck: 'Prueba de {label}',
+    savingThrow: 'Salvación de {label}',
+    total: 'Total',
+    critical: '¡Crítico!',
+    success: 'Éxito',
+    failure: 'Fallo',
+    difficulty: 'Dificultad',
+    target: 'Objetivo',
     criticalHit: '¡GOLPE CRÍTICO!',
     fumble: '¡PIFIA!',
     advantage: 'Ventaja',
@@ -124,6 +132,11 @@ export const es: DeepPartial<Messages> = {
   },
   sheet: {
     back: 'Personajes',
+    tabs: {
+      overview: 'Resumen', abilities: 'Atributos', skills: 'Habilidades', combat: 'Combate',
+      gear: 'Equipo', spells: 'Conjuros', magic: 'Magia', notes: 'Notas',
+    },
+    unnamed: 'Sin nombre',
     saving: 'Guardando…',
     exportA11y: 'Exportar personaje',
     exportFailedTitle: 'Error al exportar',
@@ -138,11 +151,16 @@ export const es: DeepPartial<Messages> = {
   settings: {
     title: 'Ajustes',
     appearance: 'Apariencia',
+    theme: 'Tema',
+    illuminated: 'Iluminado',
+    illuminatedHint: 'Tonos cálidos, detalles ornamentales y dados animados',
+    compact: 'Compacto',
+    compactHint: 'Tonos fríos, menos espacio y tiradas más rápidas',
     system: 'Sistema',
     light: 'Claro',
     dark: 'Oscuro',
     language: 'Idioma',
-    feedback: 'Respuesta táctil',
+    feedback: 'Sonido y vibración',
     haptics: 'Vibración',
     sound: 'Efectos de sonido',
     about: 'Acerca de',
@@ -625,6 +643,7 @@ export const es: DeepPartial<Messages> = {
       fieldAttackBonus: 'Bono de ataque',
     },
     spells: {
+      unavailable: 'Este personaje no tiene configurado el lanzamiento de conjuros.',
       ability: 'Característica',
       saveDC: 'CD de salvación',
       atkBonus: 'Bono de ataque',
@@ -661,6 +680,8 @@ export const es: DeepPartial<Messages> = {
     },
     header: {
       xpSuffix: '{n} PX',
+      hp: 'PG',
+      ac: 'CA',
     },
   },
   ui: {

@@ -1,13 +1,35 @@
 import type { WfrpFlair } from '@/dice/wfrp';
+import { createRollPlayer } from './rollPlayer';
 
+const roll = require('../../assets/dice/roll.wav');
+const critical = require('../../assets/dice/critical.wav');
+const fumble = require('../../assets/dice/fumble.wav');
+const clips = { crit: critical, autoSuccess: critical, fumble, autoFailure: fumble, chaos: fumble };
+
+let player: ReturnType<typeof createRollPlayer> | undefined;
+let cleanup: ReturnType<typeof setTimeout> | undefined;
 let enabled = true;
-export function setSoundEnabled(value: boolean) {
-  enabled = value;
+
+function stop() {
+  clearTimeout(cleanup);
+  try { player?.remove(); } catch { /* device was disconnected */ }
+  player = undefined;
 }
 
-// Roll SFX stub — architecture only, no audio shipped yet. When sounds land
-// (expo-audio + bundled clips), map each flair to its clip here; every call
-// site and the Settings toggle are already wired.
-export async function playRollSound(flair: WfrpFlair) {
-  if (!enabled || !flair) return;
+export function setSoundEnabled(value: boolean) {
+  enabled = value;
+  if (!value) stop();
+}
+
+export function playRollSound(flair: WfrpFlair) {
+  if (!enabled) return;
+  stop();
+  try {
+    player = createRollPlayer(flair ? clips[flair] : roll);
+    player.play();
+    // Clips are under one second. Also release if playback never starts.
+    cleanup = setTimeout(stop, 2500);
+  } catch {
+    stop();
+  }
 }
