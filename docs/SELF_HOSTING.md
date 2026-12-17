@@ -16,11 +16,18 @@ On a device you're already signed in on: Account → "Add this device" shows a
 from another device," enter it, and create a passkey there — it joins the
 same account instead of creating a new one.
 
-## Backups
+## Backups and storage
 
-Everything lives in `./data`: `db.json` (accounts + passkey credentials) and
-one `characters-<id>.json` per user. Back up that directory; there is no
-database server to dump.
+Server state lives in `./data`: accounts and passkey records, signing key,
+characters and portraits. Sync is not a recovery mechanism: deletions sync too.
+Follow [Private host backups](BACKUPS.md) for encrypted snapshots, scheduling,
+retention and a restore drill. Backups require a maintenance window. Export
+unsynced characters and keep original ruleset files separately on each device.
+
+The default is per-user JSON files. For larger libraries, follow
+[Single-host character storage](SCALING.md) to migrate offline **before**
+setting `CHARACTER_STORE=sqlite`. The indexed store speeds up individual
+edits; the API still pulls full user libraries. Run only one API process.
 
 ## Real deployments (your own domain)
 
@@ -36,8 +43,12 @@ changing `RP_ID` later breaks existing passkeys.
 every time a push to `main` passes CI — `git fetch`/fast-forward + `docker
 compose up -d --build`, skipped entirely if nothing changed. It never touches
 `./data` or `.env` (both gitignored, and `./data` is a bind mount outside the
-image), and takes a rotating backup of both into `~/backups` before pulling
-anyway. Logs land in `deploy/deploy.log` on the box.
+image). Before pulling, the deploy script briefly stops the API and takes
+a rotating snapshot. It needs Python 3.9+ and read access to the entire
+installation, including `data/secret`; a failed snapshot blocks the update.
+Legacy pre-deploy archives in `~/backups` are **unencrypted** unless you
+[configure the deploy key file](BACKUPS.md#existing-automated-deploys).
+Logs land in `deploy/deploy.log` on the box.
 
 To turn it on:
 

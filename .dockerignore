@@ -1,0 +1,14 @@
+# The web build only needs application sources. Keep live server data,
+# environment files, backups and local worktrees out of the build context.
+*
+!package.json
+!package-lock.json
+!app.json
+!babel.config.js
+!metro.config.js
+!tsconfig.json
+!app/
+!assets/
+!src/
+!web/
+**/__tests__/

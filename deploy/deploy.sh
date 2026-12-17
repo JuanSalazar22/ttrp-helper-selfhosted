@@ -12,17 +12,16 @@ set -euo pipefail
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG_FILE="$REPO_DIR/deploy/deploy.log"
-BACKUP_DIR="$HOME/backups"
-KEEP_BACKUPS=10
-LOCK_FILE="/tmp/ttrp-deploy.lock"
+BACKUP_DIR="${TTRP_BACKUP_DIR:-$HOME/backups}"
+KEEP_BACKUPS="${TTRP_BACKUP_KEEP:-10}"
 
 log() { echo "$(date -Is) $*" | tee -a "$LOG_FILE"; }
 
-# Prevent two deploys (e.g. two rapid merges) from racing each other.
-exec 200>"$LOCK_FILE"
-if ! flock -n 200; then
-  log "another deploy is already running — skipping this one"
-  exit 0
+# Serialize with scheduled snapshots as well as other deploys.
+exec 200<"$REPO_DIR"
+if ! flock -w 300 200; then
+  log "could not acquire checkout lock for deploy"
+  exit 1
 fi
 
 cd "$REPO_DIR"
@@ -37,14 +36,19 @@ if [ "$BEFORE" = "$AFTER" ]; then
   exit 0
 fi
 
-# Rotating snapshot of data + .env before pulling anything, belt-and-suspenders
-# even though neither is ever touched by the steps below. `secret` (root-only,
-# 600) is skipped when running as a non-root user — that's fine, it's never
-# regenerated as long as ./data itself isn't deleted, which this script never does.
-mkdir -p "$BACKUP_DIR"
-TS="$(date +%Y%m%d-%H%M%S)"
-tar --ignore-failed-read -czf "$BACKUP_DIR/ttrp-data-$TS.tar.gz" -C "$REPO_DIR" data .env 2>/dev/null || true
-ls -t "$BACKUP_DIR"/ttrp-data-*.tar.gz 2>/dev/null | tail -n "+$((KEEP_BACKUPS + 1))" | xargs -r rm --
+# Keep the legacy archive location and format unless encryption was requested.
+# Even an empty or invalid configured key must never fall back to plaintext.
+if [[ ${TTRP_BACKUP_KEY_FILE+x} ]]; then
+  snapshot=(create --key-file "$TTRP_BACKUP_KEY_FILE")
+else
+  snapshot=(legacy)
+  mkdir -p -m 700 "$BACKUP_DIR"
+fi
+if ! python3 deploy/backup.py "${snapshot[@]}" --directory "$BACKUP_DIR" \
+    --keep "$KEEP_BACKUPS" --stop-api --lock-fd 200 2>&1 | tee -a "$LOG_FILE"; then
+  log "pre-deploy snapshot failed; aborting update (see docs/BACKUPS.md)"
+  exit 1
+fi
 
 log "updating $BEFORE -> $AFTER"
 git checkout main --quiet
