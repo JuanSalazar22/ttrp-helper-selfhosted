@@ -1,12 +1,10 @@
 import { Tabs } from 'expo-router';
-import { useColorScheme } from 'react-native';
 import { Users, Dices, Settings } from 'lucide-react-native';
-import { light, dark } from '@/tokens/colors';
+import { useTheme } from '@/hooks/useTheme';
 import { useTranslation } from '@/i18n';
 
 export default function TabLayout() {
-  const scheme = useColorScheme();
-  const colors = scheme === 'dark' ? dark : light;
+  const { colors } = useTheme();
   const tr = useTranslation();
 
   return (
@@ -20,10 +18,8 @@ export default function TabLayout() {
         tabBarActiveTintColor: colors.tabBarActive,
         tabBarInactiveTintColor: colors.tabBarInactive,
         tabBarLabelStyle: {
-          fontSize: 11,
+          fontSize: 12,
           fontWeight: '600',
-          letterSpacing: 0.4,
-          textTransform: 'uppercase',
         },
       }}
     >

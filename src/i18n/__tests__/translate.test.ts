@@ -31,6 +31,12 @@ describe('translate', () => {
     expect(translate(en, en, 'items', { count: 3 })).toBe('3 items');
   });
 
+  test('falls back per form when a translation only includes the singular', () => {
+    const partial = { items: { one: '{count} artículo' } };
+    expect(translate(partial, en, 'items', { count: 1 })).toBe('1 artículo');
+    expect(translate(partial, en, 'items', { count: 2 })).toBe('2 items');
+  });
+
   test('returns the raw key when the key is absent everywhere', () => {
     expect(translate(es, en, 'missing.key')).toBe('missing.key');
   });

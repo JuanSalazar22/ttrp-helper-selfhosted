@@ -24,6 +24,12 @@ const AA = 4.5;
 describe('token contrast (WCAG AA, normal text)', () => {
   for (const [name, scheme] of [['light', light], ['dark', dark]] as const) {
     const surfaces = [scheme.background, scheme.card, scheme.backgroundSecondary];
+    it(`${name}: selected tabs and accent labels clear AA`, () => {
+      expect(ratio(scheme.tabBarActive, scheme.tabBar)).toBeGreaterThanOrEqual(AA);
+      for (const surf of surfaces) {
+        expect(ratio(scheme.accentFg, surf)).toBeGreaterThanOrEqual(AA);
+      }
+    });
     it(`${name}: textMuted clears AA on every surface`, () => {
       for (const surf of surfaces) {
         expect(ratio(scheme.textMuted, surf)).toBeGreaterThanOrEqual(AA);

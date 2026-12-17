@@ -1,20 +1,20 @@
 export const palette = {
   // Warm parchment light
-  parchment: '#F5EDD6',
-  parchmentDark: '#EDE0C4',
-  inkBrown: '#2C1810',
-  inkMid: '#5C3D2E',
+  parchment: '#F8F5EF',
+  parchmentDark: '#EEE8DE',
+  inkBrown: '#29231F',
+  inkMid: '#57483E',
   inkLight: '#8B6E5A',
 
   // Deep dark mode
-  charcoal: '#1A1612',
-  charcoalMid: '#2A2420',
+  charcoal: '#191715',
+  charcoalMid: '#282421',
   charcoalLight: '#3A3430',
 
   // Accents
-  crimson: '#8B1A1A',
-  crimsonDark: '#C0392B',
-  crimsonDarkFg: '#D3746B',
+  crimson: '#923830',
+  crimsonDark: '#C04B40',
+  crimsonDarkFg: '#F49C8C',
   gold: '#C9A84C',
   goldText: '#75612C',
   goldLight: '#E8C96A',
@@ -47,7 +47,7 @@ export const light = {
   goldText: palette.goldText,
   border: palette.borderLight,
   card: palette.white,
-  tabBar: palette.parchmentDark,
+  tabBar: palette.white,
   tabBarActive: palette.crimson,
   tabBarInactive: '#6F5848',
   danger: palette.danger,
@@ -57,22 +57,20 @@ export const light = {
 export const dark = {
   background: palette.charcoal,
   backgroundSecondary: palette.charcoalMid,
-  text: '#E8D5B0',
-  textSecondary: '#C4A882',
-  textMuted: '#A38A6A',
+  text: '#F5EEE3',
+  textSecondary: '#D5C6B6',
+  textMuted: '#BAAB9D',
   accent: palette.crimsonDark,
   accentText: palette.white,
-  // Lighter than `accent` — `accent` at 3.31:1 on this theme's dark
-  // backgrounds only clears WCAG's non-text 3:1 threshold (fine for
-  // backgrounds/borders/icons), not the 4.5:1 text needs.
+  // Use the lighter accent for text on dark backgrounds.
   accentFg: palette.crimsonDarkFg,
   gold: palette.goldLight,
   goldText: palette.goldLight,
   border: palette.borderDark,
   card: palette.charcoalMid,
   tabBar: palette.charcoalMid,
-  tabBarActive: palette.crimsonDark,
-  tabBarInactive: '#A28F77',
+  tabBarActive: palette.crimsonDarkFg,
+  tabBarInactive: '#BAAB9D',
   danger: palette.crimsonDark,
   success: '#52B788',
 } as const;

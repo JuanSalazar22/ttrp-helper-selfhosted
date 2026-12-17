@@ -20,7 +20,7 @@ function interpolate(template: string, params?: TParams): string {
 }
 
 function isPlural(node: unknown): node is { one?: string; other?: string } {
-  return !!node && typeof node === 'object' && 'other' in (node as object);
+  return !!node && typeof node === 'object' && ('one' in node || 'other' in node);
 }
 
 /**
@@ -40,9 +40,7 @@ export function translate(
   if (isPlural(node)) {
     const count = typeof params?.count === 'number' ? params.count : 0;
     const form: 'one' | 'other' = count === 1 ? 'one' : 'other';
-    let pn = (node as Record<string, unknown>)[form];
-    if (pn == null) pn = lookup(fallback, `${key}.${form}`);
-    node = pn;
+    node = node[form] ?? lookup(fallback, `${key}.${form}`);
   }
 
   if (typeof node !== 'string') {
