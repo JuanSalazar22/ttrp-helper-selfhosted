@@ -1,25 +1,35 @@
-import { View, Text, StyleSheet, TouchableOpacity, TextInput, FlatList, Alert, ActivityIndicator, Platform, Image } from 'react-native';
+import {
+  View,
+  Text,
+  StyleSheet,
+  TouchableOpacity,
+  TextInput,
+  FlatList,
+  ScrollView,
+  ActivityIndicator,
+  Platform,
+  Image,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
 import { useCallback, useMemo, useState } from 'react';
-import { Plus, Upload, Hammer, Dices, Copy, Trash2, User, Search } from 'lucide-react-native';
+import { Plus, Upload, Copy, Trash2, User, Search, X } from 'lucide-react-native';
 import { useTheme } from '@/hooks/useTheme';
 import { useCharacterList } from '@/hooks/useCharacterList';
 import { useTranslation, useLocale } from '@/i18n';
 import { useAuth } from '@/auth/AuthProvider';
 
-import type { CharacterRow, GameSystem } from '@/types';
+import type { CharacterRow } from '@/types';
+import { summarize } from '@/systems/registry';
+import { useRulesCatalog } from '@/hooks/useRulesCatalog';
+import { ImportModal } from '@/components/ui/ImportModal';
+import { LibraryEmblem } from '@/components/ui/LibraryEmblem';
 import { SyncBadge } from '@/components/SyncBadge';
 import { AccountSheet } from '@/components/ui/AccountSheet';
 import { CreateCharacterModal } from '@/components/ui/CreateCharacterModal';
 import { DeleteCharacterModal } from '@/components/ui/DeleteCharacterModal';
 import { extractTags, matchesQuery } from '@/lib/characterSearch';
 import { hoverTitle } from '@/lib/a11y';
-
-const SYSTEM_LABEL: Record<GameSystem, string> = {
-  dnd5e: 'D&D 5e',
-  wfrp4e: 'WFRP 4e',
-};
 
 function CharacterCard({
   row,
@@ -35,11 +45,8 @@ function CharacterCard({
   const t = useTheme();
   const tr = useTranslation();
   const { locale } = useLocale();
-  const data = JSON.parse(row.data);
-  const subtitle = row.system === 'dnd5e'
-    ? `${data.class || 'Unknown class'} · ${data.race || 'Unknown race'}`
-    : `${data.species || 'Unknown species'} · ${data.currentCareer || 'No career'}`;
-  const tags = extractTags(row);
+  const { label, subtitle } = useMemo(() => summarize(row.data, row.system), [row.data, row.system]);
+  const tags = useMemo(() => extractTags(row), [row]);
 
   const updated = new Date(row.updated_at);
   const updatedStr = updated.toLocaleDateString(locale, { month: 'short', day: 'numeric' });
@@ -47,216 +54,278 @@ function CharacterCard({
   const deleteLabel = tr('characters.deleteA11y', { name: row.name });
 
   return (
-    <TouchableOpacity
-      style={[styles.card, { backgroundColor: t.colors.card, borderColor: t.colors.border }]}
-      onPress={onPress}
-      activeOpacity={0.75}
-    >
-      {row.portrait_uri
-        ? <Image source={{ uri: row.portrait_uri }} style={[styles.cardAvatar, { borderColor: t.colors.border }]} />
-        : (
-          <View style={[styles.cardAvatar, styles.cardAvatarPlaceholder, { borderColor: t.colors.border, backgroundColor: t.colors.backgroundSecondary }]}>
-            <User size={18} color={t.colors.textMuted} />
+    <View style={[styles.card, { backgroundColor: t.colors.card }]}>
+      <TouchableOpacity style={styles.open} accessibilityRole="button" onPress={onPress} activeOpacity={0.75}>
+        {row.portrait_uri ? (
+          <Image
+            source={{ uri: row.portrait_uri }}
+            style={[styles.cardAvatar, { borderColor: t.colors.border }]}
+          />
+        ) : (
+          <View
+            style={[
+              styles.cardAvatar,
+              styles.cardAvatarPlaceholder,
+              { borderColor: t.colors.border, backgroundColor: t.colors.backgroundSecondary },
+            ]}
+          >
+            <Text style={[styles.initial, { color: t.colors.accentFg, fontFamily: t.fontFamily.serif }]}>
+              {row.name.trim().charAt(0).toUpperCase()}
+            </Text>
           </View>
         )}
-      <View style={styles.cardLeft}>
-        <View style={[styles.systemBadge, { backgroundColor: t.colors.accent + '22', borderColor: t.colors.accent }]}>
-          <Text style={[styles.systemText, { color: t.colors.accentFg }]}>{SYSTEM_LABEL[row.system]}</Text>
+        <View style={styles.cardLeft}>
+          <Text numberOfLines={1} style={[styles.systemText, { color: t.colors.accentFg }]}>
+            {label ?? tr('characters.unsupported')}
+          </Text>
+          <Text
+            style={[styles.charName, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}
+            numberOfLines={1}
+          >
+            {row.name}
+          </Text>
+          {!!subtitle && (
+            <Text style={[styles.charSub, { color: t.colors.textSecondary }]} numberOfLines={1}>
+              {subtitle}
+            </Text>
+          )}
+          {tags.length > 0 && (
+            <View style={styles.tagsRow}>
+              {tags.map((tag, i) => (
+                <View
+                  key={`${tag}-${i}`}
+                  style={[
+                    styles.tagChip,
+                    { borderColor: t.colors.accent, backgroundColor: t.colors.accent + '14' },
+                  ]}
+                >
+                  <Text style={[styles.tagChipText, { color: t.colors.accentFg }]} numberOfLines={1}>
+                    {tag}
+                  </Text>
+                </View>
+              ))}
+            </View>
+          )}
         </View>
-        <Text style={[styles.charName, { color: t.colors.text, fontFamily: t.fontFamily.serif }]} numberOfLines={1}>
-          {row.name}
-        </Text>
-        <Text style={[styles.charSub, { color: t.colors.textSecondary }]} numberOfLines={1}>{subtitle}</Text>
-        {tags.length > 0 && (
-          <View style={styles.tagsRow}>
-            {tags.map((tag, i) => (
-              <View key={`${tag}-${i}`} style={[styles.tagChip, { borderColor: t.colors.accent, backgroundColor: t.colors.accent + '14' }]}>
-                <Text style={[styles.tagChipText, { color: t.colors.accentFg }]} numberOfLines={1}>{tag}</Text>
-              </View>
-            ))}
-          </View>
-        )}
-      </View>
+      </TouchableOpacity>
       <View style={styles.cardRight}>
         <Text style={[styles.updatedText, { color: t.colors.textMuted }]}>{updatedStr}</Text>
         <View style={styles.cardActions}>
-          <TouchableOpacity onPress={onDuplicate} hitSlop={8} style={styles.cardAction} accessibilityLabel={duplicateLabel} {...hoverTitle(duplicateLabel)}>
-            <Copy size={16} color={t.colors.textMuted} />
+          <TouchableOpacity
+            onPress={onDuplicate}
+            accessibilityRole="button"
+            style={styles.cardAction}
+            accessibilityLabel={duplicateLabel}
+            {...hoverTitle(duplicateLabel)}
+          >
+            <Copy size={18} color={t.colors.textMuted} />
           </TouchableOpacity>
-          <TouchableOpacity onPress={onDelete} hitSlop={8} style={styles.cardAction} accessibilityLabel={deleteLabel} {...hoverTitle(deleteLabel)}>
-            <Trash2 size={16} color={t.colors.danger} />
+          <TouchableOpacity
+            onPress={onDelete}
+            accessibilityRole="button"
+            style={styles.cardAction}
+            accessibilityLabel={deleteLabel}
+            {...hoverTitle(deleteLabel)}
+          >
+            <Trash2 size={18} color={t.colors.textMuted} />
           </TouchableOpacity>
         </View>
       </View>
-    </TouchableOpacity>
+    </View>
   );
 }
 
 // Character list screen (all platforms — expo-sqlite works on web too)
-function CharacterListScreen() {
+export default function CharactersScreen() {
   const t = useTheme();
   const tr = useTranslation();
   const router = useRouter();
-  const [showCreate, setShowCreate] = useState(false);
+  const catalog = useRulesCatalog();
+  const [createId, setCreateId] = useState<string | null>(null);
+  const [showImport, setShowImport] = useState(false);
   const [showAccount, setShowAccount] = useState(false);
   const [deleting, setDeleting] = useState<CharacterRow | null>(null);
   const [query, setQuery] = useState('');
-  const { characters, loading, refresh, create, remove, duplicate, importCharacter, importHammergenCharacter } = useCharacterList();
+  const { characters, loading, refresh, create, remove, duplicate, importCharacter, importHammergenCharacter } =
+    useCharacterList();
   const { session, displayName } = useAuth();
 
   const filtered = useMemo(
-    () => (query.trim() ? characters.filter(c => matchesQuery(c, query)) : characters),
+    () => (query.trim() ? characters.filter((c) => matchesQuery(c, query)) : characters),
     [characters, query],
   );
 
   const accountLabel = tr('characters.accountA11y');
-  const importLabel = tr('characters.importA11y');
-  const importHammergenLabel = tr('characters.importHammergenA11y');
-  const createLabel = tr('characters.createA11y');
 
   // Refresh list when screen re-focuses (coming back from a sheet)
-  useFocusEffect(useCallback(() => { refresh(); }, [refresh]));
+  useFocusEffect(
+    useCallback(() => {
+      refresh();
+    }, [refresh]),
+  );
 
-  async function handleCreate(system: GameSystem, name: string) {
-    const id = await create(system, name);
-    router.push(`/character/${id}`);
-  }
-
-  async function handleImport() {
-    try {
-      const id = await importCharacter();
-      if (id) router.push(`/character/${id}`);
-    } catch (e) {
-      Alert.alert(tr('characters.importFailedTitle'), e instanceof Error ? e.message : tr('characters.importFailedBody'));
-    }
-  }
-
-  async function handleImportHammergen() {
-    try {
-      const id = await importHammergenCharacter();
-      if (id) router.push(`/character/${id}`);
-    } catch (e) {
-      Alert.alert(tr('characters.importFailedTitle'), e instanceof Error ? e.message : tr('characters.importFailedBody'));
-    }
-  }
+  const actions = (
+    <View style={styles.actions}>
+      <TouchableOpacity
+        accessibilityRole="button"
+        onPress={() => setCreateId(catalog.systems[0].id)}
+        style={[styles.action, { backgroundColor: t.colors.accent }]}
+      >
+        <Plus size={19} color={t.colors.accentText} />
+        <Text style={[styles.actionText, { color: t.colors.accentText }]}>{tr('characters.createA11y')}</Text>
+      </TouchableOpacity>
+      <TouchableOpacity
+        accessibilityRole="button"
+        onPress={() => setShowImport(true)}
+        style={[styles.action, { backgroundColor: t.colors.backgroundSecondary }]}
+      >
+        <Upload size={18} color={t.colors.text} />
+        <Text style={[styles.actionText, { color: t.colors.text }]}>{tr('characters.import')}</Text>
+      </TouchableOpacity>
+    </View>
+  );
 
   return (
     <SafeAreaView style={[styles.root, { backgroundColor: t.colors.background }]} edges={['top']}>
-      <View style={styles.header}>
-        <Text style={[styles.title, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}>
-          {tr('characters.title')}
-        </Text>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <SyncBadge />
-          {Platform.OS === 'web' && (
-            <TouchableOpacity
-              style={[styles.addButton, { backgroundColor: t.colors.backgroundSecondary }]}
-              onPress={() => setShowAccount(true)}
-              activeOpacity={0.8}
-              accessibilityLabel={accountLabel}
-              {...hoverTitle(accountLabel)}
+      <View style={styles.frame}>
+        <View style={styles.header}>
+          <View style={styles.heading}>
+            <Text
+              accessibilityRole="header"
+              style={[styles.title, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}
             >
-              {session && displayName ? (
-                <View style={[styles.avatarBadge, { backgroundColor: t.colors.accent }]}>
-                  <Text style={[styles.avatarChar, { color: t.colors.accentText }]}>
-                    {(displayName ?? '?')[0].toUpperCase()}
-                  </Text>
-                </View>
-              ) : (
-                <User size={18} color={t.colors.accent} />
-              )}
-            </TouchableOpacity>
-          )}
-          <TouchableOpacity
-            style={[styles.addButton, { backgroundColor: t.colors.backgroundSecondary }]}
-            onPress={handleImport}
-            activeOpacity={0.8}
-            accessibilityLabel={importLabel}
-            {...hoverTitle(importLabel)}
-          >
-            <Upload size={18} color={t.colors.accent} />
-          </TouchableOpacity>
-          <TouchableOpacity
-            style={[styles.addButton, { backgroundColor: t.colors.backgroundSecondary }]}
-            onPress={handleImportHammergen}
-            activeOpacity={0.8}
-            accessibilityLabel={importHammergenLabel}
-            {...hoverTitle(importHammergenLabel)}
-          >
-            <Hammer size={18} color={t.colors.accent} />
-          </TouchableOpacity>
-          <TouchableOpacity
-            style={[styles.addButton, { backgroundColor: t.colors.accent }]}
-            onPress={() => setShowCreate(true)}
-            activeOpacity={0.8}
-            accessibilityLabel={createLabel}
-            {...hoverTitle(createLabel)}
-          >
-            <Plus size={20} color={t.colors.accentText} />
-          </TouchableOpacity>
-        </View>
-      </View>
-
-      {loading && characters.length === 0 ? (
-        <ActivityIndicator color={t.colors.accent} style={{ marginTop: 40 }} />
-      ) : characters.length === 0 ? (
-        <View style={styles.empty}>
-          <Dices size={48} color={t.colors.textMuted} />
-          <Text style={[styles.emptyTitle, { color: t.colors.text }]}>{tr('characters.emptyTitle')}</Text>
-          <Text style={[styles.emptyBody, { color: t.colors.textMuted }]}>
-            {tr('characters.emptyBody')}
-          </Text>
-        </View>
-      ) : (
-        <>
-          <View style={[styles.searchWrap, { borderColor: t.colors.border, backgroundColor: t.colors.backgroundSecondary }]}>
-            <Search size={16} color={t.colors.textMuted} />
-            <TextInput
-              value={query}
-              onChangeText={setQuery}
-              placeholder={tr('characters.searchPlaceholder')}
-              placeholderTextColor={t.colors.textMuted}
-              style={[styles.searchInput, { color: t.colors.text }]}
-              autoCorrect={false}
-              autoCapitalize="none"
-            />
+              {tr('characters.title')}
+            </Text>
+            <Text style={[styles.charSub, { color: t.colors.textMuted }]}>
+              {tr('characters.gameCount', { count: catalog.systems.length })}
+            </Text>
           </View>
-          {filtered.length === 0 ? (
-            <View style={styles.empty}>
-              <Text style={[styles.emptyBody, { color: t.colors.textMuted }]}>
-                {tr('characters.noMatches', { query: query.trim() })}
-              </Text>
-            </View>
-          ) : (
-            <FlatList
-              data={filtered}
-              keyExtractor={r => r.id}
-              contentContainerStyle={styles.list}
-              keyboardShouldPersistTaps="handled"
-              renderItem={({ item }) => (
-                <CharacterCard
-                  row={item}
-                  onPress={() => router.push(`/character/${item.id}`)}
-                  onDuplicate={() => duplicate(item.id)}
-                  onDelete={() => setDeleting(item)}
-                />
-              )}
-              ItemSeparatorComponent={() => <View style={{ height: 8 }} />}
-            />
-          )}
-        </>
-      )}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <SyncBadge />
+            {Platform.OS === 'web' && (
+              <TouchableOpacity
+                accessibilityRole="button"
+                style={[styles.addButton, { backgroundColor: t.colors.backgroundSecondary }]}
+                onPress={() => setShowAccount(true)}
+                activeOpacity={0.8}
+                accessibilityLabel={accountLabel}
+                {...hoverTitle(accountLabel)}
+              >
+                {session && displayName ? (
+                  <View style={[styles.avatarBadge, { backgroundColor: t.colors.accent }]}>
+                    <Text style={[styles.avatarChar, { color: t.colors.accentText }]}>
+                      {(displayName ?? '?')[0].toUpperCase()}
+                    </Text>
+                  </View>
+                ) : (
+                  <User size={18} color={t.colors.accent} />
+                )}
+              </TouchableOpacity>
+            )}
+          </View>
+        </View>
 
-      <CreateCharacterModal
-        visible={showCreate}
-        onClose={() => setShowCreate(false)}
-        onCreate={handleCreate}
-      />
+        {loading && characters.length === 0 ? (
+          <ActivityIndicator color={t.colors.accent} style={{ marginTop: 40 }} />
+        ) : characters.length === 0 ? (
+          <ScrollView contentContainerStyle={styles.empty}>
+            <LibraryEmblem />
+            <Text style={[styles.emptyTitle, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}>
+              {tr('characters.emptyTitle')}
+            </Text>
+            <Text style={[styles.emptyBody, { color: t.colors.textMuted }]}>{tr('characters.emptyBody')}</Text>
+            {actions}
+          </ScrollView>
+        ) : (
+          <>
+            <View style={styles.toolbar}>
+              <View style={[styles.searchWrap, { borderColor: t.colors.border, backgroundColor: t.colors.card }]}>
+                <Search size={16} color={t.colors.textMuted} />
+                <TextInput
+                  value={query}
+                  accessibilityLabel={tr('characters.searchPlaceholder')}
+                  onChangeText={setQuery}
+                  placeholder={tr('characters.searchPlaceholder')}
+                  placeholderTextColor={t.colors.textMuted}
+                  style={[styles.searchInput, { color: t.colors.text }]}
+                  autoCorrect={false}
+                  autoCapitalize="none"
+                />
+                {!!query && (
+                  <TouchableOpacity
+                    accessibilityRole="button"
+                    accessibilityLabel={tr('characters.clear')}
+                    style={styles.cardAction}
+                    onPress={() => setQuery('')}
+                  >
+                    <X size={18} color={t.colors.textMuted} />
+                  </TouchableOpacity>
+                )}
+              </View>
+              {actions}
+            </View>
+            {filtered.length === 0 ? (
+              <View style={styles.empty}>
+                <Text style={[styles.emptyBody, { color: t.colors.textMuted }]}>
+                  {tr('characters.noMatches', { query: query.trim() })}
+                </Text>
+              </View>
+            ) : (
+              <FlatList
+                data={filtered}
+                keyExtractor={(r) => r.id}
+                contentContainerStyle={styles.list}
+                keyboardShouldPersistTaps="handled"
+                renderItem={({ item }) => (
+                  <CharacterCard
+                    row={item}
+                    onPress={() => router.push(`/character/${item.id}`)}
+                    onDuplicate={() => duplicate(item.id)}
+                    onDelete={() => setDeleting(item)}
+                  />
+                )}
+                ItemSeparatorComponent={() => <View style={{ height: 8 }} />}
+              />
+            )}
+          </>
+        )}
+      </View>
+      {createId && (
+        <CreateCharacterModal
+          systems={catalog.systems}
+          initialId={createId}
+          onClose={() => setCreateId(null)}
+          onCreate={async (system, name) => {
+            const id = await create(system, name);
+            setQuery('');
+            router.push(`/character/${id}`);
+          }}
+        />
+      )}
+      {showImport && (
+        <ImportModal
+          catalog={catalog}
+          onClose={() => setShowImport(false)}
+          onInstalled={(id) => {
+            setShowImport(false);
+            setCreateId(id);
+          }}
+          onCharacter={async (hammergen) => {
+            const id = await (hammergen ? importHammergenCharacter() : importCharacter());
+            if (!id) return;
+            setShowImport(false);
+            setQuery('');
+            router.push(`/character/${id}`);
+          }}
+        />
+      )}
 
       <DeleteCharacterModal
         visible={deleting !== null}
         name={deleting?.name ?? ''}
-        onConfirm={() => { if (deleting) remove(deleting.id); }}
+        onConfirm={() => {
+          if (deleting) remove(deleting.id);
+        }}
         onClose={() => setDeleting(null)}
       />
 
@@ -265,68 +334,69 @@ function CharacterListScreen() {
   );
 }
 
-export default function CharactersScreen() {
-  return <CharacterListScreen />;
-}
-
 const styles = StyleSheet.create({
   root: { flex: 1 },
+  frame: { flex: 1, width: '100%', maxWidth: 940, alignSelf: 'center', paddingHorizontal: 16 },
   header: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    paddingHorizontal: 20,
-    paddingTop: 16,
-    paddingBottom: 12,
+    flexWrap: 'wrap',
+    paddingVertical: 22,
+    gap: 12,
   },
-  title: { fontSize: 30, fontWeight: '700' },
-  addButton: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
+  heading: { gap: 4 },
+  title: { fontSize: 34, fontWeight: '700', letterSpacing: -1 },
+  toolbar: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 12, marginBottom: 20 },
+  actions: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 10, maxWidth: '100%' },
+  action: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 7,
+    borderRadius: 12,
+    minHeight: 48,
+    paddingHorizontal: 14,
+  },
+  actionText: { fontSize: 15, fontWeight: '600', flexShrink: 1 },
+  addButton: { width: 46, height: 46, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   avatarBadge: { width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
   avatarChar: { fontSize: 13, fontWeight: '700' },
-  list: { paddingHorizontal: 16, paddingBottom: 32 },
+  list: { paddingBottom: 32 },
   card: {
     flexDirection: 'row',
     alignItems: 'center',
-    borderRadius: 12,
-    borderWidth: 1,
-    padding: 14,
-    gap: 12,
+    borderRadius: 16,
+    paddingRight: 6,
   },
+  open: { flex: 1, flexDirection: 'row', alignItems: 'center', paddingVertical: 18, paddingLeft: 14, gap: 12 },
   cardLeft: { flex: 1, gap: 4 },
-  cardAvatar: { width: 44, height: 44, borderRadius: 22, borderWidth: 1, marginRight: 12 },
+  cardAvatar: { width: 52, height: 60, borderRadius: 12, borderWidth: 1 },
   cardAvatarPlaceholder: { alignItems: 'center', justifyContent: 'center' },
-  cardRight: { alignItems: 'flex-end', gap: 8 },
-  cardActions: { flexDirection: 'row', gap: 18 },
-  cardAction: { padding: 6 },
-  systemBadge: {
-    alignSelf: 'flex-start',
-    borderRadius: 4,
-    borderWidth: 1,
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-  },
-  systemText: { fontSize: 10, fontWeight: '700', letterSpacing: 0.5 },
-  charName: { fontSize: 18, fontWeight: '700' },
-  charSub: { fontSize: 12 },
+  initial: { fontSize: 26, fontWeight: '700' },
+  cardRight: { alignItems: 'flex-end', gap: 4, paddingTop: 10 },
+  cardActions: { flexDirection: 'row' },
+  cardAction: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  systemText: { fontSize: 12, fontWeight: '600', letterSpacing: 0.3 },
+  charName: { fontSize: 21, fontWeight: '700', letterSpacing: -0.4 },
+  charSub: { fontSize: 14, lineHeight: 20 },
   tagsRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 4, marginTop: 4 },
-  tagChip: { borderRadius: 8, borderWidth: 1, paddingHorizontal: 6, paddingVertical: 1 },
-  tagChipText: { fontSize: 10, fontWeight: '600' },
+  tagChip: { maxWidth: '100%', borderRadius: 6, paddingHorizontal: 8, paddingVertical: 3 },
+  tagChipText: { fontSize: 12, fontWeight: '500' },
   searchWrap: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-    marginHorizontal: 16,
-    marginBottom: 10,
-    paddingHorizontal: 12,
-    paddingVertical: 8,
-    borderRadius: 10,
+    flexGrow: 1,
+    flexBasis: 240,
+    minHeight: 48,
+    paddingLeft: 14,
+    borderRadius: 12,
     borderWidth: 1,
   },
-  searchInput: { flex: 1, fontSize: 14, padding: 0 },
-  updatedText: { fontSize: 11 },
-  empty: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 12, paddingHorizontal: 32 },
-  emptyTitle: { fontSize: 20, fontWeight: '700' },
-  emptyBody: { fontSize: 15, textAlign: 'center', lineHeight: 22 },
-  previewButton: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 20, paddingVertical: 12, borderRadius: 10, marginTop: 8 },
-  previewText: { fontSize: 15, fontWeight: '600' },
+  searchInput: { flex: 1, fontSize: 16, minHeight: 44, padding: 0 },
+  updatedText: { fontSize: 12, marginRight: 14, fontVariant: ['tabular-nums'] },
+  empty: { flexGrow: 1, alignItems: 'center', justifyContent: 'center', gap: 12, paddingBottom: 64 },
+  emptyTitle: { fontSize: 28, textAlign: 'center', fontWeight: '700', letterSpacing: -0.6 },
+  emptyBody: { maxWidth: 380, fontSize: 16, textAlign: 'center', lineHeight: 24, marginBottom: 12 },
 });

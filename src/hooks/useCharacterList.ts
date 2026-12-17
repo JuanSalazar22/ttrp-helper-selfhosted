@@ -2,9 +2,9 @@ import { useState, useEffect, useCallback } from 'react';
 import { useSQLiteContext } from 'expo-sqlite';
 import { v4 as uuidv4 } from 'uuid';
 import * as queries from '@/db/queries';
-import { defaultDnd5eCharacter } from '@/types/dnd5e';
-import { defaultWfrp4eCharacter, type Wfrp4eCharacter } from '@/types/wfrp4e';
-import type { CharacterRow, GameSystem } from '@/types';
+import type { Wfrp4eCharacter } from '@/types/wfrp4e';
+import type { CharacterRow } from '@/types';
+import { readCharacter, type SystemOption } from '@/systems/registry';
 import { pickAndParseCharacter, pickHammergenFile } from '@/lib/transfer';
 import { hammergenToCharacter, type HammergenExport } from '@/lib/hammergenImport';
 import { useAuth } from '@/auth/AuthProvider';
@@ -62,8 +62,6 @@ export function useCharacterList() {
     setLoading(false);
   }, [db]);
 
-  useEffect(() => { refresh(); }, [refresh]);
-
   // On sign-in / list mount while signed in: pull the user's cloud rows and apply
   // inserts, updates (cloud newer than last sync), and tombstone deletes; then refresh.
   useEffect(() => {
@@ -83,6 +81,13 @@ export function useCharacterList() {
           if (a.kind === 'delete') {
             await queries.deleteCharacter(db, a.id);
           } else {
+            try {
+              readCharacter(a.row.data, a.row.system);
+            } catch {
+              // An older client must not replace a usable sheet with a version it cannot open.
+              console.warn('Skipping unsupported synced character', a.row.id);
+              continue;
+            }
             const p = cloudRowToLocalParams(a.row);
             await queries.upsertLocalCharacter(db, { ...p, cloudUpdatedAt: a.row.updated_at });
           }
@@ -115,11 +120,9 @@ export function useCharacterList() {
     return () => { cancelled = true; };
   }, [session, db, refresh]);
 
-  const create = useCallback(async (system: GameSystem, name: string): Promise<string> => {
-    const data = system === 'dnd5e'
-      ? defaultDnd5eCharacter(name)
-      : defaultWfrp4eCharacter(name);
-    const id = await queries.createCharacter(db, system, name, data);
+  const create = useCallback(async (system: SystemOption, name: string): Promise<string> => {
+    const data = system.create(name);
+    const id = await queries.createCharacter(db, data.system, name, data);
     await refresh();
     return id;
   }, [db, refresh]);
