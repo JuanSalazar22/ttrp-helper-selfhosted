@@ -51,6 +51,8 @@ export const light = {
   tabBarActive: palette.crimson,
   tabBarInactive: '#6F5848',
   danger: palette.danger,
+  dangerText: '#A12F24',
+  chaos: '#7231A4',
   success: palette.success,
 } as const;
 
@@ -72,8 +74,44 @@ export const dark = {
   tabBarActive: palette.crimsonDarkFg,
   tabBarInactive: '#BAAB9D',
   danger: palette.crimsonDark,
+  dangerText: '#FFA595',
+  chaos: '#DAB2FF',
   success: '#52B788',
 } as const;
+
+export const compactLight: ColorScheme = {
+  ...light,
+  background: '#F3F7F8',
+  backgroundSecondary: '#E2EBEE',
+  text: '#17232B',
+  textSecondary: '#374E59',
+  textMuted: '#475F69',
+  accent: '#17675F',
+  accentFg: '#125D56',
+  gold: '#397B80',
+  goldText: '#235F65',
+  border: '#BCCDD2',
+  tabBarActive: '#125D56',
+  tabBarInactive: '#475F69',
+};
+
+export const compactDark: ColorScheme = {
+  ...dark,
+  background: '#171C21',
+  backgroundSecondary: '#222D35',
+  card: '#20272E',
+  text: '#F1F7F8',
+  textSecondary: '#CCDAE1',
+  textMuted: '#9FB3BF',
+  accent: '#216F67',
+  accentFg: '#99DED1',
+  gold: '#A5D6DE',
+  goldText: '#B1D9D5',
+  border: '#40505B',
+  tabBar: '#20272E',
+  tabBarActive: '#99DED1',
+  tabBarInactive: '#9FB3BF',
+};
 
 export type ColorScheme = {
   background: string;
@@ -92,5 +130,7 @@ export type ColorScheme = {
   tabBarActive: string;
   tabBarInactive: string;
   danger: string;
+  dangerText: string;
+  chaos: string;
   success: string;
 };

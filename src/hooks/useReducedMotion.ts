@@ -9,7 +9,8 @@ import { AccessibilityInfo } from 'react-native';
  * when this is true, while still landing on the correct end state.
  */
 export function useReducedMotion(): boolean {
-  const [reduced, setReduced] = useState(false);
+  // Stay still until the OS has confirmed that animations are allowed.
+  const [reduced, setReduced] = useState(true);
 
   useEffect(() => {
     let mounted = true;

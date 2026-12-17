@@ -32,7 +32,7 @@ export function Stepper({
   accent,
 }: Props) {
   const t = useTheme();
-  const pct = max != null ? Math.max(0, Math.min(1, value / max)) : null;
+  const pct = max == null ? null : max <= 0 ? 0 : Math.max(0, Math.min(1, value / max));
   const barColor = pct == null ? t.colors.accent
     : pct < 0.25 ? t.colors.danger
     : pct < 0.5  ? t.colors.gold
@@ -52,8 +52,8 @@ export function Stepper({
         style={styles.valueRow}
       >
         <Text style={[styles.value, {
-          color: accent ? t.colors.accent : t.colors.text,
-          fontFamily: t.fontFamily.serif,
+          color: accent ? t.colors.accentFg : t.colors.text,
+          fontFamily: t.headingFont,
         }]}>
           {value}
         </Text>
@@ -67,7 +67,7 @@ export function Stepper({
       {/* HP bar */}
       {pct != null && (
         <View style={[styles.barTrack, { backgroundColor: t.colors.border }]}>
-          <View style={[styles.barFill, { width: `${pct * 100}%` as any, backgroundColor: barColor }]} />
+          <View testID="resource-fill" style={[styles.barFill, { width: `${pct * 100}%`, backgroundColor: barColor }]} />
         </View>
       )}
 
@@ -82,14 +82,14 @@ export function Stepper({
               style={[
                 styles.btn,
                 {
-                  backgroundColor: isNeg ? t.colors.backgroundSecondary : t.colors.backgroundSecondary,
+                  backgroundColor: t.colors.backgroundSecondary,
                   borderColor: isNeg ? t.colors.danger : t.colors.success,
                 },
               ]}
               onPress={() => onStep(next)}
               activeOpacity={0.7}
             >
-              <Text style={[styles.btnText, { color: isNeg ? t.colors.danger : t.colors.success }]}>
+              <Text style={[styles.btnText, { color: isNeg ? t.colors.dangerText : t.colors.success }]}>
                 {lbl}
               </Text>
             </TouchableOpacity>

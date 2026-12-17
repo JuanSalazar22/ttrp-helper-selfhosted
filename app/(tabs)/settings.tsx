@@ -4,7 +4,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Check, ChevronDown, ChevronRight, ChevronUp, Languages, Monitor, Moon, Sun, UserRound } from 'lucide-react-native';
 import { useSQLiteContext } from 'expo-sqlite';
 import { getSetting, setSetting } from '@/db/queries';
-import { useTheme, useThemeMode, type ThemeMode } from '@/hooks/useTheme';
+import { themeColors, useTheme, useThemeMode, type ThemeMode } from '@/hooks/useTheme';
 import { setHapticsEnabled } from '@/lib/haptics';
 import { setSoundEnabled } from '@/lib/sound';
 import { LOCALES, localeIds, useTranslation, useLocale, type TKey } from '@/i18n';
@@ -19,6 +19,11 @@ const MODES: { id: ThemeMode; labelKey: TKey; icon: typeof Sun }[] = [
   { id: 'light', labelKey: 'settings.light', icon: Sun },
   { id: 'dark', labelKey: 'settings.dark', icon: Moon },
 ];
+
+const THEMES = [
+  { id: 'illuminated', label: 'settings.illuminated', hint: 'settings.illuminatedHint' },
+  { id: 'compact', label: 'settings.compact', hint: 'settings.compactHint' },
+] as const;
 
 const FEEDBACK = {
   haptics_enabled: { label: 'settings.haptics', apply: setHapticsEnabled },
@@ -72,9 +77,9 @@ function FeedbackRow({ setting }: { setting: keyof typeof FEEDBACK }) {
 }
 
 export default function SettingsScreen() {
-  const { colors } = useTheme();
+  const { colors, headingFont, fontFamily } = useTheme();
   const tr = useTranslation();
-  const { mode, setMode } = useThemeMode();
+  const { mode, setMode, style, setStyle, isDark } = useThemeMode();
   const { locale, setLocale } = useLocale();
   const [languageOpen, setLanguageOpen] = useState(false);
   const { session, loading } = useAuth();
@@ -89,7 +94,7 @@ export default function SettingsScreen() {
   return (
     <SafeAreaView style={[styles.root, { backgroundColor: colors.background }]} edges={['top', 'left', 'right']}>
       <ScrollView contentContainerStyle={styles.content}>
-        <Text accessibilityRole="header" style={[styles.title, { color: colors.text }]}>
+        <Text accessibilityRole="header" style={[styles.title, { color: colors.text, fontFamily: headingFont }]}>
           {tr('settings.title')}
         </Text>
 
@@ -109,6 +114,36 @@ export default function SettingsScreen() {
               >
                 <Icon size={21} color={color} />
                 <Text style={[styles.modeLabel, { color }]}>{tr(labelKey)}</Text>
+              </TouchableOpacity>
+            );
+          })}
+        </View>
+
+        <Text accessibilityRole="header" style={heading}>{tr('settings.theme')}</Text>
+        <View style={styles.modes} accessibilityRole="radiogroup" accessibilityLabel={tr('settings.theme')}>
+          {THEMES.map(({ id, label, hint }) => {
+            const active = style === id;
+            const preview = themeColors(id, isDark);
+            return (
+              <TouchableOpacity
+                key={id}
+                accessibilityRole="radio"
+                accessibilityLabel={tr(label)}
+                accessibilityHint={tr(hint)}
+                aria-checked={active}
+                onPress={() => setStyle(id)}
+                style={[styles.theme, { backgroundColor: preview.card, borderColor: active ? preview.accentFg : colors.border }]}
+              >
+                <View style={styles.swatches}>
+                  {[preview.accent, preview.gold, preview.text].map(color => (
+                    <View key={color} style={[styles.swatch, { backgroundColor: color }]} />
+                  ))}
+                  {active && <Check size={19} color={preview.accentFg} style={{ marginLeft: 'auto' }} />}
+                </View>
+                <Text style={[textStyle.subheading, { color: preview.text, fontFamily: id === 'compact' ? fontFamily.sans : fontFamily.serif }]}>
+                  {tr(label)}
+                </Text>
+                <Text style={[textStyle.bodySmall, { color: preview.textSecondary }]}>{tr(hint)}</Text>
               </TouchableOpacity>
             );
           })}
@@ -199,6 +234,9 @@ const styles = StyleSheet.create({
   section: { ...textStyle.subheading, marginTop: spacing[6], marginBottom: spacing[2] },
   card: { borderWidth: 1, borderRadius: radius.lg },
   modes: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing[2] },
+  theme: { flexGrow: 1, flexBasis: 138, borderRadius: radius.lg, borderWidth: 2, padding: spacing[3], gap: 6 },
+  swatches: { flexDirection: 'row', alignItems: 'center', gap: 5, height: 22 },
+  swatch: { width: 16, height: 16, borderRadius: 8 },
   mode: {
     flexGrow: 1, flexBasis: 88, alignItems: 'center', justifyContent: 'center',
     paddingVertical: spacing[3], paddingHorizontal: spacing[1], gap: spacing[2],

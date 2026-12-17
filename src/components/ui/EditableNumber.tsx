@@ -36,11 +36,14 @@ export function EditableNumber({ value, label, onSave, min, max, size = 'md', su
   return (
     <>
       <TouchableOpacity
+        accessibilityRole="button"
+        accessibilityLabel={label}
+        accessibilityValue={{ text: `${value}${suffix ?? ''}` }}
         onPress={() => { setDraft(String(value)); setOpen(true); }}
         style={[styles.box, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}
         activeOpacity={0.7}
       >
-        <Text style={[styles.value, { fontSize, color: t.colors.text, fontFamily: t.fontFamily.serif }]}>
+        <Text style={[styles.value, { fontSize, color: t.colors.text, fontFamily: t.headingFont }]}>
           {value}{suffix}
         </Text>
         <Text style={[styles.label, { color: t.colors.textSecondary }]}>{label}</Text>
@@ -55,7 +58,7 @@ export function EditableNumber({ value, label, onSave, min, max, size = 'md', su
           <View style={[styles.sheet, { backgroundColor: t.colors.card, borderColor: t.colors.border }]}>
             <Text style={[styles.sheetLabel, { color: t.colors.textSecondary }]}>{label}</Text>
             <TextInput
-              style={[styles.input, { color: t.colors.text, borderColor: t.colors.border, fontFamily: t.fontFamily.serif }]}
+              style={[styles.input, { color: t.colors.text, borderColor: t.colors.border, fontFamily: t.headingFont }]}
               value={draft}
               onChangeText={setDraft}
               keyboardType="number-pad"

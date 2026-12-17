@@ -1,8 +1,6 @@
-import { ScrollView, View, StyleSheet } from 'react-native';
 import { useWfrpRoll } from '@/hooks/useWfrpRoll';
-import { useWideLayout } from '@/hooks/useWideLayout';
 import { WfrpRollModal } from '@/components/ui/WfrpRollModal';
-import { ResponsiveColumns } from '@/components/ui/ResponsiveColumns';
+import { SheetLayout } from '@/components/ui/SheetLayout';
 import type { Wfrp4eCharacter } from '@/types/wfrp4e';
 import { Wfrp4eHeader } from '@/components/wfrp4e/Wfrp4eHeader';
 import { Experience } from '@/components/wfrp4e/Experience';
@@ -27,10 +25,7 @@ type Props = {
 
 export function Wfrp4eSheet({ character, onChange, portraitUri, onPortraitChange }: Props) {
   const { result, rollTest, setDifficulty, setManualRoll, reroll, dismiss } = useWfrpRoll();
-  const { wide } = useWideLayout();
 
-  // Each section built once, then arranged: original order for portrait (single
-  // column), or split across two columns for landscape.
   const s = {
     experience: <Experience key="experience" character={character} onChange={onChange} />,
     characteristics: <Characteristics key="characteristics" character={character} onChange={onChange} onRoll={rollTest} />,
@@ -46,24 +41,21 @@ export function Wfrp4eSheet({ character, onChange, portraitUri, onPortraitChange
     details: <CharacterDetails key="details" character={character} onChange={onChange} />,
   };
 
-  const single = [s.details, s.experience, s.characteristics, s.buffs, s.resources, s.criticalWounds, s.skills, s.talents, s.combat, s.trappings, s.magic, s.corruption];
-  const left = [s.experience, s.characteristics, s.buffs, s.skills, s.talents];
-  const right = [s.resources, s.criticalWounds, s.combat, s.trappings, s.magic, s.corruption, s.details];
-
   return (
     <>
-      <Wfrp4eHeader character={character} onChange={onChange} portraitUri={portraitUri} onPortraitChange={onPortraitChange} />
-      <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
-        <View style={styles.body}>
-          <ResponsiveColumns wide={wide} single={single} left={left} right={right} />
-        </View>
-      </ScrollView>
+      <SheetLayout
+        initialTab="combat"
+        header={<Wfrp4eHeader character={character} onChange={onChange} portraitUri={portraitUri} onPortraitChange={onPortraitChange} />}
+        groups={[
+          { id: 'overview', left: s.characteristics, right: [s.experience, s.buffs] },
+          { id: 'skills', left: s.skills, right: s.talents },
+          { id: 'combat', left: s.combat, right: [s.resources, s.criticalWounds] },
+          { id: 'gear', left: s.trappings },
+          { id: 'magic', left: s.magic, right: s.corruption },
+          { id: 'notes', left: s.details },
+        ]}
+      />
       <WfrpRollModal result={result} onClose={dismiss} onReroll={reroll} onDifficulty={setDifficulty} onManualRoll={setManualRoll} />
     </>
   );
 }
-
-const styles = StyleSheet.create({
-  scroll: { flexGrow: 1 },
-  body: { padding: 20, paddingBottom: 48 },
-});

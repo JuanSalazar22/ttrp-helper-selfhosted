@@ -2,27 +2,19 @@ import { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { useTheme } from '@/hooks/useTheme';
 import { useTranslation, type TKey } from '@/i18n';
-import { TextEditModal } from '@/components/ui/TextEditModal';
-import { TagEditor } from '@/components/ui/TagEditor';
-import { CharacterPortrait } from '@/components/ui/CharacterPortrait';
+import { SheetIdentity } from '@/components/ui/SheetLayout';
 import { SpeciesPicker } from '@/components/wfrp4e/SpeciesPicker';
 import { OriginPicker } from '@/components/wfrp4e/OriginPicker';
 import { CareerPicker } from '@/components/wfrp4e/CareerPicker';
 import { CareerAdvanceModal } from '@/components/wfrp4e/CareerAdvanceModal';
 import { StatusEditModal } from '@/components/wfrp4e/StatusEditModal';
-import type { Wfrp4eCharacter } from '@/types/wfrp4e';
+import { woundsMax, type Wfrp4eCharacter } from '@/types/wfrp4e';
 
 type Props = {
   character: Wfrp4eCharacter;
   onChange: (patch: Partial<Wfrp4eCharacter>) => void;
   portraitUri: string | null;
   onPortraitChange: (croppedUri: string | null) => void;
-};
-
-type StrField = 'name' | 'currentCareer' | 'height';
-
-const TITLE_KEYS: Record<StrField, TKey> = {
-  name: 'wfrp.header.name', currentCareer: 'wfrp.header.career', height: 'wfrp.header.height',
 };
 
 const TIER_KEYS: Record<Wfrp4eCharacter['status']['tier'], TKey> = {
@@ -32,7 +24,6 @@ const TIER_KEYS: Record<Wfrp4eCharacter['status']['tier'], TKey> = {
 export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChange }: Props) {
   const t = useTheme();
   const tr = useTranslation();
-  const [editing, setEditing] = useState<StrField | null>(null);
   const [speciesPickerOpen, setSpeciesPickerOpen] = useState(false);
   const [originPickerOpen, setOriginPickerOpen] = useState(false);
   const [careerPickerOpen, setCareerPickerOpen] = useState(false);
@@ -44,32 +35,27 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
   const careerTitle = character.careerPath?.[character.careerRank - 1] || character.currentCareer;
 
   return (
-    <View style={[styles.root, { borderBottomColor: t.colors.border }]}>
-      <View style={styles.nameRow}>
-        <CharacterPortrait size="sm" portraitUri={portraitUri} onChange={onPortraitChange} />
-        <TouchableOpacity style={styles.nameTouchable} onPress={() => setEditing('name')} activeOpacity={0.7}>
-          <Text style={[styles.name, styles.editable, { color: t.colors.text, borderBottomColor: t.colors.accent + '59', fontFamily: t.fontFamily.serif }]} numberOfLines={1}>
-            {character.name || tr('wfrp.header.unnamed')}
-          </Text>
-        </TouchableOpacity>
-      </View>
-
-      <TagEditor tags={character.tags ?? []} onChange={(tags) => onChange({ tags })} />
-
+    <SheetIdentity character={character} onChange={onChange} portraitUri={portraitUri} onPortraitChange={onPortraitChange}
+      resources={[
+        { label: tr('wfrp.fields.wounds'), value: `${character.wounds.current} / ${woundsMax(character)}` },
+        { label: tr('wfrp.pairs.fate'), value: character.fate.current },
+        { label: tr('wfrp.pairs.resolve'), value: character.resolve.current },
+      ]}
+    >
       <View style={styles.metaRow}>
-        <TouchableOpacity onPress={() => setSpeciesPickerOpen(true)} activeOpacity={0.7}>
+        <TouchableOpacity onPress={() => setSpeciesPickerOpen(true)} activeOpacity={0.7} hitSlop={6} style={styles.field}>
           <Text style={[styles.meta, styles.editable, { color: t.colors.textSecondary, borderBottomColor: t.colors.accent + '59' }]}>
             {character.species || tr('wfrp.header.race')}
           </Text>
         </TouchableOpacity>
         <Text style={[styles.dot, { color: t.colors.textMuted }]}>·</Text>
-        <TouchableOpacity onPress={() => setOriginPickerOpen(true)} activeOpacity={0.7}>
+        <TouchableOpacity onPress={() => setOriginPickerOpen(true)} activeOpacity={0.7} hitSlop={6} style={styles.field}>
           <Text style={[styles.meta, styles.editable, { color: t.colors.textSecondary, borderBottomColor: t.colors.accent + '59' }]}>
             {character.origin || tr('wfrp.header.origin')}
           </Text>
         </TouchableOpacity>
         <Text style={[styles.dot, { color: t.colors.textMuted }]}>·</Text>
-        <TouchableOpacity onPress={() => setCareerPickerOpen(true)} activeOpacity={0.7}>
+        <TouchableOpacity onPress={() => setCareerPickerOpen(true)} activeOpacity={0.7} hitSlop={6} style={styles.field}>
           <Text style={[styles.meta, styles.editable, { color: t.colors.textSecondary, borderBottomColor: t.colors.accent + '59' }]}>
             {careerTitle || tr('wfrp.header.career')}
           </Text>
@@ -90,13 +76,6 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
         </TouchableOpacity>
       </View>
 
-      <TextEditModal
-        visible={editing !== null}
-        title={editing ? tr(TITLE_KEYS[editing]) : ''}
-        value={editing ? String(character[editing] ?? '') : ''}
-        onSave={(v) => editing && onChange({ [editing]: v } as Partial<Wfrp4eCharacter>)}
-        onClose={() => setEditing(null)}
-      />
       <SpeciesPicker
         visible={speciesPickerOpen}
         character={character}
@@ -127,16 +106,13 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
         onChange={(status) => onChange({ status })}
         onClose={() => setStatusEditOpen(false)}
       />
-    </View>
+    </SheetIdentity>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { paddingHorizontal: 20, paddingTop: 8, paddingBottom: 12, borderBottomWidth: 1, gap: 6 },
-  nameRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  nameTouchable: { flex: 1, minWidth: 0 },
-  name: { fontSize: 28, fontWeight: '700' },
-  metaRow: { flexDirection: 'row', alignItems: 'center', gap: 8, flexWrap: 'wrap' },
+  field: { maxWidth: '100%', minHeight: 32, justifyContent: 'center' },
+  metaRow: { flexDirection: 'row', alignItems: 'center', columnGap: 8, rowGap: 4, flexWrap: 'wrap' },
   meta: { fontSize: 14, fontWeight: '500' },
   editable: { borderBottomWidth: 1, alignSelf: 'flex-start', paddingBottom: 1 },
   dot: { fontSize: 14 },

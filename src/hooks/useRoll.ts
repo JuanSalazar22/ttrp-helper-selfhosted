@@ -2,6 +2,7 @@ import { useState, useCallback, useRef } from 'react';
 import type { RollResult, AdvantageMode } from '@/dice/types';
 import { roll, rollD20, rollPlain } from '@/dice/engine';
 import { haptic, hapticHeavy } from '@/lib/haptics';
+import { playRollSound } from '@/lib/sound';
 
 export function useRoll() {
   const [result, setResult] = useState<RollResult | null>(null);
@@ -11,6 +12,7 @@ export function useRoll() {
     lastRoll.current = fn;
     const r = fn();
     if (r.isCrit || r.isFumble) hapticHeavy(); else haptic();
+    playRollSound(r.isCrit ? 'crit' : r.isFumble ? 'fumble' : null);
     setResult(r);
   }, []);
 

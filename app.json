@@ -24,6 +24,11 @@
     "plugins": [
       "expo-router",
       "expo-sqlite",
+      ["expo-audio", {
+        "microphonePermission": false,
+        "recordAudioAndroid": false,
+        "enableBackgroundPlayback": false
+      }],
       "expo-sharing"
     ],
     "web": {

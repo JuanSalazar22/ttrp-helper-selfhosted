@@ -31,14 +31,15 @@ export function Characteristics({ character, onChange, onRoll }: Props) {
           const total = characteristicTotal(character, k);
           const delta = buffTotal(character, k);
           return (
-            <View key={k} style={[styles.cell, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}>
+            <TouchableOpacity key={k} style={[styles.cell, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}
+              accessibilityRole="button" accessibilityLabel={`${tr('common.roll')}: ${tr(`wfrp.char.${k}`)}`}
+              accessibilityValue={{ text: String(total) }}
+              onPress={() => onRoll(total, CHARACTERISTIC_LABELS[k])} activeOpacity={0.6}>
               {delta !== 0 && <View style={[styles.buffDot, { backgroundColor: delta > 0 ? t.colors.success : t.colors.danger }]} />}
               <Text style={[styles.abbrev, { color: t.colors.textSecondary }]}>{tr(`wfrp.char.${k}`)}</Text>
-              <TouchableOpacity onPress={() => onRoll(total, CHARACTERISTIC_LABELS[k])} activeOpacity={0.6}>
-                <Text style={[styles.total, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}>{total}</Text>
-              </TouchableOpacity>
+              <Text style={[styles.total, { color: t.colors.accentFg, fontFamily: t.headingFont }]}>{total}</Text>
               <Dices size={9} color={t.colors.textMuted} style={styles.rollHint} />
-            </View>
+            </TouchableOpacity>
           );
         })}
       </View>

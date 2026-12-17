@@ -1,4 +1,5 @@
-import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, StyleSheet } from 'react-native';
+import { RollModifier } from './RollModifier';
 import { useTheme } from '@/hooks/useTheme';
 import { useTranslation } from '@/i18n';
 import { Section } from '@/components/ui/Section';
@@ -32,17 +33,12 @@ export function AbilityScores({ character, onChange, onRoll }: Props) {
           const label = tr(labelKey);
           const score = character.abilities[key];
           const mod = abilityModifier(score);
-          const modStr = mod >= 0 ? `+${mod}` : `${mod}`;
           return (
             <View
               key={key}
               style={[styles.card, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}
             >
-              <TouchableOpacity onPress={() => onRoll?.(mod, label + ' Check')} disabled={!onRoll} activeOpacity={0.6}>
-                <Text style={[styles.mod, { color: onRoll ? t.colors.accent : t.colors.text, fontFamily: t.fontFamily.serif }]}>
-                  {modStr}
-                </Text>
-              </TouchableOpacity>
+              <RollModifier large value={mod} label={tr('roll.abilityCheck', { label })} onRoll={onRoll} />
               <EditableNumber
                 value={score}
                 label={label.slice(0, 3).toUpperCase()}
@@ -71,5 +67,4 @@ const styles = StyleSheet.create({
     paddingHorizontal: 4,
     gap: 4,
   },
-  mod: { fontSize: 28, fontWeight: '700', lineHeight: 32 },
 });

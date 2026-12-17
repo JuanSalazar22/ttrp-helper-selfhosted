@@ -116,6 +116,14 @@ export const en = {
     customPlaceholder: 'e.g. 2d6+3',
   },
   roll: {
+    abilityCheck: '{label} Check',
+    savingThrow: '{label} Save',
+    total: 'Total',
+    critical: 'Critical!',
+    success: 'Success',
+    failure: 'Failure',
+    difficulty: 'Difficulty',
+    target: 'Target',
     criticalHit: 'CRITICAL HIT!',
     fumble: 'FUMBLE!',
     advantage: 'Advantage',
@@ -123,6 +131,11 @@ export const en = {
   },
   sheet: {
     back: 'Characters',
+    tabs: {
+      overview: 'Overview', abilities: 'Abilities', skills: 'Skills', combat: 'Combat',
+      gear: 'Gear', spells: 'Spells', magic: 'Magic', notes: 'Notes',
+    },
+    unnamed: 'Unnamed',
     saving: 'Saving…',
     exportA11y: 'Export character',
     exportFailedTitle: 'Export failed',
@@ -137,6 +150,11 @@ export const en = {
   settings: {
     title: 'Settings',
     appearance: 'Appearance',
+    theme: 'Theme',
+    illuminated: 'Illuminated',
+    illuminatedHint: 'Warm tones, ornate details and tumbling dice',
+    compact: 'Compact',
+    compactHint: 'Cool tones, tighter layouts and faster rolls',
     system: 'System',
     light: 'Light',
     dark: 'Dark',
@@ -624,6 +642,7 @@ export const en = {
       fieldAttackBonus: 'Attack Bonus',
     },
     spells: {
+      unavailable: 'No spellcasting is configured for this character.',
       ability: 'Ability',
       saveDC: 'Save DC',
       atkBonus: 'Atk Bonus',
@@ -660,6 +679,8 @@ export const en = {
     },
     header: {
       xpSuffix: '{n} XP',
+      hp: 'HP',
+      ac: 'AC',
     },
   },
   sync: {
