@@ -1,152 +1,214 @@
-import { Platform, View, Text, StyleSheet, TouchableOpacity, Switch, ActivityIndicator } from 'react-native';
+import { useEffect, useState } from 'react';
+import { ActivityIndicator, Platform, ScrollView, StyleSheet, Switch, Text, TouchableOpacity, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useState, useEffect } from 'react';
-import { ChevronRight } from 'lucide-react-native';
-import type { SQLiteDatabase } from 'expo-sqlite';
+import { Check, ChevronDown, ChevronRight, ChevronUp, Languages, Monitor, Moon, Sun, UserRound } from 'lucide-react-native';
+import { useSQLiteContext } from 'expo-sqlite';
+import { getSetting, setSetting } from '@/db/queries';
 import { useTheme, useThemeMode, type ThemeMode } from '@/hooks/useTheme';
 import { setHapticsEnabled } from '@/lib/haptics';
 import { setSoundEnabled } from '@/lib/sound';
-import { useTranslation, useLocale, type Locale, type TKey } from '@/i18n';
-import { textStyle } from '@/tokens/typography';
+import { LOCALES, localeIds, useTranslation, useLocale, type TKey } from '@/i18n';
+import { fontSize, fontWeight, textStyle } from '@/tokens/typography';
+import { radius, spacing } from '@/tokens/spacing';
 import { useAuth } from '@/auth/AuthProvider';
 import { AccountSheet } from '@/components/ui/AccountSheet';
+import { expo } from '../../app.json';
 
-let useDb: (() => SQLiteDatabase) | null = null;
-if (Platform.OS !== 'web') {
-  useDb = require('expo-sqlite').useSQLiteContext;
-}
-let getSettingFn: ((db: SQLiteDatabase, k: string) => Promise<string | null>) | null = null;
-let setSettingFn: ((db: SQLiteDatabase, k: string, v: string) => Promise<void>) | null = null;
-if (Platform.OS !== 'web') {
-  getSettingFn = require('@/db/queries').getSetting;
-  setSettingFn = require('@/db/queries').setSetting;
-}
-
-const MODES: { id: ThemeMode; labelKey: TKey }[] = [
-  { id: 'system', labelKey: 'settings.system' },
-  { id: 'light', labelKey: 'settings.light' },
-  { id: 'dark', labelKey: 'settings.dark' },
+const MODES: { id: ThemeMode; labelKey: TKey; icon: typeof Sun }[] = [
+  { id: 'system', labelKey: 'settings.system', icon: Monitor },
+  { id: 'light', labelKey: 'settings.light', icon: Sun },
+  { id: 'dark', labelKey: 'settings.dark', icon: Moon },
 ];
 
-const LANGS: { id: Locale; label: string }[] = [
-  { id: 'en', label: 'English' },
-  { id: 'es', label: 'Español' },
-];
+const FEEDBACK = {
+  haptics_enabled: { label: 'settings.haptics', apply: setHapticsEnabled },
+  sound_enabled: { label: 'settings.sound', apply: setSoundEnabled },
+} as const;
+
+function FeedbackRow({ setting }: { setting: keyof typeof FEEDBACK }) {
+  const { colors } = useTheme();
+  const tr = useTranslation();
+  const db = useSQLiteContext();
+  const [enabled, setEnabled] = useState<boolean | null>(null);
+  const [saving, setSaving] = useState(false);
+  const { label, apply } = FEEDBACK[setting];
+
+  useEffect(() => {
+    getSetting(db, setting)
+      .then(value => setEnabled(value !== 'false'))
+      .catch(error => console.warn(`Could not read ${setting}`, error));
+  }, [db, setting]);
+
+  async function toggle(value: boolean) {
+    if (saving || enabled === null) return;
+    setSaving(true);
+    setEnabled(value);
+    apply(value);
+    try {
+      await setSetting(db, setting, String(value));
+    } catch (error) {
+      setEnabled(enabled);
+      apply(enabled);
+      console.warn(`Could not save ${setting}`, error);
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  return (
+    <View style={styles.row}>
+      <Text style={[styles.rowLabel, { color: colors.text }]}>{tr(label)}</Text>
+      <Switch
+        accessibilityLabel={tr(label)}
+        disabled={enabled === null || saving}
+        value={enabled ?? false}
+        onValueChange={toggle}
+        hitSlop={12}
+        style={Platform.OS === 'web' ? styles.webSwitch : undefined}
+        trackColor={{ true: colors.accent, false: colors.textMuted }}
+      />
+    </View>
+  );
+}
 
 export default function SettingsScreen() {
-  const t = useTheme();
+  const { colors } = useTheme();
   const tr = useTranslation();
   const { mode, setMode } = useThemeMode();
   const { locale, setLocale } = useLocale();
-  const db = useDb ? useDb() : null;
-  const [haptics, setHaptics] = useState(true);
-  const [sound, setSound] = useState(true);
-
-  useEffect(() => {
-    if (db && getSettingFn) getSettingFn(db, 'haptics_enabled').then(h => setHaptics(h !== 'false'));
-  }, [db]);
-
-  useEffect(() => {
-    if (db && getSettingFn) getSettingFn(db, 'sound_enabled').then(s => setSound(s !== 'false'));
-  }, [db]);
-
-  function toggleHaptics(v: boolean) {
-    setHaptics(v);
-    setHapticsEnabled(v);
-    if (db && setSettingFn) setSettingFn(db, 'haptics_enabled', v ? 'true' : 'false');
-  }
-
-  function toggleSound(v: boolean) {
-    setSound(v);
-    setSoundEnabled(v);
-    if (db && setSettingFn) setSettingFn(db, 'sound_enabled', v ? 'true' : 'false');
-  }
-
+  const [languageOpen, setLanguageOpen] = useState(false);
   const { session, loading } = useAuth();
   const [showAccount, setShowAccount] = useState(false);
+  const accountLabel = session
+    ? tr('settings.account.signedInAs', { name: session.user.name })
+    : tr('settings.account.signInWithPasskey');
+  const card = [styles.card, { backgroundColor: colors.card, borderColor: colors.border }];
+  const heading = [styles.section, { color: colors.textSecondary }];
+  const Arrow = languageOpen ? ChevronUp : ChevronDown;
 
   return (
-    <SafeAreaView style={[styles.root, { backgroundColor: t.colors.background }]} edges={['top']}>
-      <Text style={[styles.title, { color: t.colors.text, fontFamily: t.fontFamily.serif }]}>{tr('settings.title')}</Text>
+    <SafeAreaView style={[styles.root, { backgroundColor: colors.background }]} edges={['top', 'left', 'right']}>
+      <ScrollView contentContainerStyle={styles.content}>
+        <Text accessibilityRole="header" style={[styles.title, { color: colors.text }]}>
+          {tr('settings.title')}
+        </Text>
 
-      <Text style={[styles.section, { color: t.colors.textSecondary }]}>{tr('settings.appearance')}</Text>
-      <View style={styles.segment}>
-        {MODES.map(m => {
-          const active = mode === m.id;
-          return (
-            <TouchableOpacity key={m.id}
-              style={[styles.segBtn, { borderColor: active ? t.colors.accent : t.colors.border, backgroundColor: active ? t.colors.accent + '18' : t.colors.backgroundSecondary }]}
-              onPress={() => setMode(m.id)} activeOpacity={0.7}>
-              <Text style={[styles.segText, { color: active ? t.colors.accent : t.colors.text }]}>{tr(m.labelKey)}</Text>
-            </TouchableOpacity>
-          );
-        })}
-      </View>
+        <Text accessibilityRole="header" style={heading}>{tr('settings.appearance')}</Text>
+        <View style={styles.modes} accessibilityRole="radiogroup" accessibilityLabel={tr('settings.appearance')}>
+          {MODES.map(({ id, labelKey, icon: Icon }) => {
+            const active = mode === id;
+            const color = active ? colors.accentText : colors.text;
+            return (
+              <TouchableOpacity
+                key={id}
+                accessibilityRole="radio"
+                accessibilityLabel={tr(labelKey)}
+                aria-checked={active}
+                onPress={() => setMode(id)}
+                style={[card, styles.mode, active && { backgroundColor: colors.accent, borderColor: colors.accent }]}
+              >
+                <Icon size={21} color={color} />
+                <Text style={[styles.modeLabel, { color }]}>{tr(labelKey)}</Text>
+              </TouchableOpacity>
+            );
+          })}
+        </View>
 
-      <Text style={[styles.section, { color: t.colors.textSecondary }]}>{tr('settings.language')}</Text>
-      <View style={styles.segment}>
-        {LANGS.map(l => {
-          const active = locale === l.id;
-          return (
-            <TouchableOpacity key={l.id}
-              style={[styles.segBtn, { borderColor: active ? t.colors.accent : t.colors.border, backgroundColor: active ? t.colors.accent + '18' : t.colors.backgroundSecondary }]}
-              onPress={() => setLocale(l.id)} activeOpacity={0.7}>
-              <Text style={[styles.segText, { color: active ? t.colors.accent : t.colors.text }]}>{l.label}</Text>
-            </TouchableOpacity>
-          );
-        })}
-      </View>
-
-      <Text style={[styles.section, { color: t.colors.textSecondary }]}>{tr('settings.feedback')}</Text>
-      <View style={[styles.row, { borderColor: t.colors.border }]}>
-        <Text style={[styles.rowLabel, { color: t.colors.text }]}>{tr('settings.haptics')}</Text>
-        <Switch value={haptics} onValueChange={toggleHaptics} />
-      </View>
-      <View style={[styles.row, { borderColor: t.colors.border, marginTop: 8 }]}>
-        <Text style={[styles.rowLabel, { color: t.colors.text }]}>{tr('settings.sound')}</Text>
-        <Switch value={sound} onValueChange={toggleSound} />
-      </View>
-
-      {Platform.OS === 'web' && (
-        <>
-          <Text style={[styles.section, { color: t.colors.textSecondary }]}>{tr('settings.account.title')}</Text>
+        <Text accessibilityRole="header" style={heading}>{tr('settings.language')}</Text>
+        <View style={card}>
           <TouchableOpacity
-            style={[styles.row, { borderColor: t.colors.border }]}
-            onPress={() => setShowAccount(true)}
-            activeOpacity={0.7}
+            style={styles.row}
+            accessibilityRole="button"
+            accessibilityLabel={`${tr('settings.language')}: ${LOCALES[locale].label}`}
+            aria-expanded={languageOpen}
+            onPress={() => setLanguageOpen(open => !open)}
           >
-            {loading ? (
-              <ActivityIndicator color={t.colors.accent} />
-            ) : (
-              <Text style={[styles.rowLabel, { color: t.colors.text }]} numberOfLines={1}>
-                {session
-                  ? tr('settings.account.signedInAs', { name: session.user.name })
-                  : tr('settings.account.signInWithPasskey')}
-              </Text>
-            )}
-            <ChevronRight size={18} color={t.colors.textMuted} />
+            <Languages size={20} color={colors.accentFg} />
+            <Text style={[styles.rowLabel, { color: colors.text }]}>{LOCALES[locale].label}</Text>
+            <Arrow size={20} color={colors.textSecondary} />
           </TouchableOpacity>
-          <AccountSheet visible={showAccount} onClose={() => setShowAccount(false)} />
-        </>
-      )}
+          {languageOpen && (
+            <View accessibilityRole="radiogroup" accessibilityLabel={tr('settings.language')}>
+              {localeIds.map(id => (
+                <TouchableOpacity
+                  key={id}
+                  accessibilityRole="radio"
+                  accessibilityLabel={LOCALES[id].label}
+                  accessibilityLanguage={id}
+                  aria-checked={id === locale}
+                  style={[styles.row, styles.divider, { borderColor: colors.border }]}
+                  onPress={() => { setLocale(id); setLanguageOpen(false); }}
+                >
+                  <Text style={[styles.rowLabel, { color: colors.text }]}>{LOCALES[id].label}</Text>
+                  {id === locale && <Check size={20} color={colors.accentFg} />}
+                </TouchableOpacity>
+              ))}
+            </View>
+          )}
+        </View>
 
-      <Text style={[styles.section, { color: t.colors.textSecondary }]}>{tr('settings.about')}</Text>
-      <View style={[styles.row, { borderColor: t.colors.border }]}>
-        <Text style={[styles.rowLabel, { color: t.colors.text }]}>{tr('settings.version')}</Text>
-        <Text style={[styles.rowValue, { color: t.colors.textMuted }]}>1.0.0 · demo</Text>
-      </View>
+        <Text accessibilityRole="header" style={heading}>{tr('settings.feedback')}</Text>
+        <View style={card}>
+          <FeedbackRow setting="haptics_enabled" />
+          <View style={[styles.divider, { borderColor: colors.border }]} />
+          <FeedbackRow setting="sound_enabled" />
+        </View>
+
+        {Platform.OS === 'web' && (
+          <>
+            <Text accessibilityRole="header" style={heading}>{tr('settings.account.title')}</Text>
+            <TouchableOpacity
+              style={[card, styles.row]}
+              accessibilityRole="button"
+              accessibilityLabel={loading ? tr('settings.account.title') : accountLabel}
+              aria-busy={loading}
+              disabled={loading}
+              onPress={() => setShowAccount(true)}
+            >
+              <UserRound size={20} color={colors.accentFg} />
+              {loading ? (
+                <ActivityIndicator color={colors.accent} />
+              ) : (
+                <Text style={[styles.rowLabel, { color: colors.text }]}>{accountLabel}</Text>
+              )}
+              <ChevronRight size={20} color={colors.textSecondary} />
+            </TouchableOpacity>
+          </>
+        )}
+
+        <Text accessibilityRole="header" style={heading}>{tr('settings.about')}</Text>
+        <View style={[card, styles.row]}>
+          <Text style={[styles.rowLabel, { color: colors.text }]}>{tr('settings.version')}</Text>
+          <Text style={[textStyle.body, { color: colors.textSecondary }]}>{expo.version}</Text>
+        </View>
+      </ScrollView>
+      {Platform.OS === 'web' && (
+        <AccountSheet visible={showAccount} onClose={() => setShowAccount(false)} />
+      )}
     </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, paddingHorizontal: 20 },
-  title: { fontSize: 30, fontWeight: '700', paddingTop: 16, paddingBottom: 12 },
-  section: { ...textStyle.sectionHeader, marginTop: 20, marginBottom: 8 },
-  segment: { flexDirection: 'row', gap: 8 },
-  segBtn: { flex: 1, borderRadius: 10, borderWidth: 1.5, paddingVertical: 12, alignItems: 'center' },
-  segText: { fontSize: 14, fontWeight: '600' },
-  row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', borderRadius: 10, borderWidth: 1, paddingHorizontal: 14, paddingVertical: 14 },
-  rowLabel: { fontSize: 15, fontWeight: '500' },
-  rowValue: { fontSize: 14 },
+  root: { flex: 1 },
+  content: {
+    width: '100%', maxWidth: 680, alignSelf: 'center',
+    paddingHorizontal: spacing[4], paddingTop: spacing[5], paddingBottom: spacing[10],
+  },
+  title: { ...textStyle.heading, fontSize: fontSize['2xl'] },
+  section: { ...textStyle.subheading, marginTop: spacing[6], marginBottom: spacing[2] },
+  card: { borderWidth: 1, borderRadius: radius.lg },
+  modes: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing[2] },
+  mode: {
+    flexGrow: 1, flexBasis: 88, alignItems: 'center', justifyContent: 'center',
+    paddingVertical: spacing[3], paddingHorizontal: spacing[1], gap: spacing[2],
+  },
+  modeLabel: { ...textStyle.body, fontWeight: fontWeight.semibold, textAlign: 'center' },
+  row: {
+    flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing[3],
+    minHeight: 56, paddingHorizontal: spacing[4], paddingVertical: spacing[3],
+  },
+  divider: { borderTopWidth: 1 },
+  webSwitch: { height: 28, width: 56 },
+  rowLabel: { ...textStyle.body, fontWeight: fontWeight.medium, flex: 1 },
 });

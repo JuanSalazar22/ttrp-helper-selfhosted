@@ -6,12 +6,9 @@ import { useTheme } from '@/hooks/useTheme';
 import { useTranslation } from '@/i18n';
 import { useCharacter } from '@/hooks/useCharacter';
 import { ErrorState } from '@/components/ui/ErrorState';
-import { Dnd5eSheet } from '@/components/dnd5e/Dnd5eSheet';
-import { Wfrp4eSheet } from '@/components/wfrp4e/Wfrp4eSheet';
+import { CharacterSheetView } from '@/systems/CharacterSheetView';
 import { exportCharacter } from '@/lib/transfer';
 import { hoverTitle } from '@/lib/a11y';
-import type { Dnd5eCharacter } from '@/types/dnd5e';
-import type { Wfrp4eCharacter } from '@/types/wfrp4e';
 
 export default function CharacterSheet() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -41,7 +38,9 @@ export default function CharacterSheet() {
   if (!data) {
     return (
       <SafeAreaView style={[styles.root, { backgroundColor: t.colors.background }]} edges={['top']}>
-        <ErrorState title={tr('sheet.notFoundTitle')} body={tr('sheet.notFoundBody')} onBack={() => router.canGoBack() ? router.back() : router.replace('/(tabs)/')} />
+        <ErrorState title={row ? tr('characters.unsupported') : tr('sheet.notFoundTitle')}
+          body={row ? tr('characters.unsupportedBody') : tr('sheet.notFoundBody')}
+          onBack={() => router.canGoBack() ? router.back() : router.replace('/(tabs)/')} />
       </SafeAreaView>
     );
   }
@@ -61,9 +60,7 @@ export default function CharacterSheet() {
         </View>
       </View>
 
-      {data.system === 'dnd5e'
-        ? <Dnd5eSheet character={data as Dnd5eCharacter} onChange={(p) => patch(p)} portraitUri={row?.portrait_uri ?? null} onPortraitChange={setPortrait} />
-        : <Wfrp4eSheet character={data as Wfrp4eCharacter} onChange={(p) => patch(p)} portraitUri={row?.portrait_uri ?? null} onPortraitChange={setPortrait} />}
+      <CharacterSheetView character={data} onChange={patch} portraitUri={row?.portrait_uri ?? null} onPortraitChange={setPortrait} />
     </SafeAreaView>
   );
 }

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "id": "wayfarers",
+  "name": "Wayfarers",
+  "fields": [
+    { "id": "calling", "label": "Calling", "labels": { "es": "Vocación" }, "type": "text", "initial": "" },
+    { "id": "wits", "label": "Wits", "labels": { "es": "Ingenio" }, "type": "number", "initial": 1, "min": -3, "max": 5, "dice": "2d6" },
+    { "id": "grit", "label": "Grit", "labels": { "es": "Temple" }, "type": "number", "initial": 0, "min": -3, "max": 5, "dice": "2d6" },
+    { "id": "supplies", "label": "Supplies", "labels": { "es": "Provisiones" }, "type": "counter", "initial": 6, "min": 0, "max": 8 },
+    { "id": "journal", "label": "Travel notes", "labels": { "es": "Diario de viaje" }, "type": "text", "initial": "" }
+  ]
+}

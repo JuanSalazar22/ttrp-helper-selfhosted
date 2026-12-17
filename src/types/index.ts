@@ -1,11 +1,12 @@
+import type { CustomCharacter } from '../systems/packs';
+import type { Dnd5eCharacter } from './dnd5e';
+import type { Wfrp4eCharacter } from './wfrp4e';
+
 export type { Dnd5eCharacter, AbilityKey, SkillKey } from './dnd5e';
 export type { Wfrp4eCharacter, CharacteristicKey } from './wfrp4e';
 
-export type GameSystem = 'dnd5e' | 'wfrp4e';
-
-export type CharacterData =
-  | import('./dnd5e').Dnd5eCharacter
-  | import('./wfrp4e').Wfrp4eCharacter;
+export type CharacterData = Dnd5eCharacter | Wfrp4eCharacter | CustomCharacter;
+export type GameSystem = CharacterData['system'];
 
 // SQLite row shape (data column is JSON-serialized CharacterData)
 export type CharacterRow = {

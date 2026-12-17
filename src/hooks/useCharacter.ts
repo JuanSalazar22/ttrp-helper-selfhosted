@@ -1,17 +1,15 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useSQLiteContext } from 'expo-sqlite';
 import { getCharacter, updateCharacter, updatePortrait } from '@/db/queries';
-import type { CharacterRow } from '@/types';
-import type { Dnd5eCharacter } from '@/types/dnd5e';
-import type { Wfrp4eCharacter } from '@/types/wfrp4e';
-import { migrateWfrp4eCharacter } from '@/types/wfrp4e';
+import type { CharacterRow, CharacterData } from '@/types';
+import { readCharacter } from '@/systems/registry';
 import { useSync } from '@/sync/SyncProvider';
 import { useAuth } from '@/auth/AuthProvider';
 import { saveLocalPortrait, deleteLocalPortrait, readLocalPortraitBase64 } from '@/lib/portraitStorage';
 import { pushPortrait, deletePortraitCloud } from '@/sync/cloudCharacters';
 import { enqueue } from '@/sync/outbox';
 
-export type EditableCharacter = Dnd5eCharacter | Wfrp4eCharacter;
+export type EditableCharacter = CharacterData;
 
 export function useCharacter(id: string) {
   const db = useSQLiteContext();
@@ -34,19 +32,24 @@ export function useCharacter(id: string) {
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
+    latestData.current = null;
+    setData(null);
     getCharacter(db, id).then(r => {
       if (cancelled) return;
       setRow(r);
-      let parsed = r ? (JSON.parse(r.data) as EditableCharacter) : null;
-      if (parsed && parsed.system === 'wfrp4e') {
-        parsed = migrateWfrp4eCharacter(parsed);
+      if (r) {
+        const parsed = readCharacter(JSON.parse(r.data), r.system);
+        setData(parsed);
+        latestData.current = parsed;
       }
-      setData(parsed);
-      latestData.current = parsed;
-      setLoading(false);
+    }).catch(() => {
+      // Never autosave a fallback over an unsupported or unreadable sheet.
+      if (!cancelled) setData(null);
+    }).finally(() => {
+      if (!cancelled) setLoading(false);
     });
     return () => { cancelled = true; };
-  }, [id]);
+  }, [db, id]);
 
   const flush = useCallback(async () => {
     if (saveTimer.current) {

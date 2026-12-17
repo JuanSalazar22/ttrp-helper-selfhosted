@@ -1,10 +1,7 @@
 import { createContext, useContext, useState, useCallback, useMemo, type ReactNode } from 'react';
-import { en } from './en';
-import { es } from './es';
+import { DEFAULT_LOCALE, isLocale, LOCALES } from './registry';
 import { translate } from './translate';
 import type { Locale, TKey, TParams } from './types';
-
-const DICTS: Record<Locale, unknown> = { en, es };
 
 export type TFunc = (key: TKey, params?: TParams) => string;
 
@@ -13,16 +10,18 @@ const LocaleCtx = createContext<Ctx | null>(null);
 
 export function LocaleProvider({
   children,
+  initialLocale = DEFAULT_LOCALE,
   onLocaleChange,
 }: {
   children: ReactNode;
+  initialLocale?: Locale;
   onLocaleChange?: (l: Locale) => void;
 }) {
-  const [locale, setLocaleState] = useState<Locale>('en');
+  const [locale, setLocaleState] = useState<Locale>(initialLocale);
 
   const setLocale = useCallback(
     (l: Locale) => {
-      if (l !== 'en' && l !== 'es') return; // ignore unknown values
+      if (!isLocale(l)) return;
       setLocaleState(l);
       onLocaleChange?.(l);
     },
@@ -30,7 +29,7 @@ export function LocaleProvider({
   );
 
   const t = useMemo<TFunc>(
-    () => (key, params) => translate(DICTS[locale], en, key, params),
+    () => (key, params) => translate(LOCALES[locale].messages, LOCALES[DEFAULT_LOCALE].messages, key, params),
     [locale],
   );
 

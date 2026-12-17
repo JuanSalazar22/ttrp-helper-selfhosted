@@ -2,10 +2,19 @@
 
 A mobile-first, **offline-first** character sheet app for tabletop RPGs — built to be used **at the table** during a session. Fast HP edits, integrated dice, no login required (optional cloud sync if you want it).
 
-Ships with two systems:
+Ships with two built-in systems:
 
 - **D&D 5e** — full sheet (abilities, saves, skills, combat, spells, inventory).
 - **Warhammer Fantasy Roleplay 4e** — full sheet with a searchable library of official WFRP 4e content (skills, talents, spells, prayers, careers), bundled with permission for this non-commercial project; homebrew entries are supported too.
+
+**Add your own game:** download [Wayfarers](examples/wayfarers.rules.json)
+and choose **Characters → Import → Ruleset**. Edit the JSON to define fields,
+counters, dice and translations. Each custom character carries its rules when
+shared or synced. The installed catalog stays on the device.
+
+- [Create a pack or contribute a custom sheet](CONTRIBUTING.md)
+- [Translate the app](docs/TRANSLATING.md)
+- [Self-host](docs/SELF_HOSTING.md) · [Encrypted backups](docs/BACKUPS.md) · [Opt-in SQLite storage](docs/SCALING.md)
 
 Runs on **iOS, Android, and the web** from one codebase.
 
@@ -14,9 +23,9 @@ Backlog, known issues, and deferred work live in [TODO.md](TODO.md).
 ## Features
 
 **Character management**
-- Create / duplicate / delete characters, grouped by system
+- Create / duplicate / delete characters across built-in and imported systems
 - Inline rename + edit (name, header fields)
-- Character search + tags across both systems
+- Character search + tags across systems
 - Export & import a character as JSON (system share sheet on native, file on web)
 
 **D&D 5e sheet**
@@ -69,7 +78,7 @@ Backlog, known issues, and deferred work live in [TODO.md](TODO.md).
 **Cloud sync & accounts** *(optional — app works fully offline without signing in)*
 - Passkey (WebAuthn) sign-in with device-linking, via the self-hosted backend
 - User display name (account profile), header sign-in entry point + signed-in profile chip
-- Automatic cloud backup — characters pushed to the self-hosted backend on every save
+- Automatic sync to the self-hosted backend on save. Sync propagates deletions; use [snapshots](docs/BACKUPS.md) for recovery.
 - Two-way cross-device sync — pull on sign-in, push on save, server-authoritative clock
 - Sync status badge (syncing / backed up / offline / error) in character list
 - Soft-delete propagation — deleting on one device removes from others
@@ -80,11 +89,11 @@ Backlog, known issues, and deferred work live in [TODO.md](TODO.md).
 Why these choices — each one exists because the app has to render two very different rule systems, run offline at a game table, and stay maintainable as a solo side project.
 
 - **Thin SQLite shell + JSON blob per character.** One row per character in `characters(id, system, name, portrait_uri, data, schema_ver, created_at, updated_at)`. The `data` column holds a system-specific JSON shape; the `system` column discriminates. A unified relational schema would be either huge (every field for every system) or generic (and feel terrible). JSON is also the export format, so no separate serializer.
-- **Discriminated union in TypeScript.** `Character = Dnd5eCharacter | Wfrp4eCharacter`; the `system` field narrows the type in each render branch. Each system has its own type file + renderer under `src/components/<system>/`. Adding a system is a new type + renderer, no migration.
+- **Typed modules and portable rules.** `CharacterData` covers the built-ins and a generic `custom` variant. `src/systems/registry.ts` handles creation, summaries and loading; `CharacterSheetView` selects the renderer. Imported JSON is validated as data, never run as code.
 - **Per-system schema versioning + read-time migration.** Every character JSON carries a monotonic `schemaVer`. On load, a per-system `migrate*Character` normalizer folds older shapes into the current one. Data-shape changes never require a SQLite migration. Buff schema is currently at **v9** (multi-effect `{target, value}[]`); the migrator rewrites legacy `{characteristic, value}` buffs and is idempotent.
 - **Derived state over stored state.** Wounds max, corruption threshold, encumbrance level, characteristic bonuses, effective movement, and the Encumbered debuff are all computed at read time from stored inputs. No state churn on rule changes, always in sync with base values. `buffTotal` flows through `displayBuffs` so manual buffs and the synthetic Encumbered stack through the same code path; `baseCharacteristicBonus` (stored-only path) breaks the derivation cycle at the encumbrance-max boundary.
 - **Offline-first, cloud-optional.** All writes go local first (SQLite). The self-hosted backend is a layer on top: push on save, pull on sign-in, last-writer-wins by server-authoritative clock, tombstones for deletes, offline push queue that retries on reconnect. The app is fully functional without an account. (The original "no backend, ever" constraint was intentionally lifted in mid-2026 once local persistence was mature.)
-- **i18n with typed `tr()`.** EN is the source of truth. ES is a `DeepPartial` overlay — missing keys fall through to EN. Placeholders use `{name}` interpolation. Content names (skills, talents, spells) are translated separately from UI copy.
+- **i18n with typed `tr()`.** `src/i18n/registry.ts` lists the supported app languages. English defines the keys; partial dictionaries fall back to English. Placeholders use `{name}` interpolation. Content names are translated separately from UI copy.
 - **Web via `wa-sqlite` + OPFS.** Requires cross-origin isolation (COOP/COEP). Dev headers are in `metro.config.js`; production headers ship via `web/nginx.conf.template` in this self-hosted deploy. `.wasm` assets are wired as extra Metro asset extensions.
 - **Path alias `@/` → `src/`.** Wired in `tsconfig.json` and `babel.config.js`.
 - **Typecheck raises the Node stack.** `npm run typecheck` sets `--stack-size=16000` — bare `tsc --noEmit` overflows on this codebase.
@@ -94,8 +103,10 @@ Why these choices — each one exists because the app has to render two very dif
 ```
 app/                     Expo Router routes
   (tabs)/                Characters · Dice · Settings
-  character/[id].tsx     Sheet loader — branches on character.system
+  character/[id].tsx     Shared sheet loader and export
 src/
+  systems/               Reviewed system registry, pack validator and sheet selection
+  components/custom/     Generic sheet for self-contained rules packs
   components/dnd5e/      D&D 5e sheet sections
   components/wfrp4e/     WFRP 4e sheet sections (Buffs, Combat, Resources, Trappings, WikiModal, …)
   components/ui/         Shared primitives (Section, Stepper, EditableNumber, modals, …)
@@ -152,7 +163,11 @@ npx expo export -p ios   # verify the native bundle compiles
 
 ## Content & licensing
 
-**Code license:** [AGPL-3.0-or-later](LICENSE). You can self-host, modify, and even offer this as a paid/hosted service — but if you do, you must release the source of your version (including modifications) under the same license. That's the AGPL's network-use clause: it closes the "run a modified copy as a SaaS without sharing changes" loophole that plain GPL leaves open.
+**Code license:** [AGPL-3.0-or-later](LICENSE). If you modify the program and
+let users interact with it over a network, prominently offer them access to
+the corresponding source of your version as described in section 13. This
+code license does **not** grant rights to third-party game content. Check
+permissions before redistributing or hosting a build with that content.
 
 Built on the D&D 5e SRD and the WFRP 4e ruleset. The app bundles a searchable library of WFRP 4e content (careers, talents, skills, spells, prayers) **used with permission from Cubicle 7 for this non-commercial project**; you can also add your own homebrew. Warhammer Fantasy Roleplay is © Cubicle 7; D&D is © Wizards of the Coast.
 

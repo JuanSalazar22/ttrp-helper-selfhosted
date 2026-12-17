@@ -1,6 +1,6 @@
-import { en } from './en';
+import type { en } from './en';
 
-export type Locale = 'en' | 'es';
+export type { Locale } from './registry';
 
 // Values allowed in interpolation. `count` (number) also drives plural selection.
 export type TParams = Record<string, string | number>;
@@ -21,7 +21,7 @@ type PathsOf<T> = {
 
 export type TKey = PathsOf<Messages>;
 
-// Spanish may omit any key; omissions fall back to English at runtime.
+// Translations may omit any key; omissions fall back to English at runtime.
 export type DeepPartial<T> = {
   [K in keyof T]?: T[K] extends object ? DeepPartial<T[K]> : T[K];
 };
