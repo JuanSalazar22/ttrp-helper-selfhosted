@@ -3,12 +3,13 @@ import {
   View, Text, TouchableOpacity, Modal, TextInput, StyleSheet,
   KeyboardAvoidingView, Platform, Alert,
 } from 'react-native';
-import { Plus, Trash2, BookOpen, Info } from 'lucide-react-native';
+import { Minus, Plus, Trash2, BookOpen, Info } from 'lucide-react-native';
 import { v4 as uuidv4 } from 'uuid';
 import { useTheme } from '@/hooks/useTheme';
 import { useTranslation, type TKey } from '@/i18n';
 import { Section } from '@/components/ui/Section';
 import { EditableNumber } from '@/components/ui/EditableNumber';
+import { CoinIcon, type CoinKey } from '@/components/wfrp4e/CoinIcon';
 import { ContentPicker } from '@/components/wfrp4e/ContentPicker';
 import { findReference } from '@/data/wfrp-content/references';
 import { WikiModal } from '@/components/wfrp4e/WikiModal';
@@ -18,7 +19,6 @@ import { encumbranceMaxValue, characteristicBonus, encumbranceCarried, encumbran
 import type { Wfrp4eCharacter } from '@/types/wfrp4e';
 
 type Trapping = Wfrp4eCharacter['trappings'][number];
-type CoinKey = 'gold' | 'silver' | 'brass';
 const COIN_LABEL_KEY: Record<CoinKey, TKey> = {
   gold: 'wfrp.status.gold',
   silver: 'wfrp.status.silver',
@@ -189,30 +189,33 @@ export function Trappings({ character, onChange }: Props) {
       <View style={styles.wealthRow}>
         {(['gold', 'silver', 'brass'] as const).map(coin => {
           const setCoin = (v: number) => onChange({ wealth: { ...character.wealth, [coin]: Math.max(0, v) } });
+          const label = tr(COIN_LABEL_KEY[coin]);
+          const empty = character.wealth[coin] <= 0;
           return (
-            <View key={coin} style={[styles.coinChip, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}>
-              <View style={styles.coinStepper}>
+            <View key={coin} style={[styles.coinCard, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}>
+              <View style={styles.coinHeader}>
+                <CoinIcon coin={coin} size={24} />
+                <Text style={[styles.coinName, { color: t.colors.textSecondary }]} numberOfLines={1}>{label}</Text>
+              </View>
+              <EditableNumber bare value={character.wealth[coin]} label={label} min={0} onSave={setCoin} />
+              <View style={[styles.coinActions, { borderTopColor: t.colors.border }]}>
                 <TouchableOpacity
-                  style={[styles.coinBtn, { borderColor: t.colors.border }]}
+                  style={[styles.coinBtn, empty && styles.coinBtnDisabled]}
+                  disabled={empty}
                   onPress={() => setCoin(character.wealth[coin] - 1)}
-                  accessibilityLabel={tr('wfrp.trappings.decreaseCoin', { coin: tr(COIN_LABEL_KEY[coin]) })}
+                  accessibilityRole="button"
+                  accessibilityLabel={tr('wfrp.trappings.decreaseCoin', { coin: label })}
                 >
-                  <Text style={[styles.coinBtnText, { color: t.colors.textMuted }]}>−</Text>
+                  <Minus size={18} color={t.colors.textSecondary} />
                 </TouchableOpacity>
-                <View style={{ flex: 1 }}>
-                  <EditableNumber
-                    value={character.wealth[coin]}
-                    label={tr(COIN_LABEL_KEY[coin])}
-                    size="sm"
-                    onSave={setCoin}
-                  />
-                </View>
+                <View style={[styles.coinDivider, { backgroundColor: t.colors.border }]} />
                 <TouchableOpacity
-                  style={[styles.coinBtn, { borderColor: t.colors.accent }]}
+                  style={styles.coinBtn}
                   onPress={() => setCoin(character.wealth[coin] + 1)}
-                  accessibilityLabel={tr('wfrp.trappings.increaseCoin', { coin: tr(COIN_LABEL_KEY[coin]) })}
+                  accessibilityRole="button"
+                  accessibilityLabel={tr('wfrp.trappings.increaseCoin', { coin: label })}
                 >
-                  <Text style={[styles.coinBtnText, { color: t.colors.accentFg }]}>+</Text>
+                  <Plus size={18} color={t.colors.accentFg} />
                 </TouchableOpacity>
               </View>
             </View>
@@ -366,10 +369,13 @@ const styles = StyleSheet.create({
   // Wealth
   wealthLabel: { fontSize: 11, fontWeight: '600', textTransform: 'uppercase', letterSpacing: 0.5, marginTop: 18, marginBottom: 8 },
   wealthRow: { flexDirection: 'row', gap: 8 },
-  coinChip: { flex: 1 },
-  coinStepper: { flexDirection: 'row', alignItems: 'center', gap: 4 },
-  coinBtn: { width: 26, height: 26, borderRadius: 6, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
-  coinBtnText: { fontSize: 16, fontWeight: '700', lineHeight: 18 },
+  coinCard: { flex: 1, minWidth: 0, borderRadius: 12, borderWidth: 1, overflow: 'hidden' },
+  coinHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingTop: 12, paddingHorizontal: 6 },
+  coinName: { flexShrink: 1, fontSize: 11, fontWeight: '600', textTransform: 'uppercase', letterSpacing: 0.5 },
+  coinActions: { flexDirection: 'row', borderTopWidth: 1 },
+  coinBtn: { flex: 1, height: 44, alignItems: 'center', justifyContent: 'center' },
+  coinBtnDisabled: { opacity: 0.35 },
+  coinDivider: { width: 1 },
   // Modal
   overlay: { flex: 1, justifyContent: 'flex-end' },
   sheet: { borderTopLeftRadius: 20, borderTopRightRadius: 20, borderTopWidth: 1, padding: 24, paddingBottom: 36, gap: 12 },

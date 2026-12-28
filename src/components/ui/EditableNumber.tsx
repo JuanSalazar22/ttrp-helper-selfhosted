@@ -14,9 +14,11 @@ type Props = {
   max?: number;
   size?: 'sm' | 'md' | 'lg';
   suffix?: string;
+  /** Show only the number, for use inside a card that supplies its own frame and label. */
+  bare?: boolean;
 };
 
-export function EditableNumber({ value, label, onSave, min, max, size = 'md', suffix }: Props) {
+export function EditableNumber({ value, label, onSave, min, max, size = 'md', suffix, bare = false }: Props) {
   const t = useTheme();
   const tr = useTranslation();
   const [open, setOpen] = useState(false);
@@ -40,13 +42,13 @@ export function EditableNumber({ value, label, onSave, min, max, size = 'md', su
         accessibilityLabel={label}
         accessibilityValue={{ text: `${value}${suffix ?? ''}` }}
         onPress={() => { setDraft(String(value)); setOpen(true); }}
-        style={[styles.box, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}
+        style={bare ? styles.bare : [styles.box, { backgroundColor: t.colors.backgroundSecondary, borderColor: t.colors.border }]}
         activeOpacity={0.7}
       >
         <Text style={[styles.value, { fontSize, color: t.colors.text, fontFamily: t.headingFont }]}>
           {value}{suffix}
         </Text>
-        <Text style={[styles.label, { color: t.colors.textSecondary }]}>{label}</Text>
+        {!bare && <Text style={[styles.label, { color: t.colors.textSecondary }]}>{label}</Text>}
       </TouchableOpacity>
 
       <Modal visible={open} transparent animationType="fade" onRequestClose={() => setOpen(false)}>
@@ -91,6 +93,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     gap: 4,
   },
+  bare: { alignItems: 'center', justifyContent: 'center', minHeight: 44 },
   value: { fontWeight: '700' },
   label: { fontSize: 10, fontWeight: '600', textTransform: 'uppercase', letterSpacing: 0.5, textAlign: 'center' },
   overlay: { flex: 1, justifyContent: 'flex-end' },
