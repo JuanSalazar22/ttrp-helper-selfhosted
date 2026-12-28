@@ -18,7 +18,10 @@ const CHAR_KEYS = ['ws', 'bs', 's', 't', 'i', 'ag', 'dex', 'int', 'wp', 'fel'];
 const attrKey = (n) => (n >= 1 && n <= 10 ? CHAR_KEYS[n - 1] : null);
 
 const clean = (s) => (typeof s === 'string' ? s.replace(/\r\n/g, '\n').trim() : '');
-const page = (src) => (src && typeof src === 'object' ? Object.values(src)[0] ?? '' : '');
+const page = (src) => {
+  const raw = src && typeof src === 'object' ? Object.values(src)[0] : '';
+  return String(raw ?? '').trim().replace(/^(?:p\.?\s*)?(?=\d)/i, 'p. ').replace(/,\s*/g, ', ');
+};
 
 // Keep only non-zero attribute modifiers, as { ws: 10, t: -5 }.
 function trimModifiers(mods) {
@@ -180,6 +183,28 @@ const CATEGORY = {
   creature_traits: 'creature_trait', runes: 'rune', careers: 'career',
 };
 
+// Corrections transcribed from the English core edition. Never replace the
+// source dump's game mechanics (especially career grants and wound ranges).
+async function writeCategory(category, rows) {
+  if (category !== 'rune') {
+    const path = join(SRC, 'core_reference', `${category}.json`);
+    const references = JSON.parse(await readFile(path, 'utf8'));
+    const byId = new Map(rows.map(row => [row.id, row]));
+    for (const [id, fields] of Object.entries(references)) {
+      const row = byId.get(id);
+      if (!row) throw new Error(`Unknown ${category} reference: ${id}`);
+      for (const [key, value] of Object.entries(fields)) {
+        if (!['name', 'description', 'page', 'tests'].includes(key) || typeof value !== 'string') {
+          throw new Error(`Invalid reference field: ${category}.${id}.${key}`);
+        }
+        row[key] = value;
+      }
+    }
+  }
+  const indent = category === 'critical_wound' ? undefined : 2;
+  await writeFile(join(OUT, `${category}.json`), JSON.stringify(rows, null, indent));
+}
+
 async function run() {
   await mkdir(OUT, { recursive: true });
   const index = {};
@@ -192,13 +217,13 @@ async function run() {
     const seen = new Set();
     const deduped = rows.filter((r) => (seen.has(r.id) ? false : (seen.add(r.id), true)));
     const category = CATEGORY[file];
-    await writeFile(join(OUT, `${category}.json`), JSON.stringify(deduped));
+    await writeCategory(category, deduped);
     index[category] = deduped.length;
     console.log(`${category.padEnd(16)} ${deduped.length} records`);
   }
 
   const criticalWounds = await buildCriticalWounds();
-  await writeFile(join(OUT, 'critical_wound.json'), JSON.stringify(criticalWounds));
+  await writeCategory('critical_wound', criticalWounds);
   index.critical_wound = criticalWounds.length;
   console.log(`${'critical_wound'.padEnd(16)} ${criticalWounds.length} records`);
 

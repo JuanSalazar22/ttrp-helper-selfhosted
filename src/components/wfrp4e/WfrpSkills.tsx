@@ -11,6 +11,7 @@ import { Section } from '@/components/ui/Section';
 import { AdvanceCalculatorModal } from '@/components/wfrp4e/AdvanceCalculatorModal';
 import { ContentPicker } from '@/components/wfrp4e/ContentPicker';
 import { WikiModal } from '@/components/wfrp4e/WikiModal';
+import { displayGrant } from '@/data/wfrp-content/references';
 import { confirmRemove } from '@/lib/confirm';
 import { hoverTitle } from '@/lib/a11y';
 import { CHARACTERISTIC_LABELS } from '@/types/wfrp4e';
@@ -39,7 +40,8 @@ export function WfrpSkills({ character, onChange, onRoll }: Props) {
   const [picking, setPicking] = useState(false);
   const [wikiId, setWikiId] = useState<string | null>(null);
   const [sortBy, setSortBy] = useState<'name' | 'added'>('name');
-  const wikiSkill = wikiId ? character.skills.find(s => s.id === wikiId) ?? null : null;
+  const skills = character.skills.map(s => displayGrant('skill', s, locale));
+  const wikiSkill = wikiId ? skills.find(s => s.id === wikiId) ?? null : null;
 
   function total(s: Skill) {
     return characteristicTotal(character, s.characteristic) + s.advances;
@@ -51,7 +53,7 @@ export function WfrpSkills({ character, onChange, onRoll }: Props) {
       experience: { ...character.experience, spent: character.experience.spent + cost },
     });
   }
-  const calcSkill = calcId ? character.skills.find(s => s.id === calcId) ?? null : null;
+  const calcSkill = calcId ? skills.find(s => s.id === calcId) ?? null : null;
   function remove(id: string) {
     const s = character.skills.find(x => x.id === id);
     confirmRemove(tr, tr('wfrp.skills.removeConfirm', { name: s?.name ?? '' }), () =>
@@ -66,8 +68,8 @@ export function WfrpSkills({ character, onChange, onRoll }: Props) {
 
   // Display-only — sorting never changes character.skills itself or its stored order.
   const sorted = sortBy === 'name'
-    ? [...character.skills].sort((a, b) => a.name.localeCompare(b.name, locale))
-    : character.skills;
+    ? skills.sort((a, b) => a.name.localeCompare(b.name, locale))
+    : skills;
 
   return (
     <Section title={tr('wfrp.skills.title')}>
@@ -221,6 +223,7 @@ export function WfrpSkills({ character, onChange, onRoll }: Props) {
         title={tr('wfrp.skills.title')}
         subtitle={(r) => [(r.characteristic as string)?.toUpperCase(), r.isAdvanced ? tr('wfrp.skills.advanced') : tr('wfrp.skills.basic')].filter(Boolean).join(' · ')}
         onSelect={(r) => setDraft({
+          contentId: r.id,
           name: r.name,
           characteristic: ((r.characteristic as CharKey) ?? 'ws'),
           advances: 0,

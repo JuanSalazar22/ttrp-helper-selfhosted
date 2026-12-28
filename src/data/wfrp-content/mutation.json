@@ -22,7 +22,7 @@
         "dex": 10
       }
     },
-    "description": "Gain +10 Dex. Cannot be hidden.",
+    "description": "+10 Dexterity. Cannot be hidden.",
     "page": "p. 184"
   },
   {
@@ -34,21 +34,21 @@
         "ag": 5
       }
     },
-    "description": "Gain +5 Ag. Cannot be hidden.",
+    "description": "+5 Agility. Cannot be hidden.",
     "page": "p. 184"
   },
   {
     "id": "5f8dc61c5c5ff9fd411f0315",
     "name": "Whiskered Snout",
     "kind": "physical",
-    "description": "Gain +10 Track. Can only be hidden by clothing.",
+    "description": "+10 Track. Can only be hidden by clothing.",
     "page": "p. 184"
   },
   {
     "id": "5f8dc0e7d2dfb95cda117bb1",
     "name": "Inverted Face",
     "kind": "physical",
-    "description": "Suffer -20 to Fellowship Tests.",
+    "description": "-20 to all Fellowship Tests.",
     "page": "p. 184"
   },
   {
@@ -60,7 +60,7 @@
         "ag": -10
       }
     },
-    "description": "Gain +2 Armour Points to all locations. Reduce Ag by -10.",
+    "description": "+2 Armour Points to all locations, -10 Agility.",
     "page": "p. 184"
   },
   {
@@ -72,21 +72,21 @@
         "i": -10
       }
     },
-    "description": "Suffer -10 I.",
+    "description": "-10 Initiative.",
     "page": "p. 185"
   },
   {
     "id": "5f8e1259d1949bb61bf0d3a1",
     "name": "Shaky Morale",
     "kind": "mental",
-    "description": "Every time you fail a Test derived from Willpower, get the Broken condition.",
+    "description": "Gain the Broken condition if you fail a Test derived from Willpower.",
     "page": "p. 185"
   },
   {
     "id": "5f8dc5e3c513c07c621a9e96",
     "name": "Thorny Scales",
     "kind": "physical",
-    "description": "Gain +1 Armour Points to all locations.Can only be hidden by clothing.",
+    "description": "+1 Armour Point to all locations. Can only be hidden by clothing.",
     "page": "p. 184"
   },
   {
@@ -99,14 +99,14 @@
         "wp": 10
       }
     },
-    "description": "Gain +10 WP. Suffer -10 Fel.",
+    "description": "+10 Willpower, -10 Fellowship.",
     "page": "p. 185"
   },
   {
     "id": "5f8e11d82b9883954565054f",
     "name": "Hateful Impulses",
     "kind": "mental",
-    "description": "Gain Animosity towards all species different than your own.",
+    "description": "Subject to Animosity (see Psychology) to all not of your species.",
     "page": "p. 185"
   },
   {
@@ -119,7 +119,7 @@
         "int": -5
       }
     },
-    "description": "Suffer -5 I and -5 Int.",
+    "description": "-5 I, -5 Int.",
     "page": "p. 185"
   },
   {
@@ -132,7 +132,7 @@
         "fel": -5
       }
     },
-    "description": "Gain +5 Ag. Suffer -5 Fel.",
+    "description": "+5 Agility, -5 Fellowship.",
     "page": "p. 185"
   },
   {
@@ -145,7 +145,7 @@
         "wp": -5
       }
     },
-    "description": "Suffer -5 I and -5 WP.",
+    "description": "-5 Initiative, -5 Willpower.",
     "page": "p. 185"
   },
   {
@@ -157,7 +157,7 @@
         "wp": -10
       }
     },
-    "description": "Suffer -10 WP.",
+    "description": "-10 Willpower.",
     "page": "p. 185"
   },
   {
@@ -171,7 +171,7 @@
         "wp": 10
       }
     },
-    "description": "Gain +10 WP. Suffer -5 Fel and -5 Int.",
+    "description": "+10 Willpower, -5 Fellowship, -5 Intelligence.",
     "page": "p. 185"
   },
   {
@@ -184,7 +184,7 @@
         "wp": 10
       }
     },
-    "description": "Suffer -20 Fel. Gain +10 WP.",
+    "description": "-20 Fellowship, +10 Willpower.",
     "page": "p. 185"
   },
   {
@@ -197,7 +197,7 @@
         "wp": -5
       }
     },
-    "description": "Suffer -5 Fel and -5 WP.",
+    "description": "-5 Fellowship, -5 Willpower.",
     "page": "p. 185"
   },
   {
@@ -219,7 +219,7 @@
         "ws": 10
       }
     },
-    "description": "Gain Frenzy trait. Gain +10 WS.",
+    "description": "Subject to Frenzy (see Psychology), +10 Weapon Skill.",
     "page": "p. 185"
   },
   {
@@ -232,21 +232,21 @@
         "s": -10
       }
     },
-    "description": "Gain -10 S, +5 Ag.",
+    "description": "-10 Strength, +5 Agility.",
     "page": "p. 184"
   },
   {
     "id": "5f8dc05a5c5ff9fd411f0312",
     "name": "Fleshy Tentacle",
     "kind": "physical",
-    "description": "Gain the Tentacles Creature Trait. Can only be hidden by clothing.",
+    "description": "Gain the Tentacles Creature Trait. See page 342. Can only be hidden by clothing.",
     "page": "p. 184"
   },
   {
     "id": "5f8e12d2d1949bb61bf0d3a3",
     "name": "Unending Malice",
     "kind": "mental",
-    "description": "Gain +10 to all Tests that involve hurting others. Suffer -10 to all Tests that do not involve hurting others.",
+    "description": "-10 to any Test not hurting another; +10 on Tests to hurt.",
     "page": "p. 185"
   },
   {
@@ -260,7 +260,7 @@
       },
       "movement": -1
     },
-    "description": "Gain -1 Movement, +5 S, +5 T.",
+    "description": "-1 Movement, +5 Strength, +5 Toughness.",
     "page": "p. 184"
   },
   {
@@ -272,7 +272,7 @@
         "fel": 10
       }
     },
-    "description": "Gain +10 Fel. Skin does not scar any more.",
+    "description": "+10 Fellowship; you do not scar.",
     "page": "p. 184"
   },
   {
@@ -282,7 +282,7 @@
     "modifiers": {
       "movement": -1
     },
-    "description": "Suffer -1 Movement. Cannot be hidden.",
+    "description": "-1 Movement. Cannot be hidden.",
     "page": "p. 184"
   },
   {
@@ -294,7 +294,7 @@
         "fel": -10
       }
     },
-    "description": "Suffer -10 Fel.",
+    "description": "-10 Fellowship.",
     "page": "p. 185"
   },
   {
@@ -306,28 +306,28 @@
         "int": -10
       }
     },
-    "description": "Suffer -10 Int.",
+    "description": "-10 Intelligence.",
     "page": "p. 185"
   },
   {
     "id": "5f8dc09bc513c07c621a9e95",
     "name": "Glowing Skin",
     "kind": "physical",
-    "description": "Skin emits as much light as a candle. Cannot be hidden.",
+    "description": "Effective light of a candle. Cannot be hidden.",
     "page": "p. 184"
   },
   {
     "id": "5f8dc10c5c5ff9fd411f0314",
     "name": "Lolling Tongue",
     "kind": "physical",
-    "description": "Subtract -10 from all Language Tests when speaking. Cannot be hidden.",
+    "description": "-10 to all Language Tests when speaking. Cannot be hidden.",
     "page": "p. 184"
   },
   {
     "id": "5f8e117dd1949bb61bf0d39f",
     "name": "Chaotic Dreams",
     "kind": "mental",
-    "description": "Every day, you get the Fatigued Condition for the first two hours of that day.",
+    "description": "Gain the Fatigued Condition for the first two hours of every day.",
     "page": "p. 185"
   },
   {
@@ -340,21 +340,21 @@
         "wp": -10
       }
     },
-    "description": "Suffer -10 WP. Gain +10 Ag.",
+    "description": "-10 Willpower, +10 Agility.",
     "page": "p. 185"
   },
   {
     "id": "5f8dc608d2dfb95cda117bb4",
     "name": "Uneven Horns",
     "kind": "physical",
-    "description": "Gain +1 Armour Points to the Head. Counts as a Creature Weapon of Damage equal to SB. Cannot be hidden.",
+    "description": "+1 Armour Point to the Head; counts as a Creature Weapon of Damage equal to your SB (see page 343). Cannot be hidden.",
     "page": "p. 184"
   },
   {
     "id": "5f8e1217b771fd6aa7342dea",
     "name": "Lonely Spirit",
     "kind": "mental",
-    "description": "If alone, you suffer -10 to all Tests.",
+    "description": "-10 to any Test when alone.",
     "page": "p. 185"
   },
   {
@@ -367,14 +367,14 @@
         "wp": 10
       }
     },
-    "description": "Gain +10 WP. Suffer -10 I.",
+    "description": "+10 Willpower, -10 Initiative.",
     "page": "p. 185"
   },
   {
     "id": "5f8dc0155c5ff9fd411f030f",
     "name": "Enormous Eye",
     "kind": "physical",
-    "description": "Gain +10 on Perception Tests involving sight.",
+    "description": "+10 on Perception Tests involving sight.",
     "page": "p. 184"
   },
   {
@@ -394,7 +394,7 @@
         "int": -5
       }
     },
-    "description": "Suffer -5 Int and -5 Dex.",
+    "description": "-5 Initiative, -5 Dexterity.",
     "page": "p. 185"
   },
   {

@@ -88,6 +88,7 @@ export function CriticalWounds({ character, onChange }: Props) {
     addWound({
       id: uuidv4(),
       name: match.name,
+      page: match.page,
       location,
       wounds: match.wounds as number | 'death',
       description: (match.description as string) ?? '',
@@ -100,6 +101,7 @@ export function CriticalWounds({ character, onChange }: Props) {
     addWound({
       id: uuidv4(),
       name: r.name,
+      page: r.page,
       location: r.location as Location,
       wounds: r.wounds as number | 'death',
       description: (r.description as string) ?? '',
@@ -224,7 +226,11 @@ export function CriticalWounds({ character, onChange }: Props) {
       <WikiModal
         visible={wikiWound !== null}
         title={wikiWound?.name ?? ''}
-        subtitle={wikiWound ? `${tr(`wfrp.criticalWounds.${wikiWound.location}`)}${wikiWound.roll !== null ? ` · ${tr('wfrp.criticalWounds.rollLabel')} ${wikiWound.roll}` : ''}` : undefined}
+        subtitle={wikiWound ? [
+          tr(`wfrp.criticalWounds.${wikiWound.location}`),
+          wikiWound.roll !== null ? `${tr('wfrp.criticalWounds.rollLabel')} ${wikiWound.roll}` : '',
+          wikiWound.page,
+        ].filter(Boolean).join(' · ') : undefined}
         body={wikiWound?.description ?? ''}
         onClose={() => setWikiId(null)}
       />

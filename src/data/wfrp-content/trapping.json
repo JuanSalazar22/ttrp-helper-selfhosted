@@ -6,8 +6,8 @@
     "price": 0,
     "availability": 3,
     "properties": [],
-    "description": "A printed guild document, stamped with an official seal, and signed by the local guild master.",
-    "page": ""
+    "description": "A parchment bearing the official guild seal and the local guild master’s signature. Licences are granted to members in accordance with guild law and tradition, not purchased.",
+    "page": "p. 304-305"
   },
   {
     "id": "5ced97f31e0d2244e8c36bb4",
@@ -17,7 +17,7 @@
     "availability": 0,
     "properties": [],
     "description": "Cloak with a hood.",
-    "page": ""
+    "page": "p. 75"
   },
   {
     "id": "5cae0263d4ed520c149ac168",
@@ -180,7 +180,7 @@
     "availability": 1,
     "properties": [],
     "description": "Well made clothing appropriate for someone of higher status.",
-    "page": ""
+    "page": "p. 37"
   },
   {
     "id": "5f5fad29807c850c3dcd01c7",
@@ -209,7 +209,7 @@
     "price": 180,
     "availability": 1,
     "properties": [],
-    "description": "A set of small tools used to pick locks.",
+    "description": "These tools allow the Pick Lock Skill to be used without penalty.",
     "page": "p. 303"
   },
   {
@@ -364,8 +364,8 @@
     "price": 96,
     "availability": 0,
     "properties": [],
-    "description": "A long pole used for barging.",
-    "page": "p. 303"
+    "description": "A long pole used for barging. Counts as an Improvised Weapon.",
+    "page": "p. 303-304"
   },
   {
     "id": "5f63dad7807c850c3dcd01db",
@@ -395,7 +395,7 @@
     "availability": 0,
     "properties": [],
     "description": "An empty book.",
-    "page": ""
+    "page": "p. 53"
   },
   {
     "id": "5cebe17de1eba33c449de828",
@@ -619,7 +619,7 @@
     "price": 78,
     "availability": 1,
     "properties": [],
-    "description": "Has enough materials for 4 disguises.",
+    "description": "Includes props for four disguises, such as wigs and make-up, and materials for Entertain (Acting), including wax, fake blood and prosthetics.",
     "page": "p. 303"
   },
   {
@@ -639,8 +639,8 @@
     "price": 144,
     "availability": 0,
     "properties": [],
-    "description": "Provides illumination for 20 yards. Requires oil.",
-    "page": "p. 308"
+    "description": "Illuminates an area out to 20 yards.",
+    "page": "p. 308-309"
   },
   {
     "id": "5f63e36dbec9ed380458175f",
@@ -659,8 +659,8 @@
     "price": 0,
     "availability": 3,
     "properties": [],
-    "description": "Commission papers.",
-    "page": ""
+    "description": "Documents confirming the holder’s appointment to an office. Listed among the Apothecary-General’s trappings.",
+    "page": "p. 53"
   },
   {
     "id": "5cae070c8f45723008d261c9",
@@ -740,7 +740,7 @@
     "availability": 0,
     "properties": [],
     "description": "A flask with something stronger.",
-    "page": ""
+    "page": "p. 114"
   },
   {
     "id": "5f1cb7a6f3230369ab4eb3d7",
@@ -789,8 +789,8 @@
     "price": 72,
     "availability": 0,
     "properties": [],
-    "description": "For sleeping. Endurance Tests to resist cold gain +20 when resting.",
-    "page": "p. 308"
+    "description": "While resting, gain +20 to Endurance Tests to resist exposure to cold.",
+    "page": "p. 308-309"
   },
   {
     "id": "5f628c3d13ccf32ae905fcb3",
@@ -829,8 +829,8 @@
     "price": 216,
     "availability": 1,
     "properties": [],
-    "description": "A psychoactive stimulant in form of powder made from sulphur, mercury and other elements. When inhaled provides a bonus of +1 to Movement, and +10 to WS, S, T, and Ag. After 3 hours the effects wears off and the user suffers a penalty of -2 Movement and -20 t o WS, S, T, and Ag. The negative effect lasts for 1 day.",
-    "page": "p. 306-307"
+    "description": "An addictive stimulant. For 3 hours gain +1 Movement and +10 Weapon Skill, Strength, Toughness and Agility. Afterwards suffer −2 Movement and −20 to those four Characteristics for 1 day.",
+    "page": "p. 307"
   },
   {
     "id": "5f67cf2613ccf32ae905fcc9",
@@ -839,7 +839,7 @@
     "price": 144,
     "availability": 0,
     "properties": [],
-    "description": "Herb found in mixed forests during autumn and winter.  Aroma from this herb (crushed) removes 1 Stunned Condition. Dose: 1 per encounter. In Ulthuan, it is worth 4/-.",
+    "description": "Removes 1 Stunned Condition. Dose: 1 per encounter.",
     "page": "p. 307"
   },
   {
@@ -961,7 +961,7 @@
     "price": 1440,
     "availability": 1,
     "properties": [],
-    "description": "Ceremonial outfit of a servant in a noble establishments.",
+    "description": "Servants also wear courtly garb at banquets and ceremonies. Their less elaborate outfits cost half the usual price.",
     "page": "p. 302"
   },
   {
@@ -971,7 +971,7 @@
     "price": 720,
     "availability": 1,
     "properties": [],
-    "description": "Includes a small knife, herbs and a jar of leeches.",
+    "description": "Contains a small knife, herbs and a jar of leeches. A successful Heal Test removes all Poisoned Conditions. Treatment takes at least 2 Rounds.",
     "page": "p. 303"
   },
   {
@@ -981,7 +981,7 @@
     "price": 18,
     "availability": 0,
     "properties": [],
-    "description": "Requires 1 had to carry. If full, requires both hands.",
+    "description": "Requires 1 hand to carry, or 2 hands if full.",
     "page": "p. 301"
   },
   {
@@ -1001,8 +1001,8 @@
     "price": 288,
     "availability": 1,
     "properties": [],
-    "description": "Can fit 8 people in.",
-    "page": "p. 308"
+    "description": "Accommodates 8 people. Double the standard price and 4 Encumbrance points.",
+    "page": "p. 309"
   },
   {
     "id": "5f7e33a10b897cde2e2a44c5",
@@ -1011,7 +1011,7 @@
     "price": 192,
     "availability": 1,
     "properties": [],
-    "description": "Leg prosthetic. Equipping false leg let's you ignore 1 point of Movement Loss due to missing leg. For 100 XP you can become so proficient in using it that you can ignore another point of Movement Loss. For extra 200 XP you can use Dodge again.",
+    "description": "Ignore 1 point of Movement loss from the missing leg. Spend 100 XP to regain another point, and 200 XP more to regain Dodge while wearing the prosthetic.",
     "page": "p. 308"
   },
   {
@@ -1021,7 +1021,7 @@
     "price": 40,
     "availability": 0,
     "properties": [],
-    "description": "Replaces a hand. For 100 XP you can reduce penalty to all Tests requiring both hands by 5. You can keep reducing this penalty 3 more times (each time for 100 XP) until it's completely gone.",
+    "description": "Replaces a hand. Spend 100 XP per 5 points to reduce the −20 penalty to Tests requiring two hands, removing it entirely for 400 XP. Counts as a dagger in Close Combat.",
     "page": "p. 308"
   },
   {
@@ -1212,7 +1212,7 @@
     "price": 1200,
     "availability": 3,
     "properties": [],
-    "description": "Hallucinogenic mushrooms used by Goblin fanatics. They induce a berserker state when chewed and for 2d10 minutes after. While the effect lasts, the user gains +10 Strength, +4 Wounds, and the Frenzy Talent. When the effect is over, the user loses 1d10 Wounds. On top of that all non-Greenskins must pass a Challenging (+0) Endurance Test or they get a Minor Infection.",
+    "description": "These mushrooms are favoured by Goblin fanatics. Gain +10 Strength, +4 Wounds and the Frenzy Talent while chewing them and for 2d10 minutes afterwards. When the effect ends, the user loses 1d10 Wounds. Non-Greenskins must also pass a Challenging (+0) Endurance Test or contract a Minor Infection.",
     "page": "p. 306"
   },
   {
@@ -1420,7 +1420,7 @@
     "price": 26,
     "availability": 0,
     "properties": [],
-    "description": "Contains 3 gallons of drink. Can be refilled for 18d.",
+    "description": "Holds 3 gallons. An empty keg can be refilled for 18d.",
     "page": "p. 302"
   },
   {
@@ -1430,8 +1430,8 @@
     "price": 72,
     "availability": 1,
     "properties": [],
-    "description": "Can fit 2 people in.",
-    "page": "p. 308"
+    "description": "Accommodates 2 people. Half the standard price and 1 Encumbrance point.",
+    "page": "p. 309"
   },
   {
     "id": "5f7e359a22ba97ddb3707200",
@@ -1440,7 +1440,7 @@
     "price": 120,
     "availability": 2,
     "properties": [],
-    "description": "Often painted and varved. Lets you ignore all penalties due to teeth loss.",
+    "description": "Carved and often painted false teeth allow the wearer to ignore all penalties from losing teeth.",
     "page": "p. 308"
   },
   {
@@ -1614,8 +1614,8 @@
     "price": 480,
     "availability": 2,
     "properties": [],
-    "description": "A medium musical instrument, for example: mandolin, coach horn, small drum.",
-    "page": "p. 308"
+    "description": "Standard cost and Encumbrance apply to medium instruments such as a mandolin, coach horn or small drum.",
+    "page": "p. 309"
   },
   {
     "id": "5f63e39013ccf32ae905fcbf",
@@ -1634,8 +1634,8 @@
     "price": 48,
     "availability": 2,
     "properties": [],
-    "description": "Gives +10 to T and WP and -10 to Ag, I, and Int. Lasts when chewed and additional 1d10 x 10 minutes. You may make a Hard (-20) Int Test in place of an Augury Test.",
-    "page": "p. 306-307"
+    "description": "This common street drug grants +10 to Toughness and Willpower Tests and −10 to Agility, Initiative and Intelligence Tests while chewed and for 1d10 × 10 minutes afterwards.",
+    "page": "p. 307"
   },
   {
     "id": "5f67cd5213ccf32ae905fcc7",
@@ -1644,7 +1644,7 @@
     "price": 180,
     "availability": 3,
     "properties": [],
-    "description": "Mountain herb available in spring. After applying it on the wound (in form of poultice), one can remove all Bleeding Conditions without a Heal Test. Dose: 1 per Critical Wound. In Ulthuan, it has Scarce Availability and costs 5/-.",
+    "description": "Removes all Bleeding Conditions without a Heal Test. Dose: 1 per Critical Wound.",
     "page": "p. 307"
   },
   {
@@ -1672,7 +1672,7 @@
     "availability": 1,
     "properties": [],
     "description": "Well made clothing appropriate for someone of higher status.",
-    "page": ""
+    "page": "p. 62"
   },
   {
     "id": "5cae0438caa9af4f8c1cdff7",
@@ -1990,7 +1990,7 @@
     "price": 240,
     "availability": 2,
     "properties": [],
-    "description": "Has calming properties. When chewed and for 2d10 x 10 minutes after, the user must pass a Willpower Test every Round to perform an Action or a Move. Movement is halved, but Cool Tests get +20 bonus.",
+    "description": "Each Round, a Willpower Test is required to take either an Action or a Move. Movement is halved and Cool Tests gain +20. Active while chewed and for 1d10 × 10 minutes afterwards.",
     "page": "p. 306"
   },
   {
@@ -2000,7 +2000,7 @@
     "price": 720,
     "availability": 1,
     "properties": [],
-    "description": "Grassland herb available in summer. Negates effects of  Buboes caused by the Black Plague. Provides +10 to all Tests concerning the Black Plague. Dose: 1 per day. In Ulthuan, it is worth 1 GC and is Common rather than Scarce.",
+    "description": "Negates the effects of Buboes caused by Black Plague and grants +10 to all Tests concerning the disease. Dose: 1 per day.",
     "page": "p. 307"
   },
   {
@@ -2010,7 +2010,7 @@
     "price": 216,
     "availability": 1,
     "properties": [],
-    "description": "Removes all Fatigued Conditions. In Ulthuan, it has Common Availability and costs 4/-.",
+    "description": "Immediately removes all Fatigued Conditions.",
     "page": "p. 307"
   },
   {
@@ -2150,8 +2150,8 @@
     "price": 720,
     "availability": 2,
     "properties": [],
-    "description": "Glass lenses. User gets +20 to Language Tests for deciphering tiny or unintelligible writing and +20 to Perception Tests to search for fine details.",
-    "page": "p. 303"
+    "description": "Grants +20 to Read/Write Tests to decipher tiny or illegible text and +20 to Perception Tests to find fine details such as secret doors or compartments.",
+    "page": "p. 303-304"
   },
   {
     "id": "5f628b8cbec9ed3804581754",
@@ -2160,8 +2160,8 @@
     "price": 4,
     "availability": 0,
     "properties": [],
-    "description": "Can be used to stop bleeding. A successful Heal or Dex Test removes 1 extra Bleeding Status.",
-    "page": "p. 308"
+    "description": "A successful Heal or Dexterity Test removes 1 additional Bleeding Condition.",
+    "page": "p. 308-309"
   },
   {
     "id": "5f63da9b13ccf32ae905fcb6",
@@ -2190,8 +2190,8 @@
     "price": 960,
     "availability": 2,
     "properties": [],
-    "description": "A large musical instrument, for example: harp, lute, large drum.",
-    "page": "p. 308"
+    "description": "Large instruments, such as harps, lutes and large drums, cost double the standard price and have 2 Encumbrance points.",
+    "page": "p. 309"
   },
   {
     "id": "5cae02a8d4ed520c149ac169",
@@ -2272,8 +2272,8 @@
     "price": 480,
     "availability": 1,
     "properties": [],
-    "description": "Lets you write on parchment.",
-    "page": "p. 303"
+    "description": "Contains a quill pen, inkpot and ink blotter.",
+    "page": "p. 303-304"
   },
   {
     "id": "5f1cb2ee84e29b5d32d78f92",
@@ -2282,8 +2282,8 @@
     "price": 5,
     "availability": 0,
     "properties": [],
-    "description": "Super-tasty.",
-    "page": ""
+    "description": "A midday meal carried in a sling bag as part of a Burgher’s starting trappings.",
+    "page": "p. 37"
   },
   {
     "id": "5f1cb654f3230369ab4eb3d5",
@@ -2362,8 +2362,8 @@
     "price": 480,
     "availability": 2,
     "properties": [],
-    "description": "Developed by  Master Engineer Davrich Stephansson, the Lamp is a early warning device. When exposed to firedamp (explosive gasses in mines) it will start to flare brightly. The lamp will cause an explosion of the firedamp after 1d10 rounds of continuous exposure.",
-    "page": "p. 308"
+    "description": "A safety lamp invented by Master Engineer Davrich Stephansson for the mines of Reikland. It shines like a candle and flares in firedamp. After 1d10 Rounds of exposure, the firedamp explodes.",
+    "page": "p. 308-309"
   },
   {
     "id": "5f67cc20807c850c3dcd01f2",
@@ -2372,7 +2372,7 @@
     "price": 36,
     "availability": 0,
     "properties": [],
-    "description": "After drinking, the character gets +20 to recovery Tests from stomach problems, for example: Galloping Trots or Bloody Flux.\nIn Ulthuan, it costs 1/-.",
+    "description": "Grants +20 to recovery Tests for stomach illnesses such as Galloping Trots or Bloody Flux.",
     "page": "p. 307"
   },
   {
@@ -2382,7 +2382,7 @@
     "price": 144,
     "availability": 0,
     "properties": [],
-    "description": "Made out of animal dung, urine and a number of common herbs such as: Sigmafoil, Tarrabeth, and Valerian. When applied, one does not suffer from Minor Infections from a Critical Wound. In Ulthuan, it is worth 5/- .",
+    "description": "A foul-smelling herbal wrap that prevents Minor Infection from a treated Critical Wound.",
     "page": "p. 307"
   },
   {
@@ -2471,7 +2471,7 @@
     "availability": 0,
     "properties": [],
     "description": "Provides light within 10 yards when lit.",
-    "page": "p. 308"
+    "page": "p. 308-309"
   },
   {
     "id": "5f1cb7fea8f44dc4bcf12761",
@@ -2621,7 +2621,7 @@
       "rng": 0,
       "rngSbMult": 1
     },
-    "description": "Grande made out of incendiary material. Ignites on impact.",
+    "description": "Every affected target gains 1 + SL Ablaze Conditions.",
     "page": "p. 295"
   },
   {
@@ -2692,7 +2692,7 @@
     "availability": 1,
     "properties": [],
     "description": "A hook and a rope. Allow to climb otherwise unscalable surfaces.",
-    "page": "p. 308"
+    "page": "p. 308-309"
   },
   {
     "id": "5f63e109bec9ed380458175c",
@@ -2702,7 +2702,7 @@
     "availability": 0,
     "properties": [],
     "description": "Has enough oil for 4 hours or 8 hours of low flame (like a candle).",
-    "page": "p. 308"
+    "page": "p. 308-309"
   },
   {
     "id": "5f652990807c850c3dcd01e7",
@@ -2711,7 +2711,7 @@
     "price": 4800,
     "availability": 3,
     "properties": [],
-    "description": "Black lotus grows in Southland jungles. It is used to create deadly blade venom. Anyone who gets at least 1 Wound form a venom-covered blade take 2 Poisoned Conditions. Can be Resisted with a Difficult (-10) Endurance Test.\nIn Ulthuan it is Scarce rather than Exotic, and costs half of the usual price (10GC).",
+    "description": "A plant of the Southland jungles. A victim who loses at least 1 Wound to its venom in combat gains 2 Poisoned Conditions, resisted with a Difficult (−10) Endurance Test.",
     "page": "p. 306"
   },
   {
@@ -2721,7 +2721,7 @@
     "price": 720,
     "availability": 2,
     "properties": [],
-    "description": "Found in coniferous forests during autumn. Eating this herb causes one to fall asleep after 2-3 hours unless they pass an  Endurance Test. The sleep lasts 1d10+4 hours. Dose: 1 per person. In Ulthuan, it has Scarce Availability and costs 1 GC.",
+    "description": "Unless the character passes an Endurance Test, they fall asleep after 2–3 hours. Sleep lasts 1d10 + 4 hours. Dose: 1 per person.",
     "page": "p. 307"
   },
   {
@@ -2749,7 +2749,7 @@
     "price": 120,
     "availability": 1,
     "properties": [],
-    "description": "Once per encounter, the Healing Draught can be used to recover Toughness Bonus Wounds immediately. In Ulthuan, it has Common Availability and costs 4/-.",
+    "description": "If you have more than 0 Wounds, immediately recover your Toughness Bonus in Wounds. Dose: 1 per encounter.",
     "page": "p. 307"
   },
   {
@@ -2760,7 +2760,7 @@
     "availability": 3,
     "properties": [],
     "description": "Large apothecary workshop with oil burners and shelves with herbs, draughts, and other ingredients.",
-    "page": "p. 305"
+    "page": "p. 53"
   },
   {
     "id": "5d0546bbf7530344908bb47a",
@@ -2810,7 +2810,7 @@
     "availability": 0,
     "properties": [],
     "description": "Book about religion. It is one of the most common types of books.",
-    "page": "p. 304"
+    "page": "p. 304-305"
   },
   {
     "id": "5f5fabeb13ccf32ae905fc9d",
@@ -2876,7 +2876,7 @@
     "price": 9600,
     "availability": 3,
     "properties": [],
-    "description": "A combination of venoms from and two-headed serpent Amphisbaena and a Jabberslythe. It is odourless, colourless. Anyone who ingests it suffers 4 Poisoned Conditions unless it is Resisted with a Difficult (-10) Endurance Test.",
+    "description": "An odourless, colourless venom associated with the Amphisbaena and Jabberslythe. Causes 4 Poisoned Conditions, resisted with a Difficult (−10) Endurance Test.",
     "page": "p. 306"
   },
   {
@@ -2968,8 +2968,8 @@
     "price": 216,
     "availability": 1,
     "properties": [],
-    "description": "Shackle for the hands.",
-    "page": "p. 303"
+    "description": "Trying to break free inflicts 1 Wound and requires a successful Very Hard (−30) Strength Test.",
+    "page": "p. 303-304"
   },
   {
     "id": "5f62818f13ccf32ae905fcad",
@@ -3032,8 +3032,8 @@
       "rng": 0,
       "rngMult": 0
     },
-    "description": "The shutters protect flame from the wind and can be used to direct the light in a specific direction (90 deg arc) or darken it completely. Illuminates for 20 yards or 30 yards when directed by the shutters.",
-    "page": "p. 308"
+    "description": "Shutters shield the flame from wind and can block the light or direct it in a 90° arc. Illuminates 20 yards normally or 30 yards when directed.",
+    "page": "p. 308-309"
   },
   {
     "id": "5f652ea9807c850c3dcd01e9",
@@ -3042,7 +3042,7 @@
     "price": 1200,
     "availability": 1,
     "properties": [],
-    "description": "Dried moss from the leaves in the Laurelorn forest.\nThe effect depends on the species. In case of Elves, it grants a +30 bonus to resist Black Plague.\nOther species can inhale  vapours from boiling the moss. They have to take a Very Hard (-30) Willpower Test. If they pass, they receive a bonus of +20 to Cool Tests and a Fatigued Condition, otherwise they gain an Unconscious Condition. The effects lasts 1d10 + 5 hours.\nOften it is used as an anesthetic by the most expensive Physicians.\nIn Ulthuan it has Exotic Availability and costs 7 GC.",
+    "description": "Moss from Laurelorn. Elves gain +30 to resist Black Plague and are otherwise unaffected. Other species make a Very Hard (−30) Willpower Test. Failure causes Unconsciousness; success grants +20 to Cool Tests and 1 Fatigued Condition. Duration: 1d10 + 5 hours.",
     "page": "p. 306-307"
   },
   {
@@ -3052,8 +3052,8 @@
     "price": 300,
     "availability": 2,
     "properties": [],
-    "description": "Extract from Chameleoleeches, this hallucinogen substance creates visions of the lost loved people. When ingested, the user must pass a Very Hard (-30) Toughness Test. If failed, they are lost in a fantasy for 1d10 minutes.",
-    "page": "p. 306-307"
+    "description": "A hallucinogen associated with the Chameleoleeches of the Empire’s marshes. Fail a Very Hard (−30) Toughness Test and become lost in a vivid fantasy of something deeply desired for 1d10 minutes, as described by the GM.",
+    "page": "p. 307"
   },
   {
     "id": "5f7e33d50b897cde2e2a44c6",
@@ -3062,7 +3062,7 @@
     "price": 96,
     "availability": 1,
     "properties": [],
-    "description": "Foot prosthetic. Equipping false foot let's you ignore 1 point of Movement Loss due to missing foot. For 100 XP you can become so proficient in using it that you can ignore another point of Movement Loss. For extra 200 XP you can use Dodge again.",
+    "description": "Costs half as much as a False Leg. Ignore 1 point of Movement loss from the missing foot. Spend 100 XP to regain another point and 200 XP more to regain Dodge while wearing the prosthetic.",
     "page": "p. 308"
   },
   {
@@ -3120,8 +3120,8 @@
     "price": 36,
     "availability": 0,
     "properties": [],
-    "description": "A simple legal document.",
-    "page": "p. 304"
+    "description": "A simple legal document, such as a will, IOU or letter of intent.",
+    "page": "p. 304-305"
   },
   {
     "id": "5f628347bec9ed380458174c",
@@ -3160,8 +3160,8 @@
     "price": 240,
     "availability": 2,
     "properties": [],
-    "description": "A small size musical instrument, for example: flute, recorder, tambourine.",
-    "page": "p. 308"
+    "description": "Small instruments, such as flutes, recorders and tambourines, cost half the standard price and have 0 Encumbrance points.",
+    "page": "p. 309"
   },
   {
     "id": "5f63e3cebec9ed3804581760",
@@ -3170,8 +3170,8 @@
     "price": 144,
     "availability": 1,
     "properties": [],
-    "description": "Can fit 4 people in.",
-    "page": "p. 308"
+    "description": "A standard tent accommodates 4 people sleeping in close quarters.",
+    "page": "p. 309"
   },
   {
     "id": "5f7e384722ba97ddb3707201",
@@ -3180,7 +3180,7 @@
     "price": 4800,
     "availability": 3,
     "properties": [],
-    "description": "A unique work of art. This prosthetics completely replaces lost body part allowing you to ignore and any penalties due to missing body part. If you receive a critical hit in it, it automatically breaks and needs to be repaired by a specialist for at least 10% of the base cost (depends on the damage).",
+    "description": "A unique mechanical prosthetic that eliminates the penalties for the missing body part. A Critical Wound to the marvel breaks it automatically. Repairs cost at least 10% of the base price, depending on the injury.",
     "page": "p. 308"
   },
   {
@@ -4531,7 +4531,7 @@
       "rngMult": 0.5
     },
     "description": "Made out of really nasty stuff like roofing nails, used horseshoe fragments, arrow heads etc.",
-    "page": "p 102, 104"
+    "page": "p. 102, 104"
   },
   {
     "id": "63b354e053d94cdc98c7d273",
@@ -7827,7 +7827,7 @@
       "rngMult": 0
     },
     "description": "Magic workshop with variety of ingredients and tools required for magic research.",
-    "page": "Career trapping"
+    "page": "p. 60"
   },
   {
     "id": "6643c74b49960d000155733f",
@@ -7851,7 +7851,7 @@
       "rngMult": 0
     },
     "description": "Library filled with books about magic.",
-    "page": "Career trapping"
+    "page": "p. 60"
   },
   {
     "id": "6643d69c49960d0001557341",

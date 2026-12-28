@@ -23,6 +23,7 @@ export type Wfrp4eCharacter = {
   species: string;
   origin: string;
   currentCareer: string;
+  careerId?: string;
   careerPath: string[];
   careerRank: 1 | 2 | 3 | 4;
   // Broad social-class category (e.g. "Burghers") some import sources carry — optional
@@ -50,6 +51,7 @@ export type Wfrp4eCharacter = {
 
   skills: Array<{
     id: string;
+    contentId?: string;
     name: string;
     characteristic: CharacteristicKey;
     advances: number;
@@ -60,6 +62,7 @@ export type Wfrp4eCharacter = {
 
   talents: Array<{
     id: string;
+    contentId?: string;
     name: string;
     timesTaken: number;
     description: string;
@@ -69,6 +72,7 @@ export type Wfrp4eCharacter = {
 
   criticalWounds: Array<{
     id: string;
+    page?: string;
     name: string;
     location: 'head' | 'body' | 'arm' | 'leg';
     wounds: number | 'death';
@@ -130,6 +134,7 @@ export type Wfrp4eCharacter = {
 
   trappings: Array<{
     id: string;
+    contentId?: string;
     name: string;
     encumbrance: number;
     qty: number;
@@ -617,7 +622,9 @@ export function applySpeciesPatch(
   return { species, characteristics };
 }
 
-export type GrantedSkill = { name: string; characteristic: CharacteristicKey };
+export type GrantedSkill = Omit<Wfrp4eCharacter['skills'][number], 'id' | 'advances' | 'isAdvanced'> & {
+  isAdvanced?: boolean;
+};
 
 // A configurable race. `modifiers` are the racial attribute base values (the "+X" added
 // on top of the 2d10 roll). The remaining fields fully determine derived starting stats.
@@ -650,8 +657,8 @@ export function mergeGrantedSkills(
   const out = [...existing];
   for (const g of granted) {
     const name = g.name.trim();
-    if (name && !out.some(s => s.name.toLowerCase() === name.toLowerCase())) {
-      out.push({ id: makeId(), name, characteristic: g.characteristic, advances: 0, isAdvanced: false });
+    if (name && !out.some(s => (g.contentId && s.contentId === g.contentId) || s.name.toLowerCase() === name.toLowerCase())) {
+      out.push({ ...g, id: makeId(), name, advances: 0, isAdvanced: g.isAdvanced ?? false });
     }
   }
   return out;
@@ -661,7 +668,7 @@ export function mergeGrantedSkills(
  *  because custom/user-authored grants (e.g. free-text via SpeciesEditor) don't have
  *  book data — but book-sourced grants should populate them so the sheet shows the
  *  rules text without a manual copy-paste. */
-export type GrantedTalent = { name: string; description?: string; tests?: string };
+export type GrantedTalent = { name: string; contentId?: string; description?: string; tests?: string; page?: string };
 
 export function mergeGrantedTalents(
   existing: Wfrp4eCharacter['talents'],
@@ -671,13 +678,15 @@ export function mergeGrantedTalents(
   const out = [...existing];
   for (const g of granted) {
     const name = g.name.trim();
-    if (name && !out.some(t => t.name.toLowerCase() === name.toLowerCase())) {
+    if (name && !out.some(t => (g.contentId && t.contentId === g.contentId) || t.name.toLowerCase() === name.toLowerCase())) {
       out.push({
         id: makeId(),
         name,
         timesTaken: 1,
         description: g.description ?? '',
         tests: g.tests,
+        page: g.page,
+        contentId: g.contentId,
       });
     }
   }
@@ -691,17 +700,32 @@ export function mergeGrantedTalents(
  * `other`/`advances` on attributes are preserved. Missing race fields fall back to
  * sensible defaults so legacy library entries still apply cleanly.
  */
+/** Status of a career rank. The book data codes the tier as 0 Brass, 1 Silver, 2 Gold. */
+export function careerStatus(
+  level: { status?: number; standing?: number } | undefined,
+  fallback: Wfrp4eCharacter['status'],
+): Wfrp4eCharacter['status'] {
+  const tier = level?.status === undefined ? undefined : (['Brass', 'Silver', 'Gold'] as const)[level.status];
+  return tier ? { tier, standing: level?.standing ?? 0 } : fallback;
+}
+
 /** Merge granted starting trappings (from a class) onto a character, skipping names it already has. */
 export function mergeGrantedTrappings(
   existing: Wfrp4eCharacter['trappings'],
-  granted: Array<{ name: string; qty?: number; enc?: number; notes?: string }>,
+  granted: Array<{
+    name: string; qty?: number; enc?: number; notes?: string;
+    contentId?: string; description?: string; page?: string;
+  }>,
   makeId: () => string,
 ): Wfrp4eCharacter['trappings'] {
   const out = [...existing];
   for (const g of granted) {
     const name = g.name.trim();
-    if (name && !out.some(x => x.name.toLowerCase() === name.toLowerCase())) {
-      out.push({ id: makeId(), name, encumbrance: g.enc ?? 0, qty: g.qty ?? 1, notes: g.notes, equipped: false });
+    if (name && !out.some(x => (g.contentId && x.contentId === g.contentId) || x.name.toLowerCase() === name.toLowerCase())) {
+      out.push({
+        id: makeId(), name, encumbrance: g.enc ?? 0, qty: g.qty ?? 1, notes: g.notes, equipped: false,
+        contentId: g.contentId, description: g.description, page: g.page,
+      });
     }
   }
   return out;

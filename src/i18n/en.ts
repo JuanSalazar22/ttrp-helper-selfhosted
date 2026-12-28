@@ -436,6 +436,14 @@ export const en = {
       truncatedHint: 'Showing the first {n} results — keep typing to narrow it down.',
     },
     wiki: {
+      title: 'WFRP reference',
+      infoFor: 'Read about {name}',
+      empty: 'No matching entries in this category.',
+      categories: {
+        skill: 'Skills', talent: 'Talents', career: 'Careers', spell: 'Spells', prayer: 'Prayers',
+        trapping: 'Trappings', quality: 'Qualities and flaws', mutation: 'Mutations',
+        creature_trait: 'Creature traits', rune: 'Runes', critical_wound: 'Critical wounds',
+      },
       closeA11y: 'Close',
       noDescription: 'No description yet. Tap the row to edit and add one.',
     },

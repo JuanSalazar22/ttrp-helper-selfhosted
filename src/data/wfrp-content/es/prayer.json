@@ -1,168 +1,1613 @@
 [
-  {"id": "5f8e13e62b98839545650556", "name": "Bendición del Aliento"},
-  {"id": "5f935588921c53cf2df4f962", "name": "Sigue con Suerte"},
-  {"id": "5f90af6b35c2e89b5b1b12a0", "name": "Calmar"},
-  {"id": "5f9352d55042d9bbac90715e", "name": "Escudo de Myrmidia"},
-  {"id": "5f90ad8d3d895d8423328d2a", "name": "Bendición de Curación"},
-  {"id": "5f8e13abd1949bb61bf0d3a5", "name": "Bendición de Batalla"},
-  {"id": "5f90aea03d895d8423328d2c", "name": "Bendición de Justicia"},
-  {"id": "5f90af1535c2e89b5b1b129f", "name": "Bendición de Sabiduría"},
-  {"id": "5f920811226f481f597a56bb", "name": "Presagio"},
-  {"id": "5f934fd763b8813ad5b4d091", "name": "Detener la Mano de Morr"},
-  {"id": "5f93581163b8813ad5b4d095", "name": "Socorro de Rhya"},
-  {"id": "5f9414f65b4b5f9347adcda7", "name": "Ciervo Saltarín"},
-  {"id": "5f90aee035c2e89b5b1b129d", "name": "Bendición de Ferocidad"},
-  {"id": "5f90acec3d895d8423328d29", "name": "Bendición de Gracia"},
-  {"id": "5f90ad7263028a6f2a6f7d24", "name": "Bendición de Resistencia"},
-  {"id": "5f90b19d35c2e89b5b1b12a2", "name": "Patas de Marinero"},
-  {"id": "5f9362405042d9bbac907162", "name": "Resistencia del Anacoreta"},
-  {"id": "5f9414885b4b5f9347adcda6", "name": "Rey de lo Salvaje"},
-  {"id": "5f9416a55b4b5f9347adcda9", "name": "Diente y Garra"},
-  {"id": "5f941f915b4b5f9347adcdac", "name": "Espada de la Justicia"},
-  {"id": "5f9420755b4b5f9347adcdad", "name": "Sabiduría del Búho"},
-  {"id": "5f92062d226f481f597a56ba", "name": "Máscara de la Muerte"},
-  {"id": "5f9353b65042d9bbac90715f", "name": "Una Invitación"},
-  {"id": "5f935666921c53cf2df4f964", "name": "Hijos de Rhya"},
-  {"id": "5f9358f6921c53cf2df4f965", "name": "Unión de Rhya"},
-  {"id": "5f93634d921c53cf2df4f967", "name": "Catarsis Amarga"},
-  {"id": "5f9366505042d9bbac907165", "name": "No Escuches a la Bruja"},
-  {"id": "5f90b1d735c2e89b5b1b12a3", "name": "Caminar sobre las Aguas"},
-  {"id": "5f934e81921c53cf2df4f95f", "name": "Últimos Ritos"},
-  {"id": "5f935440921c53cf2df4f961", "name": "Ojos de Gato"},
-  {"id": "5f93548e63b8813ad5b4d093", "name": "Gracia de Ranald"},
-  {"id": "5f93679c63b8813ad5b4d099", "name": "Fuego del Alma"},
-  {"id": "5f941f02cfc445903fad399b", "name": "Grilletes de la Verdad"},
-  {"id": "5f90ae8663028a6f2a6f7d26", "name": "Bendición de Recuperación"},
-  {"id": "5f8e1456b771fd6aa7342dec", "name": "Bendición del Carisma"},
-  {"id": "5f9419e588af9b12a1ea0a53", "name": "Furia de Ulric"},
-  {"id": "5f90aef735c2e89b5b1b129e", "name": "Bendición de Tenacidad"},
-  {"id": "5f90b01763028a6f2a6f7d29", "name": "Vientos Favorables"},
-  {"id": "5f9368625042d9bbac907166", "name": "Cometa de Doble Cola"},
-  {"id": "5f9355ed921c53cf2df4f963", "name": "¿No Me Has Visto, Verdad?"},
-  {"id": "5f94179388af9b12a1ea0a52", "name": "Pies Enredados"},
-  {"id": "5f94202688af9b12a1ea0a57", "name": "La Verdad Saldrá a la Luz"},
-  {"id": "5f90ac8963028a6f2a6f7d23", "name": "Bendición de la Destreza"},
-  {"id": "5f90afb663028a6f2a6f7d28", "name": "Rostro de Ahogado"},
-  {"id": "5f934f2663b8813ad5b4d090", "name": "Umbral del Portal"},
-  {"id": "5f9351b15042d9bbac90715c", "name": "Ojo del Águila"},
-  {"id": "5f9418015b4b5f9347adcdaa", "name": "Frío de la Escarcha"},
-  {"id": "5f941dbd5b4b5f9347adcdab", "name": "Con Verena como Testigo"},
-  {"id": "5f90ac5c3d895d8423328d28", "name": "Bendición de Conciencia"},
-  {"id": "5f90acd635c2e89b5b1b129b", "name": "Bendición de la Fortuna"},
-  {"id": "5f93524963b8813ad5b4d092", "name": "Llamada de la Furia"},
-  {"id": "5f935319921c53cf2df4f960", "name": "Lanza de Myrmidia"},
-  {"id": "5f936295921c53cf2df4f966", "name": "Bálsamo para una Mente Herida"},
-  {"id": "5f9363cd921c53cf2df4f968", "name": "Mártir"},
-  {"id": "5f93643a5042d9bbac907163", "name": "Lágrimas de Shallya"},
-  {"id": "5f9366b363b8813ad5b4d098", "name": "Martillo Ardiente de Sigmar"},
-  {"id": "5f941bafcfc445903fad399a", "name": "El Juicio del Rey de la Nieve"},
-  {"id": "5f941e5d88af9b12a1ea0a56", "name": "Justicia Ciega"},
-  {"id": "5f90af2863028a6f2a6f7d27", "name": "Bendición del Ingenio"},
-  {"id": "5f93570f63b8813ad5b4d094", "name": "Cosecha de Rhya"},
-  {"id": "5f9357a15042d9bbac907161", "name": "Refugio de Rhya"},
-  {"id": "5f94142688af9b12a1ea0a51", "name": "Instintos Animales"},
-  {"id": "5f90ac7135c2e89b5b1b129a", "name": "Bendición del Valor"},
-  {"id": "5f90ada135c2e89b5b1b129c", "name": "Bendición de la Caza"},
-  {"id": "5f90adbc63028a6f2a6f7d25", "name": "Bendición de la Fuerza"},
-  {"id": "5f90ae243d895d8423328d2b", "name": "Bendición de Protección"},
-  {"id": "5f9350615042d9bbac90715b", "name": "Sol Radiante"},
-  {"id": "5f93527b5042d9bbac90715d", "name": "Inspiradora"},
-  {"id": "5f93588363b8813ad5b4d096", "name": "Toque de Rhya"},
-  {"id": "5f93689a63b8813ad5b4d09a", "name": "Vencer a los Injustos"},
-  {"id": "5f9355115042d9bbac907160", "name": "Rico, Pobre, Mendigo y Ladrón"},
-  {"id": "5f9365c95042d9bbac907164", "name": "Faro de Virtud Justa"},
-  {"id": "5f9416215b4b5f9347adcda8", "name": "Señor de la Caza"},
-  {"id": "5f9419a2cfc445903fad3999", "name": "Aullido del Lobo"},
-  {"id": "5f90b12535c2e89b5b1b12a1", "name": "Bounty de Manann"},
-  {"id": "5f9207898d7a4ff53f5ff3a4", "name": "Destruir Muertos Vivientes"},
-  {"id": "5f9364f563b8813ad5b4d097", "name": "Inocencia Inmaculada"},
-  {"id": "5f941b1888af9b12a1ea0a54", "name": "Pelaje del Lobo de Invierno"},
-  {"id": "5f941cd388af9b12a1ea0a55", "name": "Mordedura del Invierno"},
-  {"id": "63bae0964a012bd3a878aa52", "name": "Comandar la Legión"},
-  {"id": "63bae0fcc656841ea3364bad", "name": "Desanimar al Enemigo"},
-  {"id": "63bae199c656841ea3364bae", "name": "En Buena Formación"},
-  {"id": "63bae219c656841ea3364baf", "name": "Conoce a tu Enemigo"},
-  {"id": "63bae2d3c656841ea3364bb0", "name": "En Tierra Peligrosa"},
-  {"id": "63bae3994a012bd3a878aa53", "name": "Golpe Rápido"},
-  {"id": "63bae5384a012bd3a878aa54", "name": "Devoción de la Doncella Escudo"},
-  {"id": "63bae7edc656841ea3364bb1", "name": "Habilidad de Combate"},
-  {"id": "63bae8774a012bd3a878aa55", "name": "Ira Vengadora"},
-  {"id": "63f9355cd7c1277feb202d93", "name": "Un Trato es un Trato"},
-  {"id": "63f935f4d7c1277feb202d94", "name": "Lleva Mis Cargas"},
-  {"id": "63f93b2ed7c1277feb202d95", "name": "Sellemos el Trato"},
-  {"id": "63f93c65d7c1277feb202d96", "name": "Oferta y Demanda"},
-  {"id": "63f93d9cd7c1277feb202d97", "name": "Redistribución"},
-  {"id": "63f93e2bd7c1277feb202d98", "name": "Giro de la Fortuna"},
-  {"id": "63f9d60dcebb017ae9e75a08", "name": "Pureza Absoluta"},
-  {"id": "63f9d6a4cebb017ae9e75a09", "name": "Puño de la Venganza"},
-  {"id": "63f9d73bcebb017ae9e75a0a", "name": "Hoja Llameante"},
-  {"id": "63f9d8abcebb017ae9e75a0b", "name": "Furia del Sol Justo"},
-  {"id": "63f9d9df28507423fc6289de", "name": "Luz de la Inmovilidad"},
-  {"id": "63f9dab3cebb017ae9e75a0c", "name": "Calmar los Vientos"},
-  {"id": "640126b67a679bfba931db85", "name": "Abundancia de Rhya"},
-  {"id": "640127bb7a679bfba931db86", "name": "Exigencia de Rhya"},
-  {"id": "640128397a679bfba931db87", "name": "Dominio de Rhya"},
-  {"id": "640128ca7a679bfba931db88", "name": "Rebaño de Rhya"},
-  {"id": "640129727a679bfba931db89", "name": "Domesticación de Rhya"},
-  {"id": "64012a5e7a679bfba931db8a", "name": "Furia de Rhya"},
-  {"id": "64450889299189654234bd67", "name": "Viaje Bendecido"},
-  {"id": "6445097d299189654234bd68", "name": "Bendición del Albatros"},
-  {"id": "644509f6299189654234bd69", "name": "Bendición del Marinero"},
-  {"id": "64450a39299189654234bd6a", "name": "Respirar Bajo el Agua"},
-  {"id": "64450a86299189654234bd6b", "name": "Calmar las Aguas"},
-  {"id": "64450ae5299189654234bd6c", "name": "Maldición Marina"},
-  {"id": "64450bab299189654234bd6d", "name": "Ahuyentar Bestias Marinas"},
-  {"id": "64450c22299189654234bd6e", "name": "Corrientes Traicioneras"},
-  {"id": "64450cc4299189654234bd6f", "name": "Rastro de Sangre"},
-  {"id": "64450d64299189654234bd70", "name": "Maldición de la Dura Señora"},
-  {"id": "64450dfd299189654234bd71", "name": "El Humor de Manann Sin Importancia"},
-  {"id": "64450f2a299189654234bd73", "name": "Mares Furiosos"},
-  {"id": "64450f7b299189654234bd74", "name": "Mareo"},
-  {"id": "64450fbb299189654234bd75", "name": "Envíalos con Stromfels"},
-  {"id": "64451000299189654234bd76", "name": "Vientos Tormentosos"},
-  {"id": "650a0e7649960d0001a8c5fe", "name": "Mordedura del Lobo"},
-  {"id": "650a0f8249960d0001a8c5ff", "name": "Aullido de Batalla"},
-  {"id": "650a0ff249960d0001a8c600", "name": "Aplasta al Débil"},
-  {"id": "650a118b49960d0001a8c601", "name": "Mordedura del Frío"},
-  {"id": "650a128249960d0001a8c602", "name": "Corazón del Lobo"},
-  {"id": "650a132749960d0001a8c603", "name": "Músculos de Escarcha"},
-  {"id": "650a135349960d0001a8c604", "name": "Tormenta de Hielo"},
-  {"id": "650b5a4849960d0001c52285", "name": "Zona de Santuario"},
-  {"id": "6525b44349960d00019a7fc8", "name": "Pulmones Acuáticos"},
-  {"id": "6525b4d949960d00019a7fc9", "name": "Manto de Mathlann"},
-  {"id": "6559dd5349960d0001acc29b", "name": "Beso del Pozo Negro"},
-  {"id": "6559dd5649960d0001acc29c", "name": "Plaga Reptante"},
-  {"id": "6559de6049960d0001acc29d", "name": "Atrápalo Bien"},
-  {"id": "676d36c049960d000170fafd", "name": "Sonidos Lejanos"},
-  {"id": "676d8eba49960d0001971bba", "name": "Largo Alcance"},
-  {"id": "676d8f3849960d0001971bbb", "name": "Esconder el Botín"},
-  {"id": "676d904c49960d0001971bbd", "name": "Reina el Silencio"},
-  {"id": "676d90b449960d0001971bbe", "name": "Rostro de Pordiosero"},
-  {"id": "676d913149960d0001971bbf", "name": "Habla para Salir del Paso"},
-  {"id": "676d91c449960d0001971bc0", "name": "El Peligro Ha Pasado"},
-  {"id": "676d975349960d0001971bc2", "name": "Fortuna Abundante"},
-  {"id": "676d982249960d0001971bc3", "name": "Crisis de Confianza"},
-  {"id": "676d993b49960d0001971bc4", "name": "Forzar la Mano del Azar"},
-  {"id": "676d9a6049960d0001971bc5", "name": "Empatía Perfecta"},
-  {"id": "676d9a9949960d0001971bc6", "name": "El Maestro del Juego"},
-  {"id": "676d9b5c49960d0001971bc7", "name": "Subir la Apuesta"},
-  {"id": "676da61849960d0001cf1caa", "name": "El Incauto Ideal"},
-  {"id": "676dacc449960d0001cf1cab", "name": "Enredar"},
-  {"id": "676dad2b49960d0001cf1cac", "name": "La Gran Mentira"},
-  {"id": "676dadf149960d0001cf1cad", "name": "Travesura de Ranald"},
-  {"id": "676daedb49960d0001cf1cae", "name": "Rostro sin Memoria"},
-  {"id": "676db12149960d0001cf1cb0", "name": "Te lo Devuelvo"},
-  {"id": "676db27f49960d0001cf1cb1", "name": "Guerra de Clases"},
-  {"id": "676db37849960d0001cf1cb2", "name": "Libera tu Mente"},
-  {"id": "676db3c549960d0001cf1cb3", "name": "Momento de Claridad"},
-  {"id": "676db49849960d0001cf1cb4", "name": "Reagrupaos"},
-  {"id": "676db4df49960d0001cf1cb5", "name": "Bajo mi Protección"},
-  {"id": "676db71549960d0001cf1cb6", "name": "Corazón de Uro"},
-  {"id": "676db75549960d0001cf1cb7", "name": "Terremoto"},
-  {"id": "676db7c949960d0001cf1cb8", "name": "Manjar de la Naturaleza"},
-  {"id": "676db82c49960d0001cf1cb9", "name": "Paz de Taal"},
-  {"id": "676db8b749960d0001cf1cba", "name": "Zarpa Desgarradora"},
-  {"id": "676db90b49960d0001cf1cbb", "name": "Bendición del Río"},
-  {"id": "676db99549960d0001cf1cbc", "name": "Viento Salvaje"},
-  {"id": "676dba3749960d0001cf1cbd", "name": "Camino Salvaje"}
+  {
+    "id": "5f8e13e62b98839545650556",
+    "name": "Bendición del Aliento",
+    "description": "Tu objetivo no necesita respirar e ignora las reglas de asfixia.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221"
+  },
+  {
+    "id": "5f935588921c53cf2df4f962",
+    "name": "Sigue teniendo suerte",
+    "description": "Cruzando los dedos, planteas el enigma de Ranald y preguntas ¿qué, exactamente, es la suerte? Obtienes +1 punto de Fortuna. Por cada +2 NE puedes obtener +1 punto de Fortuna adicional, lo que te puede llevar más allá de tu máximo normal. No puedes invocar de nuevo este Milagro hasta llegar a 0 puntos de Fortuna.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "especial",
+    "page": "p. 224",
+    "aliases": [
+      "Sigue con Suerte"
+    ]
+  },
+  {
+    "id": "5f90af6b35c2e89b5b1b12a0",
+    "name": "Encalmar",
+    "description": "Robas el viento de las velas de una nave. Queda completamente encalmada. Incluso en tiempo tormentoso, una zona de extraña calma y aguas mansas rodea el bajel mientras que los vendavales, las cortinas de agua y las olas enormes lo rodean y chocan a su alrededor. Esta área de calma se extiende tantas yardas alrededor del navío como tu Iniciativa y si a éste lo propulsa algún otro método (como por ejemplo, remos), el área de calma viaja con él.",
+    "range": "tantas millas como tu Bonificador por Iniciativa",
+    "target": "1 barco de vela con el que tengas Línea visual",
+    "duration": "1 hora",
+    "page": "p. 222",
+    "aliases": [
+      "Calmar"
+    ]
+  },
+  {
+    "id": "5f9352d55042d9bbac90715e",
+    "name": "Escudo de Myrmidia",
+    "description": "Tus recias plegarias incitan a Myrmidia a escudar a tus aliados con hebras brillantes y vaporosas de luz, que les protegen de los golpes enemigos. Todos los afectados obtienen +1 punto de Armadura en todas las Ubicaciones de impacto.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantos aliados como tu Bonificador por Inteligencia",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 223"
+  },
+  {
+    "id": "5f90ad8d3d895d8423328d2a",
+    "name": "Bendición de la Curación",
+    "description": "Tu objetivo se cura 1 Herida.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Curación"
+    ]
+  },
+  {
+    "id": "5f8e13abd1949bb61bf0d3a5",
+    "name": "Bendición de la Batalla",
+    "description": "Tu objetivo obtiene un +10 a su Habilidad de armas.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Batalla"
+    ]
+  },
+  {
+    "id": "5f90aea03d895d8423328d2c",
+    "name": "Bendición de la Rectitud",
+    "description": "El arma de tu objetivo cuenta como Mágica.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Justicia"
+    ]
+  },
+  {
+    "id": "5f90af1535c2e89b5b1b129f",
+    "name": "Bendición de la Sabiduría",
+    "description": "Tu objetivo obtiene +10 a la Inteligencia.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Sabiduría"
+    ]
+  },
+  {
+    "id": "5f920811226f481f597a56bb",
+    "name": "Fatalidad",
+    "description": "Mirando al fondo de los ojos de tu objetivo mientras murmuras un lamento a Morr, se te concede una visión del destino final de tu objetivo, un atisbo de que lo le depara el futuro, casi siempre relacionado con su muerte. Este Milagro sólo se puede llevar a cabo una vez sobre un personaje, tras lo cual el Talento Condenado se puede comprar con PX, como si estuviera en la Carrera del objetivo.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 223",
+    "aliases": [
+      "Presagio"
+    ]
+  },
+  {
+    "id": "5f934fd763b8813ad5b4d091",
+    "name": "Detener la mano de Morr",
+    "description": "Tocas los ojos de alguien cercano a la muerte y pides que Morr guíe al alma de su interior, pero que no se la lleve. El objetivo debe ser voluntario y estar a 0 Heridas. Mientras dura el milagro, el objetivo pasa al Estado Inconsciente y no se deteriora hasta que el Milagro acaba, manteniendo a raya a las enfermedades, ignorando las heridas críticas, los venenos y cosas similares. Este Milagro acaba cuando se proporciona una curación apropiada o cuando llevas a cabo los ritos finales. Si haces esto último, que viene a durar un minuto, el alma del objetivo pasará a través del Portal de Morr a su muerte, y el cadáver resultante no podrá ser objetivo de la Nigromancia.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Empatía (especial)",
+    "page": "p. 223"
+  },
+  {
+    "id": "5f93581163b8813ad5b4d095",
+    "name": "Socorro de Rhya",
+    "description": "Cantas la canción de revitalización de Rhya. A todos los objetivos afectados se les elimina 1 Estado. Si esto deja a los objetivos libres de todo Estado que están sufriendo, esos se sienten tan revigorizados como si hubieran despertado de una buena noche de sueño, y obtienen un bonificador +10 a cualquier Chequeo en su siguiente Turno.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantos aliados como tu Bonificador por Empatía",
+    "duration": "inmediata",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f9414f65b4b5f9347adcda7",
+    "name": "Salto del ciervo",
+    "description": "Cantas al Padre Taal y él te concede su favor, imbuyéndote con fuerza y agilidad. Obtienes un +1 al Movimiento y un Talento Piernas recias +1. Además, superas automáticamente todos los Chequeos de Atletismo para saltar con por lo menos +0 NE; si tu puntuación es más baja, aumenta el NE a 0.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227",
+    "aliases": [
+      "Ciervo Saltarín"
+    ]
+  },
+  {
+    "id": "5f90aee035c2e89b5b1b129d",
+    "name": "Bendición del Salvajismo",
+    "description": "La siguiente vez que tu objetivo inflige una Herida crítica, tira dos veces y elige el mejor resultado.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Ferocidad"
+    ]
+  },
+  {
+    "id": "5f90acec3d895d8423328d29",
+    "name": "Bendición de la Gracia",
+    "description": "Tu objetivo obtiene +10 a la Agilidad.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Gracia"
+    ]
+  },
+  {
+    "id": "5f90ad7263028a6f2a6f7d24",
+    "name": "Bendición de la Robustez",
+    "description": "Tu objetivo obtiene un +10 a la Resistencia.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Resistencia"
+    ]
+  },
+  {
+    "id": "5f90b19d35c2e89b5b1b12a2",
+    "name": "Equilibrio en cubierta",
+    "description": "Tu objetivo queda inmediatamente cubierto de agua de mar, y se tambalea como si estuviera en la inestable cubierta de un navío azotado por una tormenta. Agitan su cabello vientos espectrales y un torrente de espuma azota su piel. Sufre 1 Estado de Cegado, Ensordecido y Fatigado, y además deberá tener éxito en un Chequeo Normal (+20) de Agilidad para poder utilizar su Movimiento. Si falla, pasa además al Estado Tumbado.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 222",
+    "aliases": [
+      "Patas de Marinero"
+    ]
+  },
+  {
+    "id": "5f9362405042d9bbac907162",
+    "name": "Aguante del anacoreta",
+    "description": "Tus sinceras plegarias consiguen que Shallya conceda al objetivo la fuerza necesaria para aguantar. El objetivo no siente dolor ni sufre penalizador alguno causado por ningún Estado.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 225",
+    "aliases": [
+      "Resistencia del Anacoreta"
+    ]
+  },
+  {
+    "id": "5f9414885b4b5f9347adcda6",
+    "name": "Rey de las tierras salvajes",
+    "description": "Canturreas en voz baja y Taal responde con un animal salvaje apropiado al área circundante, que actúa de acuerdo con tus deseos mientras dura el Milagro. Consulta Las Bestias de Reikland en la pág. 314 para información sobre los animales que podrían ser convocados.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227",
+    "aliases": [
+      "Rey de lo Salvaje"
+    ]
+  },
+  {
+    "id": "5f9416a55b4b5f9347adcda9",
+    "name": "Colmillo y garra",
+    "description": "Pides a Taal que te conceda el feroz poder de su reino. Obtienes los Rasgos de criatura Mordisco (Bonificador por Fuerza +3) y Arma (Bonificador por Fuerza +4). Estos ataques son Mágicos.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227",
+    "aliases": [
+      "Diente y Garra"
+    ]
+  },
+  {
+    "id": "5f941f915b4b5f9347adcdac",
+    "name": "Espada de la justicia",
+    "description": "Rezas a Verena para que guíe tu espada y te ayude a abatir a quienes no son justos. Si empuñas una espada, ésta cuenta como Mágica e ignora los puntos de Armadura. Además, si los oponentes a los que impacta son delincuentes (a determinar por el DJ), estos deberán llevar a cabo un Chequeo Normal (+20) de Aguante o pasar al Estado Inconsciente que dura por lo menos tantos asaltos como tu Bonificador por Empatía. Si alguien perpetra algún delito contra algún oponente inconsciente, sufres +1 punto de Pecado por delito.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 228"
+  },
+  {
+    "id": "5f9420755b4b5f9347adcdad",
+    "name": "Sabiduría de la lechuza",
+    "description": "Pides a Verena que te imbuya de su sabiduría y su conocimiento. Obtienes un bonificador +20 a todos los Chequeos de Inteligencia mientras dura este Milagro. Además, tus pupilas se dilatan mucho y tu mirada se convierte en lacerante e inquietante: obtienes Amenazador +1 y el Talento Sentidos desarrollados (vista).",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 228",
+    "aliases": [
+      "Sabiduría del Búho"
+    ]
+  },
+  {
+    "id": "5f92062d226f481f597a56ba",
+    "name": "Máscara de la muerte",
+    "description": "Morr trabaja a través de ti, atravesando el Portal para que tus enemigos sepan de su presencia. Tu rostro adopta un rictus cadavérico y obtienes Miedo 1.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 223"
+  },
+  {
+    "id": "5f9353b65042d9bbac90715f",
+    "name": "Invitación",
+    "description": "Explicas uno de los acertijos de Ranald concernientes a los portales, y te preguntas si cuando están cerrados existen. Una puerta, una ventana o escotilla de tu objetivo, provista de un medio de cierre deja de estar asegurada: una cerradura se abre, un pestillo se descorre o una cuerda se desata. Por cada +2 NE puedes tomar como objetivo otro método de asegurar la puerta, ventana o escotilla.",
+    "range": "1 yarda",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 224",
+    "aliases": [
+      "Una Invitación"
+    ]
+  },
+  {
+    "id": "5f935666921c53cf2df4f964",
+    "name": "Hijos de Rhya",
+    "description": "Imponiendo tus manos sobre la tierra, cantas una plegaria a Rhya y apelas a su ayuda para comprender su Reino. Este Milagro sólo se puede invocar en exteriores, fuera de los asentamientos. Notas la presencia y el paso de todas las criaturas inteligentes en un radio de tantas yardas como tu Empatía. Cada +2 NE extiende el Área de efecto en tantas yardas como tu Empatía.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f9358f6921c53cf2df4f965",
+    "name": "Unión de Rhya",
+    "description": "Bendices y consagras la unión de dos almas. Mientras el milagro está activo, y si es biológicamente posible, la pareja puede concebir un vástago.",
+    "range": "toque",
+    "target": "especial",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f93634d921c53cf2df4f967",
+    "name": "Amarga catarsis",
+    "description": "En respuesta a tus sinceras plegarias, Shallya extrae hacia ti un veneno o enfermedad y lo purga, eliminándolo por completo del sistema del objetivo. Por cada +2 NE, puedes purgar otro veneno o enfermedad. Por cada veneno eliminado o enfermedad curada de esta forma, sufres tantas Heridas como 1d10 - tu Bonificador por Empatía, sin modificar debido ni a tu Modificador por Resistencia ni tus puntos de Armadura.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 225",
+    "aliases": [
+      "Catarsis Amarga"
+    ]
+  },
+  {
+    "id": "5f9366505042d9bbac907165",
+    "name": "No hagáis caso a la bruja",
+    "description": "Llamas a Sigmar para que proteja a quienes están próximos a ti de la maligna influencia del Caos. Todo hechizo que tenga como objetivo a alguien o a algo que esté dentro de un radio de tantas yardas como tu Bonificador por Empatía sufrirá un penalizador -20 a los Chequeos de Hablar idioma (magia), además de cualquier otro penalizador. Por cada +2 NE puedes incrementar el Área de efecto en tantas yardas como tu Bonificador por Empatía.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 226-227",
+    "aliases": [
+      "No Escuches a la Bruja"
+    ]
+  },
+  {
+    "id": "5f90b1d735c2e89b5b1b12a3",
+    "name": "Caminar por las aguas",
+    "description": "Acudes a Manann para que te permita cruzar un tramo de aguas abiertas como si de tierra firme se tratara. Esto solo funciona en masas de agua grandes, que tienen más de 10 yardas de ancho. Cualquier cosa más pequeña está demasiado alejada de los dominios de Manann para que éste se dé cuenta.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos minutos como tu Bonificador por Empatía",
+    "page": "p. 222",
+    "aliases": [
+      "Caminar sobre las Aguas"
+    ]
+  },
+  {
+    "id": "5f934e81921c53cf2df4f95f",
+    "name": "Ritos finales",
+    "description": "Cantas un solemne réquiem sobre un cadáver. Este Milagro asegura que el alma del fallecido se envía a través del Portal hasta el reino de Morr, y garantiza que el cadáver no puede ser objeto de ningún hechizo nigromántico. Si el milagro tiene como objetivo un enemigo con los Rasgos de criatura Muerto viviente y Constructo, queda destruido.",
+    "range": "1 yarda",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 223",
+    "aliases": [
+      "Últimos Ritos"
+    ]
+  },
+  {
+    "id": "5f935440921c53cf2df4f961",
+    "name": "Ojos de gato",
+    "description": "¿Existe algo que no puede ser visto? Formulas un acertijo a Ranald, quien te responde enviando a un Sirviente divino en forma de gato. El gato parece disponer de las capacidades de un gato normal, pero no puede ser dañado en absoluto. Mientras el Milagro está activo, percibes todo lo que el gato percibe (vista, oído, tacto) y controlas sus movimientos. Tus sentidos son tan aguzados como los de un gato, pero no tienes acceso a tus propios Talentos potenciadores de los sentidos, como la Visión nocturna. Mientras el Milagro está activo, no puedes percibir nada a través de tus propios sentidos, los que te hace vulnerable.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 224"
+  },
+  {
+    "id": "5f93548e63b8813ad5b4d093",
+    "name": "Gracia de Ranald",
+    "description": "Llamas a Ranald para que tu objetivo pueda lidiar con los acertijos de la realidad. Tu objetivo obtiene +10 a la Agilidad, +10 al Movimiento silencioso y +1 al Talento Caer como los gatos todo el tiempo que dura el Milagro.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Agilidad",
+    "page": "p. 224"
+  },
+  {
+    "id": "5f93679c63b8813ad5b4d099",
+    "name": "Fuego del alma",
+    "description": "Llamas al poder de Sigmar para castigar a los enemigos del Imperio. Un fuego sagrado explota de tu cuerpo surgiendo del mismo tantas yardas como tu Bonificador por Empatía. Todos los objetivos dentro del alcance sufren 1d10 Heridas, que ignoran el Bonificador por Resistencia y los puntos de Armadura. Los objetivos con los Rasgos de criatura Muerto viviente y Demonio también sufren 1 Estado de Ardiendo. Por cada +2 NE, puedes incrementar el Área de efecto en tantas yardas como tu Bonificador por Empatía, o causar otros +2 Daños a cualesquiera pieles verdes, muertos vivientes o servidores de los Poderes Ruinosos afectados.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "page": "p. 226"
+  },
+  {
+    "id": "5f941f02cfc445903fad399b",
+    "name": "Grilletes de la verdad",
+    "description": "Apelas a Verena, solicitando su juicio respecto a un sospechoso de ser un delincuente. Si tu objetivo ha cometido un delito y afirma no haberlo hecho, mientras este Milagro permanece activo sufre 1 Estado de Enmarañado que no puede ser eliminado en toda la duración del mismo. Si has acusado falsamente al objetivo, Verena no se muestra complacida con tu falta de sabiduría: sufres +1 punto de Pecado y debes tirar de inmediato en la Tabla de la Ira de los Dioses.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 228"
+  },
+  {
+    "id": "5f90ae8663028a6f2a6f7d26",
+    "name": "Bendición de la Recuperación",
+    "description": "Tu objetivo puede reducir en 1 día la duración de 1 enfermedad que le aflige. Esta plegaria sólo se puede intentar una vez por cada caso de enfermedad y por persona.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Recuperación"
+    ]
+  },
+  {
+    "id": "5f8e1456b771fd6aa7342dec",
+    "name": "Bendición del Carisma",
+    "description": "Tu objetivo obtiene +10 a la Empatía.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221"
+  },
+  {
+    "id": "5f9419e588af9b12a1ea0a53",
+    "name": "Furia de Ulric",
+    "description": "Entonas cánticos furiosos y la ferocidad de Ulric se extiende. Los objetivos obtienen la Psicología Frenesí.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227"
+  },
+  {
+    "id": "5f90aef735c2e89b5b1b129e",
+    "name": "Bendición de la Tenacidad",
+    "description": "Tu objetivo puede eliminar 1 Estado.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Tenacidad"
+    ]
+  },
+  {
+    "id": "5f90b01763028a6f2a6f7d29",
+    "name": "Viento a favor",
+    "description": "Las velas del navío objetivo se llenan de viento favorable, acelerándolo de forma segura hacia su destino. Mientras este Milagro permanece activo, el bajel se mueve a su velocidad máxima, sin importar los vientos dominantes, la marea o la corriente, y todos los Chequeos para gobernarlo tienen un bonificador +10.",
+    "range": "tantas millas como tu Bonificador por Iniciativa",
+    "target": "1 buque de vela con el que tengas Línea visual",
+    "duration": "1 hora",
+    "page": "p. 223",
+    "aliases": [
+      "Vientos Favorables"
+    ]
+  },
+  {
+    "id": "5f9368625042d9bbac907166",
+    "name": "Cometa de colas gemelas",
+    "description": "Invocas letanías a Sigmar, llamándole para que castigue a sus enemigos. Un cometa de colas gemelas, que deja en el cielo un rastro de fuego a su paso, se desploma desde lo alto para impactar en un punto que está tanto dentro del alcance como en Línea visual. Todo lo que está en un radio de tantas yardas como tu Bonificador por Empatía del punto de impacto sufre 1d10 + NE de Daño, ignorando Bonificador por Resistencia y puntos de Armadura, y además sufre 1 Estado de Ardiendo. La ubicación del objetivo debe ser en exteriores, y tan solo puede tomar como blanco a aquellos a los que Sigmar consideraría enemigos.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "page": "p. 226",
+    "aliases": [
+      "Cometa de Doble Cola"
+    ]
+  },
+  {
+    "id": "5f9355ed921c53cf2df4f963",
+    "name": "Tú no me has visto, ¿vale?",
+    "description": "Formulas un complejo acertijo respecto a la realidad de aquello que no se percibe. Los objetivos afectados por este Milagro pueden pasar inadvertidos, si no hacen nada por atraer la atención, como tocar, atacar, llamar a alguien en voz alta, lanzar un hechizo o hacer mucho ruido. Sólo puedes invocar este Milagro si nadie te está mirando directamente.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 224-225",
+    "aliases": [
+      "¿No Me Has Visto, Verdad?"
+    ]
+  },
+  {
+    "id": "5f94179388af9b12a1ea0a52",
+    "name": "Enmarañar",
+    "description": "Rezas a Taal, cantando plegarias para que proteja sus lugares sagrados. Raíces, enredaderas y plantas trepadoras se enroscan alrededor de tus enemigos. Todos los objetivos en un radio de tantas yardas como tu Bonificador por Empatía del punto objetivo sufren 1 Estado de Enmarañado. Por cada +2 NE, puedes incrementar el Área de efecto en tantas yardas como tu Bonificador por Empatía, o infligir un Estado adicional de Enmarañado. Dicho estado tiene una Fuerza igual a tu Voluntad, a efectos de liberarse de tus ligaduras.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "page": "p. 227",
+    "aliases": [
+      "Pies Enredados"
+    ]
+  },
+  {
+    "id": "5f94202688af9b12a1ea0a57",
+    "name": "La verdad saldrá a la luz",
+    "description": "Entonas plegarias acerca de la aptitud de Verena para encontrar la verdad. Puedes formular a los objetivos una sola pregunta. Será respondida de inmediato por completo y de forma veraz. Si lo desean, los objetivos pueden intentar resistirse, enfrentándose a tus NE mediante un Chequeo Normal (+20) de Frialdad. Si tienen éxito, se pueden resistir testarudamente a responder. Si consiguen +2 NE, pueden guardarse alguna información menor. +4 NE les permiten retener informaciones significativas, mientras que +6 NE les permiten mentir abiertamente. Tú sabrás si se resisten con éxito, aunque te faltará el conocimiento específico acerca de su engaño, o no tendrás pruebas de su deshonestidad.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 228"
+  },
+  {
+    "id": "5f90ac8963028a6f2a6f7d23",
+    "name": "Bendición de la Delicadeza",
+    "description": "Tu objetivo obtiene un +10 a la Destreza.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de la Destreza"
+    ]
+  },
+  {
+    "id": "5f90afb663028a6f2a6f7d28",
+    "name": "Rostro del ahogado",
+    "description": "Imploras a Manann que ahogue a tus enemigos. Los pulmones de tu objetivo se llenan continuamente de agua salada mientras el Milagro permanece activo, y su cabello flota alrededor de su cabeza como si estuviera sumergido. Tus objetivos sufren 1 Estado de Fatigado y quedan sujetos a las reglas de Ahogamiento y Asfixia (pág. 181) mientras el Milagro permanece activo. Cuando el Milagro acaba, tu objetivo debe superar un Chequeo Desafiante (-20) de Aguante. Si falla, además pasa al Estado Tumbado.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 222-223",
+    "aliases": [
+      "Rostro de Ahogado"
+    ]
+  },
+  {
+    "id": "5f934f2663b8813ad5b4d090",
+    "name": "Entrada del Portal",
+    "description": "Trazas una línea de 8 yardas de longitud en el suelo mientras entonas una endecha a Morr. Al materializarse el milagro, un portal sombrío e indistinto parece manifestarse entre el hosco graznido de los cuervos. Todas las criaturas con el Rasgo de criatura Muerto viviente deberán superar un Chequeo Desafiante (+0) de Voluntad para poder cruzar la línea. Las criaturas que tengan los Rasgos Muerto viviente y Constructo, simplemente no podrán cruzarla. El Milagro permanece activo hasta el amanecer.",
+    "range": "toque",
+    "target": "Área de efecto",
+    "duration": "especial",
+    "page": "p. 223",
+    "aliases": [
+      "Umbral del Portal"
+    ]
+  },
+  {
+    "id": "5f9351b15042d9bbac90715c",
+    "name": "Ojo de águila",
+    "description": "Llamas a Myrmidia para que envíe a un servidor divino que te proporcione sabiduría acerca de tus enemigos. Se manifiesta un águila espectral, flotando en el cielo por encima de ti. El águila tiene el mismo aspecto y capacidades de un águila normal, pero no puede afectar físicamente al mundo, o ser dañada en modo alguno. Mientras el Milagro surta efecto, podrás ver a través de los ojos del águila y controlar su vuelo, sobrevolando el campo de batalla y espiando a tus enemigos. Tu visión es aguda pero no tienes acceso a ninguno de tus propios Talentos potenciadores de los sentidos como Visión nocturna. Al mirar a través de los ojos del águila, no puedes ver a través de los tuyos propios, lo que te hace potencialmente vulnerable.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 224",
+    "aliases": [
+      "Ojo del Águila"
+    ]
+  },
+  {
+    "id": "5f9418015b4b5f9347adcdaa",
+    "name": "Frío de la escarcha",
+    "description": "Gritas plegarias iracundas y el frío Ulric responde. Tus ojos adoptan un brillo azul acerado y el aire a tu alrededor se vuelve antinaturalmente frío. Causas Miedo 1 (ver pág. 190) en todos los enemigos, y todos los que están en un radio de tantas yardas como tu Empatía pierden +1 ventaja al inicio de cada Asalto, quedando ateridos hasta el hueso.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227"
+  },
+  {
+    "id": "5f941dbd5b4b5f9347adcdab",
+    "name": "A Verena pongo por testigo",
+    "description": "Poniendo a Verena por testigo, la verdad de tus palabras brilla para que todos la vean. Mientras dure el Milagro, y siempre que digas solo la verdad, todos los que te escuchen creerán que lo que dices es cierto. Por supuesto, esto no quiere decir que estén de acuerdo con tus conclusiones.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 228",
+    "aliases": [
+      "Con Verena como Testigo"
+    ]
+  },
+  {
+    "id": "5f90ac5c3d895d8423328d28",
+    "name": "Bendición de la Consciencia",
+    "description": "Tu objetivo debe superar un Chequeo Normal (+20) de Voluntad para romper cualquiera de las Restricciones de tu dios. Si falla, le abruma la Vergüenza y no lleva a cabo la Acción.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Conciencia"
+    ]
+  },
+  {
+    "id": "5f90acd635c2e89b5b1b129b",
+    "name": "Bendición de la Fortuna",
+    "description": "El próximo Chequeo fallido de tu objetivo se puede repetir. La tirada repetida es la que vale.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221"
+  },
+  {
+    "id": "5f93524963b8813ad5b4d092",
+    "name": "Llamada de la furia",
+    "description": "Tus apasionadas plegarias instilan en tus aliados un feroz desdén por sus enemigos. Todos los aliados afectados obtienen la Psicología Odio hacia cualquiera contra el que se enfrentan en combate.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantos aliados como tu Bonificador por Inteligencia",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 223-224"
+  },
+  {
+    "id": "5f935319921c53cf2df4f960",
+    "name": "Lanza de Myrmidia",
+    "description": "Si empuñas una lanza, obtiene la Cualidad Impacto y cuenta como Mágica.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 223"
+  },
+  {
+    "id": "5f936295921c53cf2df4f966",
+    "name": "Bálsamo para una mente herida",
+    "description": "Rezas a Shallya para calmar la turbada mente de tus objetivos. Todos los rasgos de Psicología se eliminan mientras dura el Milagro y después el objetivo entra en un sopor profundo y sosegado que dura hasta el siguiente amanecer, suponiendo que no se le interrumpe. Los objetivos involuntarios deberán superar un Chequeo Desafiante (+0) de Frialdad para resistirse a dormir.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos minutos como tu Bonificador por Empatía",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f9363cd921c53cf2df4f968",
+    "name": "Mártir",
+    "description": "Entonas plegarias relativas a la necesidad de Shallya de absorber el dolor del mundo. Cualquier Daño sufrido por tus objetivos, lo sufres tú en su lugar. Si sufres Daño debido a este Milagro, tu Bonificador por Resistencia se dobla a efectos de calcular las Heridas sufridas.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 226"
+  },
+  {
+    "id": "5f93643a5042d9bbac907163",
+    "name": "Lágrimas de Shallya",
+    "description": "Apelas apasionadamente a Shallya para que se apiade de una persona pobre y herida, con las lágrimas rodándote abundantemente por las mejillas. Rezas durante tantos Asaltos como 10 - tu Bonificador por Empatía, en cuyo momento curas al objetivo 1 Herida crítica. Por cada +2 NE, puedes curar otra Herida crítica. Si interrumpen tu plegaria, el objetivo no obtiene beneficio alguno. Este Milagro no puede reensamblar partes del cuerpo amputadas.",
+    "range": "toque",
+    "target": "1",
+    "duration": "especial",
+    "page": "p. 226"
+  },
+  {
+    "id": "5f9366b363b8813ad5b4d098",
+    "name": "Martillo llameante de Sigmar",
+    "description": "Cantas las bendiciones del poder de Sigmar. Si empuñas un martillo de guerra, cuenta como Mágico, inflige tanto daño como tu Bonificador por Empatía y todo objetivo al que impacta sufre 1 Estado de Ardiendo y pasa a Tumbado.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 226",
+    "aliases": [
+      "Martillo Ardiente de Sigmar"
+    ]
+  },
+  {
+    "id": "5f941bafcfc445903fad399a",
+    "name": "Juicio del Rey de la Nieve",
+    "description": "Llamas a Ulric para que manifieste su desdén por los débiles, los cobardes y los engañosos. El objetivo sufre 1d10 Heridas ignorando Bonificadores por Resistencia y puntos de Armadura. Si el DJ decreta que el objeto no es débil, cobarde o engañoso, los efectos los sufres tú en su lugar.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 227",
+    "aliases": [
+      "El Juicio del Rey de la Nieve"
+    ]
+  },
+  {
+    "id": "5f941e5d88af9b12a1ea0a56",
+    "name": "Justicia ciega",
+    "description": "Articulas plegarias al respecto de las agudas percepciones de Verena, capaz de atravesarlo todo hasta llegar a la verdad de todas las cosas. Puedes llevar a cabo un Chequeo Sencillo Desafiante (+0) de Percepción para distinguir los hechizos y los Milagros que implican ilusión o engaño. También puedes llevar a cabo un Chequeo Normal (+20) de Intuición para saber si un personaje que habla contigo te está mintiendo. Nota: esto sólo te dirá si el personaje cree decir la verdad, no te alertará si está equivocado.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 228"
+  },
+  {
+    "id": "5f90af2863028a6f2a6f7d27",
+    "name": "Bendición de la Astucia",
+    "description": "Tu objetivo obtiene +10 a la Iniciativa.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición del Ingenio"
+    ]
+  },
+  {
+    "id": "5f93570f63b8813ad5b4d094",
+    "name": "Cosecha de Rhya",
+    "description": "Cantas a Rhya y la vida brota de inmediato. Frutas, verduras y hongos comestibles brotan del punto tocado por ti. Por cada Asalto en que el Milagro está activo, haces que crezca suficiente comida como para alimentar a 1 persona. El tipo de comida dependerá de dónde estés: en una caverna puedes cultivar hongos, mientras que en exteriores puedes hacer que crezcan diferentes frutas y verduras.",
+    "range": "toque",
+    "target": "tú",
+    "duration": "1 Asalto",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f9357a15042d9bbac907161",
+    "name": "Refugio de Rhya",
+    "description": "Cantas una de las canciones de Rhya relativas al cobijo y la seguridad. Sólo puedes invocar este milagro en exteriores y fuera de cualquier asentamiento. Descubres un refugio natural perfecto. Alguna combinación de tierra y árboles ha formado un lugar apropiado donde acampar durante la noche. El lugar está protegido del viento y la lluvia de origen natural, y dura todo el tiempo que estáis acampados allí. El refugio es adecuado para 1 persona. Por cada +2 NE puede acoger a 1 individuo adicional. Cuando desmontas el campamento, el refugio no se puede descubrir de nuevo, como si tan solo existiera gracias a la voluntad de tu diosa.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "especial",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f94142688af9b12a1ea0a51",
+    "name": "Instintos animales",
+    "description": "Entonas cánticos que describen los extraordinarios sentidos de Taal, pidiéndole ayuda. Mientras el Milagro está activo, obtienes 1 Talento Sentidos desarrollados +1 (elige un sentido) y, si descansas, te despiertas de inmediato si alguna amenaza se acerca a menos yardas que tu Iniciativa.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "page": "p. 227"
+  },
+  {
+    "id": "5f90ac7135c2e89b5b1b129a",
+    "name": "Bendición del Valor",
+    "description": "Tu objetivo obtiene un +10 a la Voluntad.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221"
+  },
+  {
+    "id": "5f90ada135c2e89b5b1b129c",
+    "name": "Bendición de la Cacería",
+    "description": "Tu objetivo obtiene +10 a su Habilidad de proyectiles.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de la Caza"
+    ]
+  },
+  {
+    "id": "5f90adbc63028a6f2a6f7d25",
+    "name": "Bendición del Poder",
+    "description": "Tu objetivo obtiene +10 a la Fuerza.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de la Fuerza"
+    ]
+  },
+  {
+    "id": "5f90ae243d895d8423328d2b",
+    "name": "Bendición de la Protección",
+    "description": "Los enemigos deben superar un Chequeo Normal (+20) de Voluntad para atacar a tu objetivo, al sumirse en la vergüenza por atreverse a considerar el uso de la violencia. Si fallan deben elegir un objetivo diferente, o una Acción diferente.",
+    "range": "6 yardas",
+    "target": "1",
+    "duration": "6 Asaltos",
+    "page": "p. 221",
+    "aliases": [
+      "Bendición de Protección"
+    ]
+  },
+  {
+    "id": "5f9350615042d9bbac90715b",
+    "name": "Sol llameante",
+    "description": "Llamas a Myrmidia para que limpie el campo de batalla de enemigos deshonrosos y te responde con un fogonazo cegador de luz dorada. Todos los no myrmidianos que miren en tu dirección sufrirán 1 Estado de Cegado. Por cada +2 NE, sufrirán +1 Estado de Cegado adicional.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "page": "p. 224",
+    "aliases": [
+      "Sol Radiante"
+    ]
+  },
+  {
+    "id": "5f93527b5042d9bbac90715d",
+    "name": "Inspirador",
+    "description": "Tus conmovedoras palabras inspiran disciplina y coordinación entre tus filas. Los objetivos afectados obtienen el Talento Entrenado +1.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantos aliados como tu Bonificador por Inteligencia",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 223",
+    "aliases": [
+      "Inspiradora"
+    ]
+  },
+  {
+    "id": "5f93588363b8813ad5b4d096",
+    "name": "Toque de Rhya",
+    "description": "Impones las manos sobre un objetivo herido o enfermo mientras cantas tus plegarias. Elige uno de los siguientes efectos:\n• Curar tantas Heridas como tu Bonificador por Empatía\n• Curar 1 enfermedad de origen natural\n\nPor cada +2 NE puedes elegir otro efecto, y puedes elegir el mismo efecto de forma repetida. Este Milagro es lento, y sus efectos tardan por lo menos 10 minutos en manifestarse. Si se interrumpe, hay que intentarlo de nuevo desde el principio.",
+    "range": "toque",
+    "target": "1",
+    "duration": "especial",
+    "page": "p. 225"
+  },
+  {
+    "id": "5f93689a63b8813ad5b4d09a",
+    "name": "Derrota a los injustos",
+    "description": "Tus plegarias instilan en tus aliados elegidos un furioso desdén por los enemigos de Sigmar. Todos los aliados afectados obtienen la Psicología Odio contra los pieles verdes, los muertos vivientes y todos los que están asociados con el Caos.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantos aliados como tu Bonificador por Empatía",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 226",
+    "aliases": [
+      "Vencer a los Injustos"
+    ]
+  },
+  {
+    "id": "5f9355115042d9bbac907160",
+    "name": "Rico, pobre, mendigo, ladrón",
+    "description": "Sonríes a Ranald mientras le preguntas a otros, exactamente ¿qué es la riqueza? Por cada objetivo afectado, elige una opción:\n• La bolsa del objetivo parece vacía\n• La bolsa del objetivo parece llena\n• El atavío del objetivo parece barato y ordinario\n• El atavío del objetivo parece caro y finamente trabajado\n• Un solo objeto de valor es imposible de percibir\n\nPor cada +2 NE puedes seleccionar un efecto adicional para uno de tus objetivos.",
+    "range": "1 yarda",
+    "target": "1",
+    "duration": "tantos minutos como tu Bonificador por Empatía",
+    "page": "p. 224",
+    "aliases": [
+      "Rico, Pobre, Mendigo y Ladrón"
+    ]
+  },
+  {
+    "id": "5f9365c95042d9bbac907164",
+    "name": "Faro de virtud recta",
+    "description": "Mientras vociferas plegarias en nombre de Sigmar, te infundes del fuego sagrado de la rectitud. Todos tus aliados con Línea visual hasta ti eliminan de inmediato todos los Estados de Quebrantado y obtienen el Talento Intrépido mientras el Milagro está activo y permanecen en tu Línea visual. Todos los pieles verdes con Línea visual hasta ti se ven sujetos a Miedo 1.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 226",
+    "aliases": [
+      "Faro de Virtud Justa"
+    ]
+  },
+  {
+    "id": "5f9416215b4b5f9347adcda8",
+    "name": "Señor de la caza",
+    "description": "Pides a Taal que te guíe en la persecución de tu presa, que debe ser un animal que has visto o un individuo al que conoces (limitado a juicio del DJ). Mientras el Milagro está activo, no puedes perder el rastro de tu presa excepto por medios sobrenaturales. Si tu presa entra en un asentamiento, el rastro se acaba allí. También obtienes un bonificador +10 a todos los Chequeos que tienen que ver con tu presa mientras estás bajo la influencia del Milagro.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "page": "p. 227"
+  },
+  {
+    "id": "5f9419a2cfc445903fad3999",
+    "name": "Aullido del lobo",
+    "description": "Aúllas pidiendo la ayuda de Ulric, y éste envía a un servidor divino menor en forma de un lobo blanco. El lobo lucha contra tus enemigos mientras dura el Milagro, antes de desvanecerse en los Terrenos de Caza de Ulric con un aullido espectral y espeluznante. Los lobos blancos tienen las estadísticas de un lobo (ver pág. 315) con los Rasgos de criatura Frenesí, Mágico y Tamaño (Grande).",
+    "range": "tantas yardas como tu Empatía",
+    "target": "especial",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227"
+  },
+  {
+    "id": "5f90b12535c2e89b5b1b12a1",
+    "name": "Botín de Manann",
+    "description": "Imploras a Manann para que te dé sustento. Si buscas en una masa de agua, obtienes suficiente pescado para alimentar a 1 persona; si buscas en el mar, obtienes suficiente pescado para sustentar a 2 personas. Por cada +2 NE, puedes alimentar a otra persona.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 222",
+    "aliases": [
+      "Bounty de Manann"
+    ]
+  },
+  {
+    "id": "5f9207898d7a4ff53f5ff3a4",
+    "name": "Destruir muertos vivientes",
+    "description": "Llamas al poder de Morr para que castigue a todos los muertos vivientes. Un fuego negro oscila a partir de tu cuerpo en un círculo perfecto con un radio en yardas igual a tu Bonificador por Empatía. Todos los objetivos potenciales con el Rasgo Muerto viviente pierden 1d10 Heridas, ignorando Bonificadores por resistencia y puntos de Armadura. Ningún muerto viviente destruido por este Milagro puede volver a ser alzado mediante la Nigromancia en condiciones normales. Por cada +2 NE, puedes incrementar el Área de efecto en tantas yardas como tu Bonificador por Empatía.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "page": "p. 223"
+  },
+  {
+    "id": "5f9364f563b8813ad5b4d097",
+    "name": "Inocencia inmaculada",
+    "description": "Imponiendo las manos a los afligidos, pides a Shallya que les libere de una corrupción recientemente adquirida. El objetivo se borra 1 punto de Corrupción, y puede borrarse otro por cada +2 NE obtenidos. Sin embargo, a los Dioses del Caos no les gusta que alguien se les oponga de forma tan directa. Si un intento de invocar este milagro resulta en una Pifia, tanto el objetivo como tú sufrís 1d10 puntos de Corrupción además de cualesquiera otros efectos. Este milagro se ha de invocar en menos de 1 hora de que el objetivo sufra 1 punto de Corrupción.",
+    "range": "toque",
+    "target": "1",
+    "duration": "inmediata",
+    "page": "p. 225-226"
+  },
+  {
+    "id": "5f941b1888af9b12a1ea0a54",
+    "name": "Piel del lobo invernal",
+    "description": "Tus plegarias vociferadas atraen la atención de Ulric, permitiendo a tus objetivos sobrevivir a las dentelladas de su reino. Si bien los objetivos siguen notando el dolor y la incomodidad del frío y del tiempo invernal, no sufren penalizadores a la mecánica de juego.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "page": "p. 228",
+    "aliases": [
+      "Pelaje del Lobo de Invierno"
+    ]
+  },
+  {
+    "id": "5f941cd388af9b12a1ea0a55",
+    "name": "Mordisco del invierno",
+    "description": "Ruges plegarias concernientes a Blitzbeil, el hacha siempre sedienta de Ulric. Si empuñas un hacha, cuenta como mágica, causa tanto Daño adicional como tus NE y todo objetivo vivo al que impacta debe superar un Chequeo Desafiante (+0) de Aguante o sufrir 1 Estado de Aturdido. Además, los objetivos a los que acierta pierden cualquier Estado de Sangrando activo puesto que la sangre se les hiela; similarmente, los ataques de tu hacha no pueden causar ningún Estado de Sangrando.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "page": "p. 227-228",
+    "aliases": [
+      "Mordedura del Invierno"
+    ]
+  },
+  {
+    "id": "63bae0964a012bd3a878aa52",
+    "name": "Mandar la legión",
+    "description": "Milagro de Myrmidia. Puedes dar una orden a cualquier aliado con el que tengas Línea visual. Si la orden requiere un Chequeo de Mando, obtienes un bonificador de +10 a dicho Chequeo.",
+    "range": "Línea visual",
+    "target": "aliados en el Área de efecto",
+    "duration": "1 Asalto",
+    "aliases": [
+      "Comandar la Legión"
+    ]
+  },
+  {
+    "id": "63bae0fcc656841ea3364bad",
+    "name": "Amedrentar al enemigo",
+    "description": "Milagro de Myrmidia. Obtienes el Rasgo de criatura Terror (1).",
+    "range": "tú",
+    "target": "tú",
+    "duration": "1 Asalto",
+    "aliases": [
+      "Desanimar al Enemigo"
+    ]
+  },
+  {
+    "id": "63bae199c656841ea3364bae",
+    "name": "En buen orden",
+    "description": "Milagro de Myrmidia. Los aliados afectados pueden destrabarse del combate sin que sus enemigos obtengan Ventaja ni puedan efectuar ataques gratuitos.",
+    "range": "tantas yardas como tu Voluntad",
+    "target": "aliados en el Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Voluntad",
+    "aliases": [
+      "En Buena Formación"
+    ]
+  },
+  {
+    "id": "63bae219c656841ea3364baf",
+    "name": "Conoce a tu enemigo",
+    "description": "Milagro de Myrmidia. Puedes ver el perfil, los Rasgos, las Habilidades y los Talentos de tu enemigo.",
+    "range": "tantas yardas como tu Voluntad",
+    "target": "1",
+    "duration": "inmediata"
+  },
+  {
+    "id": "63bae2d3c656841ea3364bb0",
+    "name": "En terreno mortal",
+    "description": "Milagro de Myrmidia. Los aliados afectados no pueden sufrir el Estado de Quebrantado.",
+    "range": "tantas yardas como tu Voluntad",
+    "target": "aliados en el Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Voluntad",
+    "aliases": [
+      "En Tierra Peligrosa"
+    ]
+  },
+  {
+    "id": "63bae3994a012bd3a878aa53",
+    "name": "Golpe rápido",
+    "description": "Milagro de Myrmidia. Al inicio de cada Asalto puedes llevar a cabo un Chequeo Desafiante (+0) de Iniciativa. Si tienes éxito, puedes efectuar de inmediato un ataque gratuito, al margen del orden normal de Turnos.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "3 Asaltos"
+  },
+  {
+    "id": "63bae5384a012bd3a878aa54",
+    "name": "Devoción de la doncella del escudo",
+    "description": "Milagro de Myrmidia. Todos los seguidores de Myrmidia que estén a tu alcance obtienen el Talento Intrépido (enemigo). El enemigo puede ser un individuo o una especie en particular.",
+    "range": "36 yardas",
+    "target": "aliados en el Área de efecto",
+    "duration": "4 Asaltos",
+    "aliases": [
+      "Devoción de la Doncella Escudo"
+    ]
+  },
+  {
+    "id": "63bae7edc656841ea3364bb1",
+    "name": "Destreza en combate",
+    "description": "Milagro de Myrmidia. Todos los aliados que estén a tu alcance obtienen +10 a la Habilidad de Armas y +10 a la Habilidad de Proyectiles.",
+    "range": "24 yardas",
+    "target": "aliados en el Área de efecto",
+    "duration": "4 Asaltos",
+    "aliases": [
+      "Habilidad de Combate"
+    ]
+  },
+  {
+    "id": "63bae8774a012bd3a878aa55",
+    "name": "Ira vengadora",
+    "description": "Milagro de Myrmidia. Debes cargar contra el enemigo más próximo y atacarlo. Mientras dure esta plegaria, puedes repetir cualquier Chequeo de Cuerpo a cuerpo que lleves a cabo.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "6 Asaltos"
+  },
+  {
+    "id": "63f9355cd7c1277feb202d93",
+    "name": "Un trato es un trato",
+    "description": "Milagro de Handrich. Puedes sumar +2 NE a un Chequeo de Regatear que hayas superado. Este bonificador aumenta en 1 por cada +2 NE que obtengas en el Chequeo de Rezar.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "inmediata"
+  },
+  {
+    "id": "63f935f4d7c1277feb202d94",
+    "name": "Lleva mis cargas",
+    "description": "Milagro de Handrich. Si superas un Chequeo de Adiestrar animales, la criatura transportará cuanto desees. No atacará ni obedecerá ninguna otra orden que no sea la de llevar tus bienes.",
+    "range": "1 yarda",
+    "target": "1 criatura no monstruosa",
+    "duration": "hasta el final del viaje"
+  },
+  {
+    "id": "63f93b2ed7c1277feb202d95",
+    "name": "Sellar el trato",
+    "description": "Milagro de Handrich. Tu objetivo queda obligado a cumplir el trato durante al menos tantos Asaltos como tu Bonificador por Empatía. Para actuar en contra de lo acordado, deberá superar un Chequeo Normal (+20) de Frialdad enfrentado a tus NE. Por cada 2 NE adicionales que consiga, podrá llevar a cabo 1 Acción más en contra del trato. Si tú incumples el trato, obtienes +1 punto de Pecado.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "aliases": [
+      "Sellemos el Trato"
+    ]
+  },
+  {
+    "id": "63f93c65d7c1277feb202d96",
+    "name": "Oferta y demanda",
+    "description": "Milagro de Handrich. Una vez hayas identificado mediante un Chequeo Complicado (-10) de Cotilleo a un mercader que comercie con determinados bienes, puedes aumentar o reducir sus existencias. Puedes modificar en 1 la Disponibilidad de la mercancía para alterar su relación de trueque.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1 lote de mercancías con el que tengas Línea visual",
+    "duration": "1 hora"
+  },
+  {
+    "id": "63f93d9cd7c1277feb202d97",
+    "name": "Redistribución",
+    "description": "Milagro de Handrich. Muestras a los presentes la generosidad de Handrich ofreciéndoles una moneda de oro y la promesa de prosperidad futura, con lo que te ganas su amistad. Si superas un Chequeo de Carisma al hablar con personas de Estatus inferior al tuyo, obtienes +1 NE por cada NE de tu Chequeo de Rezar.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "tantas personas como tu Bonificador por Empatía",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "63f93e2bd7c1277feb202d98",
+    "name": "Giro de la fortuna",
+    "description": "Milagro de Handrich. Puedes gastar 1 punto de Fortuna del objetivo como si fuera tuyo. Éste puede oponerse mediante un Chequeo Desafiante (+0) de Empatía enfrentado a tus NE. Si consigue +4 NE o más, en su lugar podrá gastar 1 de tus puntos de Fortuna.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "inmediata"
+  },
+  {
+    "id": "63f9d60dcebb017ae9e75a08",
+    "name": "Pureza absoluta",
+    "description": "Milagro de Solkan. Una oleada de fuego purificador inflige 1d10 Heridas, ignorando el Bonificador por Resistencia y los puntos de Armadura, a cualquiera que tenga los Rasgos Muerto viviente, Demoníaco o Hechicero, algún punto de Pecado o de Corrupción, o alguno de los Talentos Magia arcana, Magia del Caos o Magia menor.",
+    "range": "tú",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "inmediata"
+  },
+  {
+    "id": "63f9d6a4cebb017ae9e75a09",
+    "name": "Puño de la venganza",
+    "description": "Milagro de Solkan. Una onda expansiva golpea al objetivo y le causa un Daño de 1d10 + tu Bonificador por Voluntad, ignorando los puntos de Armadura.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "inmediata"
+  },
+  {
+    "id": "63f9d73bcebb017ae9e75a0a",
+    "name": "Hoja llameante",
+    "description": "Milagro de Solkan. Solkan cubre tu espada de llamas blancas. Se convierte en un arma Mágica con Daño +6. Cualquiera que sufra un impacto de la espada recibe +1 Estado de Ardiendo.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "63f9d8abcebb017ae9e75a0b",
+    "name": "Furia del sol justiciero",
+    "description": "Milagro de Solkan. Del sol brota una luz cegadora. Todos los objetivos en el Área de efecto sufren tantos Estados de Cegado como tu Bonificador por Empatía. Además, la luz impacta a todos los afectados como un proyectil mágico con Daño +2.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "inmediata",
+    "aliases": [
+      "Furia del Sol Justo"
+    ]
+  },
+  {
+    "id": "63f9d9df28507423fc6289de",
+    "name": "Luz de la inmovilidad",
+    "description": "Milagro de Solkan. Una luz pálida ilumina la zona a tu alrededor. Los objetivos afectados no pueden moverse ni actuar en modo alguno.",
+    "range": "4 yardas",
+    "target": "3",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "63f9dab3cebb017ae9e75a0c",
+    "name": "Calmar los vientos",
+    "description": "Milagro de Solkan. Sofocas los Vientos de la Magia en el Área de efecto. Todos los hechizos se dispersan, los objetos mágicos pierden sus Cualidades y los Chequeos de Canalización y de Lanzamiento fallan automáticamente.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "640126b67a679bfba931db85",
+    "name": "Abundancia de Rhya",
+    "description": "Milagro de Rhya. Tocas un recipiente que contenga alimentos, como un barril o un cajón. Se duplica la cantidad de todos los alimentos e ingredientes que contiene. Los alimentos estropeados vuelven a estar frescos.",
+    "range": "toque",
+    "target": "tú",
+    "duration": "permanente"
+  },
+  {
+    "id": "640127bb7a679bfba931db86",
+    "name": "Exigencia de Rhya",
+    "description": "Milagro de Rhya. Todo humanoide que no haya hecho un sacrificio a Rhya desde el último equinoccio pierde 1 Herida (+1 por cada NE) y sufre 1 Estado de Fatigado. Si el Milagro afecta a 5 personas o más, el suelo del Área de efecto se vuelve estéril durante 1d10 años.",
+    "range": "tú",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "inmediata"
+  },
+  {
+    "id": "640128397a679bfba931db87",
+    "name": "Dominio de Rhya",
+    "description": "Milagro de Rhya. Convocas a un espíritu de la naturaleza que llevará a cabo 1 tarea en nombre de Rhya.",
+    "range": "4 yardas",
+    "target": "1",
+    "duration": "hasta el amanecer o la puesta del sol, lo que suceda antes"
+  },
+  {
+    "id": "640128ca7a679bfba931db88",
+    "name": "Rebaño de Rhya",
+    "description": "Milagro de Rhya. Tomas el mando de un rebaño, una manada o una bandada de animales domésticos. Puedes hacer que se comporten como desees, dentro de los límites de su conducta natural.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "especial",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "640129727a679bfba931db89",
+    "name": "Domesticación de Rhya",
+    "description": "Milagro de Rhya. Si superas un Chequeo Normal (+20) de Carisma animal, puedes domesticar a cualquier animal no corrompido de Tamaño Grande o inferior.",
+    "range": "toque",
+    "target": "1",
+    "duration": "hasta la próxima puesta del sol"
+  },
+  {
+    "id": "64012a5e7a679bfba931db8a",
+    "name": "Furia de Rhya",
+    "description": "Milagro de Rhya. Sólo puedes invocar este Milagro para defender a los niños, tu hogar o algo similar. Obtienes +2 NE a todos los Chequeos de Cuerpo a cuerpo, Fuerza y Resistencia. También obtienes los Rasgos Inmune a la psicología e Inmune al dolor.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450889299189654234bd67",
+    "name": "Viaje bendecido",
+    "description": "Milagro de Manann. El humor de Manann mejora en 2d10 menos 1 por cada punto de Pecado que tengas.",
+    "range": "toque",
+    "target": "1 barco",
+    "duration": "inmediata"
+  },
+  {
+    "id": "6445097d299189654234bd68",
+    "name": "Bendición del albatros",
+    "description": "Milagro de Manann. Convocas un albatros que sigue al barco. Mientras el ave siga viva, el barco no podrá hundirse. Si matan al albatros, el barco pierde 1d10 de Moral y el humor de Manann empeora en 2d10.",
+    "range": "toque",
+    "target": "1 barco",
+    "duration": "tantos días como tu Bonificador por Voluntad"
+  },
+  {
+    "id": "644509f6299189654234bd69",
+    "name": "Bendición del marinero",
+    "description": "Milagro de Manann. El personaje que recibe esta bendición obtiene +1 NE a todos sus Chequeos de Remar, Navegar o Nadar.",
+    "range": "toque",
+    "target": "1",
+    "duration": "1 día"
+  },
+  {
+    "id": "64450a39299189654234bd6a",
+    "name": "Respirar bajo el agua",
+    "description": "Milagro de Manann. El personaje que recibe esta bendición puede respirar bajo el agua.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos minutos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450a86299189654234bd6b",
+    "name": "Calmar las aguas",
+    "description": "Milagro de Manann. Reduces a 0 el valor de Movimiento de un estrecho o un remolino.",
+    "range": "tantas yardas como tu Empatía × 10",
+    "target": "1 estrecho o remolino",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450ae5299189654234bd6c",
+    "name": "Maldición marina",
+    "description": "Milagro de Manann. Maldices a una tripulación que no merece el respeto de Manann: seguidores del Caos o de Stromfels, orcos y goblins, skaven o tripulaciones con una puntuación negativa en el humor de Manann. Todo el Daño que sufran aumenta en 2.",
+    "range": "tantas yardas como tu Empatía × 10",
+    "target": "1 barco",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450bab299189654234bd6d",
+    "name": "Ahuyentar bestias marinas",
+    "description": "Milagro de Manann. Apaciguas a una criatura acuática. No se mostrará hostil a menos que sufra Daño o algún Estado adverso.",
+    "range": "tantas yardas como tu Empatía × 10",
+    "target": "1 criatura con el Rasgo Acuático o Marino",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450c22299189654234bd6e",
+    "name": "Corrientes traicioneras",
+    "description": "Milagro de Manann. El barco objetivo sufre -1 al Movimiento y -1 NE a las maniobras.",
+    "range": "tantas yardas como tu Empatía × 10",
+    "target": "1 barco",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "64450cc4299189654234bd6f",
+    "name": "Rastro de sangre",
+    "description": "Milagro de Stromfels. Te resulta más fácil seguir a alguien que sangra. Para seguir su rastro basta con superar un Chequeo Fácil (+40) de Seguir rastros.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "1 hora"
+  },
+  {
+    "id": "64450d64299189654234bd70",
+    "name": "Maldición de la señora implacable",
+    "description": "Milagro de Stromfels. Atormentas al objetivo con pesadillas. Siempre que descanse para recuperarse de un Estado de Fatigado, deberá superar un Chequeo Complicado (-10) de Frialdad. Si falla, conservará el Estado.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos días como tu Bonificador por Fuerza",
+    "aliases": [
+      "Maldición de la Dura Señora"
+    ]
+  },
+  {
+    "id": "64450dfd299189654234bd71",
+    "name": "Qué importa el humor de Manann",
+    "description": "Milagro de Stromfels. Tira 1d10 y suma +1 por cada punto de Pecado que tengas para alterar el humor de Manann. Con un 1-4, su humor pasa a ser 0. Con un 5-8, tira 5d10 y suma el resultado si su humor es negativo o réstalo si es positivo. Con un 9, no hay efecto. Con un 10 o más, tira 5d10 y resta el resultado del humor de Manann.",
+    "range": "especial",
+    "target": "especial",
+    "duration": "tantos días como tu Bonificador por Fuerza",
+    "aliases": [
+      "El Humor de Manann Sin Importancia"
+    ]
+  },
+  {
+    "id": "64450f2a299189654234bd73",
+    "name": "Mares furiosos",
+    "description": "Milagro de Stromfels. Creas una ola enorme que puede estrellarse contra un barco, la costa u otro obstáculo. La ola tiene un valor de colisión (CR) de 15.",
+    "range": "tantas yardas como tu Fuerza × 10",
+    "target": "especial",
+    "duration": "inmediata"
+  },
+  {
+    "id": "64450f7b299189654234bd74",
+    "name": "Mareo",
+    "description": "Milagro de Stromfels. El objetivo se marea como si estuviera en alta mar.",
+    "range": "tantas yardas como tu Fuerza × 10",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Fuerza"
+  },
+  {
+    "id": "64450fbb299189654234bd75",
+    "name": "Envíalos con Stromfels",
+    "description": "Milagro de Stromfels. Duplicas el valor de vías de agua del barco objetivo.",
+    "range": "tantas yardas como tu Fuerza × 10",
+    "target": "1 barco con vías de agua",
+    "duration": "inmediata"
+  },
+  {
+    "id": "64451000299189654234bd76",
+    "name": "Vientos de tormenta",
+    "description": "Milagro de Stromfels. Aumentas en 1 la intensidad del viento.",
+    "range": "tantas yardas como tu Fuerza × 10",
+    "target": "1 barco",
+    "duration": "tantos minutos como tu Fuerza",
+    "aliases": [
+      "Vientos Tormentosos"
+    ]
+  },
+  {
+    "id": "650a0e7649960d0001a8c5fe",
+    "name": "Mordedura del lobo",
+    "description": "Milagro de Ulric. Suma +20 a la tirada de gravedad de cualquier Herida crítica que inflijas.",
+    "range": "toque (tú)",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "650a0f8249960d0001a8c5ff",
+    "name": "Aullido de batalla",
+    "description": "Milagro de Ulric. Obtienes el Talento Carga bersérker. Si ya lo tienes, obtienes un nivel adicional, sin tener en cuenta el límite habitual de niveles.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "650a0ff249960d0001a8c600",
+    "name": "Aplasta al débil",
+    "description": "Milagro de Ulric. Una vez por Asalto, puedes repetir la tirada de un ataque fallido.",
+    "range": "toque (tú)",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "650a118b49960d0001a8c601",
+    "name": "Mordedura del frío",
+    "description": "Milagro de Ulric. El objetivo pierde 1d10 Heridas. Además, deberá superar un Chequeo Desafiante (+0) de Aguante o no podrá llevar a cabo ninguna Acción en su próximo Turno, salvo acciones defensivas para evitar ataques.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "especial"
+  },
+  {
+    "id": "650a128249960d0001a8c602",
+    "name": "Corazón del lobo",
+    "description": "Milagro de Ulric. Los aliados afectados pierden todos sus Estados de Quebrantado. Se vuelven inmunes al Miedo, al Terror y a los efectos de la Habilidad Intimidar, del Talento Aterrador y otros similares.",
+    "range": "tú",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "650a132749960d0001a8c603",
+    "name": "Músculos de escarcha",
+    "description": "Milagro de Ulric. Te vuelves inmune al frío.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantas horas como tu Bonificador por Empatía"
+  },
+  {
+    "id": "650a135349960d0001a8c604",
+    "name": "Tormenta de hielo",
+    "description": "Milagro de Ulric. Los objetivos afectados sufren un impacto con Daño +5 y deben superar un Chequeo Desafiante (+0) de Voluntad o sufrir 1 Estado de Aturdido.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto (tantas yardas como tu Bonificador por Empatía)",
+    "duration": "inmediata"
+  },
+  {
+    "id": "650b5a4849960d0001c52285",
+    "name": "Zona de santuario",
+    "description": "Milagro de Sigmar. Los aliados afectados obtienen +20 a los Chequeos contra el Miedo y el Terror. Los muertos vivientes y las criaturas demoníacas no pueden entrar en el Área de efecto ni atacar a quienes se encuentren en ella.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "6525b44349960d00019a7fc8",
+    "name": "Pulmones acuáticos",
+    "description": "Milagro de Mathlann. Los objetivos pueden respirar bajo el agua. Fuera de ella quedan sujetos a las reglas de Asfixia y Ahogamiento. Puedes añadir 1 objetivo más por cada +2 NE.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Empatía"
+  },
+  {
+    "id": "6525b4d949960d00019a7fc9",
+    "name": "Manto de Mathlann",
+    "description": "Milagro de Mathlann. Vuelves invisible toda la embarcación. Si tiene más de un mástil, necesitas +2 NE por cada mástil adicional. El barco deja una estela en el agua que puede detectarse mediante un Chequeo Desafiante (+0) de Percepción.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1 bote o barco",
+    "duration": "tantos minutos como tu Empatía"
+  },
+  {
+    "id": "6559dd5349960d0001acc29b",
+    "name": "Beso del Pozo Negro",
+    "description": "Milagro del Dios Araña. Un veneno místico lo cubre todo. Los afectados sufren 1 Estado de Envenenado y 1d10 + NE de Daño, ignorando los puntos de Armadura.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "inmediata"
+  },
+  {
+    "id": "6559dd5649960d0001acc29c",
+    "name": "Plaga reptante",
+    "description": "Milagro del Dios Araña. Todos los objetivos a tu alcance sufren 1 Herida, ignorando el Bonificador por Resistencia y los puntos de Armadura. Sufren 1 Herida adicional por cada +2 NE. Además, sufren un penalizador de -10 a todos sus Chequeos.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "6559de6049960d0001acc29d",
+    "name": "¡Atrápalos bien!",
+    "description": "Milagro del Dios Araña. Todos los objetivos a tantas yardas o menos del punto elegido como tu Bonificador por Empatía sufren 1 Estado de Enmarañado. Por cada +2 NE puedes ampliar el radio en tantas yardas como tu Bonificador por Empatía o añadir 1 Estado de Enmarañado más. A efectos de liberarse, la Fuerza de la trampa es igual a tu Voluntad.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "inmediata",
+    "aliases": [
+      "Atrápalo Bien"
+    ]
+  },
+  {
+    "id": "676d36c049960d000170fafd",
+    "name": "Sonidos lejanos",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Debes tener en mente a un objetivo concreto que se encuentre a tu alcance. Puedes escuchar su conversación y susurrarle al oído.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "1",
+    "duration": "tantos minutos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d8eba49960d0001971bba",
+    "name": "Largo alcance",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Con las manos puedes alcanzar cuanto se encuentre a una distancia en yardas igual o inferior a tu Bonificador por Empatía, incluidos los objetos con 2 puntos de Impedimenta o menos.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d8f3849960d0001971bbb",
+    "name": "Deshacerse del botín",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Toca un objeto obtenido ilegalmente. Averiguas dónde está el perista más próximo en las poblaciones de la zona. Su actitud queda a criterio del DJ, pero si tienes 0 puntos de Pecado, comerciará contigo.",
+    "range": "tantas millas como tu Bonificador por Empatía",
+    "target": "Área de efecto",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "aliases": [
+      "Esconder el Botín"
+    ]
+  },
+  {
+    "id": "676d904c49960d0001971bbd",
+    "name": "Reina el silencio",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Creas una zona de silencio en la que sólo se oye el ruido ambiental, que enmascara los sonidos repentinos, como pisadas o ladridos.",
+    "range": "tantas yardas como tu Bonificador por Agilidad",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d90b449960d0001971bbe",
+    "name": "Rostro de mendigo",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Cuando te registran, tus objetos de valor parecen baratijas sin valor. Por cada hora hay un 1 % de probabilidades, por cada objeto oculto, de que Ranald se lo quede para siempre.",
+    "range": "toque",
+    "target": "tú",
+    "duration": "tantas horas como los NE (mínimo 1)",
+    "aliases": [
+      "Rostro de Pordiosero"
+    ]
+  },
+  {
+    "id": "676d913149960d0001971bbf",
+    "name": "Hablar para salir del paso",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Si te sorprenden con las manos en la masa, obtienes +8 NE a un único Chequeo de Carisma.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos minutos como tu Bonificador por Empatía",
+    "aliases": [
+      "Habla para Salir del Paso"
+    ]
+  },
+  {
+    "id": "676d91c449960d0001971bc0",
+    "name": "El peligro ha pasado",
+    "description": "Milagro del Merodeador Nocturno (aspecto de Ranald). Durante las horas siguientes a la comisión de un delito, la gente no te hace caso. Sufres -3 NE a todos los Chequeos de Empatía. El efecto termina si cometes otro delito.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantas horas como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d975349960d0001971bc2",
+    "name": "Fortuna abundante",
+    "description": "Milagro del Jugador (aspecto de Ranald). Los objetivos afectados pueden invertir las cifras de la tirada porcentual de su próximo Chequeo. Deben hacerlo antes de que transcurran tantos Asaltos como tu Bonificador por Empatía.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "tantos aliados como tu Bonificador por Empatía",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d982249960d0001971bc3",
+    "name": "Crisis de confianza",
+    "description": "Milagro del Jugador (aspecto de Ranald). El objetivo que esté a tu alcance debe renunciar al Chequeo de Empatía que tenía previsto hacer. Si se ve obligado a hacerlo de todos modos, sufre un penalizador de -20.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "inmediata"
+  },
+  {
+    "id": "676d993b49960d0001971bc4",
+    "name": "Forzar la mano del azar",
+    "description": "Milagro del Jugador (aspecto de Ranald). Empiezas con un bonificador de +1 NE a tu próximo Chequeo. Tira 1d10. Con un 6 o menos, obtienes +1 NE adicional y puedes volver a tirar. Si sacas un 7 o más, pierdes todos los NE adicionales acumulados y, en su lugar, sufres -1 NE al Chequeo.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "inmediata"
+  },
+  {
+    "id": "676d9a6049960d0001971bc5",
+    "name": "Empatía perfecta",
+    "description": "Milagro del Jugador (aspecto de Ranald). Durante una conversación comprendes a la perfección lo que el objetivo quiere decir, sus intenciones y sus pensamientos, sea cual sea el idioma que hable.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "tantos minutos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d9a9949960d0001971bc6",
+    "name": "El maestro del juego",
+    "description": "Milagro del Jugador (aspecto de Ranald). Al observar un juego, aprendes de inmediato todas sus reglas y las mejores estrategias. Obtienes +4 NE a los Chequeos de los juegos que dependan de la destreza mental. Cuando termina el efecto, sólo conservas el conocimiento de las reglas.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantas horas como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676d9b5c49960d0001971bc7",
+    "name": "Subir la apuesta",
+    "description": "Milagro del Jugador (aspecto de Ranald). Todos los resultados de los Chequeos pasan a ser un Éxito asombroso o un Fracaso impresionante.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "inmediata"
+  },
+  {
+    "id": "676da61849960d0001cf1caa",
+    "name": "El incauto ideal",
+    "description": "Milagro del Embaucador (aspecto de Ranald). Puedes repetir las tiradas en las tablas de Contenido de la bolsa y de Peculiaridades de la víctima. Debes quedarte con el segundo resultado.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676dacc449960d0001cf1cab",
+    "name": "Embaucar",
+    "description": "Milagro del Embaucador (aspecto de Ranald). El objetivo debe superar un Chequeo Difícil (-20) de Frialdad o, durante el siguiente Asalto, obedecer una orden tuya que no le obligue a hacerse daño. No afecta a muertos vivientes ni a criaturas demoníacas.",
+    "range": "24 yardas",
+    "target": "1",
+    "duration": "1 Asalto",
+    "aliases": [
+      "Enredar"
+    ]
+  },
+  {
+    "id": "676dad2b49960d0001cf1cac",
+    "name": "Una mentira descomunal",
+    "description": "Milagro del Embaucador (aspecto de Ranald). Cuando mientas, suma al Chequeo de Carisma tantos NE adicionales como el resultado de 1d10 más los NE del Chequeo de Rezar. El DJ puede concederte NE adicionales por lo divertida que sea la mentira, no por su verosimilitud.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "inmediata",
+    "aliases": [
+      "La Gran Mentira"
+    ]
+  },
+  {
+    "id": "676dadf149960d0001cf1cad",
+    "name": "Travesura de Ranald",
+    "description": "Milagro del Embaucador (aspecto de Ranald). Durante un único Chequeo Enfrentado, igualas dos de tus Atributos a los de un oponente. Tira 1d10 dos veces y repite la tirada si te sale el mismo Atributo. Con 1-2, Habilidad de Armas; 3-4, Inteligencia; 5-6, Empatía; 7-8, Iniciativa; 9-0, tú eliges.",
+    "range": "12 yardas",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676daedb49960d0001cf1cae",
+    "name": "Rostro olvidado",
+    "description": "Milagro del Embaucador (aspecto de Ranald). Toda criatura con la que te cruces deberá superar un Chequeo Difícil (-20) de Frialdad para recordar más de 2 detalles de tu aspecto. Tú eliges qué recuerda.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantas horas como tu Bonificador por Empatía",
+    "aliases": [
+      "Rostro sin Memoria"
+    ]
+  },
+  {
+    "id": "676db12149960d0001cf1cb0",
+    "name": "Te lo devuelvo",
+    "description": "Milagro del Protector (aspecto de Ranald). Puedes sumar las Heridas infligidas por el combatiente más fuerte en un único ataque a las Heridas que le inflija el más débil la próxima vez que le cause Daño. El más fuerte es quien tenga valores superiores en al menos 2 de estos Atributos: Fuerza, Resistencia y Habilidad de Armas. No puedes usar este Milagro en un combate en el que estés trabado.",
+    "range": "24 yardas",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db27f49960d0001cf1cb1",
+    "name": "Guerra de clases",
+    "description": "Milagro del Protector (aspecto de Ranald). Lanzas la Maldición de la mala fortuna (ver pág. 255) sobre un objetivo de Estatus Oro. La maldición dura tantos días como la Posición del objetivo en el Grado Oro más los NE del Chequeo de Rezar. No afecta a los seguidores de Ranald.",
+    "range": "24 yardas",
+    "target": "1",
+    "duration": "tantos días como la Posición del objetivo en el Grado Oro + NE"
+  },
+  {
+    "id": "676db37849960d0001cf1cb2",
+    "name": "Libera tu mente",
+    "description": "Milagro del Protector (aspecto de Ranald). El objetivo se resiste automáticamente a los Chequeos de Carisma y Mando de personajes de Estatus superior al suyo.",
+    "range": "24 yardas",
+    "target": "1",
+    "duration": "tantas horas como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db3c549960d0001cf1cb3",
+    "name": "Momento de claridad",
+    "description": "Milagro del Protector (aspecto de Ranald). Obtienes el Rasgo Inmune a la psicología mientras dura el Milagro.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db49849960d0001cf1cb4",
+    "name": "¡Reagrupaos!",
+    "description": "Milagro del Protector (aspecto de Ranald). Los aliados obtienen +2 NE a los Chequeos de Aguante y Frialdad, y +1 NE adicional por cada 10 personas que haya en la multitud. No afecta a personajes de Estatus Plata u Oro.",
+    "range": "tú",
+    "target": "Área de efecto (tantas yardas como tu Empatía)",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "aliases": [
+      "Reagrupaos"
+    ]
+  },
+  {
+    "id": "676db4df49960d0001cf1cb5",
+    "name": "Bajo mi protección",
+    "description": "Milagro del Protector (aspecto de Ranald). Cada mañana, al despertar, el objetivo deberá superar un Chequeo Desafiante (+0) de Frialdad o sufrir 1 Estado de Fatigado. Sólo puede afectar a quienes hayan perseguido a otras personas. El efecto termina cuando el objetivo repara el daño causado.",
+    "range": "vista",
+    "target": "1",
+    "duration": "tantos meses como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db71549960d0001cf1cb6",
+    "name": "Corazón de uro",
+    "description": "Milagro de Taal. Mientras dura el Milagro, el objetivo suma a sus Chequeos de Resistencia tantos NE como tu Bonificador por Empatía.",
+    "range": "toque",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía + 3"
+  },
+  {
+    "id": "676db75549960d0001cf1cb7",
+    "name": "Temblor de tierra",
+    "description": "Milagro de Taal. Todos los objetivos que se encuentren a una distancia en yardas igual o inferior a tu Empatía deberán superar un Chequeo Complicado (-10) de Atletismo o pasar al Estado Tumbado. Las construcciones sufren 1d10 + NE de Daño.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía",
+    "aliases": [
+      "Terremoto"
+    ]
+  },
+  {
+    "id": "676db7c949960d0001cf1cb8",
+    "name": "Manjar de la naturaleza",
+    "description": "Milagro de Taal. Vuelves más nutritivos los alimentos silvestres. Puedes afectar hasta 6 comidas. Cada una sustenta a una persona durante 4 días sin que tenga que llevar a cabo Chequeos de Aguante por hambre.",
+    "range": "toque",
+    "target": "especial",
+    "duration": "permanente"
+  },
+  {
+    "id": "676db82c49960d0001cf1cb9",
+    "name": "Paz de Taal",
+    "description": "Milagro de Taal. Los animales naturales con Inteligencia igual o inferior a 25 se vuelven dóciles y no atacan. No afecta a los bípedos ni a las criaturas del Caos. El efecto se rompe si se ataca al animal.",
+    "range": "tantas yardas como tu Empatía",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db8b749960d0001cf1cba",
+    "name": "Zarpa desgarradora",
+    "description": "Milagro de Taal. El objetivo obtiene +20 a la Fuerza hasta que termine el Milagro.",
+    "range": "tantas yardas como tu Bonificador por Empatía",
+    "target": "1",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676db90b49960d0001cf1cbb",
+    "name": "Bendición del río",
+    "description": "Milagro de Taal. Obtienes +4 NE a los Chequeos de Nadar y puedes desplazarte en agua dulce a tu capacidad de Movimiento completa.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "tantos Asaltos como tu Empatía"
+  },
+  {
+    "id": "676db99549960d0001cf1cbc",
+    "name": "Viento salvaje",
+    "description": "Milagro de Taal. Todos los objetivos en el Área de efecto sufren -2 NE a los Chequeos de Habilidad de Armas y Agilidad. En cada Asalto deberán superar un Chequeo Complicado (-10) de Resistencia o pasar al Estado Tumbado. Sólo se pueden efectuar ataques a distancia con armas de pólvora o artillería. El Milagro no te afecta a ti.",
+    "range": "tú",
+    "target": "Área de efecto",
+    "duration": "tantos Asaltos como tu Bonificador por Empatía"
+  },
+  {
+    "id": "676dba3749960d0001cf1cbd",
+    "name": "Camino silvestre",
+    "description": "Milagro de Taal. Invoca este Milagro antes de emprender un viaje. Durante el trayecto puedes gastar los NE de tu Chequeo de Rezar para repetir tiradas de las Empresas de planificación, viaje o acampada. Si un encuentro interrumpe el viaje, pierdes todas las repeticiones que no hayas utilizado.",
+    "range": "tú",
+    "target": "tú",
+    "duration": "ver descripción",
+    "aliases": [
+      "Camino Salvaje"
+    ]
+  }
 ]

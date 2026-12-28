@@ -1,0 +1,588 @@
+[
+  {
+    "id": "5cebd749e1eba33c449de821",
+    "name": "Recarga 3",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 3 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5d190a836b4ccf7bc010990e",
+    "name": "Explosiva 4",
+    "description": "Todos los personajes a 4 yardas o menos del punto de impacto sufren el Daño del arma + NE y todos los Estados que esta inflija.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb074a2218c71f3493c08f",
+    "name": "Poco fiable",
+    "description": "Si fallas un Chequeo con este objeto, sufres −1 NE. Se duplican los penalizadores por llevar una armadura Poco fiable.",
+    "page": "p. 293"
+  },
+  {
+    "id": "5cdb08122218c71f3493c090",
+    "name": "De pólvora negra",
+    "description": "El objetivo debe superar un Chequeo Normal (+20) de Frialdad o sufrir 1 Estado de Quebrantado, incluso si el ataque falla.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb084c2218c71f3493c091",
+    "name": "Explosiva 1",
+    "description": "Todos los personajes a 1 yarda o menos del punto de impacto sufren el Daño del arma + NE y todos los Estados que esta inflija.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5c7c44f787021912184422d8",
+    "name": "Puntos débiles",
+    "description": "Si el atacante consigue un crítico con un arma Empalante, se ignoran los PA de esta armadura.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5c48f193bc0ede3b9cffe87a",
+    "name": "Inofensiva",
+    "description": "Los PA se duplican contra esta arma. Un impacto en combate no inflige automáticamente el mínimo de 1 Herida.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb07252218c71f3493c08e",
+    "name": "Chapucero",
+    "description": "El objeto se rompe si sacas dobles en un Chequeo fallido al usarlo. Una armadura Chapucera se rompe si sufres un impacto crítico en una ubicación que protege.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5cdb0fe72218c71f3493c097",
+    "name": "Impactante",
+    "description": "Si impactas, suma el dado de las unidades de la tirada de ataque al Daño causado. El Defecto Inofensiva anula esta Cualidad.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cec1cb8494e843e34d7dbde",
+    "name": "Repetidora 4",
+    "description": "Dispone de 4 disparos con recarga automática entre ellos. Al agotarlos se aplican las reglas normales de recarga.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb0b292218c71f3493c095",
+    "name": "Rápida",
+    "description": "Puedes elegir en qué momento de la secuencia de Iniciativa atacar, incluso al principio o al final. Si el arma del defensor no es Rápida, sus Chequeos de Cuerpo a cuerpo para defenderse sufren −10. Dos adversarios con armas Rápidas mantienen entre sí el orden normal de Iniciativa. Lenta anula esta Cualidad.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc7efabec5e61f602c6d71",
+    "name": "Lenta",
+    "description": "Atacas en último lugar en el Asalto, sea cual sea tu Iniciativa. Tus oponentes obtienen +1 NE en sus Chequeos para defenderse contra esta arma.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cebd5a2e1eba33c449de81f",
+    "name": "Explosiva 2",
+    "description": "Todos los personajes a 2 yardas o menos del punto de impacto sufren el Daño del arma + NE y todos los Estados que esta inflija.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc7e74bec5e61f602c6d70",
+    "name": "Recarga 1",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 1 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb0baf2218c71f3493c096",
+    "name": "Traspasante",
+    "description": "Además de las Heridas normales, el impacto inflige 1 punto de Daño a una pieza de armadura o a un escudo en la ubicación alcanzada.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb23abbec5e61f602c6d65",
+    "name": "Pistola",
+    "description": "Permite realizar ataques en Combate cerrado.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cebcc43e1eba33c449de814",
+    "name": "Escudo 3",
+    "description": "Cuando te opones a un ataque con el escudo, recibes 3 PA en todas las ubicaciones. También puedes oponerte con el escudo a disparos en tu línea visual.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cebd572e1eba33c449de81d",
+    "name": "Recarga 2",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 2 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5d18fb92eeb0ed74f060f69a",
+    "name": "Explosiva 5",
+    "description": "Todos los personajes a 5 yardas o menos del punto de impacto sufren el Daño del arma + NE y todos los Estados que esta inflija.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5c4d83eb64ba1e2dbc5174c3",
+    "name": "Dañina",
+    "description": "Al impactar, puedes calcular el Daño con el mayor de estos dos valores: los NE o el resultado del dado de las unidades. Inofensiva anula esta Cualidad.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5c7c43a0a6b0763368407519",
+    "name": "Empalante",
+    "description": "Un Chequeo de combate con éxito causa un impacto crítico si sacas dobles o un múltiplo de 10. Cada proyectil alojado impide recuperar 1 Herida. Para resolver la extracción de flechas o virotes se requiere un Chequeo Desafiante (+0) de Sanar; para las balas hace falta un cirujano.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb02db2218c71f3493c08b",
+    "name": "Ligero",
+    "description": "Reduce en 1 la Impedimenta del objeto.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5cdb030d2218c71f3493c08c",
+    "name": "Práctico",
+    "description": "Si fallas un Chequeo con el objeto, recibes +1 NE. En una armadura, reduce un grado los penalizadores por llevarla, por ejemplo, de −30 a −20.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5cdc7c51bec5e61f602c6d6b",
+    "name": "Atrapaespadas",
+    "description": "Si sacas un crítico al defenderte de un arma de filo, puedes renunciar al impacto crítico para atraparla. Haz un Chequeo Enfrentado de Fuerza y suma tus NE del Chequeo de Cuerpo a cuerpo anterior. Si ganas, el rival suelta el arma. Con un Éxito asombroso también se rompe la hoja, salvo que sea Irrompible. Si pierdes, el rival la libera y sigue luchando.",
+    "page": "p. 297"
+  },
+  {
+    "id": "5cdc7c7dbec5e61f602c6d6c",
+    "name": "Irrompible",
+    "description": "El arma no se rompe, no se corroe y conserva su filo.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc7d01bec5e61f602c6d6e",
+    "name": "Peligrosa",
+    "description": "Un Chequeo fallido que muestre un 9 en las decenas o en las unidades es una Pifia.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb2c87bec5e61f602c6d6a",
+    "name": "Escudo 2",
+    "description": "Cuando te opones a un ataque con el escudo, recibes 2 PA en todas las ubicaciones. También puedes oponerte con el escudo a disparos en tu línea visual.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc7cd6bec5e61f602c6d6d",
+    "name": "Envolvente",
+    "description": "Los Chequeos de Cuerpo a cuerpo para oponerse a un ataque de esta arma sufren −1 NE.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5c44dce24e09bc1980c8b024",
+    "name": "Duradero 1",
+    "description": "El objeto soporta 1 punto de Daño adicional antes de sufrir penalizadores. Evita la rotura inmediata con un 9 o más en 1d10.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5cdb0a042218c71f3493c092",
+    "name": "Defensiva",
+    "description": "Obtienes +1 NE en los Chequeos de Cuerpo a cuerpo para oponerte a un ataque.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb2443bec5e61f602c6d66",
+    "name": "Certera",
+    "description": "Obtienes +1 NE en los Chequeos de ataque con éxito realizados con esta arma.",
+    "page": "p. 297"
+  },
+  {
+    "id": "5cdb0a7f2218c71f3493c094",
+    "name": "Enmarañante",
+    "description": "Al impactar, el objetivo sufre 1 Estado de Enmarañado con una Fuerza igual a la tuya. Mientras dure el efecto no puedes atacar con esta arma. Puedes ponerle fin cuando quieras.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5c3b3bf9e274765500371903",
+    "name": "Bueno 1",
+    "description": "Su cuidada factura es señal de Estatus social. Esta Cualidad puede adquirirse varias veces; cuanto mayor sea su valor, más impresiona el objeto.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5c4cd8f34426e04f44f8d0c2",
+    "name": "Precisa",
+    "description": "Obtienes +10 en los Chequeos de disparo con esta arma.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb25c0bec5e61f602c6d68",
+    "name": "Repetidora 2",
+    "description": "Dispone de 2 disparos con recarga automática entre ellos. Al agotarlos se aplican las reglas normales de recarga.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdc80cdbec5e61f602c6d74",
+    "name": "Impenetrable",
+    "description": "Ignora las Heridas críticas causadas por tiradas de impacto impares.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cdc8122bec5e61f602c6d75",
+    "name": "Parcial",
+    "description": "Si la tirada para impactar es par o el oponente obtiene un impacto crítico, se ignoran los PA de esta armadura.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cebd592e1eba33c449de81e",
+    "name": "Explosiva 3",
+    "description": "Todos los personajes a 3 yardas o menos del punto de impacto sufren el Daño del arma + NE y todos los Estados que esta inflija.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb24fabec5e61f602c6d67",
+    "name": "Contundente",
+    "description": "Tras un impacto en la Cabeza, haz un Chequeo Enfrentado de Fuerza contra el Aguante del oponente. Si ganas, sufre 1 Estado de Aturdido.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdb2c4cbec5e61f602c6d69",
+    "name": "Escudo 1",
+    "description": "Cuando te opones a un ataque con el escudo, recibes 1 PA en todas las ubicaciones.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc802abec5e61f602c6d72",
+    "name": "Fatigosa",
+    "description": "Solo te beneficias de las Cualidades Impactante y Dañina en un Turno en el que Cargas.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdc8099bec5e61f602c6d73",
+    "name": "Flexible",
+    "description": "Puedes llevarla bajo una armadura que no sea Flexible. Suma los PA de ambas.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cdb0a372218c71f3493c093",
+    "name": "Molesta",
+    "description": "En lugar de infligir Daño con un ataque acertado, puedes obligar al oponente a retroceder 1 yarda por cada NE de diferencia a tu favor en el Chequeo Enfrentado.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cec1eb3494e843e34d7dbdf",
+    "name": "Recarga 4",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 4 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb2390bec5e61f602c6d64",
+    "name": "Perforante",
+    "description": "Ignora todos los PA de las armaduras no metálicas y el primer PA de las demás.",
+    "page": "p. 298"
+  },
+  {
+    "id": "5cdc7d83bec5e61f602c6d6f",
+    "name": "Imprecisa",
+    "description": "Sufres −1 NE al atacar con esta arma. Este Defecto prevalece sobre la Cualidad Precisa.",
+    "page": "p. 299"
+  },
+  {
+    "id": "5cdb03382218c71f3493c08d",
+    "name": "Feo",
+    "description": "Llama la atención para mal. Los Chequeos de Carisma relacionados con el objeto pueden sufrir −10.",
+    "page": "p. 292"
+  },
+  {
+    "id": "5cec1c85494e843e34d7dbdd",
+    "name": "Recarga 5",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 5 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "636fb5e9338e71cc8b0fa734",
+    "name": "Inflamante",
+    "description": "Cada impacto crítico inflige 1 Estado de Ardiendo."
+  },
+  {
+    "id": "636fb7100c40139be515aff1",
+    "name": "Espino negro",
+    "description": "Si el objetivo pierde al menos 1 Herida por el ataque, sufre 1 Estado de Envenenado salvo que supere un Chequeo Desafiante (+0) de Aguante. La magia del espino solo perdura si el arma descansa cada noche en tierra fértil."
+  },
+  {
+    "id": "636fb8bd0c40139be515aff2",
+    "name": "Explosiva 1 opcional",
+    "description": "Para aplicar Explosiva 1, antes de hacer el Chequeo de ataque debes gastar un proyectil adicional por cada objetivo al que afectaría el ataque."
+  },
+  {
+    "id": "63ac4f3cce4942a1e6b20278",
+    "name": "Desequilibrada",
+    "description": "El reparto desigual de su peso impone −1 NE cuando te opones a un ataque con esta arma."
+  },
+  {
+    "id": "63ac526ace4942a1e6b20279",
+    "name": "Cortante (1 V)",
+    "description": "Un impacto crítico causa 1 Estado de Sangrando además de sus efectos normales. Puedes gastar 1 punto de Ventaja para causar otro."
+  },
+  {
+    "id": "63ac528fce4942a1e6b2027a",
+    "name": "Cortante (2 V)",
+    "description": "Un impacto crítico causa 1 Estado de Sangrando además de sus efectos normales. Puedes gastar 2 puntos de Ventaja para causar otro."
+  },
+  {
+    "id": "63acaa32a1e7d5e86a06cbb0",
+    "name": "Dispersión 1",
+    "description": "A quemarropa, el ataque afecta a un solo objetivo con +1 al Daño. De alcance corto a largo, afecta también a la criatura visible más cercana, a un máximo de 1 yarda del objetivo. A largo alcance, resta 1 al Daño."
+  },
+  {
+    "id": "63acaa71a8c06089c0a0492a",
+    "name": "Dispersión 2",
+    "description": "A quemarropa, el ataque afecta a un solo objetivo con +2 al Daño. De alcance corto a largo, afecta también a las 2 criaturas visibles más cercanas. Ningún par de objetivos puede distar más de 2 yardas. A largo alcance, resta 2 al Daño."
+  },
+  {
+    "id": "63acaa82a8c06089c0a0492b",
+    "name": "Dispersión 3",
+    "description": "A quemarropa, el ataque afecta a un solo objetivo con +3 al Daño. De alcance corto a largo, afecta también a las 3 criaturas visibles más cercanas. Ningún par de objetivos puede distar más de 3 yardas. A largo alcance, resta 3 al Daño."
+  },
+  {
+    "id": "63acaa8ea8c06089c0a0492c",
+    "name": "Dispersión 4",
+    "description": "A quemarropa, el ataque afecta a un solo objetivo con +4 al Daño. De alcance corto a largo, afecta también a las 4 criaturas visibles más cercanas. Ningún par de objetivos puede distar más de 4 yardas. A largo alcance, resta 4 al Daño."
+  },
+  {
+    "id": "63acaaaaa8c06089c0a0492d",
+    "name": "Dispersión 5",
+    "description": "A quemarropa, el ataque afecta a un solo objetivo con +5 al Daño. De alcance corto a largo, afecta también a las 5 criaturas visibles más cercanas. Ningún par de objetivos puede distar más de 5 yardas. A largo alcance, resta 5 al Daño."
+  },
+  {
+    "id": "63acabaea1e7d5e86a06cbb1",
+    "name": "Derribo",
+    "description": "Tras impactar, puedes gastar 2 puntos de Ventaja para enfrentar tu Fuerza al Atletismo del rival. Si ganas, sufre el Estado de Tumbado. Si iba montado, también sufre una caída de 2 yardas."
+  },
+  {
+    "id": "63acd5c3a1e7d5e86a06cbb6",
+    "name": "Contundente o Perforante",
+    "description": "Antes de tirar el ataque, elige una sola de las dos Cualidades. Si no eliges, se aplica Contundente."
+  },
+  {
+    "id": "63acd6029c45b448e68641ad",
+    "name": "Empalante o Cortante (2 V)",
+    "description": "Antes de tirar el ataque, elige entre Empalante y Cortante (2 V). Si no eliges, solo se aplica Empalante."
+  },
+  {
+    "id": "63acd6339c45b448e68641ae",
+    "name": "Traspasante, Empalante o Contundente",
+    "description": "Antes de tirar el ataque, elige una sola de estas tres Cualidades. Por defecto se aplica Traspasante."
+  },
+  {
+    "id": "63acd7519c45b448e68641af",
+    "name": "Empalante contra Tumbados o Sorprendidos",
+    "description": "El ataque tiene la Cualidad Empalante si el objetivo está Tumbado o Sorprendido."
+  },
+  {
+    "id": "63acd7a49c45b448e68641b0",
+    "name": "Certera contra Tumbados o Sorprendidos",
+    "description": "El ataque tiene la Cualidad Certera si el objetivo está Tumbado o Sorprendido."
+  },
+  {
+    "id": "63ad8d69422d37bd985bdc7d",
+    "name": "Escudo 4",
+    "description": "Cuando te opones a un ataque con el escudo, recibes 4 PA en todas las ubicaciones. También puedes oponerte con el escudo a disparos en tu línea visual.",
+    "page": "p. 298"
+  },
+  {
+    "id": "63ad8d75422d37bd985bdc7e",
+    "name": "Escudo 5",
+    "description": "Cuando te opones a un ataque con el escudo, recibes 5 PA en todas las ubicaciones. También puedes oponerte con el escudo a disparos en tu línea visual.",
+    "page": "p. 298"
+  },
+  {
+    "id": "63b189fc53d94cdc98c7d23c",
+    "name": "Traspasante o Derribo",
+    "description": "Antes de tirar el ataque, elige entre Traspasante y Derribo. Si no eliges, solo se aplica Traspasante."
+  },
+  {
+    "id": "63b18bf153d94cdc98c7d23d",
+    "name": "Traspasante o Empalante",
+    "description": "Antes de tirar el ataque, elige entre Traspasante y Empalante. Si no eliges, solo se aplica Traspasante."
+  },
+  {
+    "id": "63b2c55553d94cdc98c7d260",
+    "name": "Recarga 6",
+    "description": "Se requiere un Chequeo Prolongado de A distancia del grupo de armas correspondiente con 6 NE. Una interrupción obliga a empezar de cero.",
+    "page": "p. 299"
+  },
+  {
+    "id": "63b331ed53d94cdc98c7d270",
+    "name": "Infectado",
+    "description": "Si un oponente vivo pierde Heridas por este ataque, debe superar un Chequeo Fácil (+40) de Aguante o contraer una Herida supurante.",
+    "page": "p. 340"
+  },
+  {
+    "id": "63b3585f53d94cdc98c7d276",
+    "name": "Incendiaria",
+    "description": "Cada objetivo afectado sufre 1 + NE Estados de Ardiendo.",
+    "page": "p. 295"
+  },
+  {
+    "id": "63b3596753d94cdc98c7d278",
+    "name": "Recarga +1",
+    "description": "Aumenta en 1 los NE necesarios para la recarga."
+  },
+  {
+    "id": "63b3597853d94cdc98c7d279",
+    "name": "Recarga +2",
+    "description": "Aumenta en 2 los NE necesarios para la recarga."
+  },
+  {
+    "id": "63b49aee76bd2da2010c5f74",
+    "name": "Engorroso",
+    "description": "Añade 1 a la Impedimenta. Los objetos pequeños no suelen admitir este Defecto. Las ropas y armaduras Engorrosas tienen Impedimenta 1 incluso puestas; se duplican los penalizadores de Fatiga de la armadura.",
+    "page": "p. 292"
+  },
+  {
+    "id": "63ced6d5b4a13dd03d7eba8a",
+    "name": "Mágico",
+    "description": "El objeto cuenta como Mágico a efectos de las reglas."
+  },
+  {
+    "id": "63ced7f4b4a13dd03d7eba8b",
+    "name": "Maldito",
+    "description": "La maldición del objeto otorga tanto un beneficio como una desventaja."
+  },
+  {
+    "id": "64031ed27a679bfba931dbae",
+    "name": "Sobrecota",
+    "description": "Según las reglas de armadura de Archivos del Imperio, vol. III, se puede llevar sobre cuero o malla. Esta combinación impide usar además un conjunto acolchado."
+  },
+  {
+    "id": "64031fb77a679bfba931dbaf",
+    "name": "Reforzado",
+    "description": "Si llevas un conjunto acolchado Reforzado bajo una armadura de placas, esta pierde el Defecto Puntos débiles."
+  },
+  {
+    "id": "640321397a679bfba931dbb1",
+    "name": "Visera",
+    "description": "Con la visera cerrada se aplica el perfil normal del yelmo. Abierta, pierde los poderes especiales de su diseño, adquiere el Defecto Parcial e impone −10 a los Chequeos de Percepción. Abrirla o cerrarla cuesta una Acción según las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640321aa7a679bfba931dbb2",
+    "name": "Requiere acolchado",
+    "description": "Esta armadura exige llevar debajo un conjunto acolchado."
+  },
+  {
+    "id": "65184a2049960d00019f14e2",
+    "name": "¡ZZAP!",
+    "description": "La descarga de energía eléctrica o arcana reduce en 1 los PA e ignora todos los PA de las armaduras metálicas."
+  },
+  {
+    "id": "65184a2449960d00019f14e3",
+    "name": "Piedra bruja",
+    "description": "Todo ataque que cause una Herida crítica provoca también una exposición menor a la Corrupción."
+  },
+  {
+    "id": "6518508d49960d00019f14e4",
+    "name": "Forjada en la disformidad",
+    "description": "Confiere Perforante. Si el arma ya tiene esta Cualidad, ignora los 2 primeros PA de las armaduras metálicas y todos los PA de las no metálicas."
+  },
+  {
+    "id": "651851be49960d00019f14e5",
+    "name": "Rezumante",
+    "description": "La hoja exuda un veneno corrompido por la piedra bruja. Quien pierda al menos 1 Herida sufre de inmediato 2 Estados de Envenenado por cada NE del Chequeo de ataque."
+  },
+  {
+    "id": "6519d77f49960d00016cb95d",
+    "name": "Repetidora 1d10",
+    "description": "Al efectuar el primer ataque tras la recarga, tira 1d10 para determinar cuántos disparos hay disponibles. La recarga es automática entre ellos; al agotarlos se aplican las reglas normales."
+  },
+  {
+    "id": "652582b549960d00019a7fb4",
+    "name": "Experimental 1",
+    "description": "Cada hora de uso requiere un Chequeo Desafiante (+0) de Oficio (ingeniero). Un fallo con dobles causa una avería. Si se produce más de 1 avería, el objeto se rompe."
+  },
+  {
+    "id": "652583ea49960d00019a7fb5",
+    "name": "Experimental 2",
+    "description": "Cada hora de uso requiere un Chequeo Desafiante (+0) de Oficio (ingeniero). Un fallo con dobles causa una avería. Si se producen más de 2 averías, el objeto se rompe."
+  },
+  {
+    "id": "6646fe5149960d00019aeda7",
+    "name": "De estirpe arácnida 40",
+    "description": "Sus ataques cuentan como Mágicos y tienen el Rasgo de criatura Telaraña (40)."
+  },
+  {
+    "id": "6646ff4f49960d00019aeda8",
+    "name": "De estirpe arácnida 50",
+    "description": "Sus ataques cuentan como Mágicos y tienen el Rasgo de criatura Telaraña (50)."
+  },
+  {
+    "id": "6646ff5249960d00019aeda9",
+    "name": "De estirpe arácnida 60",
+    "description": "Sus ataques cuentan como Mágicos y tienen el Rasgo de criatura Telaraña (60)."
+  },
+  {
+    "id": "6646ff5449960d00019aedaa",
+    "name": "De estirpe arácnida 70",
+    "description": "Sus ataques cuentan como Mágicos y tienen el Rasgo de criatura Telaraña (70)."
+  },
+  {
+    "id": "6646ff8549960d00019aedab",
+    "name": "De estirpe arácnida 80",
+    "description": "Sus ataques cuentan como Mágicos y tienen el Rasgo de criatura Telaraña (80)."
+  },
+  {
+    "id": "6646ffaa49960d00019aedac",
+    "name": "Custodiado 7",
+    "description": "Confiere a su portador el Rasgo de criatura Custodiado (7)."
+  },
+  {
+    "id": "6646ffe249960d00019aedad",
+    "name": "Custodiado 8",
+    "description": "Confiere a su portador el Rasgo de criatura Custodiado (8)."
+  },
+  {
+    "id": "6646ffe449960d00019aedae",
+    "name": "Custodiado 9",
+    "description": "Confiere a su portador el Rasgo de criatura Custodiado (9)."
+  },
+  {
+    "id": "670a4a9c49960d00012d5edb",
+    "name": "Salva 2",
+    "description": "Hay 2 disparos disponibles. Puedes declarar uno o dos; el segundo sufre −10 al Chequeo de A distancia. Cada disparo reduce la Salva en 1 y cada recarga con éxito la aumenta en 1, hasta un máximo de 2. Si un arma enana con Salva sufre un fallo de disparo al sacar 100, la dotación recibe tantos impactos como puntos de Salva queden."
+  },
+  {
+    "id": "670a4c6a49960d00012d5edc",
+    "name": "Dotación 2",
+    "description": "Requiere 2 personajes con la Habilidad apropiada. Si hay menos, se duplica el valor de Recarga."
+  },
+  {
+    "id": "67180ded49960d0001f4573e",
+    "name": "Duradero 4",
+    "description": "El objeto soporta 4 puntos de Daño adicionales antes de sufrir penalizadores. Evita la rotura inmediata con un 6 o más en 1d10.",
+    "page": "p. 292"
+  },
+  {
+    "id": "671c0fc449960d0001e00233",
+    "name": "Repetidora 3",
+    "description": "Dispone de 3 disparos con recarga automática entre ellos. Al agotarlos se aplican las reglas normales de recarga.",
+    "page": "p. 299"
+  },
+  {
+    "id": "67dda2aa49960d0001be2d0c",
+    "name": "Bueno 2",
+    "description": "Su esmerada factura denota Estatus social. Con dos grados de esta Cualidad, el objeto resulta más impresionante que uno de grado 1.",
+    "page": "p. 292"
+  },
+  {
+    "id": "67dda2b749960d0001be2d0d",
+    "name": "Bueno 3",
+    "description": "La elegancia del acabado da fe del Estatus social de su dueño. Este objeto acumula tres grados de la Cualidad Bueno.",
+    "page": "p. 292"
+  },
+  {
+    "id": "67dda2d749960d0001be2d0f",
+    "name": "Duradero 2",
+    "description": "El objeto soporta 2 puntos de Daño adicionales antes de sufrir penalizadores. Evita la rotura inmediata con un 8 o más en 1d10.",
+    "page": "p. 292"
+  },
+  {
+    "id": "67dda2e349960d0001be2d10",
+    "name": "Duradero 3",
+    "description": "El objeto soporta 3 puntos de Daño adicionales antes de sufrir penalizadores. Evita la rotura inmediata con un 7 o más en 1d10.",
+    "page": "p. 292"
+  },
+  {
+    "id": "67ddedfb49960d0001be2d28",
+    "name": "Bueno 4",
+    "description": "Su factura excepcional impresiona a primera vista y proclama el Estatus social de su dueño. Tiene cuatro grados de la Cualidad Bueno.",
+    "page": "p. 292"
+  }
+]

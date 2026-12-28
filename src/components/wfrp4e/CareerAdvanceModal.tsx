@@ -3,29 +3,22 @@ import { View, Text, Modal, TouchableOpacity, StyleSheet } from 'react-native';
 import { useSQLiteContext } from 'expo-sqlite';
 import { useTheme } from '@/hooks/useTheme';
 import { useTranslation, useLocale } from '@/i18n';
-import { searchContent } from '@/db/queries';
-import { applyCareerLevel } from '@/components/wfrp4e/CareerPicker';
-import { CAREER_LEVEL_XP, experienceCurrent } from '@/types/wfrp4e';
+import { applyCareerLevel, type Level } from '@/components/wfrp4e/CareerPicker';
+import { CAREER_LEVEL_XP, careerStatus, experienceCurrent } from '@/types/wfrp4e';
 import type { Wfrp4eCharacter } from '@/types/wfrp4e';
-import type { ContentRecord } from '@/data/wfrp-content';
 
 type Props = {
   visible: boolean;
   character: Wfrp4eCharacter;
+  levels?: Level[];
   onChange: (patch: Partial<Wfrp4eCharacter>) => void;
   onClose: () => void;
-};
-
-type Level = { name: string; status?: number; standing?: number; skills?: string[]; talents?: string[] };
-
-const TIER_BY_STATUS: Record<number, Wfrp4eCharacter['status']['tier']> = {
-  1: 'Brass', 2: 'Silver', 3: 'Gold',
 };
 
 // Advance to the next career level (rank) for a flat XP cost. Requisites are intentionally
 // ignored for now. Charges `spent`, bumps careerRank, and grants the new level's
 // skills/talents (resolved from the seeded career record). Warns but allows overspend.
-export function CareerAdvanceModal({ visible, character, onChange, onClose }: Props) {
+export function CareerAdvanceModal({ visible, character, levels, onChange, onClose }: Props) {
   const t = useTheme();
   const tr = useTranslation();
   const { locale } = useLocale();
@@ -35,25 +28,18 @@ export function CareerAdvanceModal({ visible, character, onChange, onClose }: Pr
   useEffect(() => { if (visible) setConfirming(false); }, [visible]);
 
   const nextRank = (character.careerRank + 1) as Wfrp4eCharacter['careerRank'];
-  const atMax = character.careerRank >= 4;
+  const atMax = character.careerRank >= (levels?.length || 4);
   const unspent = experienceCurrent(character);
   const overspend = CAREER_LEVEL_XP > unspent;
-  const nextName = character.careerPath?.[nextRank - 1] ?? tr('wfrp.header.rank', { n: nextRank });
+  const nextName = levels?.[nextRank - 1]?.name ?? character.careerPath?.[nextRank - 1] ?? tr('wfrp.header.rank', { n: nextRank });
 
   async function advance() {
     if (overspend && !confirming) { setConfirming(true); return; }
-    // Resolve the new level's grants from the seeded career record (matched by name).
-    let grants: Pick<Wfrp4eCharacter, 'skills' | 'talents'> = { skills: character.skills, talents: character.talents };
-    if (character.currentCareer) {
-      const matches = await searchContent(db, 'career', character.currentCareer, 10, locale);
-      // Prefer an exact name match; fall back to the top hit (the overlaid name can differ
-      // from the stored career name if the locale changed since the career was picked).
-      const rec = matches.find((m: ContentRecord) => m.name.toLowerCase() === character.currentCareer.toLowerCase()) ?? matches[0];
-      const level = (rec?.levels as Level[] | undefined)?.[nextRank - 1];
-      if (level) grants = await applyCareerLevel(db, character, level, locale);
-    }
+    const level = levels?.[nextRank - 1];
+    const grants = level ? await applyCareerLevel(db, character, level, locale) : {};
     onChange({
       careerRank: nextRank,
+      status: careerStatus(level, character.status),
       experience: { ...character.experience, spent: character.experience.spent + CAREER_LEVEL_XP },
       ...grants,
     });
@@ -65,13 +51,7 @@ export function CareerAdvanceModal({ visible, character, onChange, onClose }: Pr
   // carry bought advances), so the user removes any extras manually.
   async function decrease() {
     const prevRank = (character.careerRank - 1) as Wfrp4eCharacter['careerRank'];
-    let status = character.status;
-    if (character.currentCareer) {
-      const matches = await searchContent(db, 'career', character.currentCareer, 10, locale);
-      const rec = matches.find((m: ContentRecord) => m.name.toLowerCase() === character.currentCareer.toLowerCase()) ?? matches[0];
-      const level = (rec?.levels as Level[] | undefined)?.[prevRank - 1];
-      if (level?.status) status = { tier: TIER_BY_STATUS[level.status] ?? character.status.tier, standing: level.standing ?? 0 };
-    }
+    const status = careerStatus(levels?.[prevRank - 1], character.status);
     onChange({
       careerRank: prevRank,
       experience: { ...character.experience, spent: Math.max(0, character.experience.spent - CAREER_LEVEL_XP) },

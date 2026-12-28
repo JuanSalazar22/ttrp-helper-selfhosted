@@ -1,157 +1,1082 @@
 [
-  {"id":"5f8dc03f5c5ff9fd411f0311","name":"Boca adicional - Cabeza"},
-  {"id":"5f8dc427d2dfb95cda117bb2","name":"Plumas irregulares"},
-  {"id":"5f8dbfefd2dfb95cda117bae","name":"Dedos distendidos"},
-  {"id":"5f8dc0245c5ff9fd411f0310","name":"Articulaciones de piernas adicionales"},
-  {"id":"5f8dc61c5c5ff9fd411f0315","name":"Hocico con bigotes"},
-  {"id":"5f8dc0e7d2dfb95cda117bb1","name":"Cara invertida"},
-  {"id":"5f8dc0f55c5ff9fd411f0313","name":"Piel de hierro"},
-  {"id":"5f8e1281d1949bb61bf0d3a2","name":"Visiones tortuosas"},
-  {"id":"5f8e1259d1949bb61bf0d3a1","name":"Moral inestable"},
-  {"id":"5f8dc5e3c513c07c621a9e96","name":"Escamas espinosas"},
-  {"id":"5f8e11e8d1949bb61bf0d3a0","name":"Corazón vacío"},
-  {"id":"5f8e11d82b9883954565054f","name":"Impulsos de odio"},
-  {"id":"5f8e126b2b98839545650553","name":"Mente suspicaz"},
-  {"id":"5f8e13552b98839545650555","name":"Nerviosismo angustiado"},
-  {"id":"5f8e119fb771fd6aa7342de9","name":"Fantaseador errático"},
-  {"id":"5f8e11ac2b9883954565054e","name":"Preocupación temerosa"},
-  {"id":"5f8e11432b9883954565054c","name":"Bestia interior"},
-  {"id":"5f8e12902b98839545650554","name":"Completamente desquiciado"},
-  {"id":"5f8dcc80d2dfb95cda117bb5","name":"Antojos horribles"},
-  {"id":"5f8dbfb6d2dfb95cda117bac","name":"Patas animales"},
-  {"id":"5f8e1346d1949bb61bf0d3a4","name":"Furia impía"},
-  {"id":"5f8dc005d2dfb95cda117baf","name":"Demacrado"},
-  {"id":"5f8dc05a5c5ff9fd411f0312","name":"Tentáculo carnoso"},
-  {"id":"5f8e12d2d1949bb61bf0d3a3","name":"Malicia sin fin"},
-  {"id":"5f8dbfc9d2dfb95cda117bad","name":"Corpulento"},
-  {"id":"5f8dc0ccd2dfb95cda117bb0","name":"Belleza inhumana"},
-  {"id":"5f8dc433d2dfb95cda117bb3","name":"Piernas cortas"},
-  {"id":"5f8e11f22b98839545650550","name":"Pensamientos celosos"},
-  {"id":"5f8e12212b98839545650551","name":"Bloqueos mentales"},
-  {"id":"5f8dc09bc513c07c621a9e95","name":"Piel luminosa"},
-  {"id":"5f8dc10c5c5ff9fd411f0314","name":"Lengua colgante"},
-  {"id":"5f8e117dd1949bb61bf0d39f","name":"Sueños caóticos"},
-  {"id":"5f8e122f2b98839545650552","name":"Urgencia de pánico"},
-  {"id":"5f8dc608d2dfb95cda117bb4","name":"Cuernos asimétricos"},
-  {"id":"5f8e1217b771fd6aa7342dea","name":"Espíritu solitario"},
-  {"id":"5f8e1278b771fd6aa7342deb","name":"Buscador de emociones"},
-  {"id":"5f8dc0155c5ff9fd411f030f","name":"Ojo enorme"},
-  {"id":"5f8dc613c513c07c621a9e97","name":"Pus supurante - Cuerpo"},
-  {"id":"5f8e118f2b9883954565054d","name":"Piel que se arrastra"},
-  {"id":"64576882b7eed4e269afbdaa","name":"Bebedor de salmuera"},
-  {"id":"64e75a5049960d000150e9d6","name":"Sangre ácida"},
-  {"id":"64e75adb49960d000150e9d7","name":"Cara con pico"},
-  {"id":"64e75b8f49960d000150e9d8","name":"Cabeza de oso"},
-  {"id":"64e75b9e49960d000150e9d9","name":"Cabeza de jabalí"},
-  {"id":"64e75b9f49960d000150e9da","name":"Cabeza de toro"},
-  {"id":"64e75ba049960d000150e9db","name":"Cabeza de perro"},
-  {"id":"64e75ba149960d000150e9dc","name":"Cabeza de águila"},
-  {"id":"64e75ba149960d000150e9dd","name":"Cabeza de rata"},
-  {"id":"64e75ba249960d000150e9de","name":"Cabeza de araña gigante"},
-  {"id":"64e75ba649960d000150e9df","name":"Cabeza de lobo"},
-  {"id":"64e75ba749960d000150e9e0","name":"Cabeza de serpiente"},
-  {"id":"64e75bb149960d000150e9e1","name":"Cabeza de cabra"},
-  {"id":"64e75f5649960d000150e9e2","name":"Extremidades armadas"},
-  {"id":"64e75f9f49960d000150e9e3","name":"Orejas grandes"},
-  {"id":"64e75fe349960d000150e9e4","name":"Patas de ave"},
-  {"id":"64e7605249960d000150e9e5","name":"Cara en blanco"},
-  {"id":"64e7607449960d00018761cb","name":"Escupir fuego"},
-  {"id":"64e760ba49960d000150e9e6","name":"Ojos saltones"},
-  {"id":"64e7612749960d000150e9e7","name":"Piel ardiente"},
-  {"id":"64e761db49960d000150e9e8","name":"Caparazón - Brazos y cuerpo"},
-  {"id":"64e761df49960d000150e9e9","name":"Caparazón - Brazos y piernas"},
-  {"id":"64e761e249960d000150e9ea","name":"Caparazón - Brazos y cabeza"},
-  {"id":"64e761e449960d000150e9eb","name":"Caparazón - Piernas y cuerpo"},
-  {"id":"64e761e449960d000150e9ec","name":"Caparazón - Cabeza y cuerpo"},
-  {"id":"64e761e549960d000150e9ed","name":"Caparazón - Piernas y cabeza"},
-  {"id":"64e7628549960d000150e9ee","name":"Garras"},
-  {"id":"64e762a849960d000150e9ef","name":"Nube de moscas"},
-  {"id":"64e762f849960d000150e9f0","name":"Cabeza con cresta"},
-  {"id":"64e7631849960d000150e9f1","name":"Grito ensordecedor"},
-  {"id":"64e7637449960d000150e9f2","name":"Brazos elásticos"},
-  {"id":"64e7646649960d000150e9f3","name":"Ojo maligno"},
-  {"id":"64e7653549960d000150e9f4","name":"Boca adicional - Brazo izquierdo"},
-  {"id":"64e7653649960d000150e9f5","name":"Boca adicional - Brazo derecho"},
-  {"id":"64e7653749960d000150e9f6","name":"Boca adicional - Pierna izquierda"},
-  {"id":"64e7653749960d000150e9f7","name":"Boca adicional - Pierna derecha"},
-  {"id":"64e7653849960d000150e9f8","name":"Boca adicional - Cuerpo"},
-  {"id":"64e765e849960d000150e9f9","name":"Ojos en pedúnculos"},
-  {"id":"64e7679949960d000150e9fb","name":"Hedor repugnante"},
-  {"id":"64e7ce6b49960d0001b76573","name":"Piel peluda"},
-  {"id":"64e7cea049960d0001b76574","name":"Branquias"},
-  {"id":"64e7cef049960d0001b76575","name":"Sin cabeza"},
-  {"id":"64e7cf5649960d0001b76576","name":"Saltador"},
-  {"id":"64e7d08849960d0001b76577","name":"Brazos largos"},
-  {"id":"64e7d0e149960d0001b76578","name":"Piernas largas"},
-  {"id":"64e7d15c49960d0001b76579","name":"Cuello largo"},
-  {"id":"64e7d18149960d0001b7657a","name":"Brazos múltiples"},
-  {"id":"64e7d19d49960d0001b7657b","name":"Piernas múltiples"},
-  {"id":"64e7d1d749960d0001b7657c","name":"Un solo ojo"},
-  {"id":"64e7d24149960d0001b7657d","name":"Cabeza diminuta"},
-  {"id":"64e7d27749960d0001b7657e","name":"Cabeza puntiaguda"},
-  {"id":"64e7d2cb49960d0001b7657f","name":"Cara reordenada"},
-  {"id":"64e7d2ee49960d0001b76580","name":"Carne putrefacta"},
-  {"id":"64e7d31d49960d0001b76581","name":"Colores cambiantes"},
-  {"id":"64e7d37249960d0001b76582","name":"Cara de calavera"},
-  {"id":"64e7d46e49960d0001b76583","name":"Piel con púas"},
-  {"id":"64e7d4ac49960d0001b76584","name":"Manos y pies con ventosas"},
-  {"id":"64e7d4c849960d0001b76585","name":"Cola"},
-  {"id":"64e7d51a49960d0001b76586","name":"Tres ojos"},
-  {"id":"64e7d5c749960d0001b76587","name":"Piel transparente"},
-  {"id":"64e7d5e049960d0001b76588","name":"Dos cabezas"},
-  {"id":"64e7d63b49960d0001b76589","name":"Piel inusual"},
-  {"id":"64e7d69749960d0001b7658a","name":"Frenesí del caos"},
-  {"id":"64e7d6b749960d0001b7658b","name":"Pies palmeados"},
-  {"id":"64e7d70549960d0001b7658c","name":"Pus supurante - Cabeza"},
-  {"id":"64e7d70549960d0001b7658d","name":"Pus supurante - Brazo izquierdo"},
-  {"id":"64e7d70649960d0001b7658e","name":"Pus supurante - Brazo derecho"},
-  {"id":"64e7d70849960d0001b7658f","name":"Pus supurante - Pierna izquierda"},
-  {"id":"64e7d70949960d0001b76590","name":"Pus supurante - Pierna derecha"},
-  {"id":"64e7d7ac49960d0001b76591","name":"Alas"},
-  {"id":"64eb124949960d000141a369","name":"Fuga etérica"},
-  {"id":"64eb129b49960d000141a36a","name":"Psique animal"},
-  {"id":"64eb130e49960d000141a36b","name":"Faro de corrupción"},
-  {"id":"64eb139849960d000141a36c","name":"Más allá del dolor"},
-  {"id":"64eb13ca49960d000141a36d","name":"Alma blasfema"},
-  {"id":"64eb148149960d000141a36e","name":"Mente destrozada"},
-  {"id":"64eb1a2b49960d000141a36f","name":"Odio intermitente"},
-  {"id":"64eb1af849960d000141a370","name":"Corrupción gloriosa"},
-  {"id":"64eb1b6f49960d000141a371","name":"Sabuesos de la desesperación"},
-  {"id":"64eb1ba349960d000141a372","name":"Masoquismo apresurado"},
-  {"id":"64eb1c1649960d000141a373","name":"Suciedad persistente"},
-  {"id":"64ebc37149960d000141a37e","name":"Vagabundeo sin sentido"},
-  {"id":"64ebc3a649960d000141a37f","name":"Paranoia monstruosa"},
-  {"id":"64ebc40549960d000141a380","name":"Urgencia de pánico"},
-  {"id":"64ebc42449960d000141a381","name":"Hambre voraz"},
-  {"id":"64ebc4c149960d000141a382","name":"Enfermedad del alma"},
-  {"id":"64ebc53549960d000141a383","name":"Fobia terrible - Objetos inanimados"},
-  {"id":"64ebc54d49960d000141a384","name":"Fobia terrible - Pobreza"},
-  {"id":"64ebc54e49960d000141a385","name":"Fobia terrible - Fuego"},
-  {"id":"64ebc54f49960d000141a386","name":"Fobia terrible - Figuras/Símbolos de guerra"},
-  {"id":"64ebc54f49960d000141a387","name":"Fobia terrible - Figuras/Símbolos de autoridad"},
-  {"id":"64ebc55049960d000141a388","name":"Fobia terrible - Figuras/Símbolos de religión"},
-  {"id":"64ebc55149960d000141a389","name":"Fobia terrible - Monstruos"},
-  {"id":"64ebc55149960d000141a38a","name":"Fobia terrible - Mutantes"},
-  {"id":"64ebc55249960d000141a38b","name":"Fobia terrible - Halflings"},
-  {"id":"64ebc55349960d000141a38c","name":"Fobia terrible - Humanos"},
-  {"id":"64ebc55349960d000141a38d","name":"Fobia terrible - Enanos"},
-  {"id":"64ebc55449960d000141a38e","name":"Fobia terrible - Elfos"},
-  {"id":"64ebc55549960d000141a38f","name":"Fobia terrible - Animales salvajes"},
-  {"id":"64ebc55549960d000141a390","name":"Fobia terrible - Animales domésticos"},
-  {"id":"64ebc55649960d000141a391","name":"Fobia terrible - Magia"},
-  {"id":"64ebc55649960d000141a392","name":"Fobia terrible - Enfermedad"},
-  {"id":"64ebc55749960d000141a393","name":"Fobia terrible - Agua"},
-  {"id":"64ebc55a49960d000141a394","name":"Fobia terrible - Riqueza"},
-  {"id":"64ebc55a49960d000141a395","name":"Fobia terrible - Felicidad"},
-  {"id":"64f3b09a49960d0001621aab","name":"Patas animales - Cabra"},
-  {"id":"64f3b15049960d0001621aac","name":"Cara bestial - Perro"},
-  {"id":"64f3b1f949960d0001621aad","name":"Carne putrefacta - v2"},
-  {"id":"64f3b24b49960d0001621aae","name":"Cabeza diminuta - v2"},
-  {"id":"64f3b29a49960d0001621aaf","name":"Cabeza puntiaguda - v2"},
-  {"id":"64f3b30449960d0001621ab0","name":"Cabeza puntiaguda - v2 - copia"},
-  {"id":"64f3b32649960d0001621ab1","name":"Escamas espinosas - v2"},
-  {"id":"6550cb6849960d00016b3ae4","name":"Racimo de ojos"},
-  {"id":"6550cb7149960d00016b3ae5","name":"Intelecto masivo"},
-  {"id":"6550cc0d49960d00016b3ae6","name":"Piel resbaladiza"},
-  {"id":"6550cd0149960d00016b3ae7","name":"Telepatía"}
+  {
+    "id": "5f8dc03f5c5ff9fd411f0311",
+    "name": "Boca adicional (cabeza)",
+    "description": "Tienes una boca adicional en la cabeza. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Cabeza"
+    ]
+  },
+  {
+    "id": "5f8dc427d2dfb95cda117bb2",
+    "name": "Plumaje ralo",
+    "description": "Tira dos veces en la Tabla de Ubicaciones de impacto para ver dónde.",
+    "page": "p. 184",
+    "aliases": [
+      "Plumas irregulares"
+    ]
+  },
+  {
+    "id": "5f8dbfefd2dfb95cda117bae",
+    "name": "Dedos distendidos",
+    "description": "+10 a la Destreza. No se puede ocultar.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8dc0245c5ff9fd411f0310",
+    "name": "Articulaciones adicionales en las piernas",
+    "description": "+5 a la Agilidad. No se puede ocultar.",
+    "page": "p. 184",
+    "aliases": [
+      "Articulaciones de piernas adicionales"
+    ]
+  },
+  {
+    "id": "5f8dc61c5c5ff9fd411f0315",
+    "name": "Hocico bigotudo",
+    "description": "+10 a Seguir rastros. Sólo se puede ocultar con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Hocico con bigotes"
+    ]
+  },
+  {
+    "id": "5f8dc0e7d2dfb95cda117bb1",
+    "name": "Rostro invertido",
+    "description": "-20 a todos los Chequeos de Empatía.",
+    "page": "p. 184",
+    "aliases": [
+      "Cara invertida"
+    ]
+  },
+  {
+    "id": "5f8dc0f55c5ff9fd411f0313",
+    "name": "Piel de hierro",
+    "description": "+2 puntos de Armadura en todas las ubicaciones, -10 a la Agilidad.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8e1281d1949bb61bf0d3a2",
+    "name": "Visiones torturadas",
+    "description": "-10 a la Iniciativa.",
+    "page": "p. 185",
+    "aliases": [
+      "Visiones tortuosas"
+    ]
+  },
+  {
+    "id": "5f8e1259d1949bb61bf0d3a1",
+    "name": "Moral frágil",
+    "description": "Sufres 1 Estado de Quebrantado si fallas un Chequeo derivado de la Voluntad.",
+    "page": "p. 185",
+    "aliases": [
+      "Moral inestable"
+    ]
+  },
+  {
+    "id": "5f8dc5e3c513c07c621a9e96",
+    "name": "Escamas puntiagudas",
+    "description": "+1 punto de Armadura en todas las ubicaciones. Sólo se puede ocultar con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Escamas espinosas"
+    ]
+  },
+  {
+    "id": "5f8e11e8d1949bb61bf0d3a0",
+    "name": "Corazón hueco",
+    "description": "+10 a la Voluntad, -10 a la Empatía.",
+    "page": "p. 185",
+    "aliases": [
+      "Corazón vacío"
+    ]
+  },
+  {
+    "id": "5f8e11d82b9883954565054f",
+    "name": "Impulsos odiosos",
+    "description": "Sientes Animosidad hacia todos los que no sean de tu especie (ver Psicología).",
+    "page": "p. 185",
+    "aliases": [
+      "Impulsos de odio"
+    ]
+  },
+  {
+    "id": "5f8e126b2b98839545650553",
+    "name": "Mente suspicaz",
+    "description": "-5 a la Iniciativa, -5 a la Inteligencia.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8e13552b98839545650555",
+    "name": "Temblequeos de preocupación",
+    "description": "+5 a la Agilidad, -5 a la Empatía.",
+    "page": "p. 185",
+    "aliases": [
+      "Nerviosismo angustiado"
+    ]
+  },
+  {
+    "id": "5f8e119fb771fd6aa7342de9",
+    "name": "Fantasista errático",
+    "description": "-5 a la Iniciativa, -5 a la Voluntad.",
+    "page": "p. 185",
+    "aliases": [
+      "Fantaseador errático"
+    ]
+  },
+  {
+    "id": "5f8e11ac2b9883954565054e",
+    "name": "Preocupación temerosa",
+    "description": "-10 a la Voluntad.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8e11432b9883954565054c",
+    "name": "La Bestia interior",
+    "description": "+10 a la Voluntad, -5 a la Empatía, -5 a la Inteligencia.",
+    "page": "p. 185",
+    "aliases": [
+      "Bestia interior"
+    ]
+  },
+  {
+    "id": "5f8e12902b98839545650554",
+    "name": "Totalmente desequilibrado",
+    "description": "-20 a la Empatía, +10 a la Voluntad.",
+    "page": "p. 185",
+    "aliases": [
+      "Completamente desquiciado"
+    ]
+  },
+  {
+    "id": "5f8dcc80d2dfb95cda117bb5",
+    "name": "Ansias horribles",
+    "description": "-5 a la Empatía, -5 a la Voluntad.",
+    "page": "p. 185",
+    "aliases": [
+      "Antojos horribles"
+    ]
+  },
+  {
+    "id": "5f8dbfb6d2dfb95cda117bac",
+    "name": "Patas de animal",
+    "description": "+1 al Movimiento. Sólo puedes ocultarlas con ropa. Para caminar con normalidad debes superar un Chequeo Complicado (-10) de Atletismo.",
+    "page": "p. 184",
+    "aliases": [
+      "Patas animales"
+    ]
+  },
+  {
+    "id": "5f8e1346d1949bb61bf0d3a4",
+    "name": "Furia impía",
+    "description": "Estás sujeto a Furia (ver Psicología) y obtienes +10 a la Habilidad de armas.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8dc005d2dfb95cda117baf",
+    "name": "Demacrado",
+    "description": "-10 a la Fuerza, +5 a la Agilidad.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8dc05a5c5ff9fd411f0312",
+    "name": "Tentáculo carnoso",
+    "description": "Sufres el Rasgo de criatura Tentáculos, ver pág. 343. Sólo se puede ocultar con ropa.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8e12d2d1949bb61bf0d3a3",
+    "name": "Malicia inacabable",
+    "description": "-10 a los Chequeos que no impliquen hacer daño a otro; +10 a los Chequeos para hacer daño.",
+    "page": "p. 185",
+    "aliases": [
+      "Malicia sin fin"
+    ]
+  },
+  {
+    "id": "5f8dbfc9d2dfb95cda117bad",
+    "name": "Corpulento",
+    "description": "-1 al Movimiento, +5 a la Fuerza, +5 a la Resistencia.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8dc0ccd2dfb95cda117bb0",
+    "name": "Belleza inhumana",
+    "description": "+10 a la Empatía; nunca te quedan cicatrices.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8dc433d2dfb95cda117bb3",
+    "name": "Piernas cortas",
+    "description": "-1 al Movimiento. No se puede ocultar.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8e11f22b98839545650550",
+    "name": "Pensamientos celosos",
+    "description": "-10 a la Empatía.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8e12212b98839545650551",
+    "name": "Bloqueos mentales",
+    "description": "-10 a la Inteligencia.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8dc09bc513c07c621a9e95",
+    "name": "Piel brillante",
+    "description": "Iluminación equivalente a la de una vela. No se puede ocultar.",
+    "page": "p. 184",
+    "aliases": [
+      "Piel luminosa"
+    ]
+  },
+  {
+    "id": "5f8dc10c5c5ff9fd411f0314",
+    "name": "Lengua protuberante",
+    "description": "-10 a todos los Chequeos de Hablar idioma cuando hablas. No se puede ocultar.",
+    "page": "p. 184",
+    "aliases": [
+      "Lengua colgante"
+    ]
+  },
+  {
+    "id": "5f8e117dd1949bb61bf0d39f",
+    "name": "Sueños caóticos",
+    "description": "Sufres el Estado Fatigado durante las primeras dos horas de cada día.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8e122f2b98839545650552",
+    "name": "Urgencia profana",
+    "description": "-10 a la Voluntad, +10 a la Agilidad.",
+    "page": "p. 185",
+    "aliases": [
+      "Urgencia de pánico"
+    ]
+  },
+  {
+    "id": "5f8dc608d2dfb95cda117bb4",
+    "name": "Cuernos desiguales",
+    "description": "+1 punto de Armadura en la cabeza; cuenta como un Arma de criatura con un Daño igual a tu BF (ver pág. 338). No se puede ocultar.",
+    "page": "p. 184",
+    "aliases": [
+      "Cuernos asimétricos"
+    ]
+  },
+  {
+    "id": "5f8e1217b771fd6aa7342dea",
+    "name": "Espíritu solitario",
+    "description": "-10 a cualquier Chequeo estando solo.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8e1278b771fd6aa7342deb",
+    "name": "Buscador de emociones",
+    "description": "+10 a la Voluntad, -10 a la Iniciativa.",
+    "page": "p. 185"
+  },
+  {
+    "id": "5f8dc0155c5ff9fd411f030f",
+    "name": "Ojo enorme",
+    "description": "+10 a los Chequeos de Percepción que implican la vista.",
+    "page": "p. 184"
+  },
+  {
+    "id": "5f8dc613c513c07c621a9e97",
+    "name": "Supuración (cuerpo)",
+    "description": "Supuras pus por el cuerpo.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Cuerpo"
+    ]
+  },
+  {
+    "id": "5f8e118f2b9883954565054d",
+    "name": "Piel reptante",
+    "description": "-5 a la Iniciativa, -5 a la Destreza.",
+    "page": "p. 185",
+    "aliases": [
+      "Piel que se arrastra"
+    ]
+  },
+  {
+    "id": "64576882b7eed4e269afbdaa",
+    "name": "Bebedor de salmuera",
+    "description": "Puedes beber agua salada sin sufrir daño. También puedes lanzar un ataque de Vómito salado. El objetivo no sufre Daño, pero debe superar un Chequeo Complicado (-10) de Aguante o sufrir 1 Estado de Cegado. El valor de toda armadura metálica que lleve se reduce a la mitad. Una costra húmeda de sal te cubre la piel permanentemente. Debes beber una pinta de agua de mar al día o sufrir 1 Estado de Fatigado."
+  },
+  {
+    "id": "64e75a5049960d000150e9d6",
+    "name": "Sangre ácida",
+    "description": "Obtienes el Rasgo de criatura Sangre corrosiva."
+  },
+  {
+    "id": "64e75adb49960d000150e9d7",
+    "name": "Rostro con pico",
+    "description": "Obtienes el Rasgo de criatura Mordisco +3. No se puede ocultar.",
+    "aliases": [
+      "Cara con pico"
+    ]
+  },
+  {
+    "id": "64e75b8f49960d000150e9d8",
+    "name": "Cabeza de oso",
+    "description": "+1 punto de Armadura en la cabeza. Obtienes el Rasgo Mordisco +9. No se puede ocultar."
+  },
+  {
+    "id": "64e75b9e49960d000150e9d9",
+    "name": "Cabeza de jabalí",
+    "description": "+1 punto de Armadura en la cabeza. Obtienes el Rasgo Cuernos (colmillos). No se puede ocultar."
+  },
+  {
+    "id": "64e75b9f49960d000150e9da",
+    "name": "Cabeza de toro",
+    "description": "+1 punto de Armadura en la cabeza. Obtienes el Rasgo Cuernos. No se puede ocultar."
+  },
+  {
+    "id": "64e75ba049960d000150e9db",
+    "name": "Cabeza de perro",
+    "description": "Obtienes el Rasgo Mordisco +5. No se puede ocultar."
+  },
+  {
+    "id": "64e75ba149960d000150e9dc",
+    "name": "Cabeza de águila",
+    "description": "Obtienes el Rasgo Mordisco +4. No se puede ocultar."
+  },
+  {
+    "id": "64e75ba149960d000150e9dd",
+    "name": "Cabeza de rata",
+    "description": "Obtienes los Rasgos Mordisco +4 e Infectado. No se puede ocultar."
+  },
+  {
+    "id": "64e75ba249960d000150e9de",
+    "name": "Cabeza de araña gigante",
+    "description": "Obtienes los Rasgos Mordisco +3 y Veneno (Normal). No se puede ocultar."
+  },
+  {
+    "id": "64e75ba649960d000150e9df",
+    "name": "Cabeza de lobo",
+    "description": "+1 punto de Armadura en la cabeza. Obtienes el Rasgo Mordisco +6 y el Talento Sentidos desarrollados (olfato). No se puede ocultar."
+  },
+  {
+    "id": "64e75ba749960d000150e9e0",
+    "name": "Cabeza de serpiente",
+    "description": "+1 punto de Armadura en la cabeza. Obtienes los Rasgos Mordisco +3 y Veneno (Normal). No se puede ocultar."
+  },
+  {
+    "id": "64e75bb149960d000150e9e1",
+    "name": "Cabeza de cabra",
+    "description": "Obtienes el Rasgo Cuernos. No se puede ocultar."
+  },
+  {
+    "id": "64e75f5649960d000150e9e2",
+    "name": "Extremidades armadas",
+    "description": "Tu Destreza se reduce permanentemente a 0. No se te puede desarmar. No se puede ocultar."
+  },
+  {
+    "id": "64e75f9f49960d000150e9e3",
+    "name": "Orejas grandes",
+    "description": "Obtienes el Talento Sentidos desarrollados (oído). Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e75fe349960d000150e9e4",
+    "name": "Patas de ave",
+    "description": "Obtienes el Rasgo Arbóreo. No se puede ocultar."
+  },
+  {
+    "id": "64e7605249960d000150e9e5",
+    "name": "Rostro sin facciones",
+    "description": "Obtienes el Rasgo Miedo 2. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Cara en blanco"
+    ]
+  },
+  {
+    "id": "64e7607449960d00018761cb",
+    "name": "Exhalar fuego",
+    "description": "Obtienes el Rasgo Aliento 5 (fuego).",
+    "aliases": [
+      "Escupir fuego"
+    ]
+  },
+  {
+    "id": "64e760ba49960d000150e9e6",
+    "name": "Ojos saltones",
+    "description": "+10 a la Iniciativa. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7612749960d000150e9e7",
+    "name": "Piel ardiente",
+    "description": "Quien entre en contacto físico contigo debe superar un Chequeo de Atletismo o sufrir 1 Estado de Ardiendo. No se puede ocultar."
+  },
+  {
+    "id": "64e761db49960d000150e9e8",
+    "name": "Caparazón (brazos y cuerpo)",
+    "description": "+1 punto de Armadura en los brazos y el cuerpo. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Brazos y cuerpo"
+    ]
+  },
+  {
+    "id": "64e761df49960d000150e9e9",
+    "name": "Caparazón (brazos y piernas)",
+    "description": "+1 punto de Armadura en los brazos y las piernas. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Brazos y piernas"
+    ]
+  },
+  {
+    "id": "64e761e249960d000150e9ea",
+    "name": "Caparazón (brazos y cabeza)",
+    "description": "+1 punto de Armadura en los brazos y la cabeza. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Brazos y cabeza"
+    ]
+  },
+  {
+    "id": "64e761e449960d000150e9eb",
+    "name": "Caparazón (piernas y cuerpo)",
+    "description": "+1 punto de Armadura en las piernas y el cuerpo. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Piernas y cuerpo"
+    ]
+  },
+  {
+    "id": "64e761e449960d000150e9ec",
+    "name": "Caparazón (cabeza y cuerpo)",
+    "description": "+1 punto de Armadura en la cabeza y el cuerpo. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Cabeza y cuerpo"
+    ]
+  },
+  {
+    "id": "64e761e549960d000150e9ed",
+    "name": "Caparazón (piernas y cabeza)",
+    "description": "+1 punto de Armadura en las piernas y la cabeza. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Caparazón - Piernas y cabeza"
+    ]
+  },
+  {
+    "id": "64e7628549960d000150e9ee",
+    "name": "Garras",
+    "description": "Tus manos cuentan como un Arma de criatura con un Daño igual a tu BF. No se puede ocultar."
+  },
+  {
+    "id": "64e762a849960d000150e9ef",
+    "name": "Nube de moscas",
+    "description": "Obtienes el Rasgo Molesto. No se puede ocultar."
+  },
+  {
+    "id": "64e762f849960d000150e9f0",
+    "name": "Cabeza crestada",
+    "description": "Obtienes el Talento Atractivo al tratar con mutantes y hombres bestia. No se puede ocultar.",
+    "aliases": [
+      "Cabeza con cresta"
+    ]
+  },
+  {
+    "id": "64e7631849960d000150e9f1",
+    "name": "Grito ensordecedor",
+    "description": "Obtienes el Rasgo Molesto."
+  },
+  {
+    "id": "64e7637449960d000150e9f2",
+    "name": "Brazos elásticos",
+    "description": "Puedes considerar que la Longitud de cualquier arma cuerpo a cuerpo es hasta dos pasos mayor."
+  },
+  {
+    "id": "64e7646649960d000150e9f3",
+    "name": "Mal de ojo",
+    "description": "Puedes gastar 1 punto de Fortuna para lanzar el hechizo Mal de ojo sin realizar un Chequeo. Cada vez que lo haces sufres de inmediato una Disfunción menor. No se puede ocultar.",
+    "aliases": [
+      "Ojo maligno"
+    ]
+  },
+  {
+    "id": "64e7653549960d000150e9f4",
+    "name": "Boca adicional (brazo izquierdo)",
+    "description": "Tienes una boca adicional en el brazo izquierdo. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Brazo izquierdo"
+    ]
+  },
+  {
+    "id": "64e7653649960d000150e9f5",
+    "name": "Boca adicional (brazo derecho)",
+    "description": "Tienes una boca adicional en el brazo derecho. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Brazo derecho"
+    ]
+  },
+  {
+    "id": "64e7653749960d000150e9f6",
+    "name": "Boca adicional (pierna izquierda)",
+    "description": "Tienes una boca adicional en la pierna izquierda. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Pierna izquierda"
+    ]
+  },
+  {
+    "id": "64e7653749960d000150e9f7",
+    "name": "Boca adicional (pierna derecha)",
+    "description": "Tienes una boca adicional en la pierna derecha. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Pierna derecha"
+    ]
+  },
+  {
+    "id": "64e7653849960d000150e9f8",
+    "name": "Boca adicional (cuerpo)",
+    "description": "Tienes una boca adicional en el cuerpo. Sólo puedes ocultarla con ropa.",
+    "page": "p. 184",
+    "aliases": [
+      "Boca adicional - Cuerpo"
+    ]
+  },
+  {
+    "id": "64e765e849960d000150e9f9",
+    "name": "Ojos pedunculados",
+    "description": "Puedes ver por encima de los obstáculos y alrededor de ellos. No se puede ocultar.",
+    "aliases": [
+      "Ojos en pedúnculos"
+    ]
+  },
+  {
+    "id": "64e7679949960d000150e9fb",
+    "name": "Hedor nauseabundo",
+    "description": "Obtienes el Rasgo Molesto.",
+    "aliases": [
+      "Hedor repugnante"
+    ]
+  },
+  {
+    "id": "64e7ce6b49960d0001b76573",
+    "name": "Piel cubierta de pelo",
+    "description": "Ya no sufres los efectos de la Exposición a la intemperie en climas fríos. En climas cálidos, esos efectos se duplican. No se puede ocultar.",
+    "aliases": [
+      "Piel peluda"
+    ]
+  },
+  {
+    "id": "64e7cea049960d0001b76574",
+    "name": "Branquias",
+    "description": "Puedes respirar bajo el agua. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7cef049960d0001b76575",
+    "name": "Sin cabeza",
+    "description": "Obtienes el Rasgo Miedo 2. Todos los impactos en la cabeza cuentan como fallos. No se puede ocultar."
+  },
+  {
+    "id": "64e7cf5649960d0001b76576",
+    "name": "Saltador",
+    "description": "Obtienes el Rasgo Rebotar, pero tu Movimiento se reduce a 2 y no puede aumentar. No se puede ocultar."
+  },
+  {
+    "id": "64e7d08849960d0001b76577",
+    "name": "Brazos largos",
+    "description": "Si tu oponente empuña un arma cuerpo a cuerpo de la misma Longitud que la tuya, la tuya se considera más larga. No se puede ocultar."
+  },
+  {
+    "id": "64e7d0e149960d0001b76578",
+    "name": "Piernas largas",
+    "description": "+2 al Movimiento. No se puede ocultar."
+  },
+  {
+    "id": "64e7d15c49960d0001b76579",
+    "name": "Cuello largo",
+    "description": "La mitad de los impactos en el cuerpo se convierten en impactos en la cabeza. No se puede ocultar."
+  },
+  {
+    "id": "64e7d18149960d0001b7657a",
+    "name": "Brazos múltiples",
+    "description": "Obtienes 1 Ataque gratuito. No se puede ocultar."
+  },
+  {
+    "id": "64e7d19d49960d0001b7657b",
+    "name": "Piernas múltiples",
+    "description": "+1 al Movimiento. No se puede ocultar."
+  },
+  {
+    "id": "64e7d1d749960d0001b7657c",
+    "name": "Un solo ojo",
+    "description": "-20 a la Habilidad de proyectiles. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7d24149960d0001b7657d",
+    "name": "Cabeza diminuta",
+    "description": "Obtienes el Rasgo Bobo. No se puede ocultar."
+  },
+  {
+    "id": "64e7d27749960d0001b7657e",
+    "name": "Cabeza puntiaguda",
+    "description": "Obtienes el Rasgo Bobo. No puedes llevar casco. No se puede ocultar."
+  },
+  {
+    "id": "64e7d2cb49960d0001b7657f",
+    "name": "Facciones desordenadas",
+    "description": "Obtienes el Rasgo Miedo 1. Quien intente averiguar si mientes sufre un penalizador de -20 a Intuición. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Cara reordenada"
+    ]
+  },
+  {
+    "id": "64e7d2ee49960d0001b76580",
+    "name": "Carne putrefacta",
+    "description": "Obtienes los Rasgos Miedo 2 e Infectado."
+  },
+  {
+    "id": "64e7d31d49960d0001b76581",
+    "name": "Colores cambiantes",
+    "description": "Obtienes el Rasgo Molesto. No se puede ocultar."
+  },
+  {
+    "id": "64e7d37249960d0001b76582",
+    "name": "Rostro de calavera",
+    "description": "Obtienes el Rasgo Miedo 2. Sólo se puede ocultar con ropa.",
+    "aliases": [
+      "Cara de calavera"
+    ]
+  },
+  {
+    "id": "64e7d46e49960d0001b76583",
+    "name": "Piel erizada de púas",
+    "description": "+1 punto de Armadura en todas las ubicaciones. Al Cargar, obtienes 1 Ataque gratuito con el Rasgo Arma +4. Ya no puedes llevar armadura. No se puede ocultar.",
+    "aliases": [
+      "Piel con púas"
+    ]
+  },
+  {
+    "id": "64e7d4ac49960d0001b76584",
+    "name": "Manos y pies con ventosas",
+    "description": "Obtienes el Rasgo Trepador de paredes. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7d4c849960d0001b76585",
+    "name": "Cola",
+    "description": "Obtienes el Rasgo Coletazo +3. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7d51a49960d0001b76586",
+    "name": "Tres ojos",
+    "description": "Obtienes el Talento Sentidos desarrollados (vista). Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7d5c749960d0001b76587",
+    "name": "Piel transparente",
+    "description": "Obtienes el Rasgo Miedo 2. No se puede ocultar."
+  },
+  {
+    "id": "64e7d5e049960d0001b76588",
+    "name": "Dos cabezas",
+    "description": "Obtienes el Talento Ambidiestro. No se puede ocultar."
+  },
+  {
+    "id": "64e7d63b49960d0001b76589",
+    "name": "Piel insólita",
+    "description": "Tu piel tiene un color o una textura extraños. No se puede ocultar.",
+    "aliases": [
+      "Piel inusual"
+    ]
+  },
+  {
+    "id": "64e7d69749960d0001b7658a",
+    "name": "Furia de la disformidad",
+    "description": "Obtienes el Rasgo Furia. Cada vez que entras en Furia, obtienes otra mutación física aleatoria mientras dure su efecto.",
+    "aliases": [
+      "Frenesí del caos"
+    ]
+  },
+  {
+    "id": "64e7d6b749960d0001b7658b",
+    "name": "Pies palmeados",
+    "description": "Obtienes el Rasgo Anfibio. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64e7d70549960d0001b7658c",
+    "name": "Supuración (cabeza)",
+    "description": "Supuras pus por la cabeza.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Cabeza"
+    ]
+  },
+  {
+    "id": "64e7d70549960d0001b7658d",
+    "name": "Supuración (brazo izquierdo)",
+    "description": "Supuras pus por el brazo izquierdo.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Brazo izquierdo"
+    ]
+  },
+  {
+    "id": "64e7d70649960d0001b7658e",
+    "name": "Supuración (brazo derecho)",
+    "description": "Supuras pus por el brazo derecho.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Brazo derecho"
+    ]
+  },
+  {
+    "id": "64e7d70849960d0001b7658f",
+    "name": "Supuración (pierna izquierda)",
+    "description": "Supuras pus por la pierna izquierda.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Pierna izquierda"
+    ]
+  },
+  {
+    "id": "64e7d70949960d0001b76590",
+    "name": "Supuración (pierna derecha)",
+    "description": "Supuras pus por la pierna derecha.",
+    "page": "p. 184",
+    "aliases": [
+      "Pus supurante - Pierna derecha"
+    ]
+  },
+  {
+    "id": "64e7d7ac49960d0001b76591",
+    "name": "Alas",
+    "description": "Obtienes el Rasgo Vuelo 60. Sólo se puede ocultar con ropa."
+  },
+  {
+    "id": "64eb124949960d000141a369",
+    "name": "Fuga de Aethyr",
+    "description": "Obtienes el Talento ¡Brujo! Sufres -5 a la Empatía y -5 a la Inteligencia.",
+    "aliases": [
+      "Fuga etérica"
+    ]
+  },
+  {
+    "id": "64eb129b49960d000141a36a",
+    "name": "Psique animal",
+    "description": "Si fallas un Chequeo relacionado con la Voluntad, obtienes el Rasgo Bestial durante 1d10 horas."
+  },
+  {
+    "id": "64eb130e49960d000141a36b",
+    "name": "Faro de corrupción",
+    "description": "Siempre que estés sujeto a la Psicología, obtienes el Rasgo Corrupción (leve). Sufres -10 a la Empatía."
+  },
+  {
+    "id": "64eb139849960d000141a36c",
+    "name": "Más allá del dolor",
+    "description": "Obtienes el Rasgo Sin dolor. Sufres -20 a la Iniciativa y -20 a la Inteligencia."
+  },
+  {
+    "id": "64eb13ca49960d000141a36d",
+    "name": "Alma blasfema",
+    "description": "Obtienes el Rasgo Odio (religión) y +10 a la Voluntad."
+  },
+  {
+    "id": "64eb148149960d000141a36e",
+    "name": "Mente devastada",
+    "description": "Cada vez que fueras a sufrir 1 Estado de Quebrantado, obtienes en su lugar el Rasgo Inmunidad a la Psicología durante 1d10 Asaltos. Después sufres 1d10 Estados de Quebrantado.",
+    "aliases": [
+      "Mente destrozada"
+    ]
+  },
+  {
+    "id": "64eb1a2b49960d000141a36f",
+    "name": "Odio intermitente",
+    "description": "Obtienes el Rasgo Odio (objetivo). Tira una vez al día en la tabla de fijaciones de Enemy in Shadows Companion (pág. 69 (EN)) para determinar el objetivo de ese día."
+  },
+  {
+    "id": "64eb1af849960d000141a370",
+    "name": "Corrupción gloriosa",
+    "description": "Sufres 1 Estado de Fatigado por cada semana en la que ni obtengas un punto de Corrupción ni hagas que otro lo obtenga. Elimina todos tus Estados de Fatigado en cuanto ocurra cualquiera de las dos cosas."
+  },
+  {
+    "id": "64eb1b6f49960d000141a371",
+    "name": "Sabuesos de la desesperación",
+    "description": "Cada vez que fallas un Chequeo relacionado con la Voluntad, sufres el Síntoma Malestar durante 1d10 horas."
+  },
+  {
+    "id": "64eb1ba349960d000141a372",
+    "name": "Masoquismo apremiante",
+    "description": "Obtienes el Rasgo Beligerante. No puedes Huir voluntariamente.",
+    "aliases": [
+      "Masoquismo apresurado"
+    ]
+  },
+  {
+    "id": "64eb1c1649960d000141a373",
+    "name": "Inmundicia persistente",
+    "description": "Cada vez que entras en contacto con la suciedad, sufres el Síntoma Náuseas durante 1d10 horas.",
+    "aliases": [
+      "Suciedad persistente"
+    ]
+  },
+  {
+    "id": "64ebc37149960d000141a37e",
+    "name": "Vagar sin rumbo",
+    "description": "Sufres -10 a la Inteligencia y obtienes +10 a la Voluntad. Cuando estás solo, obtienes el Rasgo Bobo.",
+    "aliases": [
+      "Vagabundeo sin sentido"
+    ]
+  },
+  {
+    "id": "64ebc3a649960d000141a37f",
+    "name": "Paranoia monstruosa",
+    "description": "Obtienes +10 a la Iniciativa y el Rasgo Asustadizo."
+  },
+  {
+    "id": "64ebc40549960d000141a380",
+    "name": "Urgencia aterrada",
+    "description": "-10 a la Voluntad, +10 a la Agilidad.",
+    "aliases": [
+      "Urgencia de pánico"
+    ]
+  },
+  {
+    "id": "64ebc42449960d000141a381",
+    "name": "Hambre voraz",
+    "description": "Obtienes el Rasgo Hambriento."
+  },
+  {
+    "id": "64ebc4c149960d000141a382",
+    "name": "Enfermedad del alma",
+    "description": "Cada vez que fallas un Chequeo relacionado con la Voluntad, sufres el Síntoma Convulsiones durante 1d10 horas."
+  },
+  {
+    "id": "64ebc53549960d000141a383",
+    "name": "Fobia terrible (objetos inanimados)",
+    "description": "Obtienes el Rasgo de criatura Temor (objetos inanimados).",
+    "aliases": [
+      "Fobia terrible - Objetos inanimados"
+    ]
+  },
+  {
+    "id": "64ebc54d49960d000141a384",
+    "name": "Fobia terrible (pobreza)",
+    "description": "Obtienes el Rasgo de criatura Temor (pobreza).",
+    "aliases": [
+      "Fobia terrible - Pobreza"
+    ]
+  },
+  {
+    "id": "64ebc54e49960d000141a385",
+    "name": "Fobia terrible (fuego)",
+    "description": "Obtienes el Rasgo de criatura Temor (fuego).",
+    "aliases": [
+      "Fobia terrible - Fuego"
+    ]
+  },
+  {
+    "id": "64ebc54f49960d000141a386",
+    "name": "Fobia terrible (figuras y símbolos de guerra)",
+    "description": "Obtienes el Rasgo de criatura Temor (figuras y símbolos de guerra).",
+    "aliases": [
+      "Fobia terrible - Figuras/Símbolos de guerra"
+    ]
+  },
+  {
+    "id": "64ebc54f49960d000141a387",
+    "name": "Fobia terrible (figuras y símbolos de autoridad)",
+    "description": "Obtienes el Rasgo de criatura Temor (figuras y símbolos de autoridad).",
+    "aliases": [
+      "Fobia terrible - Figuras/Símbolos de autoridad"
+    ]
+  },
+  {
+    "id": "64ebc55049960d000141a388",
+    "name": "Fobia terrible (figuras y símbolos religiosos)",
+    "description": "Obtienes el Rasgo de criatura Temor (figuras y símbolos religiosos).",
+    "aliases": [
+      "Fobia terrible - Figuras/Símbolos de religión"
+    ]
+  },
+  {
+    "id": "64ebc55149960d000141a389",
+    "name": "Fobia terrible (monstruos)",
+    "description": "Obtienes el Rasgo de criatura Temor (monstruos).",
+    "aliases": [
+      "Fobia terrible - Monstruos"
+    ]
+  },
+  {
+    "id": "64ebc55149960d000141a38a",
+    "name": "Fobia terrible (mutantes)",
+    "description": "Obtienes el Rasgo de criatura Temor (mutantes).",
+    "aliases": [
+      "Fobia terrible - Mutantes"
+    ]
+  },
+  {
+    "id": "64ebc55249960d000141a38b",
+    "name": "Fobia terrible (halflings)",
+    "description": "Obtienes el Rasgo de criatura Temor (halflings).",
+    "aliases": [
+      "Fobia terrible - Halflings"
+    ]
+  },
+  {
+    "id": "64ebc55349960d000141a38c",
+    "name": "Fobia terrible (humanos)",
+    "description": "Obtienes el Rasgo de criatura Temor (humanos).",
+    "aliases": [
+      "Fobia terrible - Humanos"
+    ]
+  },
+  {
+    "id": "64ebc55349960d000141a38d",
+    "name": "Fobia terrible (enanos)",
+    "description": "Obtienes el Rasgo de criatura Temor (enanos).",
+    "aliases": [
+      "Fobia terrible - Enanos"
+    ]
+  },
+  {
+    "id": "64ebc55449960d000141a38e",
+    "name": "Fobia terrible (elfos)",
+    "description": "Obtienes el Rasgo de criatura Temor (elfos).",
+    "aliases": [
+      "Fobia terrible - Elfos"
+    ]
+  },
+  {
+    "id": "64ebc55549960d000141a38f",
+    "name": "Fobia terrible (animales salvajes)",
+    "description": "Obtienes el Rasgo de criatura Temor (animales salvajes).",
+    "aliases": [
+      "Fobia terrible - Animales salvajes"
+    ]
+  },
+  {
+    "id": "64ebc55549960d000141a390",
+    "name": "Fobia terrible (animales domésticos)",
+    "description": "Obtienes el Rasgo de criatura Temor (animales domésticos).",
+    "aliases": [
+      "Fobia terrible - Animales domésticos"
+    ]
+  },
+  {
+    "id": "64ebc55649960d000141a391",
+    "name": "Fobia terrible (magia)",
+    "description": "Obtienes el Rasgo de criatura Temor (magia).",
+    "aliases": [
+      "Fobia terrible - Magia"
+    ]
+  },
+  {
+    "id": "64ebc55649960d000141a392",
+    "name": "Fobia terrible (enfermedad)",
+    "description": "Obtienes el Rasgo de criatura Temor (enfermedad).",
+    "aliases": [
+      "Fobia terrible - Enfermedad"
+    ]
+  },
+  {
+    "id": "64ebc55749960d000141a393",
+    "name": "Fobia terrible (agua)",
+    "description": "Obtienes el Rasgo de criatura Temor (agua).",
+    "aliases": [
+      "Fobia terrible - Agua"
+    ]
+  },
+  {
+    "id": "64ebc55a49960d000141a394",
+    "name": "Fobia terrible (riqueza)",
+    "description": "Obtienes el Rasgo de criatura Temor (riqueza).",
+    "aliases": [
+      "Fobia terrible - Riqueza"
+    ]
+  },
+  {
+    "id": "64ebc55a49960d000141a395",
+    "name": "Fobia terrible (felicidad)",
+    "description": "Obtienes el Rasgo de criatura Temor (felicidad).",
+    "aliases": [
+      "Fobia terrible - Felicidad"
+    ]
+  },
+  {
+    "id": "64f3b09a49960d0001621aab",
+    "name": "Patas de animal (cabra)",
+    "description": "Tus piernas se parecen a las patas traseras de una cabra. +1 al Movimiento. Sólo puedes ocultarlas con ropa. Para caminar con normalidad debes superar un Chequeo Complicado (-10) de Atletismo.",
+    "page": "p. 184",
+    "aliases": [
+      "Patas animales - Cabra"
+    ]
+  },
+  {
+    "id": "64f3b15049960d0001621aac",
+    "name": "Rostro bestial (perro)",
+    "description": "Pierdes 20 puntos de Empatía y 10 de Inteligencia. Obtienes el Talento Sentidos desarrollados (olfato).",
+    "aliases": [
+      "Cara bestial - Perro"
+    ]
+  },
+  {
+    "id": "64f3b1f949960d0001621aad",
+    "name": "Carne putrefacta (variante 2)",
+    "description": "Obtienes el Rasgo Miedo 3. Sufres -20 a la Empatía.",
+    "aliases": [
+      "Carne putrefacta - v2"
+    ]
+  },
+  {
+    "id": "64f3b24b49960d0001621aae",
+    "name": "Cabeza diminuta (variante 2)",
+    "description": "Tu Inteligencia se reduce en 40, hasta un mínimo de 10. Obtienes el Rasgo Bobo.",
+    "aliases": [
+      "Cabeza diminuta - v2"
+    ]
+  },
+  {
+    "id": "64f3b29a49960d0001621aaf",
+    "name": "Cabeza puntiaguda (variante 2)",
+    "description": "Sufres -5 a la Inteligencia y -10 a la Empatía. Obtienes +1 punto de Armadura en la cabeza. Sólo puedes llevar prendas para la cabeza hechas a medida.",
+    "aliases": [
+      "Cabeza puntiaguda - v2"
+    ]
+  },
+  {
+    "id": "64f3b30449960d0001621ab0",
+    "name": "Cabeza puntiaguda (variante 2, copia)",
+    "description": "Sufres -5 a la Inteligencia y -10 a la Empatía. Obtienes +1 punto de Armadura en la cabeza. Sólo puedes llevar prendas para la cabeza hechas a medida.",
+    "aliases": [
+      "Cabeza puntiaguda - v2 - copia"
+    ]
+  },
+  {
+    "id": "64f3b32649960d0001621ab1",
+    "name": "Escamas puntiagudas (variante 2)",
+    "description": "Sufres -10 a la Destreza y -10 a la Empatía. Obtienes +1 punto de Armadura en todas las ubicaciones. Este punto no puede utilizarse para el Desvío crítico.",
+    "aliases": [
+      "Escamas espinosas - v2"
+    ]
+  },
+  {
+    "id": "6550cb6849960d00016b3ae4",
+    "name": "Racimo de ojos",
+    "description": "Te brotan nuevos ojos. Tira 1d100 para determinar su Ubicación de impacto. Obtienes +1d10 a la Iniciativa; si careces de esa Característica, obtienes +3d10 a la Iniciativa en su lugar. Cada impacto en la ubicación de los nuevos ojos te inflige 1 Estado de Cegado."
+  },
+  {
+    "id": "6550cb7149960d00016b3ae5",
+    "name": "Intelecto descomunal",
+    "description": "Tu cabeza se dilata formando amplios pliegues translúcidos alrededor de tu cerebro hinchado y luminoso. Obtienes +1d10 a la Inteligencia. Si careces de Inteligencia, obtienes en su lugar +3d10 a la Iniciativa. Todos los impactos en la cabeza causan una Herida crítica.",
+    "aliases": [
+      "Intelecto masivo"
+    ]
+  },
+  {
+    "id": "6550cc0d49960d00016b3ae6",
+    "name": "Piel resbaladiza",
+    "description": "Sufres -20 a todos los Chequeos que requieran sujetar algo y -20 a los Chequeos de Empatía. Si tienes éxito al escapar de una Presa, puedes usar el resultado del dado de las unidades como NE."
+  },
+  {
+    "id": "6550cd0149960d00016b3ae7",
+    "name": "Telepatía",
+    "description": "Si superas un Chequeo de Voluntad, puedes comunicarte mentalmente con cualquier criatura consciente que se encuentre a una distancia en yardas igual o inferior a tu Voluntad. Si ganas un Chequeo Enfrentado de Voluntad, puedes leer sus pensamientos superficiales."
+  }
 ]

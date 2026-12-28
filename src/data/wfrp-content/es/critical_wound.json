@@ -1,82 +1,617 @@
 [
-  {"id":"head_1","name":"Herida Dramática"},
-  {"id":"head_11","name":"Corte Menor"},
-  {"id":"head_21","name":"Golpe en el Ojo"},
-  {"id":"head_26","name":"Golpe en la Oreja"},
-  {"id":"head_31","name":"Golpe Aturdidor"},
-  {"id":"head_36","name":"Ojo Morado"},
-  {"id":"head_41","name":"Oreja Cortada"},
-  {"id":"head_46","name":"Frente Golpeada"},
-  {"id":"head_51","name":"Mandíbula Fracturada"},
-  {"id":"head_56","name":"Herida Grave en el Ojo"},
-  {"id":"head_61","name":"Herida Grave en la Oreja"},
-  {"id":"head_66","name":"Nariz Rota"},
-  {"id":"head_71","name":"Mandíbula Rota"},
-  {"id":"head_76","name":"Golpe Contundente"},
-  {"id":"head_81","name":"Boca Destrozada"},
-  {"id":"head_86","name":"Oreja Destrozada"},
-  {"id":"head_91","name":"Ojo Destruido"},
-  {"id":"head_94","name":"Golpe Desfigurante"},
-  {"id":"head_97","name":"Mandíbula Destrozada"},
-  {"id":"head_100","name":"Decapitado"},
-  {"id":"body_1","name":"¡Solo Es un Rasguño!"},
-  {"id":"body_11","name":"Golpe en el Estómago"},
-  {"id":"body_21","name":"¡Golpe Bajo!"},
-  {"id":"body_26","name":"Espalda Torcida"},
-  {"id":"body_31","name":"Sin Aliento"},
-  {"id":"body_36","name":"Costillas Magulladas"},
-  {"id":"body_41","name":"Clavícula Dislocada"},
-  {"id":"body_46","name":"Herida Irregular"},
-  {"id":"body_51","name":"Costillas Agrietadas"},
-  {"id":"body_56","name":"Herida Abierta"},
-  {"id":"body_61","name":"Corte Doloroso"},
-  {"id":"body_66","name":"Daño Arterial"},
-  {"id":"body_71","name":"Tirón en la Espalda"},
-  {"id":"body_76","name":"Cadera Fracturada"},
-  {"id":"body_81","name":"Herida Grave en el Pecho"},
-  {"id":"body_86","name":"Herida en el Estómago"},
-  {"id":"body_91","name":"Caja Torácica Destrozada"},
-  {"id":"body_94","name":"Clavícula Rota"},
-  {"id":"body_97","name":"Hemorragia Interna"},
-  {"id":"body_100","name":"Despedazado"},
-  {"id":"arm_1","name":"Brazo Sacudido"},
-  {"id":"arm_11","name":"Corte Menor"},
-  {"id":"arm_21","name":"Esguince"},
-  {"id":"arm_26","name":"Brazo Gravemente Sacudido"},
-  {"id":"arm_31","name":"Músculos Desgarrados"},
-  {"id":"arm_36","name":"Mano Sangrante"},
-  {"id":"arm_41","name":"Brazo Dislocado"},
-  {"id":"arm_46","name":"Herida Abierta"},
-  {"id":"arm_51","name":"Fractura Limpia"},
-  {"id":"arm_56","name":"Ligamento Roto"},
-  {"id":"arm_61","name":"Corte Profundo"},
-  {"id":"arm_66","name":"Arteria Dañada"},
-  {"id":"arm_71","name":"Codo Aplastado"},
-  {"id":"arm_76","name":"Hombro Dislocado"},
-  {"id":"arm_81","name":"Dedo Cercenado"},
-  {"id":"arm_86","name":"Mano Partida"},
-  {"id":"arm_91","name":"Bíceps Desgarrado"},
-  {"id":"arm_94","name":"Mano Destrozada"},
-  {"id":"arm_97","name":"Tendones Cortados"},
-  {"id":"arm_100","name":"Desmembramiento Brutal"},
-  {"id":"leg_1","name":"Dedo del Pie Golpeado"},
-  {"id":"leg_11","name":"Tobillo Torcido"},
-  {"id":"leg_21","name":"Corte Menor"},
-  {"id":"leg_26","name":"Pérdida de Equilibrio"},
-  {"id":"leg_31","name":"Golpe en el Muslo"},
-  {"id":"leg_36","name":"Tobillo Esguinzado"},
-  {"id":"leg_41","name":"Rodilla Torcida"},
-  {"id":"leg_46","name":"Dedo del Pie Gravemente Cortado"},
-  {"id":"leg_51","name":"Corte Grave"},
-  {"id":"leg_56","name":"Rodilla Torcida"},
-  {"id":"leg_61","name":"Pierna Tajeada"},
-  {"id":"leg_66","name":"Muslo Desgarrado"},
-  {"id":"leg_71","name":"Tendón Roto"},
-  {"id":"leg_76","name":"Espinilla Tajeada"},
-  {"id":"leg_81","name":"Rodilla Rota"},
-  {"id":"leg_86","name":"Rodilla Dislocada"},
-  {"id":"leg_91","name":"Pie Aplastado"},
-  {"id":"leg_94","name":"Pie Cercenado"},
-  {"id":"leg_97","name":"Tendón Cortado"},
-  {"id":"leg_100","name":"Pelvis Destrozada"}
+  {
+    "id": "head_1",
+    "name": "Herida dramática",
+    "description": "Un buen tajo que te cruza la frente y una mejilla. Sufres 1 Estado de Sangrando. Una vez se cura la herida, la impresionante cicatriz que deja te proporciona un bonificador de +1 NE a los Chequeos sociales apropiados. Sólo puedes obtener este beneficio una vez.",
+    "page": "p. 174"
+  },
+  {
+    "id": "head_11",
+    "name": "Corte leve",
+    "description": "El golpe te abre una brecha en la mejilla y la sangre vuela por todas partes. Sufres 1 Estado de Sangrando.",
+    "page": "p. 174"
+  },
+  {
+    "id": "head_21",
+    "name": "Golpe en el ojo",
+    "description": "El golpe te roza la cuenca ocular. Sufres 1 Estado de Cegado.",
+    "page": "p. 174"
+  },
+  {
+    "id": "head_26",
+    "name": "Golpe en el oído",
+    "description": "Te llevas un tremendo golpe en un oído, que te deja oyendo zumbidos. Sufres 1 Estado de Ensordecido.",
+    "page": "p. 174",
+    "aliases": [
+      "Golpe en la Oreja"
+    ]
+  },
+  {
+    "id": "head_31",
+    "name": "Golpe extremo",
+    "description": "El golpe inunda tu visión de manchas y de luces intermitentes. Sufres 1 Estado de Aturdido.",
+    "page": "p. 174",
+    "aliases": [
+      "Golpe Aturdidor"
+    ]
+  },
+  {
+    "id": "head_36",
+    "name": "Ojo morado",
+    "description": "Un fuerte golpe te impacta en un ojo, dejando lágrimas y mucho dolor. Sufres 2 Estados de Cegado.",
+    "page": "p. 174"
+  },
+  {
+    "id": "head_41",
+    "name": "Tajo en una oreja",
+    "description": "Uno de los lados de tu cabeza se lleva un fuerte golpe, con un corte profundo en la oreja. Sufres 2 Estados de Ensordecido y 1 de Sangrando.",
+    "page": "p. 174",
+    "aliases": [
+      "Oreja Cortada"
+    ]
+  },
+  {
+    "id": "head_46",
+    "name": "Golpe en la frente",
+    "description": "Un fuerte golpe te acierta en plena frente. Sufres 2 Estados de Sangrando y uno de Cegado que no se puede eliminar hasta después de que se eliminen todos los Estados de Sangrando.",
+    "page": "p. 174",
+    "aliases": [
+      "Frente Golpeada"
+    ]
+  },
+  {
+    "id": "head_51",
+    "name": "Fractura de mandíbula",
+    "description": "Con un crujido estremecedor, el dolor inunda tu cara cuando el golpe te rompe la mandíbula. Sufres 2 Estados de Aturdido. Sufres una herida de Hueso roto (Leve).",
+    "page": "p. 174",
+    "aliases": [
+      "Mandíbula Fracturada"
+    ]
+  },
+  {
+    "id": "head_56",
+    "name": "Herida grave en un ojo",
+    "description": "La flecha te atraviesa la cuenca ocular. Sufres 1 Estado de Sangrando. Sufres además 1 Estado de Cegado, que no se puede eliminar hasta recibir Atención médica.",
+    "page": "p. 174",
+    "aliases": [
+      "Herida Grave en el Ojo"
+    ]
+  },
+  {
+    "id": "head_61",
+    "name": "Herida grave en el oído",
+    "description": "El golpe te daña un oído, dejándote en él una pérdida auditiva permanente. Sufres un penalizador de -20 a todos los Chequeos relativos al oído. Si sufres este resultado de nuevo, pierdes la audición de forma permanente al fallarte el segundo oído. Esto sólo puede curarlo la magia.",
+    "page": "p. 174",
+    "aliases": [
+      "Herida Grave en la Oreja"
+    ]
+  },
+  {
+    "id": "head_66",
+    "name": "Nariz rota",
+    "description": "Un fuerte golpe en el centro de la cara hace que te brote la sangre. Sufres 2 Estados de Sangrando. Haz un Chequeo Desafiante (+0) de Aguante, o además sufrirás 1 Estado de Aturdido. Tras curarse esta herida, obtienes un +1/-1 NE a las tiradas sociales, dependiendo del contexto, a menos que recurras a la Cirugía para arreglarte la nariz.",
+    "page": "p. 174"
+  },
+  {
+    "id": "head_71",
+    "name": "Rotura de mandíbula",
+    "description": "El crujido es tremendo cuando el golpe impacta en tu barbilla, rompiéndote la quijada. Sufres 3 Estados de Aturdido. Haz un Chequeo Desafiante (+0) de Aguante so pena de pasar al Estado Inconsciente. Sufres una herida de Hueso roto (Grave).",
+    "page": "p. 174",
+    "aliases": [
+      "Mandíbula Rota"
+    ]
+  },
+  {
+    "id": "head_76",
+    "name": "Golpe conmocionante",
+    "description": "Se te sacude el cerebro dentro del cráneo, y te brota sangre de la nariz y los oídos. Sufres 1 Estado de Ensordecido, 2 de Sangrando y 1d10 de Aturdido. Sufres 1 Estado de Fatigado que dura 1d10 días. Si sufres otra Herida crítica en la cabeza mientras sufres de este estado de Fatigado, haz un Chequeo Normal (+20) de Aguante o pasarás al Estado Inconsciente.",
+    "page": "p. 174",
+    "aliases": [
+      "Golpe Contundente"
+    ]
+  },
+  {
+    "id": "head_81",
+    "name": "Boca machacada",
+    "description": "Con un chasquido repugnante, tu boca se llena de repente de dientes rotos y de sangre. Sufres 2 Estados de Sangrando. Pierdes 1d10 dientes; Amputación (Fácil).",
+    "page": "p. 174",
+    "aliases": [
+      "Boca Destrozada"
+    ]
+  },
+  {
+    "id": "head_86",
+    "name": "Oreja mutilada",
+    "description": "Poco queda de tu oreja, porque el golpe prácticamente te la arranca. Sufres 3 Estados de Ensordecido y 2 de Sangrando. Pierdes la oreja; Amputación (Normal).",
+    "page": "p. 174",
+    "aliases": [
+      "Oreja Destrozada"
+    ]
+  },
+  {
+    "id": "head_91",
+    "name": "Ojo destrozado",
+    "description": "Un golpe en un ojo te hace estallar el globo ocular, causándote un dolor extraordinario. Sufres 3 Estados de Cegado, 2 de Sangrando y 1 de Aturdido. Pierdes el ojo; Amputación (Complicada).",
+    "page": "p. 175",
+    "aliases": [
+      "Ojo Destruido"
+    ]
+  },
+  {
+    "id": "head_94",
+    "name": "Golpe desfigurante",
+    "description": "El golpe te destroza la cara por completo, destruyendo un ojo y la nariz en una nube de sangre. Sufres 3 Estados de Sangrando, 3 de Cegado y 2 de Aturdido. Pierdes un ojo y la nariz; Amputación (Difícil).",
+    "page": "p. 175"
+  },
+  {
+    "id": "head_97",
+    "name": "Mandíbula aplastada",
+    "description": "El golpe casi hace saltar por los aires tu mandíbula inferior, a la vez que destruye por completo tu lengua, enviando dientes a volar en medio de una lluvia de sangre. Sufres 4 Estados de Sangrando y 3 de Aturdido. Haz un Chequeo Muy difícil (-30) de Aguante so pena de pasar al Estado Inconsciente. Sufres una herida de Hueso roto (Grave), a la vez que pierdes la lengua y 1d10 dientes; Amputación (Difícil).",
+    "page": "p. 175",
+    "aliases": [
+      "Mandíbula Destrozada"
+    ]
+  },
+  {
+    "id": "head_100",
+    "name": "Decapitado",
+    "description": "La cabeza se te desprende por completo del cuello y vuela por los aires, aterrizando a 1d10 pies de distancia en una dirección aleatoria (ver Dispersión). Tu cuerpo se desploma, muerto inmediatamente.",
+    "page": "p. 175"
+  },
+  {
+    "id": "body_1",
+    "name": "¡No es más que un rasguño!",
+    "description": "Sufres 1 Estado de Sangrando.",
+    "page": "p. 176",
+    "aliases": [
+      "¡Solo Es un Rasguño!"
+    ]
+  },
+  {
+    "id": "body_11",
+    "name": "Golpe en las tripas",
+    "description": "Sufres 1 Estado de Aturdido. Debes superar un Chequeo Fácil (+40) de Aguante o vomitar, pasando al Estado Tumbado.",
+    "page": "p. 176",
+    "aliases": [
+      "Golpe en el Estómago"
+    ]
+  },
+  {
+    "id": "body_21",
+    "name": "¡Golpe bajo!",
+    "description": "Haz un Chequeo Difícil (-20) de Aguante para no sufrir 3 Estados de Aturdido.",
+    "page": "p. 176"
+  },
+  {
+    "id": "body_26",
+    "name": "Torsión de espalda",
+    "description": "Sufres una herida de Desgarro muscular (Leve).",
+    "page": "p. 176",
+    "aliases": [
+      "Espalda Torcida"
+    ]
+  },
+  {
+    "id": "body_31",
+    "name": "Sin aliento",
+    "description": "Sufres 1 Estado de Aturdido. Haz un Chequeo Normal (+20) de Aguante, o pasarás al Estado Tumbado. Tu Movimiento se reduce a la mitad durante 1d10 asaltos, mientras recuperas el aliento.",
+    "page": "p. 176"
+  },
+  {
+    "id": "body_36",
+    "name": "Costillas magulladas",
+    "description": "Todos tus Chequeos basados en la Agilidad sufren un penalizador -10 durante 1d10 días.",
+    "page": "p. 176"
+  },
+  {
+    "id": "body_41",
+    "name": "Clavícula dislocada",
+    "description": "Selecciona un brazo al azar. Deja caer todo lo que lleves en esa mano; el brazo queda inútil durante 1d10 asaltos (ver Miembros amputados).",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_46",
+    "name": "Herida irregular",
+    "description": "Sufres 2 Estados de Sangrando.",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_51",
+    "name": "Costillas fisuradas",
+    "description": "El impacto te causa fisuras en una o más costillas. Sufres 1 Estado de Aturdido. Sufres una herida de Hueso roto (Leve).",
+    "page": "p. 177",
+    "aliases": [
+      "Costillas Agrietadas"
+    ]
+  },
+  {
+    "id": "body_56",
+    "name": "Herida abierta",
+    "description": "Sufres 3 Estados de Sangrando. Hasta que te puedan practicar Cirugía, todas las heridas que sufras en la Ubicación de impacto Cuerpo infligirán 1 Estado de Sangrando adicional al reabrirse el corte.",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_61",
+    "name": "Corte doloroso",
+    "description": "Sufres 2 Estados de Sangrando y 1 de Aturdido. Haz un Chequeo Difícil (-20) de Aguante so pena de pasar al Estado Inconsciente al desvanecerte debido al dolor. A menos que consigas 4 NE o más, también se te escapará un grito de dolor.",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_66",
+    "name": "Daño arterial",
+    "description": "Sufres 4 Estados de Sangrando. Hasta que se te pueda practicar Cirugía, cada vez que sufras Daño a la Ubicación de impacto Cuerpo, sufrirás 2 Estados de Sangrando adicionales.",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_71",
+    "name": "Contractura en la espalda",
+    "description": "Tu espalda estalla en dolor al desgarrarse un músculo. Sufres una herida de Desgarro muscular (Grave).",
+    "page": "p. 177",
+    "aliases": [
+      "Tirón en la Espalda"
+    ]
+  },
+  {
+    "id": "body_76",
+    "name": "Fractura de cadera",
+    "description": "Sufres 1 Estado de Aturdido. Haz un Chequeo Desafiante (+0) de Aguante o también pasarás al Estado Tumbado. Sufres una herida de Hueso roto (Leve).",
+    "page": "p. 177",
+    "aliases": [
+      "Cadera Fracturada"
+    ]
+  },
+  {
+    "id": "body_81",
+    "name": "Herida grave en el pecho",
+    "description": "Sufres una herida significativa en el pecho, que desuella la piel del músculo y el tendón. Sufres 4 Estados de Sangrando. Hasta que te practiquen Cirugía para suturar la herida, toda Herida que sufras en la Ubicación de impacto Cuerpo infligirá también 2 Estados de Sangrando adicionales al reabrirse la herida anterior.",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_86",
+    "name": "Herida en las tripas",
+    "description": "Contraes una Herida supurante (ver Enfermedades e Infecciones) y sufres 2 Estados de Sangrando.",
+    "page": "p. 177",
+    "aliases": [
+      "Herida en el Estómago"
+    ]
+  },
+  {
+    "id": "body_91",
+    "name": "Aplastamiento torácico",
+    "description": "Sufres 1 Estado de Aturdido que sólo se puede eliminar mediante Atención médica, y además una herida de Hueso roto (Grave).",
+    "page": "p. 177",
+    "aliases": [
+      "Caja Torácica Destrozada"
+    ]
+  },
+  {
+    "id": "body_94",
+    "name": "Rotura de clavícula",
+    "description": "Pasas al Estado Inconsciente hasta conseguir Atención médica y sufres 1 Herida de Hueso roto (Grave).",
+    "page": "p. 177",
+    "aliases": [
+      "Clavícula Rota"
+    ]
+  },
+  {
+    "id": "body_97",
+    "name": "Hemorragia interna",
+    "description": "Sufres 1 Estado de Sangrando que sólo se puede eliminar mediante la Cirugía. Contraes Podredumbre sanguínea (ver Enfermedades e Infecciones).",
+    "page": "p. 177"
+  },
+  {
+    "id": "body_100",
+    "name": "Desmembrado",
+    "description": "Te parten en dos. La parte superior aterriza en una dirección aleatoria y todos los personajes que están a 2 yardas de distancia o menos quedan cubiertos de sangre.",
+    "page": "p. 177",
+    "aliases": [
+      "Despedazado"
+    ]
+  },
+  {
+    "id": "arm_1",
+    "name": "Brazo sacudido",
+    "description": "Tu brazo queda temblando a consecuencia del ataque. Deja caer cualquier cosa que tuvieras en esa mano.",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_11",
+    "name": "Corte menor",
+    "description": "Sufres 1 Estado de Sangrando al llevarte un buen corte en el brazo.",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_21",
+    "name": "Esguince",
+    "description": "Te doblas el brazo, sufriendo una herida de Desgarro muscular (Leve).",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_26",
+    "name": "Brazo muy sacudido",
+    "description": "Tu brazo resulta muy sacudido por el ataque. Deja caer lo que tuvieras en esa mano, que queda inútil durante 1d10 - Bonificador por Resistencia Asaltos (mínimo 1). Durante dicho tiempo, trata la mano como si la hubieras perdido (ver Miembros amputados).",
+    "page": "p. 175",
+    "aliases": [
+      "Brazo Gravemente Sacudido"
+    ]
+  },
+  {
+    "id": "arm_31",
+    "name": "Músculos desgarrados",
+    "description": "El golpe te impacta en el antebrazo. Sufres 1 Estado de Sangrando y una herida de Desgarro muscular (Leve).",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_36",
+    "name": "Mano sangrante",
+    "description": "Tienes un buen corte en la mano, lo que hace que te cueste trabajo empuñar las cosas sin que te resbalen. Sufres 1 Estado de Sangrando. Mientras sufres de dicho Estado, haz un Chequeo Normal (+20) de Destreza antes de llevar a cabo acción alguna que requiera tener algo firmemente sujeto en dicha mano; si fallas, el objeto resbala.",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_41",
+    "name": "Brazo distendido",
+    "description": "Casi te arrancan el brazo. Deja caer cualquier cosa que tengas en la mano asociada; el brazo queda inútil durante 1d10 asaltos (ver Miembros amputados).",
+    "page": "p. 175",
+    "aliases": [
+      "Brazo Dislocado"
+    ]
+  },
+  {
+    "id": "arm_46",
+    "name": "Herida abierta",
+    "description": "El golpe te abre una herida profunda. Sufres 2 Estados de Sangrando. Hasta que tengas acceso a la Cirugía para suturar el corte, todo daño al brazo asociado que sufras infligirá también 1 Estado de Sangrando al reabrirse la herida.",
+    "page": "p. 175"
+  },
+  {
+    "id": "arm_51",
+    "name": "Rotura limpia",
+    "description": "Un crujido audible resuena cuando el golpe alcanza tu brazo. Deja caer lo que tengas en la mano asociada, a la vez que te anotas una herida de Hueso roto (Leve). Tienes que superar un Chequeo Complicado (-10) de Aguante o sufrir 1 Estado de Aturdido.",
+    "page": "p. 175",
+    "aliases": [
+      "Fractura Limpia"
+    ]
+  },
+  {
+    "id": "arm_56",
+    "name": "Rotura de ligamento",
+    "description": "Deja caer de inmediato lo que tuvieras en esa mano. Sufres una herida de Desgarro muscular (Grave).",
+    "page": "p. 175",
+    "aliases": [
+      "Ligamento Roto"
+    ]
+  },
+  {
+    "id": "arm_61",
+    "name": "Corte profundo",
+    "description": "Sufres 2 Estados de Sangrando puesto que tu brazo está machacado. Sufres 1 Estado de Aturdido y 1 Herida de Desgarro muscular (Leve). Lleva a cabo un Chequeo Difícil (-20) de Aguante so pena de pasar al Estado Inconsciente.",
+    "page": "p. 176"
+  },
+  {
+    "id": "arm_66",
+    "name": "Arteria dañada",
+    "description": "Sufres 4 Estados de Sangrando. Hasta que tengas acceso a la Cirugía, cada vez que sufras daños en la Ubicación de impacto de ese brazo sufrirás 2 Estados de Sangrando.",
+    "page": "p. 176"
+  },
+  {
+    "id": "arm_71",
+    "name": "Rotura de codo",
+    "description": "El golpe hace añicos tu codo, astillando hueso y cartílago. Dejas caer de inmediato lo que tuvieras en esa mano y sufres una herida de Hueso roto (Grave).",
+    "page": "p. 176",
+    "aliases": [
+      "Codo Aplastado"
+    ]
+  },
+  {
+    "id": "arm_76",
+    "name": "Hombro dislocado",
+    "description": "Casi te arrancan el brazo. Debes superar un Chequeo Difícil (-20) de Aguante para no sufrir los Estados Aturdido y Tumbado. Deja caer de inmediato lo que tuvieras en esa mano: el brazo queda inútil y cuenta como perdido (ver Miembros amputados). Sufres 1 Estado de Aturdido hasta recibir Atención médica. Tras esta Atención médica inicial, se requiere un Chequeo Prolongado Normal (+20) de Sanar que precisa de 6 NE para volver a colocar el brazo en su sitio, en cuyo momento recuperas su uso. Los Chequeos llevados a cabo utilizando este brazo sufren un penalizador -10 durante 1d10 días.",
+    "page": "p. 176"
+  },
+  {
+    "id": "arm_81",
+    "name": "Dedo seccionado",
+    "description": "Ves con horror que uno de tus dedos sale volando; Amputación (Normal). Sufres 1 Estado de Sangrando.",
+    "page": "p. 176",
+    "aliases": [
+      "Dedo Cercenado"
+    ]
+  },
+  {
+    "id": "arm_86",
+    "name": "Mano partida",
+    "description": "Tu mano se abre por la mitad debido al golpe. Pierdes 1 dedo; Amputación (Complicada). Sufres 2 Estados de Sangrando y 1 de Aturdido. Por cada asalto sucesivo en el que no recibas Atención médica, perderás otro dedo al irse desgarrando la herida; si te quedas sin dedos, pierdes la mano; Amputación (Complicada).",
+    "page": "p. 176"
+  },
+  {
+    "id": "arm_91",
+    "name": "Bíceps destrozado",
+    "description": "El golpe casi consigue separar el bíceps y sus tendones del hueso, dejando una fea herida que chorrea sangre por encima de ti y de tu oponente. Dejas caer automáticamente cualquier cosa que sostuvieras en la mano asociada y sufres una herida de Desgarro muscular (Grave), 2 Estados de Sangrando y 1 de Aturdido.",
+    "page": "p. 176",
+    "aliases": [
+      "Bíceps Desgarrado"
+    ]
+  },
+  {
+    "id": "arm_94",
+    "name": "Mano mutilada",
+    "description": "Tu mano se ha convertido en un desastre mutilado y sangrante. Pierdes la mano; Amputación (Difícil). Sufres 2 Estados de Sangrando. Haz un Chequeo Difícil (-20) de Aguante o sufrirás los Estados Aturdido y Tumbado.",
+    "page": "p. 176",
+    "aliases": [
+      "Mano Destrozada"
+    ]
+  },
+  {
+    "id": "arm_97",
+    "name": "Tendones seccionados",
+    "description": "Tus tendones resultan segados por el golpe, dejando tu brazo colgando inútil; Amputación (Muy difícil). Sufres 3 Estados de Sangrando, 1 de Tumbado y 1 de Aturdido. Has de superar un Chequeo Difícil (-20) de Aguante o pasar al Estado Inconsciente.",
+    "page": "p. 176",
+    "aliases": [
+      "Tendones Cortados"
+    ]
+  },
+  {
+    "id": "arm_100",
+    "name": "Desmembramiento brutal",
+    "description": "Te arrancan el brazo, que salpica sangre arterial a 1d10 pies de distancia en una dirección aleatoria (ver Dispersión) antes de que el golpe continúe hasta tu pecho y a través de él.",
+    "page": "p. 176"
+  },
+  {
+    "id": "leg_1",
+    "name": "Golpe en un dedo",
+    "description": "En la pelea, recibes un fuerte golpe en un dedo. Debes superar un Chequeo Normal (+20) de Aguante so pena de sufrir un -10 a los Chequeos de Agilidad hasta el final del siguiente turno.",
+    "page": "p. 177",
+    "aliases": [
+      "Dedo del Pie Golpeado"
+    ]
+  },
+  {
+    "id": "leg_11",
+    "name": "Esguince de tobillo",
+    "description": "Te tuerces fuertemente el tobillo, que se te hincha rápidamente. Tus Chequeos de Agilidad sufren un penalizador -10 durante 1d10 asaltos.",
+    "page": "p. 177",
+    "aliases": [
+      "Tobillo Torcido"
+    ]
+  },
+  {
+    "id": "leg_21",
+    "name": "Corte leve",
+    "description": "Sufres 1 Estado de Sangrando.",
+    "page": "p. 177"
+  },
+  {
+    "id": "leg_26",
+    "name": "Pierdes pie",
+    "description": "Resbalas en medio de la refriega. Debes superar un Chequeo Desafiante (+0) de Aguante o pasar al Estado Tumbado.",
+    "page": "p. 177",
+    "aliases": [
+      "Pérdida de Equilibrio"
+    ]
+  },
+  {
+    "id": "leg_31",
+    "name": "Golpe en el muslo",
+    "description": "Un potente golpe te impacta en la parte superior del muslo. Sufres 1 Estado de Sangrando y debes llevar a cabo un Chequeo Normal (+20) de Aguante o tropezar, pasando al Estado Tumbado.",
+    "page": "p. 177"
+  },
+  {
+    "id": "leg_36",
+    "name": "Desgarro muscular en el tobillo",
+    "description": "Te tuerces fuertemente el tobillo, lo que te lleva a una herida de Desgarro muscular (Leve).",
+    "page": "p. 178",
+    "aliases": [
+      "Tobillo Esguinzado"
+    ]
+  },
+  {
+    "id": "leg_41",
+    "name": "Rodilla dislocada",
+    "description": "Tu rodilla se dobla más allá de lo posible. Tus Chequeos de Agilidad sufren un penalizador -20 durante 1d10 asaltos.",
+    "page": "p. 178",
+    "aliases": [
+      "Rodilla Torcida"
+    ]
+  },
+  {
+    "id": "leg_46",
+    "name": "Fuerte corte en un dedo",
+    "description": "Sufres 1 Estado de Sangrando. Después del encuentro, debes superar un Chequeo Desafiante (+0) de Aguante. Si fallas, pierdes 1 dedo del pie; Amputación (Normal).",
+    "page": "p. 178",
+    "aliases": [
+      "Dedo del Pie Gravemente Cortado"
+    ]
+  },
+  {
+    "id": "leg_51",
+    "name": "Tajo amplio",
+    "description": "Sufres 2 Estados de Sangrando al abrirse en tu espinilla una herida profunda. Debes superar un Chequeo Desafiante (+0) de Aguante o pasas al Estado de Tumbado.",
+    "page": "p. 178",
+    "aliases": [
+      "Corte Grave"
+    ]
+  },
+  {
+    "id": "leg_56",
+    "name": "Rodilla gravemente dislocada",
+    "description": "Doblas la rodilla en un ángulo muy poco natural mientras intentas evitar a tu oponente. Sufres 1 herida de Desgarro muscular (Grave).",
+    "page": "p. 178",
+    "aliases": [
+      "Rodilla Torcida"
+    ]
+  },
+  {
+    "id": "leg_61",
+    "name": "Corte profundo en una pierna",
+    "description": "Te llevas un tajo de grandes dimensiones en la cadera. Pasas al Estado Tumbado y sufres 2 de Sangrando, además de una herida de Hueso roto (Leve). Además, debes superar un Chequeo Difícil (-20) de Aguante o sufrir además 1 Estado de Aturdido debido al dolor.",
+    "page": "p. 178",
+    "aliases": [
+      "Pierna Tajeada"
+    ]
+  },
+  {
+    "id": "leg_66",
+    "name": "Muslo desgarrado",
+    "description": "Sufres 3 Estados de Sangrando al abrirte el arma una brecha en la parte superior del muslo. Debes superar un Chequeo Desafiante (+0) de Aguante o pasar al Estado de Tumbado. Hasta que tengas acceso a Cirugía para suturar la herida, cada vez que sufras daño en esta pierna sufrirás además 1 Estado de Sangrando.",
+    "page": "p. 178"
+  },
+  {
+    "id": "leg_71",
+    "name": "Tendón desgarrado",
+    "description": "Pasas al Estado Tumbado y sufres 1 de Aturdido cuando uno de tus tendones se desgarra. Has de superar un Chequeo Difícil (-20) de Aguante o pasar al Estado Inconsciente. La pierna te queda inútil (ver Miembros amputados). Sufres una herida de Desgarro muscular (Grave).",
+    "page": "p. 178",
+    "aliases": [
+      "Tendón Roto"
+    ]
+  },
+  {
+    "id": "leg_76",
+    "name": "Espinilla rota",
+    "description": "El arma atraviesa limpiamente tu pierna por la rodilla, traspasando hueso y tendones. Sufres 1 Estado de Aturdido y pasas a Tumbado. Además, sufres 1 Herida de Desgarro muscular (Grave) y otra de Hueso roto (Leve).",
+    "page": "p. 178",
+    "aliases": [
+      "Espinilla Tajeada"
+    ]
+  },
+  {
+    "id": "leg_81",
+    "name": "Rodilla rota",
+    "description": "El golpe impacta contra tu rodilla, rompiéndola en varios trozos. Sufres 1 Estado de Sangrando, pasas al de Tumbado y sufres 1 de Aturdido, y 1 Herida de Hueso roto (Grave) mientras caes al suelo, agarrándote tu destrozada pierna.",
+    "page": "p. 178"
+  },
+  {
+    "id": "leg_86",
+    "name": "Rodilla dislocada",
+    "description": "Tu rodilla se sale de su sitio. Sufres el Estado Tumbado. Debes superar un Chequeo Difícil (-20) de Aguante o sufres 1 Estado de Aturdido, que no se elimina hasta que recibes Atención médica. Después de recibirla, debes superar un Chequeo Prolongado Normal (+20) de Sanar, en el que necesitas 6 NE para recolocar la rodilla, en cuyo momento recuperas su uso. Tu Movimiento se reduce a la mitad y todos los Chequeos hechos con esta pierna sufren un penalizador -10 durante 1d10 días.",
+    "page": "p. 178"
+  },
+  {
+    "id": "leg_91",
+    "name": "Pie aplastado",
+    "description": "El golpe te aplasta el pie. Debes superar un Chequeo Normal (+20) de Aguante; si fallas, pasas al Estado Tumbado y pierdes 1 dedo, perdiendo 1 dedo adicional por cada NE por debajo de 0; Amputación (Normal). Sufres 2 Estados de Sangrando. Si no se te practica Cirugía en 1d10 días o menos, perderás el pie por completo.",
+    "page": "p. 178"
+  },
+  {
+    "id": "leg_94",
+    "name": "Pie seccionado",
+    "description": "Tu pie resulta seccionado a nivel del tobillo y aterriza a 1d10 pies de distancia en una dirección aleatoria; Amputación (Difícil) (ver Dispersión). Sufres 3 Estados de Sangrando, 2 de Aturdido y pasas a Tumbado.",
+    "page": "p. 178",
+    "aliases": [
+      "Pie Cercenado"
+    ]
+  },
+  {
+    "id": "leg_97",
+    "name": "Tendón seccionado",
+    "description": "Un tendón principal de la cara posterior de tu pierna resulta seccionado, lo que te hace gritar de dolor a la vez que tu pierna te falla. Sufres 2 Estados de Sangrando, 2 de Aturdido, pasas a Tumbado y comprendes con horror que esa pierna nunca volverá a funcionar; Amputación (Muy difícil).",
+    "page": "p. 178",
+    "aliases": [
+      "Tendón Cortado"
+    ]
+  },
+  {
+    "id": "leg_100",
+    "name": "Pelvis destrozada",
+    "description": "El golpe te rompe la pelvis, seccionándote una pierna y atravesando después la otra. Mueres al instante debido al choque traumático.",
+    "page": "p. 178"
+  }
 ]

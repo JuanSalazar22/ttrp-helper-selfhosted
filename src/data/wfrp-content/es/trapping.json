@@ -1,638 +1,3433 @@
 [
-  { "id": "5cae05078f45723008d261c5", "name": "Licencia de gremio" },
-  { "id": "5ced97f31e0d2244e8c36bb4", "name": "Capa con capucha" },
-  { "id": "5cae0263d4ed520c149ac168", "name": "Herramientas de oficio - Boticario" },
-  { "id": "5c48f45c0972393f20ee03bb", "name": "Daga" },
-  { "id": "5cec1567494e843e34d7dbd8", "name": "Arco corto" },
-  { "id": "5cec12be494e843e34d7dbd3", "name": "Mayal militar" },
-  { "id": "5cec1f0e494e843e34d7dbe0", "name": "Pistola repetidora" },
-  { "id": "5cebd263e1eba33c449de818", "name": "Florete" },
-  { "id": "5cebf025278f085164e0377a", "name": "Bala de plomo" },
-  { "id": "5d053b278aad573d687f2282", "name": "Martillo de guerra (dos manos)" },
-  { "id": "5f1cb495f3230369ab4eb3d3", "name": "Ropa fina" },
-  { "id": "5f5fad29807c850c3dcd01c7", "name": "Palanca" },
-  { "id": "5f5fc7da807c850c3dcd01c8", "name": "Mazo de juez" },
-  { "id": "5f5fe5af807c850c3dcd01ca", "name": "Ganzúas" },
-  { "id": "5f5fe83313ccf32ae905fca7", "name": "Sierra" },
-  { "id": "5f5fe93cbec9ed3804581749", "name": "Pala" },
-  { "id": "5f63e27c807c850c3dcd01df", "name": "Cerilla" },
-  { "id": "5f63e35313ccf32ae905fcbe", "name": "Cuenco" },
-  { "id": "5cebd49ce1eba33c449de81b", "name": "Puños de hierro" },
-  { "id": "5cec1535494e843e34d7dbd7", "name": "Arco" },
-  { "id": "5ced99ab1e0d2244e8c36bb6", "name": "Bolsa de bandolera" },
-  { "id": "5cec15ef494e843e34d7dbd9", "name": "Pistola ballesta" },
-  { "id": "5f1cb08b84e29b5d32d78f91", "name": "Bolsa" },
-  { "id": "5f1cb4f7a8f44dc4bcf1275c", "name": "Pinzas" },
-  { "id": "5f5e981fbec9ed380458173c", "name": "Alfiler" },
-  { "id": "5f5face0807c850c3dcd01c6", "name": "Cincel" },
-  { "id": "5f5fe73c13ccf32ae905fca5", "name": "Pértiga (3 yardas)" },
-  { "id": "5f63dad7807c850c3dcd01db", "name": "Carboncillo" },
-  { "id": "5f63e33d807c850c3dcd01e2", "name": "Plato" },
-  { "id": "5cae06bb8f45723008d261c8", "name": "Libro - En blanco" },
-  { "id": "5cebe17de1eba33c449de828", "name": "Flecha élfica" },
-  { "id": "5c4d8c5006c6ff1920c3924e", "name": "Arco largo" },
-  { "id": "5cec1c62494e843e34d7dbdc", "name": "Pistola repetidora" },
-  { "id": "5cebccc1e1eba33c449de815", "name": "Escudo (grande)" },
-  { "id": "5cebd2fde1eba33c449de819", "name": "Rapier" },
-  { "id": "5cebd333e1eba33c449de81a", "name": "Desarmado" },
-  { "id": "5d0535b18aad573d687f2281", "name": "Pico" },
-  { "id": "5d18fb14eeb0ed74f060f698", "name": "Látigo" },
-  { "id": "5f1cb80ea8f44dc4bcf12762", "name": "Máscara" },
-  { "id": "5f5e98e6bec9ed380458173d", "name": "Símbolo religioso" },
-  { "id": "5f5e9a37807c850c3dcd01c0", "name": "Anillo de sello" },
-  { "id": "5f5e9afcbec9ed380458173e", "name": "Uniforme" },
-  { "id": "5f5e9b3413ccf32ae905fc97", "name": "Bastón de paseo" },
-  { "id": "5f5fc6f1bec9ed3804581742", "name": "Kit de disfraz" },
-  { "id": "5f5fe66913ccf32ae905fca4", "name": "Pincel" },
-  { "id": "5f63e1bf13ccf32ae905fcbd", "name": "Linterna" },
-  { "id": "5f63e36dbec9ed380458175f", "name": "Trapos" },
-  { "id": "5cae05e18f45723008d261c7", "name": "Papeles de comisión" },
-  { "id": "5cae070c8f45723008d261c9", "name": "Mortero y maja" },
-  { "id": "5cebcc1ce1eba33c449de813", "name": "Escudo" },
-  { "id": "5cebceaae1eba33c449de817", "name": "Lanza de caballería" },
-  { "id": "5d052e818aad573d687f227c", "name": "Lanza" },
-  { "id": "5f1cb70aa8f44dc4bcf12760", "name": "Frasco de licor" },
-  { "id": "5f1cb7a6f3230369ab4eb3d7", "name": "Cerilla" },
-  { "id": "5f5fe7ce807c850c3dcd01cc", "name": "Rastrillo" },
-  { "id": "5f62823913ccf32ae905fcaf", "name": "Saco" },
-  { "id": "5f62835dbec9ed380458174d", "name": "Odre" },
-  { "id": "5f628c29bec9ed3804581756", "name": "Colchoneta" },
-  { "id": "5f628c3d13ccf32ae905fcb3", "name": "Manta" },
-  { "id": "5f63deb013ccf32ae905fcba", "name": "Dados" },
-  { "id": "5f63e2c1807c850c3dcd01e0", "name": "Sartén" },
-  { "id": "5f652ff8807c850c3dcd01ea", "name": "Ranald's Delight" },
-  { "id": "5f67cf2613ccf32ae905fcc9", "name": "Salwort" },
-  { "id": "5cebf205278f085164e0377d", "name": "Justillo de cuero" },
-  { "id": "5cebf052278f085164e0377b", "name": "Bala de piedra" },
-  { "id": "5d0535038aad573d687f2280", "name": "Hacha grande" },
-  { "id": "5d055407c1833948c8902a61", "name": "Cota de malla" },
-  { "id": "5d1901c9eeb0ed74f060f6a0", "name": "Roca" },
-  { "id": "5d190258eeb0ed74f060f6a2", "name": "Cuchillo arrojadizo" },
-  { "id": "5f5e9738bec9ed380458173b", "name": "Ropa cortesana (sirviente)" },
-  { "id": "5f5fac28bec9ed3804581741", "name": "Kit antitóxico" },
-  { "id": "5f62827613ccf32ae905fcb0", "name": "Saco grande" },
-  { "id": "5f63e2e6bec9ed380458175e", "name": "Pipa y tabaco" },
-  { "id": "5f63e411807c850c3dcd01e4", "name": "Tienda - grande" },
-  { "id": "5f7e33a10b897cde2e2a44c5", "name": "Pierna falsa" },
-  { "id": "5f7e3557858a5c563c88f483", "name": "Garfio" },
-  { "id": "5cebce53e1eba33c449de816", "name": "Martillo de caballería" },
-  { "id": "5cebdfe0e1eba33c449de826", "name": "Perdigones y pólvora pequeños" },
-  { "id": "5d18faddeeb0ed74f060f697", "name": "Lazo" },
-  { "id": "5d190154eeb0ed74f060f69e", "name": "Dardo" },
-  { "id": "5d190199eeb0ed74f060f69f", "name": "Jabalina" },
-  { "id": "5d190215eeb0ed74f060f6a1", "name": "Hacha arrojadiza" },
-  { "id": "5f5fa7ec13ccf32ae905fc9a", "name": "Libro - Derecho" },
-  { "id": "5f5fc890bec9ed3804581745", "name": "Llave" },
-  { "id": "5f5fe9a3807c850c3dcd01cd", "name": "Clavo" },
-  { "id": "5f6280e2807c850c3dcd01d0", "name": "Barril pequeño" },
-  { "id": "5f62888d13ccf32ae905fcb2", "name": "Taller - Artista" },
-  { "id": "5f62894fbec9ed3804581753", "name": "Taller - Médico" },
-  { "id": "5f628b49807c850c3dcd01d7", "name": "Pelota" },
-  { "id": "5f652b8613ccf32ae905fcc1", "name": "Mad Cap Mushrooms" },
-  { "id": "5f7e32d40b897cde2e2a44c4", "name": "Ojo falso" },
-  { "id": "5c7c471aa5bf011060938b64", "name": "Mochila" },
-  { "id": "5cebdfaee1eba33c449de825", "name": "Proyectil improvisado y pólvora" },
-  { "id": "5cebdf64e1eba33c449de824", "name": "Bala y pólvora" },
-  { "id": "5d055442c1833948c8902a62", "name": "Cofia de malla" },
-  { "id": "5d05548ec1833948c8902a63", "name": "Camisa de malla" },
-  { "id": "5f1cb24ff3230369ab4eb3d2", "name": "Sombrero" },
-  { "id": "5f1cb5e5f3230369ab4eb3d4", "name": "Raciones - 1 día" },
-  { "id": "5f5e94a0bec9ed3804581739", "name": "Abrigo" },
-  { "id": "5f5fa9f8807c850c3dcd01c3", "name": "Mapa" },
-  { "id": "5f5fac4d807c850c3dcd01c5", "name": "Bichero" },
-  { "id": "5f5fc76713ccf32ae905fca3", "name": "Cepillo de suelo" },
-  { "id": "5f5fc7fabec9ed3804581743", "name": "Martillo" },
-  { "id": "5f5fc866bec9ed3804581744", "name": "Espejo de mano" },
-  { "id": "5f5fe613bec9ed3804581747", "name": "Fregona" },
-  { "id": "5f6282ce807c850c3dcd01d1", "name": "Alforjas" },
-  { "id": "5f62840fbec9ed380458174f", "name": "Cerveza - barril" },
-  { "id": "5f63e3f4807c850c3dcd01e3", "name": "Tienda - pequeña" },
-  { "id": "5f7e359a22ba97ddb3707200", "name": "Dientes de madera" },
-  { "id": "5cec19e2494e843e34d7dbdb", "name": "Ballesta pesada" },
-  { "id": "5cec17b9494e843e34d7dbda", "name": "Ballesta" },
-  { "id": "5cebd8f6e1eba33c449de822", "name": "Pistola de mano" },
-  { "id": "5d0534678aad573d687f227f", "name": "Espada bastarda" },
-  { "id": "5f1cb68084e29b5d32d78f93", "name": "Manta" },
-  { "id": "5f5e99b0807c850c3dcd01be", "name": "Cetro" },
-  { "id": "5f5fa76f13ccf32ae905fc98", "name": "Libro - Criptografía" },
-  { "id": "5f5fac8b13ccf32ae905fc9e", "name": "Escoba" },
-  { "id": "5f5fc6a013ccf32ae905fca1", "name": "Muleta" },
-  { "id": "5f5fe9e1807c850c3dcd01ce", "name": "Sello grabado" },
-  { "id": "5f628766807c850c3dcd01d3", "name": "Herramientas de oficio - Médico" },
-  { "id": "5f63dc22bec9ed380458175a", "name": "Baraja de cartas" },
-  { "id": "5f63e00d807c850c3dcd01dd", "name": "Instrumento - mediano" },
-  { "id": "5f63e39013ccf32ae905fcbf", "name": "Cuerda - 10 yardas" },
-  { "id": "5f6532f2bec9ed3804581764", "name": "Weirdroot" },
-  { "id": "5f67cd5213ccf32ae905fcc7", "name": "Faxtoryll" },
-  { "id": "5cdf3bc430259922e8ea2105", "name": "Arma de mano" },
-  { "id": "5ced991f1e0d2244e8c36bb5", "name": "Ropa de calidad" },
-  { "id": "5cae0438caa9af4f8c1cdff7", "name": "Libro - Boticario" },
-  { "id": "5cec0ff5494e843e34d7dbd0", "name": "Casquete de cuero" },
-  { "id": "5ced97d41e0d2244e8c36bb3", "name": "Ropa" },
-  { "id": "5c7c443da6b076336840751a", "name": "Virote" },
-  { "id": "5cdf3c8f30259922e8ea2106", "name": "Escudo (rodela)" },
-  { "id": "5cec13d5494e843e34d7dbd5", "name": "Rompeespadas" },
-  { "id": "5cebd53ce1eba33c449de81c", "name": "Trabuco" },
-  { "id": "5d052e038aad573d687f227b", "name": "Alabarda" },
-  { "id": "5d052fe88aad573d687f227e", "name": "Bastón" },
-  { "id": "5d0563eb0c9b325964a50d81", "name": "Yelmo abierto" },
-  { "id": "5d0564ad0c9b325964a50d83", "name": "Grebas de placa" },
-  { "id": "5d18ff63eeb0ed74f060f69c", "name": "Honda con bastón" },
-  { "id": "5f1cb1cef3230369ab4eb3d1", "name": "Capa" },
-  { "id": "5f5e995013ccf32ae905fc96", "name": "Túnica" },
-  { "id": "5f5fa98bbec9ed380458173f", "name": "Panfleto" },
-  { "id": "5f5fe75a13ccf32ae905fca6", "name": "Pluma de escribir" },
-  { "id": "5f62814f13ccf32ae905fcac", "name": "Frasco" },
-  { "id": "5f6283b6bec9ed380458174e", "name": "Vino - botella" },
-  { "id": "5f6288df807c850c3dcd01d5", "name": "Taller - Ingeniero" },
-  { "id": "5f628903807c850c3dcd01d6", "name": "Taller - Herborista" },
-  { "id": "5f652cee807c850c3dcd01e8", "name": "Raíz de mandrágora" },
-  { "id": "5f67ccaabec9ed3804581767", "name": "Earth Root" },
-  { "id": "5f67cf5013ccf32ae905fcca", "name": "Poción de vitalidad" },
-  { "id": "5f7e329022ba97ddb37071fe", "name": "Parche de ojo" },
-  { "id": "5cec1258494e843e34d7dbd2", "name": "Mayal" },
-  { "id": "5d0564fb0c9b325964a50d84", "name": "Yelmo" },
-  { "id": "5d18fb79eeb0ed74f060f699", "name": "Bomba" },
-  { "id": "5d18ff2deeb0ed74f060f69b", "name": "Honda" },
-  { "id": "5f5e942a807c850c3dcd01ba", "name": "Botas" },
-  { "id": "5f5fa7c413ccf32ae905fc99", "name": "Libro - Ingeniería" },
-  { "id": "5f5fa84a13ccf32ae905fc9b", "name": "Libro - Medicina" },
-  { "id": "5f5fc87e807c850c3dcd01c9", "name": "Azada" },
-  { "id": "5f5fe80bbec9ed3804581748", "name": "Lupa" },
-  { "id": "5f628b8cbec9ed3804581754", "name": "Vendaje" },
-  { "id": "5f63da9b13ccf32ae905fcb6", "name": "Tiza" },
-  { "id": "5f63daf9807c850c3dcd01dc", "name": "Cubiertos" },
-  { "id": "5f63e087bec9ed380458175b", "name": "Instrumento - grande" },
-  { "id": "5cae02a8d4ed520c149ac169", "name": "Taller - Boticario" },
-  { "id": "5cec1352494e843e34d7dbd4", "name": "Main Gauche" },
-  { "id": "5cfbf848f85c764dd8a5e90c", "name": "Calzas de cota de malla" },
-  { "id": "5cebd726e1eba33c449de820", "name": "Hochland Long Rifle" },
-  { "id": "5f1cb129f3230369ab4eb3d0", "name": "Estuche de escritura" },
-  { "id": "5f1cb2ee84e29b5d32d78f92", "name": "Almuerzo" },
-  { "id": "5f1cb654f3230369ab4eb3d5", "name": "Yesquero" },
-  { "id": "5f5e9617807c850c3dcd01bb", "name": "Ropa cortesana" },
-  { "id": "5f5eaa0f807c850c3dcd01c1", "name": "Libro - Magia" },
-  { "id": "5f62807513ccf32ae905fcab", "name": "Barril" },
-  { "id": "5f6281e713ccf32ae905fcae", "name": "Jarra de peltre" },
-  { "id": "5f628656bec9ed3804581751", "name": "Herramientas de oficio - Ingeniero" },
-  { "id": "5f628837807c850c3dcd01d4", "name": "Taller - Artesano" },
-  { "id": "5f63dbe913ccf32ae905fcb7", "name": "Davrich Lamp" },
-  { "id": "5f67cc20807c850c3dcd01f2", "name": "Tónico digestivo" },
-  { "id": "5f67cded807c850c3dcd01f3", "name": "Cataplasma curativa" },
-  { "id": "5cebe13be1eba33c449de827", "name": "Flecha" },
-  { "id": "5cec1507494e843e34d7dbd6", "name": "Arco élfico" },
-  { "id": "5d052ef18aad573d687f227d", "name": "Pica" },
-  { "id": "5d190112eeb0ed74f060f69d", "name": "Bolas arrojadizas" },
-  { "id": "5f1cb786f3230369ab4eb3d6", "name": "Vela" },
-  { "id": "5f1cb7fea8f44dc4bcf12761", "name": "Capucha" },
-  { "id": "5f5e96a4bec9ed380458173a", "name": "Polvos faciales" },
-  { "id": "5f5e99d8807c850c3dcd01bf", "name": "Zapatos" },
-  { "id": "5f5fc73013ccf32ae905fca2", "name": "Anzuelo" },
-  { "id": "5f5fea1dbec9ed380458174a", "name": "Tenazas de acero" },
-  { "id": "5f5fea5e13ccf32ae905fca9", "name": "Telescopio" },
-  { "id": "5f63de0013ccf32ae905fcb8", "name": "Olla de cocina" },
-  { "id": "5f63e32a807c850c3dcd01e1", "name": "Cartel" },
-  { "id": "5f7e345b22ba97ddb37071ff", "name": "Nariz dorada" },
-  { "id": "5c7c467ca5f53948341b9b1b", "name": "Peto de cuero" },
-  { "id": "5d05637d0c9b325964a50d80", "name": "Peto" },
-  { "id": "5d190a676b4ccf7bc010990d", "name": "Incendiario" },
-  { "id": "5f1cb582a8f44dc4bcf1275f", "name": "Peine" },
-  { "id": "5f5e956f13ccf32ae905fc95", "name": "Disfraz" },
-  { "id": "5f5e97d5807c850c3dcd01bd", "name": "Perfume" },
-  { "id": "5f5fabbc807c850c3dcd01c4", "name": "Ábaco" },
-  { "id": "5f6286a013ccf32ae905fcb1", "name": "Herramientas de oficio - Herborista" },
-  { "id": "5f6286edbec9ed3804581752", "name": "Herramientas de oficio - Navegante" },
-  { "id": "5f63dfb213ccf32ae905fcbc", "name": "Gancho de trepa" },
-  { "id": "5f63e109bec9ed380458175c", "name": "Aceite de lámpara" },
-  { "id": "5f652990807c850c3dcd01e7", "name": "Black Lotus" },
-  { "id": "5f67ce9013ccf32ae905fcc8", "name": "Nightshade" },
-  { "id": "5cebf162278f085164e0377c", "name": "Chaqueta de cuero" },
-  { "id": "5cae07bc8f45723008d261ca", "name": "Poción curativa" },
-  { "id": "5cae03b0caa9af4f8c1cdff6", "name": "Taller - Boticario - grande" },
-  { "id": "5d0546bbf7530344908bb47a", "name": "Zweihänder" },
-  { "id": "5f1cb163a8f44dc4bcf1275b", "name": "Pergamino" },
-  { "id": "5f5e93e613ccf32ae905fc94", "name": "Amuleto" },
-  { "id": "5f5fa8b513ccf32ae905fc9c", "name": "Libro - Religión" },
-  { "id": "5f5fabeb13ccf32ae905fc9d", "name": "Trampa para animales" },
-  { "id": "5f5facb213ccf32ae905fc9f", "name": "Cubo" },
-  { "id": "5f5fe639807c850c3dcd01cb", "name": "Clavo" },
-  { "id": "5f5fe8e413ccf32ae905fca8", "name": "Hoz" },
-  { "id": "5f628564bec9ed3804581750", "name": "Herramientas de oficio - Artesano" },
-  { "id": "5f652a5913ccf32ae905fcc0", "name": "Heartkill" },
-  { "id": "5cebda76e1eba33c449de823", "name": "Pistola" },
-  { "id": "5c48f3ad0972393f20ee03ba", "name": "Cuchillo" },
-  { "id": "5d0564580c9b325964a50d82", "name": "Brazales" },
-  { "id": "5f5e9770807c850c3dcd01bc", "name": "Guantes" },
-  { "id": "5f5fa725807c850c3dcd01c2", "name": "Libro - Arte" },
-  { "id": "5f5fe5f5bec9ed3804581746", "name": "Grilletes" },
-  { "id": "5f62818f13ccf32ae905fcad", "name": "Jarra" },
-  { "id": "5f62860b807c850c3dcd01d2", "name": "Herramientas de oficio - Artista" },
-  { "id": "5f628be4bec9ed3804581755", "name": "Bastón de mando" },
-  { "id": "5f63decf13ccf32ae905fcbb", "name": "Muñeca" },
-  { "id": "5f63e267bec9ed380458175d", "name": "Farol de tormenta" },
-  { "id": "5f652ea9807c850c3dcd01e9", "name": "Moonflower" },
-  { "id": "5f65312813ccf32ae905fcc2", "name": "Asador" },
-  { "id": "5f7e33d50b897cde2e2a44c6", "name": "Pie falso" },
-  { "id": "5cec0fca494e843e34d7dbcf", "name": "Calzas de cuero" },
-  { "id": "5cec11d6494e843e34d7dbd1", "name": "Mayal de era" },
-  { "id": "5f1cb54ca8f44dc4bcf1275e", "name": "Limpiaoídos" },
-  { "id": "5f5fa9bebec9ed3804581740", "name": "Documento legal" },
-  { "id": "5f628347bec9ed380458174c", "name": "Estuche para pergaminos" },
-  { "id": "5f63da81bec9ed3804581759", "name": "Lona" },
-  { "id": "5f63de9b13ccf32ae905fcb9", "name": "Copa" },
-  { "id": "5f63e041807c850c3dcd01de", "name": "Instrumento - pequeño" },
-  { "id": "5f63e3cebec9ed3804581760", "name": "Tienda - mediana" },
-  { "id": "5f7e384722ba97ddb3707201", "name": "Maravilla de ingeniería" },
-  { "id": "636fb9ec0c40139be515aff3", "name": "Eonir War Blade" },
-  { "id": "636fbad80c40139be515aff4", "name": "Eonir Spear" },
-  { "id": "636fbbab338e71cc8b0fa735", "name": "Wildwood" },
-  { "id": "6370fa8a0c40139be515affb", "name": "Hacha enana con barba" },
-  { "id": "6370fb370c40139be515affc", "name": "Martillo enano" },
-  { "id": "6370fd1b0c40139be515affd", "name": "Hacha del matador" },
-  { "id": "6371045a0c40139be515affe", "name": "Cuchilla de Nan" },
-  { "id": "6371050c0c40139be515afff", "name": "Sartén de hierro" },
-  { "id": "637106ab0c40139be515b000", "name": "Pistola de mano enana" },
-  { "id": "6371076d0c40139be515b001", "name": "Pistola enana" },
-  { "id": "6371091e0c40139be515b002", "name": "Ballesta enana" },
-  { "id": "63710a260c40139be515b003", "name": "Pistola Drakefire" },
-  { "id": "63710b5a0c40139be515b004", "name": "Bomba Cinderblast" },
-  { "id": "63710e130c40139be515b005", "name": "Jabalina Blackbriar" },
-  { "id": "63711a290c40139be515b006", "name": "Disparo Drakefire" },
-  { "id": "63711ce90c40139be515b008", "name": "Flechas Starfire" },
-  { "id": "63711e170c40139be515b009", "name": "Flechas Swiftshver" },
-  { "id": "63ac3e112a776ec46ea8301d", "name": "Teodolito" },
-  { "id": "63ac3ee72a776ec46ea8301e", "name": "Pluma de avestruz" },
-  { "id": "63ac3f622a776ec46ea8301f", "name": "Brújula" },
-  { "id": "63ac3fd02a776ec46ea83020", "name": "Bandolera" },
-  { "id": "63ac40f02a776ec46ea83021", "name": "Mecha lenta (1 yarda)" },
-  { "id": "63ac41bc2a776ec46ea83022", "name": "Espoleta (1 yarda)" },
-  { "id": "63ac473f2a776ec46ea83023", "name": "Cuerda de arco" },
-  { "id": "63ac47bb2a776ec46ea83024", "name": "Piedra de afilar" },
-  { "id": "63ac48b22a776ec46ea83025", "name": "Piel de foca" },
-  { "id": "63ac49c92a776ec46ea83026", "name": "Ropa interior de seda" },
-  { "id": "63ac4a492a776ec46ea83027", "name": "Multi-Stove del Capitán Braun" },
-  { "id": "63ac4b422a776ec46ea83028", "name": "Insta-Boiler del Capitán Braun" },
-  { "id": "63acd84ea1e7d5e86a06cbb7", "name": "Hacha" },
-  { "id": "63ad5889a1e7d5e86a06cbbc", "name": "Cuchillo Ballock" },
-  { "id": "63ad5947a1e7d5e86a06cbbd", "name": "Porra" },
-  { "id": "63ad5b79df65216ddf9ef64a", "name": "Maza" },
-  { "id": "63ad68cbdf65216ddf9ef64b", "name": "Pico de guerra" },
-  { "id": "63ad698bdf65216ddf9ef64c", "name": "Cimitarra" },
-  { "id": "63ad6a02ab6734e838242f59", "name": "Espada" },
-  { "id": "63ad6a98df65216ddf9ef64d", "name": "Martillo de guerra" },
-  { "id": "63b07f93735b0a707129a0e1", "name": "Pavise" },
-  { "id": "63b08afe735b0a707129a0e2", "name": "Demi-lanza" },
-  { "id": "63b08c3010802f27a67a39cc", "name": "Sable" },
-  { "id": "63b09281a7d436953bbc8615", "name": "Espada pequeña" },
-  { "id": "63b0bcc62c54b5f8f533d99c", "name": "Guantelete con púas" },
-  { "id": "63b0c29d735b0a707129a0e8", "name": "Garrote" },
-  { "id": "63b0c78d735b0a707129a0e9", "name": "Guantelete cerrado" },
-  { "id": "63b0c9141100009cf7998d1d", "name": "Porra de arena" },
-  { "id": "63b165f6735b0a707129a0f0", "name": "Red lastrada" },
-  { "id": "63b1885353d94cdc98c7d23a", "name": "Ahlspiess" },
-  { "id": "63b189bd53d94cdc98c7d23b", "name": "Guadaña de guerra" },
-  { "id": "63b1b27f53d94cdc98c7d240", "name": "Capturador de hombres" },
-  { "id": "63b1b33153d94cdc98c7d241", "name": "Capturador de hombres (con resorte)" },
-  { "id": "63b1b54f53d94cdc98c7d242", "name": "Partesana (glaive)" },
-  { "id": "63b1b7f153d94cdc98c7d243", "name": "Pollaxe" },
-  { "id": "63b1cad553d94cdc98c7d245", "name": "Zweihänder flamígero" },
-  { "id": "63b1d1c153d94cdc98c7d246", "name": "Flecha barbada" },
-  { "id": "63b1d34b53d94cdc98c7d247", "name": "Flecha bodkin" },
-  { "id": "63b1d46d53d94cdc98c7d248", "name": "Palo afilado" },
-  { "id": "63b20a7453d94cdc98c7d250", "name": "Guijarro" },
-  { "id": "63b2be7953d94cdc98c7d25b", "name": "Pistola de mano de mecha" },
-  { "id": "63b2bf4953d94cdc98c7d25c", "name": "Trabuco de mecha" },
-  { "id": "63b2c37f53d94cdc98c7d25d", "name": "Arcabuz" },
-  { "id": "63b2c4b053d94cdc98c7d25e", "name": "Pistola de doble cañón" },
-  { "id": "63b2c53553d94cdc98c7d25f", "name": "Pistola Griffonsfoot" },
-  { "id": "63b2c78f53d94cdc98c7d261", "name": "Hacha-pistola" },
-  { "id": "63b2c84653d94cdc98c7d262", "name": "Alabarda-pistola" },
-  { "id": "63b2d0ce53d94cdc98c7d264", "name": "Pepperbox" },
-  { "id": "63b2d1e053d94cdc98c7d265", "name": "Mortero de mano" },
-  { "id": "63b2d2a653d94cdc98c7d267", "name": "Pistola de bastón" },
-  { "id": "63b32ea953d94cdc98c7d26c", "name": "Cartucho de papel" },
-  { "id": "63b32f5753d94cdc98c7d26d", "name": "Pólvora imbuida de Aqshy" },
-  { "id": "63b3310f53d94cdc98c7d26e", "name": "Disparo de precisión y pólvora" },
-  { "id": "63b3315953d94cdc98c7d26f", "name": "Chatarra y pólvora" },
-  { "id": "63b354e053d94cdc98c7d273", "name": "Bala grande y pólvora" },
-  { "id": "63b3565053d94cdc98c7d274", "name": "Bomba (munición)" },
-  { "id": "63b3576753d94cdc98c7d275", "name": "Incendiario (munición)" },
-  { "id": "63b358c953d94cdc98c7d277", "name": "Garfio de asalto" },
-  { "id": "63e2cbb29ec122daa600454d", "name": "Plata" },
-  { "id": "63e2cc3f9ec122daa600454e", "name": "Vejiga de gas de elevación" },
-  { "id": "63e2cd049ec122daa6004550", "name": "Barril de pólvora negra" },
-  { "id": "63e2cdeb9ec122daa6004551", "name": "Barril de pólvora negra mejorada" },
-  { "id": "63e2ce759ec122daa6004552", "name": "Jabón" },
-  { "id": "63e2cef09ec122daa6004553", "name": "Tinte - verde" },
-  { "id": "63e2cf109ec122daa6004554", "name": "Tinte - amarillo" },
-  { "id": "63e2cf4d9ec122daa6004555", "name": "Tinte - rojo" },
-  { "id": "63e2cf679ec122daa6004556", "name": "Tinte - azul" },
-  { "id": "63e2d1b59ec122daa6004557", "name": "Tinte - morado" },
-  { "id": "63e2d2109ec122daa6004558", "name": "Vial de líquido corrosivo" },
-  { "id": "63e2d2669ec122daa6004559", "name": "Imán" },
-  { "id": "63e2d48b9ec122daa600455a", "name": "Prisma" },
-  { "id": "63e2d62f9ec122daa600455b", "name": "Periscopio" },
-  { "id": "63ec086bfaf599706ace0f5a", "name": "Garrote ogro (con placas de metal)" },
-  { "id": "63ec08b6faf599706ace0f5b", "name": "Garrote ogro (con púas oxidadas)" },
-  { "id": "63ec0921faf599706ace0f5c", "name": "Garrote ogro (con cuchillas recuperadas)" },
-  { "id": "63ec0ac0faf599706ace0f5d", "name": "Puño de hierro" },
-  { "id": "63ec0b3afaf599706ace0f5e", "name": "Gran garrote ogro (con placas de metal)" },
-  { "id": "63ec0b8dfaf599706ace0f5f", "name": "Gran garrote ogro (con púas oxidadas)" },
-  { "id": "63ec0bcefaf599706ace0f60", "name": "Gran garrote ogro (con cuchillas recuperadas)" },
-  { "id": "63ec0cb6faf599706ace0f61", "name": "Gran lanza arrojadiza" },
-  { "id": "63ec0daffaf599706ace0f62", "name": "Leadbelcher Gun" },
-  { "id": "63ec0e7efaf599706ace0f63", "name": "Pistola ogro" },
-  { "id": "63ec104bfaf599706ace0f65", "name": "Lanzador de arpones" },
-  { "id": "63ec1103faf599706ace0f67", "name": "Trampa de cadena" },
-  { "id": "63ec11e4faf599706ace0f69", "name": "Disparo Leadbelcher" },
-  { "id": "63ec1280faf599706ace0f6a", "name": "Bala Leadbelcher" },
-  { "id": "63ec1324faf599706ace0f6b", "name": "Arpón" },
-  { "id": "63ec1452faf599706ace0f6c", "name": "Placa abdominal ogro" },
-  { "id": "64032c488e7eb33df28ad4ce", "name": "Kit blando" },
-  { "id": "64032c8e8e7eb33df28ad4cf", "name": "Kit blando reforzado" },
-  { "id": "64032dde0b5013b9350dfad2", "name": "Chaqueta de cuero v2" },
-  { "id": "64032e2e0b5013b9350dfad3", "name": "Justillo de cuero v2" },
-  { "id": "64032e9b0b5013b9350dfad4", "name": "Calzas de cuero v2" },
-  { "id": "64032edc0b5013b9350dfad5", "name": "Casquete de cuero v2" },
-  { "id": "64033737d18c9e7d66dfa0e7", "name": "Calzas de cota de malla v2" },
-  { "id": "640337d9d18c9e7d66dfa0e8", "name": "Cota de malla v2" },
-  { "id": "640338698e7eb33df28ad4d0", "name": "Cofia de malla v2" },
-  { "id": "640338b3d18c9e7d66dfa0e9", "name": "Camisa de malla v2" },
-  { "id": "64033b368e7eb33df28ad4d1", "name": "Chaqueta de brigantina" },
-  { "id": "64033b888e7eb33df28ad4d2", "name": "Justillo de brigantina" },
-  { "id": "640346fd8e7eb33df28ad4d3", "name": "Brazales v2" },
-  { "id": "640347778e7eb33df28ad4d4", "name": "Peto v2" },
-  { "id": "640349b48e7eb33df28ad4d5", "name": "Yelmo abierto v2" },
-  { "id": "6403cd7b29a81e3fb3822af3", "name": "Grebas de placa v2" },
-  { "id": "6403ce6b29a81e3fb3822af5", "name": "Gran yelmo" },
-  { "id": "6403cf1d8e7eb33df28ad4da", "name": "Bacinete" },
-  { "id": "6403cfca8e7eb33df28ad4db", "name": "Armet" },
-  { "id": "6403d0768e7eb33df28ad4dc", "name": "Salade" },
-  { "id": "642de83666b2e79632fd2458", "name": "Túnicas prácticas" },
-  { "id": "642de8cb66b2e79632fd2459", "name": "Túnicas estándar" },
-  { "id": "642de92866b2e79632fd245a", "name": "Túnicas elaboradas" },
-  { "id": "64e3ad0a49960d00016ac21c", "name": "Porra de obsinita" },
-  { "id": "64e3ad0f49960d00016ac21d", "name": "Mazo con púas de obsinita" },
-  { "id": "64e3b47549960d00011d3e8e", "name": "Cerbatana" },
-  { "id": "64e3b5c249960d00011d3e8f", "name": "Dardo de cerbatana" },
-  { "id": "64ee596149960d0001e67aaf", "name": "Agurk" },
-  { "id": "64ee596549960d0001e67ab0", "name": "Alfunas" },
-  { "id": "64ee5a3449960d0001e67ab1", "name": "Gesundheit" },
-  { "id": "64ee5cdb49960d0001e67ab2", "name": "Graveroot" },
-  { "id": "64ee5f1c49960d0001e67ab3", "name": "Juck" },
-  { "id": "64ee614049960d0001e67ab4", "name": "Mage-Leaf" },
-  { "id": "64f3b47c49960d0001621ab2", "name": "Schlafenkraut" },
-  { "id": "64f3b5f849960d0001621ab3", "name": "Slowmind" },
-  { "id": "64f3b89149960d0001621ab4", "name": "Sigmafoil" },
-  { "id": "64f3b8db49960d0001621ab5", "name": "Speckled Rustwort" },
-  { "id": "64f3b99849960d0001621ab6", "name": "Spellwort" },
-  { "id": "64f3bb0549960d0001621ab7", "name": "Spiderleaf" },
-  { "id": "64f3bbef49960d0001621ab8", "name": "Tarrabeth" },
-  { "id": "64f3bcdc49960d0001621ab9", "name": "Trinkwort" },
-  { "id": "64f3bd7149960d0001621aba", "name": "Valerian" },
-  { "id": "64f3bddd49960d0001621abb", "name": "Vanera" },
-  { "id": "64f3bec349960d0001621abc", "name": "Vigwort" },
-  { "id": "650b27b749960d0001c52279", "name": "Mosca estaliana" },
-  { "id": "650b27f949960d0001c5227a", "name": "Poción de resistencia" },
-  { "id": "650b2b8e49960d0001c5227c", "name": "Red con púas" },
-  { "id": "650b596e49960d0001c52284", "name": "Poción de vuelo" },
-  { "id": "65185e1849960d00019f14e7", "name": "Picana de bestias" },
-  { "id": "65185e2349960d00019f14e8", "name": "Pavise - versión Skaven" },
-  { "id": "651861a149960d00019f14e9", "name": "Incensario de la Plaga" },
-  { "id": "6518635049960d00019f14ea", "name": "Daga de puñetazo" },
-  { "id": "651863ea49960d00019f14eb", "name": "Garras de rata" },
-  { "id": "6518646949960d00019f14ec", "name": "Arma de cola" },
-  { "id": "651865ff49960d00019f14ee", "name": "Atrapacosas" },
-  { "id": "6519be8149960d00016cb94b", "name": "Globo de viento envenenado" },
-  { "id": "6519bfa449960d00016cb94c", "name": "Globo de la muerte" },
-  { "id": "6519c30349960d00016cb94e", "name": "Lanzador de Doomrocket" },
-  { "id": "6519c5e849960d00016cb950", "name": "Látigo eléctrico" },
-  { "id": "6519c6c849960d00016cb951", "name": "Bomba infernal" },
-  { "id": "6519d41849960d00016cb958", "name": "Doomrocket" },
-  { "id": "6519d47c49960d00016cb959", "name": "Mortero de viento envenenado" },
-  { "id": "6519d5c949960d00016cb95b", "name": "Ratling Gun" },
-  { "id": "6519d69149960d00016cb95c", "name": "Cinturón de Ratling Gun" },
-  { "id": "6519e7ae49960d000199ade7", "name": "Bomba de humo" },
-  { "id": "6519ead549960d000199ade8", "name": "Red trampa" },
-  { "id": "6519eb6049960d000199ade9", "name": "Lanzallamas de Warpfire" },
-  { "id": "6519ec9249960d000199adea", "name": "Depósito de combustible Warpfire" },
-  { "id": "6519ed6949960d000199adeb", "name": "Warp-grinder" },
-  { "id": "651b0e8849960d00010e7ead", "name": "Jezzail Warplock v2" },
-  { "id": "651b149049960d00010e7eae", "name": "Jezzail Warplock" },
-  { "id": "651b15d149960d00010e7eaf", "name": "Pistola Warplock v2" },
-  { "id": "651b163349960d00010e7eb0", "name": "Mosquete Warplock v2" },
-  { "id": "651b16a949960d00010e7eb1", "name": "Pistola Warplock" },
-  { "id": "651b17a349960d00010e7eb2", "name": "Mosquete Warplock" },
-  { "id": "651b188249960d00010e7eb3", "name": "Estrella de Warpstone" },
-  { "id": "651b249949960d00010e7eb9", "name": "Bala Jezzail y pólvora" },
-  { "id": "651b24e149960d00010e7ebb", "name": "Bala de Warpstone y pólvora" },
-  { "id": "651b253449960d00010e7ebc", "name": "Perdigones de Warpstone" },
-  { "id": "651b260749960d00010e7ebd", "name": "Máscara antigás" },
-  { "id": "651b268649960d00010e7ebf", "name": "Liber Bubonicus" },
-  { "id": "651b26eb49960d00010e7ec0", "name": "Skalm" },
-  { "id": "651e73e649960d00015c7984", "name": "Skavenbrew" },
-  { "id": "651e759249960d00015c7985", "name": "Pergamino Warp - Bendición con Inmundicia" },
-  { "id": "651e765949960d00015c7986", "name": "Pergamino Warp - Bendición con Inmundicia v2" },
-  { "id": "651e767449960d00015c7987", "name": "Pergamino Warp - Nube de Corrupción" },
-  { "id": "651e768d49960d00015c7988", "name": "Pergamino Warp - Manto de Contagio" },
-  { "id": "651e76b349960d00015c7989", "name": "Pergamino Warp - Aliento Pestilente" },
-  { "id": "651e76c749960d00015c798a", "name": "Pergamino Warp - Pústula Venenosa" },
-  { "id": "651e76e049960d00015c798b", "name": "Pergamino Warp - Putrefacción" },
-  { "id": "651e76f949960d00015c798c", "name": "Pergamino Warp - Lluvia Tóxica" },
-  { "id": "651e772549960d00015c798d", "name": "Pergamino Warp - Velo de Moscas" },
-  { "id": "651e774049960d00015c798e", "name": "Pergamino Warp - Herida que Llora" },
-  { "id": "651e775549960d00015c798f", "name": "Pergamino Warp - Marchitar" },
-  { "id": "651e780a49960d00015c7990", "name": "Óptica de brujo" },
-  { "id": "651e782649960d00015c7991", "name": "Condensador de energía Warp" },
-  { "id": "651e78e249960d00015c7992", "name": "Alabarda de Warp-Blade" },
-  { "id": "651e797c49960d00015c7993", "name": "Arma de mano Warp-Blade" },
-  { "id": "651e7a6f49960d00015c7994", "name": "Acumulador de energía Warp" },
-  { "id": "651e7b9649960d00015c7996", "name": "Ficha de Warpstone" },
-  { "id": "651e7c7849960d00015c7997", "name": "Dark Kiss" },
-  { "id": "651e7d9449960d00015c7998", "name": "Foolmaker" },
-  { "id": "651e7eb149960d00015c7999", "name": "Rapé de Warpstone" },
-  { "id": "651e7f4e49960d00015c799a", "name": "Amuleto de Warpstone" },
-  { "id": "651e80bf49960d00015c799b", "name": "Trampa para hombres" },
-  { "id": "651e83eb49960d00017d8744", "name": "Bomba Cinderblast v2" },
-  { "id": "651e8ac649960d00017d8745", "name": "Ghostsmear" },
-  { "id": "651e8b6f49960d00017d8746", "name": "Setas Gorro Morado" },
-  { "id": "651eb42049960d00017c94f1", "name": "Calzas de cota de malla silenciada" },
-  { "id": "651eb48249960d00017c94f3", "name": "Cota de malla silenciada" },
-  { "id": "651eb4f249960d00017c94f4", "name": "Cofia de malla silenciada" },
-  { "id": "651eb55a49960d00017c94f5", "name": "Calzas de cota de malla silenciada v2" },
-  { "id": "651eb59249960d00017c94f6", "name": "Cota de malla silenciada v2" },
-  { "id": "651eb5e449960d00017c94f7", "name": "Cofia de malla silenciada v2" },
-  { "id": "651eb64449960d00017c94f8", "name": "Hoja del Buscagarganta" },
-  { "id": "651eb8dd49960d00017c94f9", "name": "Liber Chaotica" },
-  { "id": "651ff92d49960d00019bcbeb", "name": "Almizcle de jabalí" },
-  { "id": "651ff93d49960d00019bcbec", "name": "Poción del Canalpath" },
-  { "id": "651ff9a949960d00019bcbed", "name": "Amigo del libertino" },
-  { "id": "651ffa8e49960d00019bcbee", "name": "Brebaje de poder" },
-  { "id": "651ffb8449960d00019bcbef", "name": "Tónico capilar" },
-  { "id": "651ffc9b49960d00019bcbf0", "name": "Tónico de lucidez" },
-  { "id": "651ffd7d49960d0001b17c3b", "name": "Néctar de belleza" },
-  { "id": "651fff6349960d00019bcbf3", "name": "Néctar de veracidad" },
-  { "id": "651fffe249960d00019bcbf4", "name": "Néctar de vitalidad" },
-  { "id": "6520001649960d00019bcbf5", "name": "Panacea Universalis" },
-  { "id": "6520010b49960d0001d1e43b", "name": "Brebaje de potencia" },
-  { "id": "6520016e49960d0001d1e43c", "name": "Poción de vuelo v2" },
-  { "id": "6520021749960d0001d1e43d", "name": "Poción de fortuna" },
-  { "id": "6520026f49960d0001d1e43e", "name": "Poción de invisibilidad" },
-  { "id": "652004a849960d00019bcbf6", "name": "Dreamwine" },
-  { "id": "652012db49960d0001346eb5", "name": "Yelmo de gromril" },
-  { "id": "6520142249960d0001346eb7", "name": "Yelmo de gromril v2" },
-  { "id": "652015eb49960d0001346eb8", "name": "Daga mágica" },
-  { "id": "6520359d49960d0001346ebb", "name": "Catalejo encantado" },
-  { "id": "652035db49960d0001346ebc", "name": "Chaqueta de piel de Jarl" },
-  { "id": "6520364d49960d0001346ebd", "name": "Disco lunar de Roth" },
-  { "id": "652316c449960d00019a7f90", "name": "Capa de plumas" },
-  { "id": "6523180f49960d00019a7f91", "name": "Espada de la Plaga" },
-  { "id": "65514de249960d00015ca2fa", "name": "Elixir ameliorativo" },
-  { "id": "65514ee749960d00015ca2fc", "name": "Filtro de concentración" },
-  { "id": "65514f8549960d00015ca2fd", "name": "Cordial de Katya" },
-  { "id": "6551502c49960d00015ca2ff", "name": "Licor de la suerte" },
-  { "id": "6551515549960d00015ca300", "name": "La maravillosa mezcla medicinal" },
-  { "id": "6551520c49960d00015ca301", "name": "Restaurador reactivo" },
-  { "id": "6551529249960d00015ca302", "name": "Tónico de visión extraordinaria" },
-  { "id": "65529df449960d00015ca31b", "name": "Solvente de bezoar" },
-  { "id": "65529e1d49960d00015ca31c", "name": "Bloodblind" },
-  { "id": "6553fd5849960d0001ceb9af", "name": "Carroburg Fire" },
-  { "id": "6554019249960d0001ceb9b1", "name": "Clearmind" },
-  { "id": "655402ad49960d0001ceb9b2", "name": "Flesh Blister" },
-  { "id": "6555321549960d0001d0f7b7", "name": "Escudo de forja" },
-  { "id": "6555339549960d0001d0f7b8", "name": "Último suspiro" },
-  { "id": "6555349149960d0001d0f7b9", "name": "Fuego líquido" },
-  { "id": "6555384449960d0001d0f7bc", "name": "Sueño largo" },
-  { "id": "6555396249960d0001d0f7bd", "name": "Cura de Laurek" },
-  { "id": "6555422349960d0001d0f7c1", "name": "Furia de Preyton" },
-  { "id": "655542b949960d0001d0f7c2", "name": "Razorburn" },
-  { "id": "655543ee49960d0001d0f7c4", "name": "Licor de serpiente vidente" },
-  { "id": "65592fd149960d0001acc287", "name": "Spite" },
-  { "id": "6559309249960d0001acc288", "name": "Guardia del ciervo" },
-  { "id": "6559311c49960d0001acc289", "name": "Tide Blood" },
-  { "id": "6559322049960d0001acc28a", "name": "Treemeld" },
-  { "id": "655932fb49960d0001acc28b", "name": "Ácido de trol" },
-  { "id": "6559347449960d0001acc28c", "name": "Tintura de dos cabezas" },
-  { "id": "655935aa49960d0001acc28e", "name": "Polvo vena" },
-  { "id": "6559372c49960d0001acc28f", "name": "Wheeze" },
-  { "id": "6559383b49960d0001acc290", "name": "Witchbane" },
-  { "id": "6559395949960d0001acc291", "name": "Beso del wyvern" },
-  { "id": "6559d9d849960d0001acc29a", "name": "Hoja Warp" },
-  { "id": "655a410049960d0001acc2bc", "name": "Daga mágica - copia" },
-  { "id": "655a411249960d0001acc2bd", "name": "Eagle Shank" },
-  { "id": "655a427549960d0001acc2be", "name": "Daga caída" },
-  { "id": "655a439449960d0001acc2bf", "name": "Hoja con empuñadura de cuerno" },
-  { "id": "655a446849960d0001acc2c0", "name": "Hoja con empuñadura de cuerno - sangrante" },
-  { "id": "655a44d949960d0001acc2c1", "name": "Peto Leviatán" },
-  { "id": "655a45a049960d0001acc2c2", "name": "Grebas de placa Leviatán" },
-  { "id": "655a462949960d0001acc2c3", "name": "Yelmo Leviatán" },
-  { "id": "655a509f49960d0001acc2c4", "name": "Flecha con plumaje de grifo" },
-  { "id": "655a516949960d0001acc2c6", "name": "Virote con plumaje de grifo" },
-  { "id": "655a537f49960d0001acc2c7", "name": "Savia de Tregara" },
-  { "id": "655a544949960d0001acc2c8", "name": "Virote con puntas de esquirla" },
-  { "id": "655a54b849960d0001acc2c9", "name": "Flecha con puntas de esquirla" },
-  { "id": "655a759c49960d0001acc2ce", "name": "Triturador de huesos" },
-  { "id": "655a764949960d0001acc2cf", "name": "Espada del silencio" },
-  { "id": "655a778349960d0001acc2d0", "name": "Daga del silencio" },
-  { "id": "655a787d49960d0001acc2d1", "name": "Wightseer" },
-  { "id": "655a793749960d0001acc2d2", "name": "Guantes del estrangulador" },
-  { "id": "655a795149960d0001acc2d3", "name": "Wulfshawl" },
-  { "id": "655a7b0349960d0001acc2d5", "name": "El último brindis" },
-  { "id": "655a7c0a49960d0001acc2d6", "name": "La piedra sedienta" },
-  { "id": "6643c6eb49960d000155733e", "name": "Taller - Magia" },
-  { "id": "6643c74b49960d000155733f", "name": "Biblioteca - Magia" },
-  { "id": "6643d69c49960d0001557341", "name": "Miasma encantado" },
-  { "id": "6643d87e49960d0001557342", "name": "Vial de Schlaf" },
-  { "id": "6646fc0349960d00019aeda5", "name": "Skitter" },
-  { "id": "6646fc5649960d00019aeda6", "name": "Mayal-incensario" },
-  { "id": "66478fbc49960d0001694c80", "name": "Bala encantada y pólvora" },
-  { "id": "6664167f49960d0001e73ac9", "name": "Dangly Wotnotz" },
-  { "id": "6664642a49960d0001359d5a", "name": "Efigie de Gork" },
-  { "id": "6664645949960d0001359d5b", "name": "Efigie de Mork" },
-  { "id": "666464f949960d0001359d5c", "name": "Amuleto verde brillante" },
-  { "id": "6664659a49960d0001359d5d", "name": "Bastón de cobre" },
-  { "id": "6664677149960d0001359d5e", "name": "Bastón de chamán" },
-  { "id": "66646be649960d0001359d5f", "name": "Setas de chamán" },
-  { "id": "67180ecc49960d0001f4573f", "name": "Peto de gromril" },
-  { "id": "6718102b49960d0001f45740", "name": "Yelmo abierto de gromril" },
-  { "id": "671810bc49960d0001f45741", "name": "Brazales de gromril" },
-  { "id": "6718113149960d0001f45742", "name": "Grebas de gromril" },
-  { "id": "671811a949960d0001f45743", "name": "Yelmo de gromril v3" },
-  { "id": "6718122549960d0001f45744", "name": "Falda de malla" },
-  { "id": "6718128249960d0001f45745", "name": "Yelmo abierto de minero" },
-  { "id": "671aa9fe49960d0001fac3ac", "name": "Hacha enana" },
-  { "id": "671aaa2f49960d0001fac3ae", "name": "Martillo de guerra enano" },
-  { "id": "671aab8049960d0001fac3af", "name": "Hojas giratorias de la muerte" },
-  { "id": "671aac7749960d0001fac3b0", "name": "Gran hacha enana" },
-  { "id": "671aae7649960d0001fac3b1", "name": "Gran martillo enano" },
-  { "id": "671aaee749960d0001fac3b2", "name": "Pico enano" },
-  { "id": "671ab1f049960d0001c3284f", "name": "Taladro de vapor" },
-  { "id": "671ab2c449960d0001c32850", "name": "Hacha de engranaje" },
-  { "id": "671ab3b449960d0001c32851", "name": "Guantelete de vapor" },
-  { "id": "671c02ab49960d0001e0022b", "name": "Pistola de mano enana v2" },
-  { "id": "671c042549960d0001e0022c", "name": "Pistola enana v2" },
-  { "id": "671c05fc49960d0001e0022d", "name": "Ballesta enana v2" },
-  { "id": "671c08f349960d0001e00230", "name": "Drakegun" },
-  { "id": "671c0a6f49960d0001e00231", "name": "Torpedo Trollhammer" },
-  { "id": "671c0e8b49960d0001e00232", "name": "Pistola de mano enana repetidora" },
-  { "id": "671c106049960d0001e00234", "name": "Pistola Drakefire v2" },
-  { "id": "671c137549960d0001e00236", "name": "Grudge-raker" },
-  { "id": "671cef6749960d0001648a08", "name": "Carga explosiva" },
-  { "id": "671cf21b49960d0001648a09", "name": "Bomba Cinderblast v3" },
-  { "id": "671cf41e49960d0001648a0a", "name": "Hacha arrojadiza enana" },
-  { "id": "671cf90f49960d0001648a0c", "name": "Candelabro" },
-  { "id": "671cf9cd49960d0001648a0d", "name": "Brasero" },
-  { "id": "671d08ae49960d000159f3b6", "name": "Estandarte de batalla" },
-  { "id": "671d08b549960d000159f3b7", "name": "Láminas de papel metálico" },
-  { "id": "671d093a49960d000159f3b8", "name": "Registro del contador" },
-  { "id": "671d09cb49960d000159f3b9", "name": "Herramientas de oficio - Cervecero" },
-  { "id": "671d0a4149960d000159f3ba", "name": "Herramientas de oficio - Albañil" },
-  { "id": "671d0abb49960d000159f3bb", "name": "Tableta de piedra" },
-  { "id": "671d0afb49960d000159f3bc", "name": "Taller - Cervecero" },
-  { "id": "671d0b4349960d000159f3bd", "name": "Taller - Albañil" },
-  { "id": "671d0c4a49960d000159f3be", "name": "Plataforma escudo" },
-  { "id": "671d0cf849960d000159f3bf", "name": "Piedra del juramento" },
-  { "id": "671d120449960d000159f3c2", "name": "Yunque del Destino" },
-  { "id": "676e695849960d0001cf1287", "name": "Periaptio ámbar" },
-  { "id": "676e6b7149960d0001cf1288", "name": "Bolsa de semillas de Tarrabeth" },
-  { "id": "676e6caf49960d0001cf1289", "name": "Bolsa de hollín" },
-  { "id": "676e6d3049960d0001cf128a", "name": "Caltrops (set de 12)" },
-  { "id": "676e6e9249960d0001cf128b", "name": "Crampón (set de 2)" },
-  { "id": "676e806749960d0001441dda", "name": "Cortavidrios" },
-  { "id": "67717fc049960d0001c95565", "name": "Periscopio" },
-  { "id": "6771804649960d0001c95566", "name": "Bomba de humo" },
-  { "id": "677180f449960d0001c95567", "name": "Mummit de acero" },
-  { "id": "6771820649960d0001c95568", "name": "Palo telescópico" },
-  { "id": "6772524a49960d00012259c9", "name": "Ropa de cazador" },
-  { "id": "67dda19249960d0001be2d0b", "name": "Peto de dragón" },
-  { "id": "67dddaa749960d0001be2d19", "name": "Yelmo abierto de dragón" },
-  { "id": "67dddc4149960d0001be2d1b", "name": "Brazales de dragón" },
-  { "id": "67ddde0549960d0001be2d1c", "name": "Grebas de placa de dragón" },
-  { "id": "67dddfb149960d0001be2d1f", "name": "Yelmo de dragón" },
-  { "id": "67dde21149960d0001be2d20", "name": "Capa de piel de León Blanco" },
-  { "id": "67ddeaf249960d0001be2d22", "name": "Peto de Ithilmar" },
-  { "id": "67ddeb9549960d0001be2d23", "name": "Yelmo abierto de Ithilmar" },
-  { "id": "67ddecd149960d0001be2d24", "name": "Brazales de Ithilmar" },
-  { "id": "67dded0f49960d0001be2d25", "name": "Grebas de placa de Ithilmar" },
-  { "id": "67dded5b49960d0001be2d26", "name": "Yelmo de Ithilmar" },
-  { "id": "67ddede149960d0001be2d27", "name": "Yelmo Ithiltaen" },
-  { "id": "67e07e2249960d00011d512a", "name": "Espada élfica superior" },
-  { "id": "67e07f1b49960d00011d512b", "name": "Daga élfica superior" },
-  { "id": "67e07fd149960d00011d512c", "name": "Escudo élfico superior" },
-  { "id": "67e0804449960d00011d512d", "name": "Lanza de caballería élfica superior" },
-  { "id": "67e0810849960d00011d512e", "name": "Alabarda élfica superior" },
-  { "id": "67e081e149960d00011d512f", "name": "Lanza élfica superior" },
-  { "id": "67e0826649960d00011d5130", "name": "Gran hacha élfica superior" },
-  { "id": "67e0830249960d00011d5131", "name": "Greatsword of Hoeth" },
-  { "id": "67e133e949960d00011b8840", "name": "Heartleaf" },
-  { "id": "67e2762049960d00011b8863", "name": "Vino de Narinocha" },
-  { "id": "67e2771749960d00011b8864", "name": "Extracto de raíz solar, vial" },
-  { "id": "67e277d549960d00011b8865", "name": "Paliativo viridescente" },
-  { "id": "67e2952d49960d00011b886a", "name": "Aethyrolabe" },
-  { "id": "67e2959949960d00011b886b", "name": "Pluma del Fénix Flamespyre" },
-  { "id": "67e295f349960d00011b886c", "name": "Pluma del Fénix Frostheart" },
-  { "id": "67e2965e49960d00011b886d", "name": "Bastón de Nightelm" },
-  { "id": "67e296cd49960d00011b886e", "name": "Bastón del bosque eterno" },
-  { "id": "67e2971d49960d00011b886f", "name": "Wayshard" },
-  { "id": "6815e35f49960d000122f6db", "name": "Amuleto de Warpstone" }
+  {
+    "id": "5cae05078f45723008d261c5",
+    "name": "Licencia gremial",
+    "description": "Documento impreso con el sello oficial del gremio y la firma del maestro gremial local. No se compra: el gremio lo concede conforme a sus leyes y tradiciones.",
+    "page": "p. 304-305"
+  },
+  {
+    "id": "5ced97f31e0d2244e8c36bb4",
+    "name": "Capa con capucha",
+    "page": "p. 81",
+    "description": "Capa provista de una capucha para resguardarse de la intemperie."
+  },
+  {
+    "id": "5cae0263d4ed520c149ac168",
+    "name": "Herramientas de oficio - Boticario",
+    "description": "Almirez y mano, cucharillas, frascos y una balanza con sus pesas.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5c48f45c0972393f20ee03bb",
+    "name": "Daga",
+    "description": "Más mortífera que un cuchillo. Una espada rota puede contar como daga; si la empuñadura no está intacta, adquiere el Defecto Peligrosa.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cec1567494e843e34d7dbd8",
+    "name": "Arco corto",
+    "description": "El menor de los arcos corrientes del Viejo Mundo.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cec12be494e843e34d7dbd3",
+    "name": "Mayal militar",
+    "description": "Versión pesada del mayal, de la categoría de dos manos.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cec1f0e494e843e34d7dbe0",
+    "name": "Pistola de repetición",
+    "description": "Arma de Ingeniería con una reserva de 4 disparos antes de la siguiente Recarga.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cebd263e1eba33c449de818",
+    "name": "Florete",
+    "description": "Espada de esgrima ligera y flexible, propia de las salas de entrenamiento.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebf025278f085164e0377a",
+    "name": "Bala de plomo",
+    "description": "Munición de plomo del grupo Hondas.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5d053b278aad573d687f2282",
+    "name": "Martillo de guerra (dos manos)",
+    "description": "Martillo de combate del grupo de armas a dos manos.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5f1cb495f3230369ab4eb3d3",
+    "name": "Ropa fina",
+    "page": "p. 37",
+    "description": "Prendas de confección esmerada, dignas de alguien de Estatus elevado."
+  },
+  {
+    "id": "5f5fad29807c850c3dcd01c7",
+    "name": "Palanqueta",
+    "description": "Palanca corta que facilita abrir objetos atascados.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fc7da807c850c3dcd01c8",
+    "name": "Maza",
+    "description": "Pequeño mazo de madera propio de los juzgados y las subastas.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe5af807c850c3dcd01ca",
+    "name": "Ganzúas",
+    "description": "Surtido de herramientas que permite usar Forzar cerraduras sin penalizadores.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe83313ccf32ae905fca7",
+    "name": "Sierra",
+    "description": "Herramienta de carpintería para cortar madera.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe93cbec9ed3804581749",
+    "name": "Pala",
+    "description": "Herramienta de trabajo para cavar y mover tierra.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f63e27c807c850c3dcd01df",
+    "name": "Cerilla",
+    "description": "Una sola cerilla.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e35313ccf32ae905fcbe",
+    "name": "Cuenco",
+    "description": "Recipiente hondo para servir la comida.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cebd49ce1eba33c449de81b",
+    "name": "Puño americano",
+    "description": "Accesorio del grupo Pelea. En una población, su creación se resuelve con un Chequeo Prolongado Desafiante (+0) de Oficio (carpintero, ingeniero, herrero, sastre o curtidor) que requiere 10 NE.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cec1535494e843e34d7dbd7",
+    "name": "Arco",
+    "description": "Arco de tamaño corriente.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5ced99ab1e0d2244e8c36bb6",
+    "name": "Bandolera",
+    "description": "Bolsa que cuenta como objeto puesto cuando se lleva al hombro.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5cec15ef494e843e34d7dbd9",
+    "name": "Pistola ballesta",
+    "description": "Versión en miniatura de la ballesta.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb08b84e29b5d32d78f91",
+    "name": "Bolsa",
+    "description": "Pequeña bolsa para guardar efectos personales.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f1cb4f7a8f44dc4bcf1275c",
+    "name": "Pinzas",
+    "description": "Utensilio pequeño para sujetar objetos diminutos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5e981fbec9ed380458173c",
+    "name": "Aguja",
+    "description": "Alfiler metálico para recoger el cabello.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5face0807c850c3dcd01c6",
+    "name": "Cincel",
+    "description": "Herramienta para labrar madera.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe73c13ccf32ae905fca5",
+    "name": "Pértiga (3 yardas)",
+    "description": "Vara larga para impulsar embarcaciones. Cuenta como arma improvisada.",
+    "page": "p. 303-304"
+  },
+  {
+    "id": "5f63dad7807c850c3dcd01db",
+    "name": "Carboncillo",
+    "description": "Barrita de carbón para dibujar o hacer marcas.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e33d807c850c3dcd01e2",
+    "name": "Plato",
+    "description": "Un plato individual para la mesa.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cae06bb8f45723008d261c8",
+    "name": "Libro en blanco",
+    "page": "p. 54",
+    "description": "Volumen de páginas sin escribir."
+  },
+  {
+    "id": "5cebe17de1eba33c449de828",
+    "name": "Flecha élfica",
+    "description": "Munición de factura élfica para el grupo Arcos.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5c4d8c5006c6ff1920c3924e",
+    "name": "Arco largo",
+    "description": "Arco de gran tamaño.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cec1c62494e843e34d7dbdc",
+    "name": "Arma corta de repetición",
+    "description": "Arma de Ingeniería con 4 disparos disponibles antes de la siguiente Recarga.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cebccc1e1eba33c449de815",
+    "name": "Escudo (grande)",
+    "description": "Escudo de gran tamaño, de protección superior al modelo corriente.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebd2fde1eba33c449de819",
+    "name": "Espada ropera",
+    "description": "Espada larga, ligera y esbelta del grupo Esgrima.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebd333e1eba33c449de81a",
+    "name": "Sin armas",
+    "description": "Perfil de combate de los propios puños del personaje.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d0535b18aad573d687f2281",
+    "name": "Pico",
+    "description": "Versión de combate del pico de los mineros.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d18fb14eeb0ed74f060f698",
+    "name": "Látigo",
+    "description": "Arma del grupo Enmarañantes.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb80ea8f44dc4bcf12762",
+    "name": "Máscara",
+    "description": "Accesorio que oculta el rostro de quien lo lleva.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e98e6bec9ed380458173d",
+    "name": "Símbolo religioso",
+    "description": "Pequeño emblema de culto de unas pocas pulgadas.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e9a37807c850c3dcd01c0",
+    "name": "Anillo de sello",
+    "description": "Sortija de oro con un sello grabado, propia de nobles y altos cargos gremiales.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e9afcbec9ed380458173e",
+    "name": "Uniforme",
+    "description": "Atuendo oficial de la guardia, el ejército o una institución similar.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e9b3413ccf32ae905fc97",
+    "name": "Bastón de paseo",
+    "description": "Bastón de madera pulida, símbolo de posición social entre los burgueses acomodados.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fc6f1bec9ed3804581742",
+    "name": "Material de disfraz",
+    "description": "Pelucas, maquillaje y otros accesorios para 4 disfraces, además de cera, sangre falsa y prótesis para actores.",
+    "page": "p. 303-304"
+  },
+  {
+    "id": "5f5fe66913ccf32ae905fca4",
+    "name": "Brocha de pintar",
+    "description": "Brocha para aplicar pintura.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f63e1bf13ccf32ae905fcbd",
+    "name": "Linterna",
+    "description": "Consume aceite e ilumina hasta 20 yardas.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f63e36dbec9ed380458175f",
+    "name": "Harapos",
+    "description": "Retales de ropa gastada y hecha jirones.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cae05e18f45723008d261c7",
+    "name": "Documentos del cargo",
+    "aliases": ["Despacho de nombramiento"],
+    "page": "p. 54",
+    "description": "Documentos que acreditan el cargo conferido al portador."
+  },
+  {
+    "id": "5cae070c8f45723008d261c9",
+    "name": "Almirez y mano",
+    "description": "Juego de mortero y mano para triturar ingredientes.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5cebcc1ce1eba33c449de813",
+    "name": "Escudo",
+    "description": "Escudo de tamaño corriente.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebceaae1eba33c449de817",
+    "name": "Lanza de caballería",
+    "description": "Arma de caballería. Si el personaje ataca sin Cargar, cuenta como arma improvisada (Daño BF + 1, Inofensiva).",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d052e818aad573d687f227c",
+    "name": "Lanza",
+    "description": "Arma de asta larga y puntiaguda.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5f1cb70aa8f44dc4bcf12760",
+    "name": "Frasco de licor",
+    "page": "p. 88",
+    "description": "Frasco lleno de una bebida de alta graduación."
+  },
+  {
+    "id": "5f1cb7a6f3230369ab4eb3d7",
+    "name": "Cerilla",
+    "description": "Una cerilla suelta.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f5fe7ce807c850c3dcd01cc",
+    "name": "Rastrillo",
+    "description": "Apero para recoger hojas y otros restos vegetales.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f62823913ccf32ae905fcaf",
+    "name": "Saco",
+    "description": "Hace falta una mano para transportarlo.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f62835dbec9ed380458174d",
+    "name": "Odre",
+    "description": "Recipiente de viaje con capacidad para 1 galón de líquido.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f628c29bec9ed3804581756",
+    "name": "Saco de dormir",
+    "description": "Durante el descanso, concede +20 a los Chequeos de Aguante para resistir el frío.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f628c3d13ccf32ae905fcb3",
+    "name": "Manta",
+    "description": "Manta sencilla para abrigarse.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63deb013ccf32ae905fcba",
+    "name": "Dados",
+    "description": "Dados de juego y de apuestas.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e2c1807c850c3dcd01e0",
+    "name": "Sartén",
+    "description": "Utensilio de cocina de fondo plano.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f652ff8807c850c3dcd01ea",
+    "name": "Delicia de Ranald",
+    "description": "Estimulante muy adictivo. Durante 3 horas otorga +1 al Movimiento y +10 a Habilidad de armas, Fuerza, Resistencia y Agilidad. Después, durante 1 día, impone −2 al Movimiento y −20 a esos cuatro Atributos.",
+    "page": "p. 306"
+  },
+  {
+    "id": "5f67cf2613ccf32ae905fcc9",
+    "name": "Salicornia",
+    "description": "Hierba de bosques mixtos que se encuentra en otoño e invierno. Su aroma elimina 1 Estado de Aturdido. Dosis: 1 por encuentro. En Ulthuan cuesta 4 chelines.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cebf205278f085164e0377d",
+    "name": "Chaleco de cuero",
+    "description": "Prenda ceñida de cuero sin mangas que protege el Cuerpo.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cebf052278f085164e0377b",
+    "name": "Bala de piedra",
+    "description": "Munición de piedra del grupo Hondas.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5d0535038aad573d687f2280",
+    "name": "Gran hacha",
+    "description": "Hacha de batalla de gran tamaño del grupo de dos manos.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d055407c1833948c8902a61",
+    "name": "Cota de malla",
+    "description": "Protege el Cuerpo y los Brazos. Llevar malla impone −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d1901c9eeb0ed74f060f6a0",
+    "name": "Piedra",
+    "description": "Piedra corriente con perfil de arma arrojadiza.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d190258eeb0ed74f060f6a2",
+    "name": "Cuchillo arrojadizo",
+    "description": "Cuchillo del grupo Arrojadizas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f5e9738bec9ed380458173b",
+    "name": "Atuendo cortesano (sirviente)",
+    "description": "Traje ceremonial de los criados de una casa noble. Cuesta la mitad que el atuendo de sus señores.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fac28bec9ed3804581741",
+    "name": "Botiquín contra venenos",
+    "description": "Contiene un cuchillo pequeño, hierbas y un frasco de sanguijuelas. Un Chequeo de Sanar con éxito elimina todos los Estados de Envenenado. El tratamiento lleva al menos 2 Asaltos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f62827613ccf32ae905fcb0",
+    "name": "Saco grande",
+    "description": "Requiere una mano para llevarlo, o las dos si está lleno.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f63e2e6bec9ed380458175e",
+    "name": "Pipa y tabaco",
+    "description": "Pipa de madera acompañada de una bolsa de tabaco.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e411807c850c3dcd01e4",
+    "name": "Tienda de campaña grande",
+    "description": "Caben 8 personas. Cuesta el doble que una mediana y tiene Impedimenta 4.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5f7e33a10b897cde2e2a44c5",
+    "name": "Pierna postiza",
+    "description": "Permite ignorar 1 punto de Movimiento perdido por la amputación. Por 100 PX recuperas otro punto y por 200 PX adicionales vuelves a poder usar Esquivar mientras lleves la prótesis.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f7e3557858a5c563c88f483",
+    "name": "Garfio",
+    "description": "Sustituye a una mano. Cada 100 PX reducen en 5 el penalizador de −20 a los Chequeos que requieren ambas manos; con 400 PX desaparece. En Combate cerrado cuenta como daga.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cebce53e1eba33c449de816",
+    "name": "Martillo de caballería",
+    "description": "Martillo propio de jinetes. A pie se aplica la Habilidad Cuerpo a cuerpo (a dos manos).",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebdfe0e1eba33c449de826",
+    "name": "Balas pequeñas y pólvora",
+    "description": "Munición menuda de pólvora negra. Una docena de balas pequeñas cuenta como un disparo.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5d18faddeeb0ed74f060f697",
+    "name": "Lazo",
+    "description": "Lazada de cuerda del grupo Enmarañantes.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d190154eeb0ed74f060f69e",
+    "name": "Dardo",
+    "description": "Proyectil ligero del grupo Arrojadizas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d190199eeb0ed74f060f69f",
+    "name": "Jabalina",
+    "description": "Lanza ligera del grupo Arrojadizas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d190215eeb0ed74f060f6a1",
+    "name": "Hacha arrojadiza",
+    "description": "Variante de hacha del grupo Arrojadizas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f5fa7ec13ccf32ae905fc9a",
+    "name": "Libro - Derecho",
+    "description": "Tratado sobre las leyes de una región concreta, que pueden diferir mucho de las vecinas.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fc890bec9ed3804581745",
+    "name": "Llave",
+    "description": "Llave pequeña para una cerradura determinada.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe9a3807c850c3dcd01cd",
+    "name": "Escarpia",
+    "description": "Clavo grueso de gran tamaño.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f6280e2807c850c3dcd01d0",
+    "name": "Barrilete",
+    "description": "Barril pequeño con capacidad para 10 galones de líquido.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f62888d13ccf32ae905fcb2",
+    "name": "Taller - Artista",
+    "description": "Suele disponer de caballetes, pedestales y reservas de lienzos, piedra o arcilla.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f62894fbec9ed3804581753",
+    "name": "Taller - Físico",
+    "description": "Incluye láminas anatómicas, instrumental variado y una mesa de operaciones.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f628b49807c850c3dcd01d7",
+    "name": "Pelota",
+    "description": "Pelota pequeña para juegos.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f652b8613ccf32ae905fcc1",
+    "name": "Setas rúsulas de la locura",
+    "description": "Hongos alucinógenos de los fanáticos goblins. Mientras se mastican y durante 2d10 minutos más, otorgan +10 a Fuerza, +4 Heridas y el Talento Frenesí. Al disiparse el efecto se pierden 1d10 Heridas. Quienes no sean pieles verdes deben superar además un Chequeo Desafiante (+0) de Aguante o contraer una Infección menor.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f7e32d40b897cde2e2a44c4",
+    "name": "Ojo postizo",
+    "description": "Prótesis ocular de madera o vidrio pulido, popular entre los ricos.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5c7c471aa5bf011060938b64",
+    "name": "Mochila",
+    "description": "Cuenta como objeto puesto cuando se lleva a la espalda.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5cebdfaee1eba33c449de825",
+    "name": "Munición improvisada y pólvora",
+    "description": "Munición de fortuna para el perfil del trabuco.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5cebdf64e1eba33c449de824",
+    "name": "Bala y pólvora",
+    "description": "Munición corriente de la mayoría de las pistolas y arcabuces del Imperio.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5d055442c1833948c8902a62",
+    "name": "Cofia de malla",
+    "description": "Protege la Cabeza e impone −10 a Percepción. Llevar malla impone además −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d05548ec1833948c8902a63",
+    "name": "Camisote de malla",
+    "description": "Protege el Cuerpo, pero no los Brazos. Llevar malla impone −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5f1cb24ff3230369ab4eb3d2",
+    "name": "Sombrero",
+    "description": "Sombrero sencillo. En las ciudades del Imperio, los de buena calidad son señal de Estatus.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f1cb5e5f3230369ab4eb3d4",
+    "name": "Raciones para 1 día",
+    "description": "Provisiones de viaje para alimentar a una persona durante un día.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e94a0bec9ed3804581739",
+    "name": "Abrigo",
+    "description": "Prenda bien confeccionada que protege de la intemperie y el frío extremo.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa9f8807c850c3dcd01c3",
+    "name": "Mapa",
+    "description": "Representación de una zona concreta y sus accidentes geográficos.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fac4d807c850c3dcd01c5",
+    "name": "Bichero",
+    "description": "Útil de barquero para mover y asegurar la carga.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fc76713ccf32ae905fca3",
+    "name": "Cepillo de suelo",
+    "description": "Cepillo mediano para fregar suelos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fc7fabec9ed3804581743",
+    "name": "Martillo",
+    "description": "Martillo de hierro de buena factura.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fc866bec9ed3804581744",
+    "name": "Espejo de mano",
+    "description": "Pequeño espejo de tocador bien acabado.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe613bec9ed3804581747",
+    "name": "Mopa",
+    "description": "Utensilio para limpiar el suelo.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f6282ce807c850c3dcd01d1",
+    "name": "Alforjas",
+    "description": "Par de bolsas para la silla de una montura.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f62840fbec9ed380458174f",
+    "name": "Barril de cerveza",
+    "description": "Contiene 3 galones. Volver a llenarlo cuesta 18 peniques.",
+    "page": "p. 302-303"
+  },
+  {
+    "id": "5f63e3f4807c850c3dcd01e3",
+    "name": "Tienda de campaña pequeña",
+    "description": "Caben 2 personas. Cuesta la mitad que una mediana y tiene Impedimenta 1.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5f7e359a22ba97ddb3707200",
+    "name": "Dientes de madera",
+    "description": "Dentadura tallada y a menudo pintada. Permite ignorar todos los penalizadores por pérdida de dientes.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cec19e2494e843e34d7dbdb",
+    "name": "Ballesta pesada",
+    "description": "Variante más grande y potente de la ballesta corriente.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cec17b9494e843e34d7dbda",
+    "name": "Ballesta",
+    "description": "Modelo corriente del grupo Ballestas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5cebd8f6e1eba33c449de822",
+    "name": "Arcabuz",
+    "description": "Arma de pólvora negra de dos manos y alcance medio.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d0534678aad573d687f227f",
+    "name": "Espada bastarda",
+    "description": "Espada larga de dos manos. Con Cuerpo a cuerpo (básicas) puede contar como arma de una mano, pero adquiere los Defectos Fatigosa y Lenta.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5f1cb68084e29b5d32d78f93",
+    "name": "Manta",
+    "description": "Manta para cubrirse durante el descanso.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f5e99b0807c850c3dcd01be",
+    "name": "Cetro",
+    "description": "Insignia reservada a los funcionarios de mayor rango.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa76f13ccf32ae905fc98",
+    "name": "Libro - Criptografía",
+    "description": "Obra sobre cifras, números y las matemáticas de la escritura secreta.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fac8b13ccf32ae905fc9e",
+    "name": "Escoba",
+    "description": "Utensilio doméstico para barrer.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fc6a013ccf32ae905fca1",
+    "name": "Muleta",
+    "description": "Apoyo de madera para caminar.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe9e1807c850c3dcd01ce",
+    "name": "Sello grabado",
+    "description": "Sello con una marca propia para autenticar documentos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f628766807c850c3dcd01d3",
+    "name": "Herramientas de oficio - Físico",
+    "description": "Incluyen agujas, material de sutura, vendas, escalpelos, espéculo y vinagre.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f63dc22bec9ed380458175a",
+    "name": "Baraja",
+    "description": "Juego completo de naipes.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e00d807c850c3dcd01dd",
+    "name": "Instrumento musical mediano",
+    "description": "Por ejemplo, una mandolina, una cornamusa o un tambor pequeño. Se aplican el precio y la Impedimenta normales.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5f63e39013ccf32ae905fcbf",
+    "name": "Soga (10 yardas)",
+    "description": "Tramo de cuerda de 10 yardas.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f6532f2bec9ed3804581764",
+    "name": "Raíz extraña",
+    "description": "Droga callejera del Imperio. Mientras se mastica y durante 1d10 × 10 minutos más, concede +10 a los Chequeos de Resistencia y Voluntad e impone −10 a los de Agilidad, Iniciativa e Inteligencia. Puedes sustituir un Chequeo de Augurio por uno Difícil (−20) de Inteligencia.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f67cd5213ccf32ae905fcc7",
+    "name": "Faxtoryll",
+    "description": "Hierba de montaña disponible en primavera. Su emplasto elimina todos los Estados de Sangrando sin Chequeo de Sanar. Dosis: 1 por Herida crítica. En Ulthuan es Escasa y cuesta 5 chelines.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cdf3bc430259922e8ea2105",
+    "name": "Arma de mano",
+    "description": "Arma de buena factura, de tamaño y longitud medios, como una espada o una maza.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5ced991f1e0d2244e8c36bb5",
+    "name": "Ropa de calidad",
+    "page": "p. 62",
+    "description": "Prendas bien confeccionadas, apropiadas para una persona de Estatus elevado."
+  },
+  {
+    "id": "5cae0438caa9af4f8c1cdff7",
+    "name": "Libro - Boticario",
+    "description": "Manual, por lo general manuscrito, que describe ingredientes y recetas de pociones.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5cec0ff5494e843e34d7dbd0",
+    "name": "Capacete de cuero",
+    "description": "Protección de cuero para la Cabeza.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5ced97d41e0d2244e8c36bb3",
+    "name": "Ropas",
+    "description": "Conjunto de prendas de uso diario.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5c7c443da6b076336840751a",
+    "name": "Virote",
+    "description": "Munición corriente del grupo Ballestas.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5cdf3c8f30259922e8ea2106",
+    "name": "Escudo (rodela)",
+    "description": "Escudo redondo de pequeño tamaño.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cec13d5494e843e34d7dbd5",
+    "name": "Rompespadas",
+    "description": "Daga de parada de gran tamaño con la Cualidad Atrapaespadas.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cebd53ce1eba33c449de81c",
+    "name": "Trabuco",
+    "description": "Arma de pólvora negra cuyo perfil admite balas pequeñas o munición improvisada.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d052e038aad573d687f227b",
+    "name": "Alabarda",
+    "description": "Arma de asta con hoja de hacha y punta.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d052fe88aad573d687f227e",
+    "name": "Bastón",
+    "description": "Vara de combate del grupo Armas de asta.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d0563eb0c9b325964a50d81",
+    "name": "Yelmo abierto",
+    "description": "Armadura de placas para la Cabeza. Impone −10 a Percepción y, por llevar placas, −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d0564ad0c9b325964a50d83",
+    "name": "Grebas",
+    "description": "Placas que protegen las Piernas. Su −10 a Movimiento silencioso se suma al −10 general por llevar placas.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d18ff63eeb0ed74f060f69c",
+    "name": "Bastón honda",
+    "description": "Variante de dos manos del grupo Hondas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb1cef3230369ab4eb3d1",
+    "name": "Capa",
+    "description": "Capa sin capucha que protege de la intemperie. Puede contar como arma de parada y tiene Fuerza 25 para los Chequeos de enmarañamiento.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e995013ccf32ae905fc96",
+    "name": "Ropajes",
+    "description": "Vestiduras ceremoniales propias de sacerdotes.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa98bbec9ed380458173f",
+    "name": "Folleto",
+    "description": "Impreso breve destinado a circular de mano en mano.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fe75a13ccf32ae905fca6",
+    "name": "Cálamo",
+    "description": "Pluma para escribir con tinta.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f62814f13ccf32ae905fcac",
+    "name": "Frasco",
+    "description": "Recipiente con capacidad para 1 pinta de líquido.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f6283b6bec9ed380458174e",
+    "name": "Botella de vino",
+    "description": "Vino embotellado para la mesa o el viaje.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f6288df807c850c3dcd01d5",
+    "name": "Taller - Ingeniero",
+    "description": "Suele contar con poleas, sogas, mesas de dibujo y otros útiles de ingeniería.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f628903807c850c3dcd01d6",
+    "name": "Taller - Herbolario",
+    "description": "Incluye tendederos de secado, coladores, embudos, cuencos y frascos.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f652cee807c850c3dcd01e8",
+    "name": "Raíz de mandrágora",
+    "description": "Calmante muy adictivo. Cada Asalto hay que superar un Chequeo de Voluntad para realizar una Acción o un Movimiento, a elegir. El Movimiento se reduce a la mitad y los Chequeos de Frialdad reciben +20. Dura mientras se mastica y 1d10 × 10 minutos más.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f67ccaabec9ed3804581767",
+    "name": "Raíz de la tierra",
+    "description": "Hierba de pradera disponible en verano. Anula los efectos de las Bubas de la peste negra y concede +10 a todos los Chequeos relativos a esta. Dosis: 1 al día. En Ulthuan es Común en vez de Escasa y vale 1 corona de oro.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f67cf5013ccf32ae905fcca",
+    "name": "Poción de vitalidad",
+    "description": "Elimina de inmediato todos los Estados de Fatigado. En Ulthuan es Común y cuesta 4 chelines.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f7e329022ba97ddb37071fe",
+    "name": "Parche de ojo",
+    "description": "Cubre la cuenca de un ojo perdido. A menudo está decorado.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cec1258494e843e34d7dbd2",
+    "name": "Mayal",
+    "description": "Arma articulada que da nombre al grupo Mayales.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d0564fb0c9b325964a50d84",
+    "name": "Yelmo",
+    "description": "Armadura cerrada de placas para la Cabeza. Impone −20 a Percepción y, por llevar placas, −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d18fb79eeb0ed74f060f699",
+    "name": "Bomba",
+    "description": "Proyectil del grupo Explosivas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d18ff2deeb0ed74f060f69b",
+    "name": "Honda",
+    "description": "Modelo corriente del grupo Hondas.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f5e942a807c850c3dcd01ba",
+    "name": "Botas",
+    "description": "Par de botas de calidad corriente.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa7c413ccf32ae905fc99",
+    "name": "Libro - Ingeniería",
+    "description": "Volumen de diseños y descripciones de mecanismos diversos.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fa84a13ccf32ae905fc9b",
+    "name": "Libro - Medicina",
+    "description": "Texto médico que suele incluir dibujos detallados de autopsias.",
+    "page": "p. 304-305"
+  },
+  {
+    "id": "5f5fc87e807c850c3dcd01c9",
+    "name": "Azada",
+    "description": "Apero agrícola para trabajar la tierra.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe80bbec9ed3804581748",
+    "name": "Lente de aumento",
+    "description": "Otorga +20 a los Chequeos de Leer y escribir para descifrar escritura diminuta o ilegible y +20 a los de Percepción para encontrar detalles pequeños, como compartimentos secretos.",
+    "page": "p. 303-304"
+  },
+  {
+    "id": "5f628b8cbec9ed3804581754",
+    "name": "Vendaje",
+    "description": "Con un Chequeo de Sanar o Destreza con éxito, elimina 1 Estado de Sangrando adicional.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f63da9b13ccf32ae905fcb6",
+    "name": "Tiza",
+    "description": "Trozo de tiza para escribir o marcar superficies.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63daf9807c850c3dcd01dc",
+    "name": "Cubertería",
+    "description": "Juego de cubiertos de mesa.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e087bec9ed380458175b",
+    "name": "Instrumento musical grande",
+    "description": "Un arpa, un laúd o un tambor grande, por ejemplo. Cuesta el doble que uno mediano y tiene Impedimenta 2.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5cae02a8d4ed520c149ac169",
+    "name": "Taller - Boticario",
+    "description": "Incluye quemadores de aceite y estantes llenos de hierbas, pociones y otros ingredientes.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5cec1352494e843e34d7dbd4",
+    "name": "Daga de guardamano",
+    "description": "Daga de parada para la mano secundaria. Sin la Habilidad Cuerpo a cuerpo (parada), cuenta como una daga corriente y pierde Defensiva.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5cfbf848f85c764dd8a5e90c",
+    "name": "Calzas de malla",
+    "description": "Protegen las Piernas. Llevar malla impone −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cebd726e1eba33c449de820",
+    "name": "Fusil largo de Hochland",
+    "description": "Arma de pólvora negra de largo alcance, célebre en la provincia de Hochland.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb129f3230369ab4eb3d0",
+    "name": "Material de escritura",
+    "description": "Cálamo, tintero y secante para escribir sobre pergamino.",
+    "page": "p. 303-304"
+  },
+  {
+    "id": "5f1cb2ee84e29b5d32d78f92",
+    "name": "Almuerzo",
+    "page": "p. 37",
+    "description": "Comida de mediodía que los burgueses llevan en una bolsa de bandolera como parte de sus accesorios iniciales."
+  },
+  {
+    "id": "5f1cb654f3230369ab4eb3d5",
+    "name": "Yesquero",
+    "description": "Estuche con los útiles necesarios para encender fuego.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f5e9617807c850c3dcd01bb",
+    "name": "Atuendo cortesano",
+    "description": "Traje ceremonial de la nobleza, adornado con encajes y otras galas.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5eaa0f807c850c3dcd01c1",
+    "name": "Libro - Magia",
+    "description": "Grimorio que contiene hechizos. Llevarlo sin licencia de los Colegios de Magia se castiga como herejía.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f62807513ccf32ae905fcab",
+    "name": "Barril",
+    "description": "Recipiente grande con capacidad para 32 galones de líquido.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f6281e713ccf32ae905fcae",
+    "name": "Pichel de peltre",
+    "description": "Jarra de cerveza de peltre con adornos.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f628656bec9ed3804581751",
+    "name": "Herramientas de oficio - Ingeniero",
+    "description": "Reloj de arena, vara de medir, mecha, compás de dibujo y escuadra, entre otros útiles.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f628837807c850c3dcd01d4",
+    "name": "Taller - Artesano",
+    "description": "El equipo depende del oficio. El carpintero dispone de tornos, cepillos y madera; el grabador, de troqueles y prensas; el herrero, de yunque, horno, estampas, mazos y lingotes.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f63dbe913ccf32ae905fcb7",
+    "name": "Lámpara de Davrich",
+    "description": "Obra del maestro ingeniero Davrich Stephansson para las minas de Reikland. Ilumina como una vela y brilla intensamente en presencia de grisú. Tras 1d10 Asaltos de exposición continua, el grisú explota.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f67cc20807c850c3dcd01f2",
+    "name": "Tónico digestivo",
+    "description": "Concede +20 a los Chequeos de recuperación de dolencias estomacales, como la diarrea galopante o la disentería. En Ulthuan cuesta 1 chelín.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f67cded807c850c3dcd01f3",
+    "name": "Emplasto curativo",
+    "description": "Cataplasma maloliente de hierbas comunes como la hoja de Sigmar, el tarrabeth y la valeriana. Evita la Infección menor de la Herida crítica tratada. En Ulthuan vale 5 chelines.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cebe13be1eba33c449de827",
+    "name": "Flecha",
+    "description": "Munición ordinaria del grupo Arcos.",
+    "page": "p. 296"
+  },
+  {
+    "id": "5cec1507494e843e34d7dbd6",
+    "name": "Arco élfico",
+    "description": "Arco largo de factura élfica.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5d052ef18aad573d687f227d",
+    "name": "Pica",
+    "description": "Lanza de longitud excepcional.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d190112eeb0ed74f060f69d",
+    "name": "Boleadoras",
+    "description": "Arma arrojadiza con la Cualidad Enmarañante.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb786f3230369ab4eb3d6",
+    "name": "Vela",
+    "description": "Encendida, ilumina hasta 10 yardas.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f1cb7fea8f44dc4bcf12761",
+    "name": "Capucha",
+    "description": "Prenda que cubre la cabeza y parte del rostro.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e96a4bec9ed380458173a",
+    "name": "Polvo facial",
+    "description": "Polvo blanco para maquillarse la cara.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e99d8807c850c3dcd01bf",
+    "name": "Zapatos",
+    "description": "Un par de zapatos de uso cotidiano.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fc73013ccf32ae905fca2",
+    "name": "Anzuelo",
+    "description": "Útil de pesca para la búsqueda de comida.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fea1dbec9ed380458174a",
+    "name": "Tenazas de acero",
+    "description": "Tenazas de acero de buena calidad.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fea5e13ccf32ae905fca9",
+    "name": "Telescopio",
+    "description": "Instrumento óptico que concede +20 a los Chequeos de Percepción para ver objetos lejanos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f63de0013ccf32ae905fcb8",
+    "name": "Cacerola",
+    "description": "Recipiente de cocina de buena calidad.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e32a807c850c3dcd01e1",
+    "name": "Cartel",
+    "description": "Rótulo destinado sobre todo a anuncios.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f7e345b22ba97ddb37071ff",
+    "name": "Nariz dorada",
+    "description": "Prótesis, por lo general de madera o cerámica, que permite ignorar la pérdida de Empatía por carecer de nariz.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5c7c467ca5f53948341b9b1b",
+    "name": "Coraza de cuero",
+    "description": "Armadura de cuero hervido para el Cuerpo.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d05637d0c9b325964a50d80",
+    "name": "Coraza",
+    "description": "Armadura de placas para el Cuerpo. Llevar placas impone −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5d190a676b4ccf7bc010990d",
+    "name": "Incendiaria",
+    "description": "Proyectil del grupo Explosivas. Cada objetivo afectado sufre 1 + NE Estados de Ardiendo.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5f1cb582a8f44dc4bcf1275f",
+    "name": "Peine",
+    "description": "Utensilio dentado para arreglarse el cabello.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5e956f13ccf32ae905fc95",
+    "name": "Disfraz",
+    "description": "Atuendo que representa una clase social, género, profesión, etnia o nacionalidad concretos.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5e97d5807c850c3dcd01bd",
+    "name": "Perfume",
+    "description": "Frasquito de esencia perfumada.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fabbc807c850c3dcd01c4",
+    "name": "Ábaco",
+    "description": "Instrumento de cuentas que facilita los cálculos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f6286a013ccf32ae905fcb1",
+    "name": "Herramientas de oficio - Herbolario",
+    "description": "Mortero y mano, cuchillitos, tijeras de podar y guantes.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f6286edbec9ed3804581752",
+    "name": "Herramientas de oficio - Navegante",
+    "description": "Suelen incluir cuadrante, astrolabio, cartas de navegación, brújula, reloj de arena y sonda.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f63dfb213ccf32ae905fcbc",
+    "name": "Garfio de abordaje",
+    "description": "Con una cuerda permite trepar por superficies que de otro modo serían inaccesibles.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f63e109bec9ed380458175c",
+    "name": "Aceite de lámpara",
+    "description": "Combustible para 4 horas de luz normal u 8 horas de llama baja, equivalente a una vela.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f652990807c850c3dcd01e7",
+    "name": "Loto negro",
+    "description": "Planta de las junglas de las Tierras del Sur. Si un ataque con este efecto inflige al menos 1 Herida, la víctima sufre 2 Estados de Envenenado, resistibles con un Chequeo Complicado (−10) de Aguante. En Ulthuan es Escaso en vez de Exótico y cuesta la mitad: 10 coronas de oro.",
+    "page": "p. 306-307"
+  },
+  {
+    "id": "5f67ce9013ccf32ae905fcc8",
+    "name": "Sombra nocturna",
+    "description": "Hierba otoñal de bosques de coníferas. Salvo que supere un Chequeo de Aguante, el personaje se duerme al cabo de 2 a 3 horas durante 1d10 + 4 horas. Dosis: 1 por persona. En Ulthuan es Escasa y cuesta 1 corona de oro.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cebf162278f085164e0377c",
+    "name": "Chaqueta de cuero",
+    "description": "Prenda de cuero que protege el Cuerpo y los Brazos.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cae07bc8f45723008d261ca",
+    "name": "Poción curativa",
+    "description": "Una vez por encuentro, si te queda al menos 1 Herida, recuperas de inmediato tantas Heridas como tu Bonificador por Resistencia. En Ulthuan es Común y cuesta 4 chelines.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cae03b0caa9af4f8c1cdff6",
+    "name": "Taller grande - Boticario",
+    "page": "p. 54",
+    "description": "Amplio taller con quemadores de aceite y estanterías repletas de hierbas, pociones e ingredientes."
+  },
+  {
+    "id": "5d0546bbf7530344908bb47a",
+    "name": "Zweihänder (mandoble)",
+    "description": "Gran espada de dos manos, también llamada mandoble.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5f1cb163a8f44dc4bcf1275b",
+    "name": "Pergamino",
+    "description": "Una hoja de pergamino para escribir.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5e93e613ccf32ae905fc94",
+    "name": "Amuleto",
+    "description": "Amuleto sencillo para llevar como adorno o talismán.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa8b513ccf32ae905fc9c",
+    "name": "Libro - Religión",
+    "description": "Obra de temática religiosa, uno de los tipos de libro más comunes del Imperio.",
+    "page": "p. 304-305"
+  },
+  {
+    "id": "5f5fabeb13ccf32ae905fc9d",
+    "name": "Trampa para animales",
+    "description": "Útil de caza para la búsqueda de comida.",
+    "page": "p. 303-304"
+  },
+  {
+    "id": "5f5facb213ccf32ae905fc9f",
+    "name": "Cubo",
+    "description": "Recipiente con asa, por lo general de madera.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe639807c850c3dcd01cb",
+    "name": "Clavo",
+    "description": "Un clavo de carpintería.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fe8e413ccf32ae905fca8",
+    "name": "Hoz",
+    "description": "Herramienta de siega de buena factura que también cuenta como arma de mano.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f628564bec9ed3804581750",
+    "name": "Herramientas de oficio - Artesano",
+    "description": "Varían según el oficio: el carpintero lleva martillo, clavos y sierra; el grabador, buriles, punzones, cera y ácido; el herrero, martillo y tenazas.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f652a5913ccf32ae905fcc0",
+    "name": "Rompecorazones",
+    "description": "Veneno inodoro e incoloro de la anfisbaena bicéfala y el escuerzo alado. Provoca 4 Estados de Envenenado salvo que se supere un Chequeo Complicado (−10) de Aguante.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5cebda76e1eba33c449de823",
+    "name": "Pistola",
+    "description": "Arma compacta de pólvora negra de una mano, con menor Recarga que el arcabuz.",
+    "page": "p. 295"
+  },
+  {
+    "id": "5c48f3ad0972393f20ee03ba",
+    "name": "Cuchillo",
+    "description": "Cuchillo de buena factura del grupo Básicas.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5d0564580c9b325964a50d82",
+    "name": "Brazales",
+    "description": "Armadura de placas para los Brazos. Llevar placas impone −10 a Movimiento silencioso.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5f5e9770807c850c3dcd01bc",
+    "name": "Guantes",
+    "description": "Par de guantes de calidad corriente.",
+    "page": "p. 302"
+  },
+  {
+    "id": "5f5fa725807c850c3dcd01c2",
+    "name": "Libro - Arte",
+    "description": "Puede contener obras de teatro, poemas y baladas o tratar sobre perspectiva, técnicas de escultura e iluminación.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f5fe5f5bec9ed3804581746",
+    "name": "Grilletes",
+    "description": "Sujetan las manos. Intentar zafarse causa 1 Herida y exige superar un Chequeo Muy difícil (−30) de Fuerza.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f62818f13ccf32ae905fcad",
+    "name": "Jarra",
+    "description": "Recipiente con capacidad para 1 galón de líquido.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f62860b807c850c3dcd01d2",
+    "name": "Herramientas de oficio - Artista",
+    "description": "Útiles de pintura y escultura, como pinceles, pinturas, cinceles, limas y espátulas.",
+    "page": "p. 305"
+  },
+  {
+    "id": "5f628be4bec9ed3804581755",
+    "name": "Bastón",
+    "description": "Pequeña porra cilíndrica.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63decf13ccf32ae905fcbb",
+    "name": "Muñeca",
+    "description": "Juguete de trapo con figura humana.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e267bec9ed380458175d",
+    "name": "Quinqué",
+    "description": "Sus postigos protegen la llama del viento y permiten ocultarla o enfocar la luz en un arco de 90°. Ilumina 20 yardas, o 30 si se enfoca.",
+    "page": "p. 308-309"
+  },
+  {
+    "id": "5f652ea9807c850c3dcd01e9",
+    "name": "Flor de luna",
+    "description": "Musgo de las hojas de los árboles de Laurelorn. A los elfos solo les concede +30 para resistir la peste negra. Las demás especies hacen un Chequeo Muy difícil (−30) de Voluntad. Con éxito reciben +20 a Frialdad y 1 Estado de Fatigado; si fallan, quedan Inconscientes. Dura 1d10 + 5 horas. Los físicos más caros lo usan como anestésico. En Ulthuan es Exótico y cuesta 7 coronas de oro.",
+    "page": "p. 306"
+  },
+  {
+    "id": "5f65312813ccf32ae905fcc2",
+    "name": "Saliva",
+    "description": "Alucinógeno de las sanguijuelas camaleónicas de las marismas del Imperio. Evoca visiones de seres queridos perdidos. Si fallas un Chequeo Muy difícil (−30) de Resistencia, te pierdes en una fantasía que describe el DJ durante 1d10 minutos.",
+    "page": "p. 307"
+  },
+  {
+    "id": "5f7e33d50b897cde2e2a44c6",
+    "name": "Pie postizo",
+    "description": "Cuesta la mitad que una pierna postiza. Anula 1 punto de Movimiento perdido por la amputación. Por 100 PX recuperas otro punto y por 200 PX adicionales vuelves a poder usar Esquivar mientras lleves la prótesis.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5cec0fca494e843e34d7dbcf",
+    "name": "Calzas de cuero",
+    "description": "Protección sencilla de cuero para las Piernas.",
+    "page": "p. 300"
+  },
+  {
+    "id": "5cec11d6494e843e34d7dbd1",
+    "name": "Mayal para grano",
+    "description": "Apero de trilla con perfil de combate del grupo Mayales.",
+    "page": "p. 294"
+  },
+  {
+    "id": "5f1cb54ca8f44dc4bcf1275e",
+    "name": "Limpiaorejas",
+    "description": "Pequeño utensilio de aseo para los oídos.",
+    "page": "p. 303"
+  },
+  {
+    "id": "5f5fa9bebec9ed3804581740",
+    "name": "Documento legal",
+    "description": "Escrito legal sencillo, como un testamento, un pagaré o una declaración de intenciones.",
+    "page": "p. 304"
+  },
+  {
+    "id": "5f628347bec9ed380458174c",
+    "name": "Estuche de pergaminos",
+    "description": "Protege los documentos enrollados durante el viaje.",
+    "page": "p. 301"
+  },
+  {
+    "id": "5f63da81bec9ed3804581759",
+    "name": "Lona embreada",
+    "description": "Pieza grande de lona impermeabilizada.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63de9b13ccf32ae905fcb9",
+    "name": "Copa",
+    "description": "Vaso de mesa con pie.",
+    "page": "p. 308"
+  },
+  {
+    "id": "5f63e041807c850c3dcd01de",
+    "name": "Instrumento musical pequeño",
+    "description": "Una flauta travesera, una flauta dulce o una pandereta, por ejemplo. Cuesta la mitad que uno mediano y tiene Impedimenta 0.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5f63e3cebec9ed3804581760",
+    "name": "Tienda de campaña mediana",
+    "description": "Da cobijo a 4 personas, aunque duermen algo apretadas.",
+    "page": "p. 309"
+  },
+  {
+    "id": "5f7e384722ba97ddb3707201",
+    "name": "Maravilla de la ingeniería",
+    "description": "Prótesis mecánica única, obra de un gremio de ingenieros. Anula todos los penalizadores por la pérdida de la parte sustituida. Una Herida crítica en la prótesis la rompe automáticamente. La reparación exige un especialista y cuesta al menos el 10 % del precio base, según los daños.",
+    "page": "p. 308"
+  },
+  {
+    "id": "636fb9ec0c40139be515aff3",
+    "name": "Hoja de guerra eonir",
+    "description": "Más ligera que sus equivalentes imperiales, esta hoja de los eonir destaca por su equilibrio, rapidez y precisión."
+  },
+  {
+    "id": "636fbad80c40139be515aff4",
+    "name": "Lanza eonir",
+    "description": "La lanza de los eonir es más ligera que la imperial y destaca por su Cualidad Perforante."
+  },
+  {
+    "id": "636fbbab338e71cc8b0fa735",
+    "name": "Madera salvaje",
+    "description": "Su asta de madera viva le confiere una rapidez insólita para su tamaño."
+  },
+  {
+    "id": "6370fa8a0c40139be515affb",
+    "name": "Hacha barbada",
+    "description": "Modelo enano muy extendido, célebre por su capacidad de desarmar al adversario."
+  },
+  {
+    "id": "6370fb370c40139be515affc",
+    "name": "Martillo enano",
+    "description": "Arma enana de contundencia proverbial en las guerras contra los orcos."
+  },
+  {
+    "id": "6370fd1b0c40139be515affd",
+    "name": "Hacha de matador",
+    "description": "Hacha enorme y temible, digna de un matador enano."
+  },
+  {
+    "id": "6371045a0c40139be515affe",
+    "name": "Cuchilla de la abuela",
+    "description": "Tan apreciada en la batalla como en la preparación del guiso de después."
+  },
+  {
+    "id": "6371050c0c40139be515afff",
+    "name": "Sartén de hierro",
+    "description": "Sartén pesada de hierro de buena calidad. En combate destaca por sus cualidades defensivas."
+  },
+  {
+    "id": "637106ab0c40139be515b000",
+    "name": "Arcabuz enano",
+    "description": "La factura de los artesanos enanos lo hace más fiable y mortífero que el modelo imperial."
+  },
+  {
+    "id": "6371076d0c40139be515b001",
+    "name": "Pistola enana",
+    "description": "Obra esmerada de los armeros enanos, más fiable y mortífera que su equivalente imperial."
+  },
+  {
+    "id": "6371091e0c40139be515b002",
+    "name": "Ballesta enana",
+    "description": "Los mejores artesanos enanos logran una precisión que supera por lo general la de las ballestas humanas."
+  },
+  {
+    "id": "63710a260c40139be515b003",
+    "name": "Pistola de fuego de draco",
+    "description": "Arma enana muy rara y poderosa cuyos impactos pueden causar el Estado de Ardiendo."
+  },
+  {
+    "id": "63710b5a0c40139be515b004",
+    "name": "Bomba de cenizas",
+    "description": "La devastadora explosión de este artefacto enano es temida en las guerras de los túneles."
+  },
+  {
+    "id": "63710e130c40139be515b005",
+    "name": "Jabalina de espino negro",
+    "description": "La madera de estos árboles retorcidos y malévolos rezuma sin cesar un veneno letal."
+  },
+  {
+    "id": "63711a290c40139be515b006",
+    "name": "Munición de fuego de draco",
+    "description": "Munición exclusiva y obligatoria de la pistola de fuego de draco. Con cualquier otro perfil de pólvora negra, cada ataque se resuelve como una Pifia con explosión."
+  },
+  {
+    "id": "63711ce90c40139be515b008",
+    "name": "Flechas de fuego estelar",
+    "description": "Talladas en madera del árbol de fuego estelar, suelen infligir el Estado de Ardiendo."
+  },
+  {
+    "id": "63711e170c40139be515b009",
+    "name": "Flechas de carcaj veloz",
+    "description": "Flechas élficas propias de los ataques de disparo múltiple."
+  },
+  {
+    "id": "63ac3e112a776ec46ea8301d",
+    "name": "Teodolito",
+    "description": "Instrumento que mide ángulos a gran distancia. Requiere Oficio (cartógrafo)."
+  },
+  {
+    "id": "63ac3ee72a776ec46ea8301e",
+    "name": "Pluma de avestruz",
+    "description": "Enorme pluma de una extraña ave de Arabia."
+  },
+  {
+    "id": "63ac3f622a776ec46ea8301f",
+    "name": "Brújula",
+    "description": "Brújula rudimentaria que concede +2 NE a los Chequeos de Orientación cuando importe saber dónde está el norte."
+  },
+  {
+    "id": "63ac3fd02a776ec46ea83020",
+    "name": "Bandolera de cuero",
+    "description": "Correa que cruza el pecho y de la que cuelgan numerosos recipientes pequeños."
+  },
+  {
+    "id": "63ac40f02a776ec46ea83021",
+    "name": "Mecha lenta (1 yarda)",
+    "description": "Accesorio de los perfiles de mecha del Imperio. El inventario descuenta 1 pie por hora."
+  },
+  {
+    "id": "63ac41bc2a776ec46ea83022",
+    "name": "Mecha (1 yarda)",
+    "description": "Accesorio consumible del equipo de pólvora negra. El perfil contempla un 5 % de fallos por cada 10 yardas."
+  },
+  {
+    "id": "63ac473f2a776ec46ea83023",
+    "name": "Cuerda de arco",
+    "description": "Pieza de repuesto del equipo de un arquero."
+  },
+  {
+    "id": "63ac47bb2a776ec46ea83024",
+    "name": "Piedra de afilar",
+    "description": "Útil de oficio para el cuidado de herramientas de filo."
+  },
+  {
+    "id": "63ac48b22a776ec46ea83025",
+    "name": "Abrigo de piel de foca",
+    "description": "Protege del mal tiempo. Una piel de calidad puede conceder bonificadores para resistir la exposición al frío."
+  },
+  {
+    "id": "63ac49c92a776ec46ea83026",
+    "name": "Ropa interior de seda",
+    "description": "Pequeño lujo que alivia las tensiones y la monotonía de la vida militar."
+  },
+  {
+    "id": "63ac4a492a776ec46ea83027",
+    "name": "Cocina múltiple del capitán Braun",
+    "description": "Ingenio de viaje con compartimentos que permiten preparar varias comidas a la vez."
+  },
+  {
+    "id": "63ac4b422a776ec46ea83028",
+    "name": "Hervidor instantáneo del capitán Braun",
+    "description": "Olla alta de campaña que permite preparar sopas y guisos durante la marcha."
+  },
+  {
+    "id": "63acd84ea1e7d5e86a06cbb7",
+    "name": "Hacha",
+    "description": "Menos equilibrada que la espada, pero eficaz contra la armadura."
+  },
+  {
+    "id": "63ad5889a1e7d5e86a06cbbc",
+    "name": "Daga de riñones",
+    "description": "Daga cuyo perfil destaca frente a las armaduras con Puntos débiles."
+  },
+  {
+    "id": "63ad5947a1e7d5e86a06cbbd",
+    "name": "Garrote",
+    "description": "Pieza grande de madera. En una zona boscosa puede encontrarse con un Chequeo Prolongado Desafiante (+0) de Supervivencia que acumule 7 NE."
+  },
+  {
+    "id": "63ad5b79df65216ddf9ef64a",
+    "name": "Maza de armas",
+    "description": "Arma de metal pesada, menos equilibrada que una espada, con la Cualidad Contundente."
+  },
+  {
+    "id": "63ad68cbdf65216ddf9ef64b",
+    "name": "Pico militar",
+    "description": "Menos ágil que una espada, destaca por su Cualidad Perforante."
+  },
+  {
+    "id": "63ad698bdf65216ddf9ef64c",
+    "name": "Cimitarra",
+    "description": "Hoja curva con la Cualidad Cortante."
+  },
+  {
+    "id": "63ad6a02ab6734e838242f59",
+    "name": "Espada",
+    "description": "Espada corriente y bien equilibrada."
+  },
+  {
+    "id": "63ad6a98df65216ddf9ef64d",
+    "name": "Martillo de guerra",
+    "description": "Su perfil permite elegir entre las Cualidades Contundente y Perforante."
+  },
+  {
+    "id": "63b07f93735b0a707129a0e1",
+    "name": "Pavés",
+    "description": "Gran escudo de madera de los ballesteros. Desplegarlo cuesta 2 Acciones. Un personaje situado 1 yarda detrás obtiene Escudo 5 contra proyectiles. En cuerpo a cuerpo solo recibe Escudo 5 en el primer Turno de combate."
+  },
+  {
+    "id": "63b08afe735b0a707129a0e2",
+    "name": "Media lanza",
+    "description": "Versión corta de la lanza de caballería. Sin Cargar cuenta como arma improvisada (Daño BF + 1, Inofensiva)."
+  },
+  {
+    "id": "63b08c3010802f27a67a39cc",
+    "name": "Sable",
+    "description": "Algo más largo y recto que la cimitarra. A pie, con Cuerpo a cuerpo (básicas), Cortante (1 V) pasa a Cortante (2 V); con Cuerpo a cuerpo (esgrima) conserva Cortante (1 V)."
+  },
+  {
+    "id": "63b09281a7d436953bbc8615",
+    "name": "Espadín",
+    "description": "Más pequeño que el florete y rara vez tomado en serio. La versión de competición tiene el Defecto Inofensiva."
+  },
+  {
+    "id": "63b0bcc62c54b5f8f533d99c",
+    "name": "Guantelete con púas",
+    "description": "Si forma parte de una armadura de placas, no añade Impedimenta."
+  },
+  {
+    "id": "63b0c29d735b0a707129a0e8",
+    "name": "Garrote de alambre",
+    "description": "En una posada de postas o una población, su creación requiere un Chequeo Prolongado Desafiante (+0) de Oficio (cerero, ingeniero, sastre o curtidor) con 5 NE."
+  },
+  {
+    "id": "63b0c78d735b0a707129a0e9",
+    "name": "Guantelete de presa",
+    "description": "Impide soltar el arma. Si un efecto obliga a soltarla, se aplica en su lugar −20 a todos los Chequeos con ella. Integrado en una armadura de placas, no añade Impedimenta."
+  },
+  {
+    "id": "63b0c9141100009cf7998d1d",
+    "name": "Cachiporra",
+    "description": "En una taberna, tienda o población, su creación exige un Chequeo Prolongado Desafiante (+0) de Oficio (carpintero, ingeniero, herrero, sastre o curtidor) con 15 NE."
+  },
+  {
+    "id": "63b165f6735b0a707129a0f0",
+    "name": "Red lastrada",
+    "description": "La red tiene Fuerza 55 en los Chequeos para determinar si el oponente queda Enmarañado."
+  },
+  {
+    "id": "63b1885353d94cdc98c7d23a",
+    "name": "Ahlspiess",
+    "description": "Arma de asta de punta larga y fina."
+  },
+  {
+    "id": "63b189bd53d94cdc98c7d23b",
+    "name": "Ronca",
+    "description": "Arma de asta de hoja ganchuda."
+  },
+  {
+    "id": "63b1b27f53d94cdc98c7d240",
+    "name": "Atrapahombres",
+    "description": "Arma de asta que permite enmarañar a un adversario."
+  },
+  {
+    "id": "63b1b33153d94cdc98c7d241",
+    "name": "Atrapahombres de resorte",
+    "description": "Esta variante concede +20 a los Chequeos de Fuerza para enmarañar."
+  },
+  {
+    "id": "63b1b54f53d94cdc98c7d242",
+    "name": "Partesana (guja)",
+    "description": "Lanza de hoja ancha en forma de pétalo."
+  },
+  {
+    "id": "63b1b7f153d94cdc98c7d243",
+    "name": "Hacha de armas",
+    "description": "Arma de asta cuyo perfil ofrece las Cualidades Empalante, Traspasante y Contundente."
+  },
+  {
+    "id": "63b1cad553d94cdc98c7d245",
+    "name": "Mandoble flamígero",
+    "description": "Variante especialmente temible del Zweihänder, de hoja ondulada."
+  },
+  {
+    "id": "63b1d1c153d94cdc98c7d246",
+    "name": "Flecha dentada",
+    "description": "Variante de flecha que causa heridas más graves que la corriente."
+  },
+  {
+    "id": "63b1d34b53d94cdc98c7d247",
+    "name": "Flecha perforante",
+    "description": "Munición del grupo Arcos con la Cualidad Perforante."
+  },
+  {
+    "id": "63b1d46d53d94cdc98c7d248",
+    "name": "Palo puntiagudo",
+    "description": "Cuenta como flecha improvisada. En un bosque, encontrarlo requiere un Chequeo Prolongado Desafiante (+0) de Supervivencia con 10 NE."
+  },
+  {
+    "id": "63b20a7453d94cdc98c7d250",
+    "name": "Guijarro",
+    "description": "Munición improvisada para hondas. En terreno adecuado, encontrarlo exige 5 NE en un Chequeo Prolongado Fácil (+40) de Supervivencia o Desafiante (+0) de Percepción."
+  },
+  {
+    "id": "63b2be7953d94cdc98c7d25b",
+    "name": "Arcabuz de mecha",
+    "description": "Modelo antiguo de arcabuz. Su perfil exige gastar 1 Acción de preparación antes del ataque."
+  },
+  {
+    "id": "63b2bf4953d94cdc98c7d25c",
+    "name": "Trabuco de mecha",
+    "description": "Modelo primitivo de trabuco. Su perfil exige gastar 1 Acción de preparación antes del ataque."
+  },
+  {
+    "id": "63b2c37f53d94cdc98c7d25d",
+    "name": "Arcabuz primitivo",
+    "description": "Reliquia poco práctica de los primeros tiempos de la pólvora negra. Algunos nobles lo conservan para impresionar a sus visitas."
+  },
+  {
+    "id": "63b2c4b053d94cdc98c7d25e",
+    "name": "Arcabuz doble",
+    "description": "Variante imperial de doble disparo. Una sola Recarga repone los 2 disparos."
+  },
+  {
+    "id": "63b2c53553d94cdc98c7d25f",
+    "name": "Pistola de pata de grifo",
+    "description": "Su ataque consume 6 unidades de munición de una vez. La Recarga es especialmente difícil."
+  },
+  {
+    "id": "63b2c78f53d94cdc98c7d261",
+    "name": "Hacha arcabuz",
+    "description": "También cuenta como hacha con Cuerpo a cuerpo (básicas). Si conserva munición, una Pifia crítica en cuerpo a cuerpo causa un impacto en el Cuerpo del portador."
+  },
+  {
+    "id": "63b2c84653d94cdc98c7d262",
+    "name": "Alabarda arcabuz",
+    "description": "También cuenta como alabarda con Cuerpo a cuerpo (armas de asta). Si conserva munición, una Pifia crítica en cuerpo a cuerpo causa un impacto al personaje situado justo detrás del portador."
+  },
+  {
+    "id": "63b2d0ce53d94cdc98c7d264",
+    "name": "Pimentero",
+    "description": "Versión sencilla de la pistola de repetición. Si el personaje no dispone de ambas manos, pierde la Cualidad Repetidora."
+  },
+  {
+    "id": "63b2d1e053d94cdc98c7d265",
+    "name": "Mortero de mano",
+    "description": "Mortero en miniatura con perfil para proyectiles grandes. Una Pifia en la Recarga causa una explosión."
+  },
+  {
+    "id": "63b2d2a653d94cdc98c7d267",
+    "name": "Bastón pistola",
+    "description": "Curiosidad de la ingeniería imperial. Reconocer su naturaleza requiere un Chequeo Difícil (−20) de Percepción, o Muy difícil (−30) si el personaje desconoce las armas de pólvora negra."
+  },
+  {
+    "id": "63b32ea953d94cdc98c7d26c",
+    "name": "Cartucho de papel",
+    "description": "Otorga +10 a todos los Chequeos de Recarga."
+  },
+  {
+    "id": "63b32f5753d94cdc98c7d26d",
+    "name": "Pólvora imbuida de Aqshy",
+    "description": "La magia de Aqshy la vuelve volátil. Todo Chequeo fallido con un 8 o un 9 en cualquiera de los dos dados cuenta como Pifia."
+  },
+  {
+    "id": "63b3310f53d94cdc98c7d26e",
+    "name": "Bala y pólvora de precisión",
+    "description": "Munición de calidad excepcional."
+  },
+  {
+    "id": "63b3315953d94cdc98c7d26f",
+    "name": "Chatarra y pólvora",
+    "description": "Munición improvisada con restos de metal de toda clase."
+  },
+  {
+    "id": "63b354e053d94cdc98c7d273",
+    "name": "Bala grande y pólvora",
+    "description": "Munición de los perfiles de gran calibre. Todos los personajes a 2 yardas o menos, incluido el atacante, deben superar un Chequeo Desafiante (+0) de Aguante o sufrir 1 Estado de Ensordecido."
+  },
+  {
+    "id": "63b3565053d94cdc98c7d274",
+    "name": "Bomba (munición)",
+    "description": "Proyectil explosivo del perfil del mortero de mano."
+  },
+  {
+    "id": "63b3576753d94cdc98c7d275",
+    "name": "Incendiaria (munición)",
+    "description": "Proyectil incendiario del perfil del mortero de mano."
+  },
+  {
+    "id": "63b358c953d94cdc98c7d277",
+    "name": "Garfio con cuerda",
+    "description": "Accesorio del mortero de mano. Permite fijar una cuerda en un punto distante o infligir 1 Estado de Enmarañado a un objetivo al que se impacte."
+  },
+  {
+    "id": "63e2cbb29ec122daa600454d",
+    "name": "Plata",
+    "description": "Lingote de plata de 1 libra de peso."
+  },
+  {
+    "id": "63e2cc3f9ec122daa600454e",
+    "name": "Vejiga de gas ascensional",
+    "description": "Vejiga de cerdo llena de un gas volátil más ligero que el aire."
+  },
+  {
+    "id": "63e2cd049ec122daa6004550",
+    "name": "Barril de pólvora negra",
+    "description": "En el inventario equivale a 12 cuernos de pólvora de 12 disparos cada uno."
+  },
+  {
+    "id": "63e2cdeb9ec122daa6004551",
+    "name": "Barril de pólvora negra mejorada",
+    "description": "Equivale a 12 cuernos de 12 disparos cada uno. Reduce la Recarga en 1, hasta un mínimo de 1. Un Chequeo Desafiante (+0) de A distancia (pólvora negra o ingeniería) permite ignorar los efectos de un fallo de disparo."
+  },
+  {
+    "id": "63e2ce759ec122daa6004552",
+    "name": "Jabón",
+    "description": "Pastilla de jabón para el aseo."
+  },
+  {
+    "id": "63e2cef09ec122daa6004553",
+    "name": "Tinte verde",
+    "description": "Frasquito de tinte para teñir de verde una muda de ropa completa."
+  },
+  {
+    "id": "63e2cf109ec122daa6004554",
+    "name": "Tinte amarillo",
+    "description": "Un frasco pequeño basta para dar color amarillo a un conjunto de ropa."
+  },
+  {
+    "id": "63e2cf4d9ec122daa6004555",
+    "name": "Tinte rojo",
+    "description": "Vial con suficiente tinte rojo para una muda."
+  },
+  {
+    "id": "63e2cf679ec122daa6004556",
+    "name": "Tinte azul",
+    "description": "Frasquito que permite teñir de azul un conjunto de prendas."
+  },
+  {
+    "id": "63e2d1b59ec122daa6004557",
+    "name": "Tinte púrpura",
+    "description": "Contiene el tinte necesario para dar color púrpura a una muda de ropa."
+  },
+  {
+    "id": "63e2d2109ec122daa6004558",
+    "name": "Vial de líquido corrosivo",
+    "description": "Pequeño frasco de una sustancia corrosiva."
+  },
+  {
+    "id": "63e2d2669ec122daa6004559",
+    "name": "Imán",
+    "description": "Pequeño objeto imantado."
+  },
+  {
+    "id": "63e2d48b9ec122daa600455a",
+    "name": "Prisma",
+    "description": "Pieza de vidrio que descompone la luz blanca en varios colores."
+  },
+  {
+    "id": "63e2d62f9ec122daa600455b",
+    "name": "Periscopio",
+    "description": "Instrumento de espejos de 1 yarda de longitud. Permite ver desde un punto situado 1 yarda por encima de la cabeza."
+  },
+  {
+    "id": "63ec086bfaf599706ace0f5a",
+    "name": "Garrote ogro con placas de metal",
+    "description": "Garrote de tamaño corriente para un ogro, con guarniciones metálicas. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec08b6faf599706ace0f5b",
+    "name": "Garrote ogro con púas oxidadas",
+    "description": "Los ogros consideran normal el tamaño de esta porra de púas herrumbrosas. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0921faf599706ace0f5c",
+    "name": "Garrote ogro con hojas de desecho",
+    "description": "Garrote ogro de tamaño corriente con hojas recuperadas del campo de batalla. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0ac0faf599706ace0f5d",
+    "name": "Puño de hierro",
+    "description": "Enorme guantelete ogro que impide el desarme del portador. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0b3afaf599706ace0f5e",
+    "name": "Gran garrote ogro con placas de metal",
+    "description": "Porra de tamaño descomunal incluso para los ogros, revestida de metal. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0b8dfaf599706ace0f5f",
+    "name": "Gran garrote ogro con púas oxidadas",
+    "description": "Garrote de púas herrumbrosas, grande hasta para un ogro. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0bcefaf599706ace0f60",
+    "name": "Gran garrote ogro con hojas de desecho",
+    "description": "Versión colosal del garrote ogro adornado con hojas recuperadas. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0cb6faf599706ace0f61",
+    "name": "Gran lanza arrojadiza",
+    "description": "Jabalina de proporciones ogrescas, exclusiva de las criaturas Grandes."
+  },
+  {
+    "id": "63ec0daffaf599706ace0f62",
+    "name": "Cañón de sueltafuegos",
+    "description": "Este cañón representa la cima de la inventiva bélica de los ogros. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec0e7efaf599706ace0f63",
+    "name": "Pistola ogra",
+    "description": "Pistola enorme con el mismo perfil de munición que una pistola corriente. Cuenta también como arma de mano, pero se rompe si el ataque resulta en Pifia. Solo para criaturas Grandes."
+  },
+  {
+    "id": "63ec104bfaf599706ace0f65",
+    "name": "Lanzarpones",
+    "description": "Arma ogra para criaturas Grandes. Admite A distancia (ballesta) o A distancia (enmarañantes) sin penalización. El perfil sin cuerda tiene Alcance 60 y pierde Enmarañante. La cuerda no se recoge automáticamente."
+  },
+  {
+    "id": "63ec1103faf599706ace0f67",
+    "name": "Trampa de cadena",
+    "description": "Pesada trampa ogra de fauces metálicas. Solo pueden llevarla criaturas Grandes."
+  },
+  {
+    "id": "63ec11e4faf599706ace0f69",
+    "name": "Metralla de sueltafuegos",
+    "description": "Munición de dispersión del cañón de sueltafuegos."
+  },
+  {
+    "id": "63ec1280faf599706ace0f6a",
+    "name": "Bala de sueltafuegos",
+    "description": "Bala de cañón ogra que suele poder recuperarse. El precio incluye 2 chelines de pólvora para un disparo."
+  },
+  {
+    "id": "63ec1324faf599706ace0f6b",
+    "name": "Arpón",
+    "description": "Munición del lanzarpones ogro."
+  },
+  {
+    "id": "63ec1452faf599706ace0f6c",
+    "name": "Panzacoraza ogra",
+    "description": "Placa enorme de metal, madera dura, hueso o cuero que protege la barriga, sede de casi todos los órganos vitales de un ogro. Ni reducida de tamaño serviría a otras especies."
+  },
+  {
+    "id": "64032c488e7eb33df28ad4ce",
+    "name": "Conjunto acolchado",
+    "description": "Jubón de lana que se lleva bajo la armadura según las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64032c8e8e7eb33df28ad4cf",
+    "name": "Conjunto acolchado reforzado",
+    "description": "Jubón de lana Reforzado para llevar bajo la armadura, según Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64032dde0b5013b9350dfad2",
+    "name": "Chaqueta de cuero (v2)",
+    "description": "Chaqueta de cuero hervido para el Cuerpo y los Brazos. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64032e2e0b5013b9350dfad3",
+    "name": "Chaleco de cuero (v2)",
+    "description": "Chaleco ceñido de cuero hervido sin mangas. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64032e9b0b5013b9350dfad4",
+    "name": "Calzas de cuero (v2)",
+    "description": "Protegen las Piernas con cuero hervido. Se rigen por las reglas revisadas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64032edc0b5013b9350dfad5",
+    "name": "Capacete de cuero (v2)",
+    "description": "Protección de cuero hervido para la Cabeza según el perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64033737d18c9e7d66dfa0e7",
+    "name": "Calzas de malla (v2)",
+    "description": "Malla para las Piernas con −10 a Movimiento silencioso por llevar malla. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640337d9d18c9e7d66dfa0e8",
+    "name": "Cota de malla (v2)",
+    "description": "Protege el Cuerpo y los Brazos. Llevar malla impone −10 a Movimiento silencioso. Versión de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640338698e7eb33df28ad4d0",
+    "name": "Cofia de malla (v2)",
+    "description": "Protege la Cabeza e impone −10 a Percepción y −10 a Movimiento silencioso por llevar malla. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640338b3d18c9e7d66dfa0e9",
+    "name": "Camisote de malla (v2)",
+    "description": "Cubre el Cuerpo pero deja libres los Brazos. Llevar malla impone −10 a Movimiento silencioso. Versión de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64033b368e7eb33df28ad4d1",
+    "name": "Chaqueta de brigantina",
+    "description": "Chaqueta de cuero forrada de pequeñas placas oblongas de acero. Se rige por las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "64033b888e7eb33df28ad4d2",
+    "name": "Chaleco de brigantina",
+    "description": "Chaleco ceñido de cuero sin mangas, con pequeñas placas de acero en el forro. Usa las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640346fd8e7eb33df28ad4d3",
+    "name": "Brazales (v2)",
+    "description": "Placas para los Brazos. Llevar placas impone −10 a Movimiento silencioso. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640347778e7eb33df28ad4d4",
+    "name": "Coraza (v2)",
+    "description": "Protege el Cuerpo y conlleva el −10 a Movimiento silencioso de las placas. Versión de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "640349b48e7eb33df28ad4d5",
+    "name": "Yelmo abierto (v2)",
+    "description": "Protege la Cabeza con −10 a Percepción y −10 a Movimiento silencioso por llevar placas. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "6403cd7b29a81e3fb3822af3",
+    "name": "Grebas (v2)",
+    "description": "Placas para las Piernas con el −10 habitual a Movimiento silencioso por llevar placas. Versión de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "6403ce6b29a81e3fb3822af5",
+    "name": "Gran yelmo",
+    "description": "Yelmo de placas cerrado, anticuado en Tilea y el Imperio, pero aún popular en Bretonia. Impone −20 a Percepción. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "6403cf1d8e7eb33df28ad4da",
+    "name": "Bacinete",
+    "description": "Yelmo de visera cónica. Concede 4 PA en vez de 3 contra proyectiles que impacten en la visera. Impone −20 a Percepción. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "6403cfca8e7eb33df28ad4db",
+    "name": "Almete",
+    "description": "Yelmo de placas de resistencia excepcional. Impone −20 a Percepción según las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "6403d0768e7eb33df28ad4dc",
+    "name": "Celada",
+    "description": "Yelmo de placas que protege también el cuello. Reduce en 1 el Daño de impactos críticos en la Cabeza e impone −20 a Percepción. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "642de83666b2e79632fd2458",
+    "name": "Ropajes prácticos de hechicero",
+    "description": "Vestiduras sencillas, cómodas y asequibles. Su aspecto discreto permite al hechicero pasar inadvertido en muchas situaciones."
+  },
+  {
+    "id": "642de8cb66b2e79632fd2459",
+    "name": "Ropajes habituales de hechicero",
+    "description": "Atuendo elaborado que suele combinar un abrigo grueso o una capa con un tocado singular."
+  },
+  {
+    "id": "642de92866b2e79632fd245a",
+    "name": "Ropajes ostentosos de hechicero",
+    "description": "Vestiduras aparatosas, con enormes accesorios y yardas de tela tejida con hilo encantado. Incómodas pero inconfundibles, anuncian a todo el mundo la presencia de un hechicero."
+  },
+  {
+    "id": "64e3ad0a49960d00016ac21c",
+    "name": "Garrote de obsinita",
+    "description": "Pequeña porra de obsinita guarnecida de bronce. El precio y la Disponibilidad corresponden a Lustria, por ejemplo Skeggi o Puerto Saqueador. Fuera de allí es mucho más caro y raro."
+  },
+  {
+    "id": "64e3ad0f49960d00016ac21d",
+    "name": "Gran maza de obsinita con púas",
+    "description": "Maza de gran tamaño, de obsinita y bronce. Se cotiza al precio indicado en lugares de Lustria como Skeggi y Puerto Saqueador. En otras tierras cuesta mucho más y es difícil de hallar."
+  },
+  {
+    "id": "64e3b47549960d00011d3e8e",
+    "name": "Cerbatana",
+    "description": "Arma de Lustria que adquiere Peligrosa si falta la Habilidad A distancia (cerbatana). El precio y la Disponibilidad son los de Skeggi o Puerto Saqueador; en el extranjero es mucho más cara y escasa."
+  },
+  {
+    "id": "64e3b5c249960d00011d3e8f",
+    "name": "Dardo de cerbatana",
+    "description": "Munición de Lustria, por lo general venenosa. El precio y la Disponibilidad son locales, como en Skeggi o Puerto Saqueador. Fuera de Lustria es mucho más cara y rara."
+  },
+  {
+    "id": "64ee596149960d0001e67aaf",
+    "name": "Agurk",
+    "description": "Hierba otoñal de pradera. La infusión causa temblores (−20 a Destreza) salvo que se supere un Chequeo Desafiante (+0) de Aguante. La poción inflige 2 Estados de Envenenado, resistibles con un Chequeo Complicado (−10) de Aguante."
+  },
+  {
+    "id": "64ee596549960d0001e67ab0",
+    "name": "Alfunas",
+    "description": "Crece en bosques de coníferas en verano y otoño. El emplasto diario reduce a la mitad el tiempo de curación de una fractura o luxación."
+  },
+  {
+    "id": "64ee5a3449960d0001e67ab1",
+    "name": "Gesundheit",
+    "description": "Hierba de bosques mixtos que crece en primavera e invierno. Una vez al día, su emplasto permite un Chequeo Normal (+20) de Aguante. Cada NE acorta en 1 día una Herida supurante."
+  },
+  {
+    "id": "64ee5cdb49960d0001e67ab2",
+    "name": "Raíz de tumba",
+    "description": "Crece en claros y cementerios en otoño e invierno. En bruto, un impacto causa 1 Estado de Envenenado a los Muertos vivientes salvo que superen un Chequeo Complicado (−10) de Aguante. El emplasto diario concede +20 a los Chequeos contra una Herida supurante causada por un Muerto viviente Infectado. La poción deja la piel fría al tacto durante 1d10 + 2 horas."
+  },
+  {
+    "id": "64ee5f1c49960d0001e67ab3",
+    "name": "Juck",
+    "description": "Hierba de bosque primaveral. Tras 1d10 minutos de contacto, su savia causa picor durante 2d10 + 40 minutos (−20 a todos los Chequeos). Un Chequeo Desafiante (+0) de Voluntad permite ignorarlo durante 10 × (1 + NE) minutos; con 2 NE o más lo anula. Un emplasto diario recupera 1d10 Heridas perdidas por exposición al frío."
+  },
+  {
+    "id": "64ee614049960d0001e67ab4",
+    "name": "Hoja de mago",
+    "description": "Hierba primaveral de las colinas. Cada dosis cruda da +10 al siguiente Chequeo de Lanzamiento. Tira 1d10 por dosis: si el resultado no supera las dosis ya consumidas ese día, esta no surte efecto."
+  },
+  {
+    "id": "64f3b47c49960d0001621ab2",
+    "name": "Schlafenkraut",
+    "description": "Hierba primaveral de pradera. La infusión induce el sueño al cabo de 2d10 + 10 minutos y reduce a la mitad la probabilidad de despertar por ruidos durante las primeras 4 horas. La poción actúa tras 1d10 minutos y dificulta despertar durante 2 horas."
+  },
+  {
+    "id": "64f3b5f849960d0001621ab3",
+    "name": "Mente lenta",
+    "description": "Hierba otoñal de pantano. Su infusión impone −10 a Inteligencia y Voluntad durante 2d10 + 4 horas salvo que se supere un Chequeo Desafiante (+0) de Aguante. El emplasto elimina 1 Estado de Sangrando de una herida."
+  },
+  {
+    "id": "64f3b89149960d0001621ab4",
+    "name": "Hoja de Sigmar",
+    "description": "Hierba estival de los pantanos que acelera la curación."
+  },
+  {
+    "id": "64f3b8db49960d0001621ab5",
+    "name": "Royera moteada",
+    "description": "Hierba de colina que brota en primavera. Cruda concede +10 a los Chequeos relacionados con la plaga del empaquetador. En poción, acorta la enfermedad en 1d10 días."
+  },
+  {
+    "id": "64f3b99849960d0001621ab6",
+    "name": "Hierba de hechizos",
+    "description": "Hierba estival de bosque. Su infusión impone −10 a los Chequeos de Lanzamiento y concede +10 para resistir la magia durante 10 − BR horas. La poción dura solo 1 hora, pero hace que el personaje parezca del todo mundano a la Clarividencia."
+  },
+  {
+    "id": "64f3bb0549960d0001621ab7",
+    "name": "Hoja de araña",
+    "description": "Hierba otoñal de los bosques de coníferas. En bruto, un Chequeo de Sanar con éxito elimina 1 Estado de Sangrando. En emplasto elimina además otro por cada NE del Chequeo."
+  },
+  {
+    "id": "64f3bbef49960d0001621ab8",
+    "name": "Tarrabeth",
+    "description": "Hierba estival de bosques mixtos. El emplasto induce 24 horas de sueño profundo; el Chequeo de Aguante para recuperar Heridas ese día es Muy fácil (+60). En combate, un impacto con tarrabeth causa 1 Estado de Fatigado salvo que se supere un Chequeo Desafiante (+0) de Aguante."
+  },
+  {
+    "id": "64f3bcdc49960d0001621ab9",
+    "name": "Hierba del bebedor",
+    "description": "Hierba otoñal de los bosques. Cruda concede +20 a los Chequeos de Consumir alcohol durante 24 horas."
+  },
+  {
+    "id": "64f3bd7149960d0001621aba",
+    "name": "Valeriana",
+    "description": "Crece en bosques mixtos en primavera. Una infusión diaria devuelve 1 Herida. No afecta a las Heridas críticas."
+  },
+  {
+    "id": "64f3bddd49960d0001621abb",
+    "name": "Vanera",
+    "description": "Hierba de colina que brota en primavera. Cruda hace que el personaje cuente como si estuviera descansando. Si descansa de verdad, duplica los beneficios. Al acabar el efecto sufre 1 Estado de Fatigado durante 1 hora."
+  },
+  {
+    "id": "64f3bec349960d0001621abc",
+    "name": "Hierba vigorizante",
+    "description": "Hierba estival de pradera. Su infusión otorga +10 a Iniciativa durante 1d10 + 4 minutos. Después se hace un Chequeo Normal (+20) de Aguante; cada nivel de fracaso causa 1 Estado de Fatigado."
+  },
+  {
+    "id": "650b27b749960d0001c52279",
+    "name": "Mosca estaliana",
+    "description": "Líquido aceitoso transparente. Cada dosis otorga +10 a Resistencia y Agilidad, pero −10 a Inteligencia y Voluntad. Elimina todos los Estados de Fatigado e impide adquirir otros. Dura tantas horas como el Bonificador por Resistencia."
+  },
+  {
+    "id": "650b27f949960d0001c5227a",
+    "name": "Poción de resistencia",
+    "description": "Durante 2 + 1d10 horas confiere Inmunidad a la Psicología y Sin dolor, pero causa 3 Estados de Aturdido que no pueden eliminarse con Chequeos de Aguante hasta que termine el efecto."
+  },
+  {
+    "id": "650b2b8e49960d0001c5227c",
+    "name": "Red de púas",
+    "description": "Tiene Fuerza 50. Cada intento de escapar cuesta 1 Herida, sin contar el Bonificador por Resistencia ni la armadura."
+  },
+  {
+    "id": "650b596e49960d0001c52284",
+    "name": "Poción de vuelo",
+    "description": "Concede el Rasgo de criatura Vuelo durante 20 − BR Asaltos."
+  },
+  {
+    "id": "65185e1849960d00019f14e7",
+    "name": "Aguijada para bestias",
+    "description": "Arma del clan Moulder destinada al pastoreo de ratas ogro. Ignora todos los PA."
+  },
+  {
+    "id": "65185e2349960d00019f14e8",
+    "name": "Pavés skaven",
+    "description": "Gran escudo para dotaciones reducidas. Los ataques a distancia contra la dotación pasan a ser Difíciles (−20)."
+  },
+  {
+    "id": "651861a149960d00019f14e9",
+    "name": "Incensario de plaga",
+    "description": "Reliquia del clan Pestilens. Las criaturas vivas sufren exposición a la Corrupción: menor a 8 yardas, moderada a 4 y grave a 2."
+  },
+  {
+    "id": "6518635049960d00019f14ea",
+    "name": "Daga de puño",
+    "description": "Arma de los asesinos skaven del clan Eshin."
+  },
+  {
+    "id": "651863ea49960d00019f14eb",
+    "name": "Garras de rata",
+    "description": "Arma del clan Eshin que concede +10 a todos los Chequeos de Trepar."
+  },
+  {
+    "id": "6518646949960d00019f14ec",
+    "name": "Arma de cola",
+    "description": "Reservada a skavens con el Talento Combate con la cola."
+  },
+  {
+    "id": "651865ff49960d00019f14ee",
+    "name": "Atrapacosas",
+    "description": "Arma característica de los maestros de bestias del clan Moulder."
+  },
+  {
+    "id": "6519be8149960d00016cb94b",
+    "name": "Globo de viento envenenado",
+    "description": "Artefacto del clan Skryre. Al romperse crea una nube de 3 yardas de diámetro y 3 de altura durante 1d10 − 1 Asaltos. Cada Asalto, las criaturas en su interior deben superar un Chequeo Desafiante (+0) de Aguante o sufrir un impacto de Daño +4 que ignora PA y BR."
+  },
+  {
+    "id": "6519bfa449960d00016cb94c",
+    "name": "Globo de muerte",
+    "description": "El globo del clan Skryre libera una nube de 4,5 yardas de diámetro y 3,75 de altura durante 1d10 − 1 Asaltos. Cada Asalto, quienes estén dentro deben superar un Chequeo Difícil (−20) de Aguante o sufrir un impacto de Daño +1d10 que ignora los PA."
+  },
+  {
+    "id": "6519c30349960d00016cb94e",
+    "name": "Lanzacohetes de fatalidad",
+    "description": "Ingenio portátil y poco fiable del clan Skryre. En caso de Pifia, tira en la tabla de accidentes de los cohetes de fatalidad."
+  },
+  {
+    "id": "6519c5e849960d00016cb950",
+    "name": "Electrolátigo",
+    "description": "Látigo de energía de los señores de las bestias del clan Moulder."
+  },
+  {
+    "id": "6519c6c849960d00016cb951",
+    "name": "Bomba infernal",
+    "description": "Artefacto del clan Eshin cuya explosión puede demorarse hasta 10 Asaltos después del ataque."
+  },
+  {
+    "id": "6519d41849960d00016cb958",
+    "name": "Cohete de fatalidad",
+    "description": "Munición del lanzacohetes de fatalidad skaven."
+  },
+  {
+    "id": "6519d47c49960d00016cb959",
+    "name": "Mortero de viento envenenado",
+    "description": "Ingenio del clan Skryre con globos de viento envenenado. Requiere 2 skavens. La Impedimenta corresponde al artillero principal. Alcance mínimo: 20."
+  },
+  {
+    "id": "6519d5c949960d00016cb95b",
+    "name": "Amerratadora",
+    "description": "Arma del clan Skryre que requiere una dotación de 2 skavens. La Impedimenta indicada corresponde al artillero principal."
+  },
+  {
+    "id": "6519d69149960d00016cb95c",
+    "name": "Cinta de amerratadora",
+    "description": "Reserva de munición de la amerratadora skaven."
+  },
+  {
+    "id": "6519e7ae49960d000199ade7",
+    "name": "Bomba de humo",
+    "description": "Artefacto del clan Eshin. El humo cubre un radio de 2 yardas durante 1d10 Asaltos e impide los ataques a distancia, los proyectiles mágicos y cualquier ataque que dependa de la vista."
+  },
+  {
+    "id": "6519ead549960d000199ade8",
+    "name": "Red de captura",
+    "description": "La red del clan Eshin inflige el doble de Estados de Enmarañado de lo normal."
+  },
+  {
+    "id": "6519eb6049960d000199ade9",
+    "name": "Lanzallamas de disformidad",
+    "description": "Ingenio del clan Skryre para 2 skavens. El artillero principal asume la Impedimenta. Todo objetivo impactado debe superar un Chequeo Desafiante (+0) de Aguante o sufrir 1 Estado de Ardiendo. Una Pifia exige tirar en su tabla de accidentes."
+  },
+  {
+    "id": "6519ec9249960d000199adea",
+    "name": "Cuba de fuego de disformidad",
+    "description": "Reserva de combustible del lanzallamas de disformidad skaven."
+  },
+  {
+    "id": "6519ed6949960d000199adeb",
+    "name": "Perforadora de disformidad",
+    "description": "Máquina excavadora del clan Skryre. Dos skavens se reparten la Impedimenta. Excava túneles de 5 pies de diámetro a Movimiento 2."
+  },
+  {
+    "id": "651b0e8849960d00010e7ead",
+    "name": "Jezzail de disformidad (v2)",
+    "description": "Arma del clan Skryre que suele requerir un segundo skaven. Con munición corriente, Alcance 72 y Daño +5. En una Pifia tira 1d10: con 1 sufre una explosión de potencia 1 con el Daño de un impacto normal; con 2–10 consulta la tabla de Pifias del manual básico."
+  },
+  {
+    "id": "651b149049960d00010e7eae",
+    "name": "Jezzail de disformidad",
+    "description": "Fusil de enormes proporciones de los skavens."
+  },
+  {
+    "id": "651b15d149960d00010e7eaf",
+    "name": "Pistola de disformidad (v2)",
+    "description": "Arma del clan Skryre. En una Pifia tira 1d10: con 1 se produce una explosión de potencia 1 con el Daño de un impacto normal; con 2–10 se aplica la tabla de Pifias del manual básico."
+  },
+  {
+    "id": "651b163349960d00010e7eb0",
+    "name": "Mosquete de disformidad (v2)",
+    "description": "Modelo del clan Skryre con dos perfiles de munición de piedra bruja: bala y perdigones. En una Pifia tira 1d10: con 1 causa una explosión de potencia 1 con el Daño de un impacto normal; con 2–10 consulta la tabla de Pifias del manual básico."
+  },
+  {
+    "id": "651b16a949960d00010e7eb1",
+    "name": "Pistola de disformidad",
+    "description": "Pistola skaven imbuida de energía de la disformidad."
+  },
+  {
+    "id": "651b17a349960d00010e7eb2",
+    "name": "Mosquete de disformidad",
+    "description": "Mosquete de los skavens alimentado por la magia de la disformidad."
+  },
+  {
+    "id": "651b188249960d00010e7eb3",
+    "name": "Estrella de piedra bruja",
+    "description": "Arma arrojadiza de piedra bruja del clan Eshin."
+  },
+  {
+    "id": "651b249949960d00010e7eb9",
+    "name": "Bala y pólvora de jezzail",
+    "description": "Munición del jezzail de disformidad."
+  },
+  {
+    "id": "651b24e149960d00010e7ebb",
+    "name": "Bala de piedra bruja y pólvora",
+    "description": "Munición de la pistola y el mosquete de disformidad."
+  },
+  {
+    "id": "651b253449960d00010e7ebc",
+    "name": "Perdigones de piedra bruja",
+    "description": "Munición de dispersión del mosquete de disformidad."
+  },
+  {
+    "id": "651b260749960d00010e7ebd",
+    "name": "Máscara antigás",
+    "description": "Equipo del clan Skryre que concede +40 a los Chequeos de Aguante para resistir los efectos de gases o venenos inhalados."
+  },
+  {
+    "id": "651b268649960d00010e7ebf",
+    "name": "Liber Bubonicus",
+    "description": "Tomo del clan Pestilens. Recoge con todo detalle cada plaga y corrupción desde el nacimiento del clan."
+  },
+  {
+    "id": "651b26eb49960d00010e7ec0",
+    "name": "Skalm",
+    "description": "Ungüento skaven que cura de inmediato 1d10 + 1 Heridas. Cada uso supone una exposición moderada a la Corrupción."
+  },
+  {
+    "id": "651e73e649960d00015c7984",
+    "name": "Brebaje skaven",
+    "description": "Tira 1d100 en la tabla del brebaje para determinar el efecto. Duración: 2d10 − BR (mínimo 1). Al terminar, los no skavens hacen un Chequeo Desafiante (+0) de Aguante. Si fallan, sufren 1 Estado de Envenenado y 1 de Sangrando; un Fracaso asombroso añade 1 de Ardiendo."
+  },
+  {
+    "id": "651e759249960d00015c7985",
+    "name": "Pergamino de disformidad - Bendecir con inmundicia",
+    "description": "El clan Pestilens encierra en él el hechizo Bendecir con inmundicia de un solo uso. No requiere Chequeo de Lanzamiento ni puede provocar una disfunción mágica o un crítico."
+  },
+  {
+    "id": "651e765949960d00015c7986",
+    "name": "Pergamino de disformidad - Bendecir con inmundicia (v2)",
+    "description": "Segunda versión del pergamino del clan Pestilens. Permite lanzar una vez Bendecir con inmundicia sin Chequeo de Lanzamiento, disfunción mágica ni crítico."
+  },
+  {
+    "id": "651e767449960d00015c7987",
+    "name": "Pergamino de disformidad - Nube de corrupción",
+    "description": "Pergamino del clan Pestilens con una única Nube de corrupción. El lanzamiento es automático, sin riesgo de disfunción mágica ni posibilidad de crítico."
+  },
+  {
+    "id": "651e768d49960d00015c7988",
+    "name": "Pergamino de disformidad - Manto de contagio",
+    "description": "El hechizo del clan Pestilens permite lanzar Manto de contagio una vez, sin Chequeo de Lanzamiento, disfunción mágica ni crítico."
+  },
+  {
+    "id": "651e76b349960d00015c7989",
+    "name": "Pergamino de disformidad - Aliento pestilente",
+    "description": "Los skavens del clan Pestilens guardan aquí un Aliento pestilente de un solo uso. No hay Chequeo de Lanzamiento, crítico ni disfunción mágica."
+  },
+  {
+    "id": "651e76c749960d00015c798a",
+    "name": "Pergamino de disformidad - Pústula venenosa",
+    "description": "Contiene Pústula venenosa, hechizo del clan Pestilens. Puede lanzarse una vez sin Chequeo de Lanzamiento y sin posibilidad de crítico ni disfunción mágica."
+  },
+  {
+    "id": "651e76e049960d00015c798b",
+    "name": "Pergamino de disformidad - Pudrir",
+    "description": "Escrito del clan Pestilens que permite lanzar Pudrir una vez. No se tira el Chequeo de Lanzamiento ni se producen críticos o disfunciones mágicas."
+  },
+  {
+    "id": "651e76f949960d00015c798c",
+    "name": "Pergamino de disformidad - Lluvia tóxica",
+    "description": "Desata una sola Lluvia tóxica del clan Pestilens sin Chequeo de Lanzamiento. No puede causar una disfunción mágica ni un crítico."
+  },
+  {
+    "id": "651e772549960d00015c798d",
+    "name": "Pergamino de disformidad - Velo de moscas",
+    "description": "El Velo de moscas inscrito por el clan Pestilens se lanza una única vez, sin Chequeo de Lanzamiento, crítico ni disfunción mágica."
+  },
+  {
+    "id": "651e774049960d00015c798e",
+    "name": "Pergamino de disformidad - Herida llorosa",
+    "description": "Permite lanzar una sola vez el hechizo Herida llorosa del clan Pestilens. No requiere Chequeo de Lanzamiento y excluye críticos y disfunciones mágicas."
+  },
+  {
+    "id": "651e775549960d00015c798f",
+    "name": "Pergamino de disformidad - Marchitar",
+    "description": "El clan Pestilens ha inscrito en él un único uso de Marchitar. El lanzamiento automático no puede producir críticos ni disfunciones mágicas."
+  },
+  {
+    "id": "651e780a49960d00015c7990",
+    "name": "Óptica de ingeniero brujo",
+    "description": "Ingenio del clan Skryre que anula los penalizadores de dificultad por cobertura del objetivo en ataques a distancia."
+  },
+  {
+    "id": "651e782649960d00015c7991",
+    "name": "Condensador de energía de disformidad",
+    "description": "Artefacto del clan Skryre. Una hoja de disformidad vinculada a él recibe +1 al Daño."
+  },
+  {
+    "id": "651e78e249960d00015c7992",
+    "name": "Alabarda de disformidad",
+    "description": "Alabarda del clan Skryre cuya hoja recibe energía de la disformidad a través de una maraña de cables."
+  },
+  {
+    "id": "651e797c49960d00015c7993",
+    "name": "Arma de mano de disformidad",
+    "description": "Arma del clan Skryre rodeada de filamentos que transmiten energía de la disformidad a la hoja."
+  },
+  {
+    "id": "651e7a6f49960d00015c7994",
+    "name": "Acumulador de poder de disformidad",
+    "description": "Ingenio del clan Skryre que permite invertir los dados del Chequeo de Lanzamiento de Rayo de warpa. Si hay disfunción mágica, el lanzador debe superar un Chequeo Muy difícil (−30) de Destreza. Si falla, la explosión causa 3d10 de Daño en 3 yardas y exposición moderada a la Corrupción en 5 yardas."
+  },
+  {
+    "id": "651e7b9649960d00015c7996",
+    "name": "Ficha de piedra bruja",
+    "description": "Moneda que contiene piedra bruja. Para los skavens es tanto divisa como combustible."
+  },
+  {
+    "id": "651e7c7849960d00015c7997",
+    "name": "Beso oscuro",
+    "description": "Veneno skaven. Quien sufra Daño de un ataque con este efecto debe superar un Chequeo Complicado (−10) de Aguante o perder 3 Heridas más, sin contar PA ni BR."
+  },
+  {
+    "id": "651e7d9449960d00015c7998",
+    "name": "Atontador",
+    "description": "Veneno skaven. Tras sufrir Daño, la víctima debe superar un Chequeo Difícil (−20) de Aguante o tirar en la tabla de embriaguez. Mientras dure el efecto, cada pregunta exige un Chequeo Complicado (−10) de Voluntad para no contestar con la verdad."
+  },
+  {
+    "id": "651e7eb149960d00015c7999",
+    "name": "Rapé de piedra bruja",
+    "description": "Polvo skaven que concede +1 NE a un único Chequeo de Canalización. En caso de disfunción mágica, suma +10 a todas las tiradas de disfunción."
+  },
+  {
+    "id": "651e7f4e49960d00015c799a",
+    "name": "Amuleto de piedra bruja",
+    "description": "El skaven que lo lleve puede repetir un único Chequeo cada 13 horas."
+  },
+  {
+    "id": "651e80bf49960d00015c799b",
+    "name": "Cepo para personas",
+    "description": "Enfrenta Percepción a Poner trampas. El impacto solo afecta a las Piernas: Daño BF + 4, Rápida y Perforante. Si el cepo está anclado, la víctima queda inmovilizada hasta que la liberen; si no, sufre 1 Estado de Enmarañado. Liberarse exige un Chequeo Complicado (−10) de Fuerza."
+  },
+  {
+    "id": "651e83eb49960d00017d8744",
+    "name": "Bomba de cenizas (v2)",
+    "description": "Segunda versión del artefacto enano, famoso por sus devastadoras explosiones en la guerra subterránea."
+  },
+  {
+    "id": "651e8ac649960d00017d8745",
+    "name": "Ungüento espectral",
+    "description": "Permite a un arma no mágica afectar a criaturas Etéreas durante 1 hora o hasta que hiera a una criatura viva. Solo los sacerdotes de Morr pueden crearlo, con ingredientes por valor de 3 coronas de oro. Se conserva 1 año."
+  },
+  {
+    "id": "651e8b6f49960d00017d8746",
+    "name": "Setas de sombrero púrpura",
+    "description": "Provocan intensas visiones del pasado y del futuro. Tira 1d100 en la tabla de efectos de estas setas."
+  },
+  {
+    "id": "651eb42049960d00017c94f1",
+    "name": "Calzas de malla silenciada",
+    "description": "Protegen las Piernas. Quien las viste solo puede hablar en susurros."
+  },
+  {
+    "id": "651eb48249960d00017c94f3",
+    "name": "Cota de malla silenciada",
+    "description": "Cubre el Cuerpo y los Brazos. La voz del portador queda reducida a un susurro."
+  },
+  {
+    "id": "651eb4f249960d00017c94f4",
+    "name": "Cofia de malla silenciada",
+    "description": "Protege la Cabeza e impone −10 a Percepción. Quien la lleva solo puede susurrar."
+  },
+  {
+    "id": "651eb55a49960d00017c94f5",
+    "name": "Calzas de malla silenciada (v2)",
+    "description": "Malla para las Piernas que solo permite hablar en susurros. Perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "651eb59249960d00017c94f6",
+    "name": "Cota de malla silenciada (v2)",
+    "description": "Protege el Cuerpo y los Brazos, pero el portador solo puede susurrar. Versión de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "651eb5e449960d00017c94f7",
+    "name": "Cofia de malla silenciada (v2)",
+    "description": "Protege la Cabeza con −10 a Percepción y limita la voz a un susurro. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "651eb64449960d00017c94f8",
+    "name": "Hoja buscagargantas",
+    "description": "Ignora todos los PA de cualquier armadura con el Defecto Puntos débiles."
+  },
+  {
+    "id": "651eb8dd49960d00017c94f9",
+    "name": "Liber Chaotica",
+    "description": "Estudio en cinco volúmenes sobre la naturaleza del Caos, obra de Richter Kless."
+  },
+  {
+    "id": "651ff92d49960d00019bcbeb",
+    "name": "Almizcle de jabalí",
+    "description": "Poción que actúa al cabo de 2 horas. Durante 1d10 horas, el personaje sufre −2 NE en los Chequeos basados en Empatía o Destreza y adquiere el Rasgo de criatura Molesto."
+  },
+  {
+    "id": "651ff93d49960d00019bcbec",
+    "name": "Poción de la senda de canalización",
+    "description": "Otorga de inmediato +2 NE a todos los Chequeos de Canalización durante 1d10 minutos."
+  },
+  {
+    "id": "651ff9a949960d00019bcbed",
+    "name": "Amiga del libertino",
+    "description": "La poción surte efecto tras 1d10 minutos. Durante 1d10 horas se superan todos los Chequeos de Consumir alcohol."
+  },
+  {
+    "id": "651ffa8e49960d00019bcbee",
+    "name": "Brebaje de poder",
+    "description": "Al cabo de 1 Asalto, el NL de los hechizos y rituales se reduce a la mitad durante 2d10 Asaltos."
+  },
+  {
+    "id": "651ffb8449960d00019bcbef",
+    "name": "Tónico capilar",
+    "description": "A los 15 minutos crece pelo en la zona tratada. Una dosis cubre toda la cabeza de un humano. El pelo dura hasta que se cae de forma natural."
+  },
+  {
+    "id": "651ffc9b49960d00019bcbf0",
+    "name": "Tónico de lucidez",
+    "description": "Tras 1 hora, concede +1 NE a los Chequeos basados en Inteligencia o Voluntad e inmunidad al Estado de Fatigado durante 3d10 horas. Después causa 3 Estados de Fatigado."
+  },
+  {
+    "id": "651ffd7d49960d0001b17c3b",
+    "name": "Néctar de belleza",
+    "description": "Al cabo de 1 hora, otorga durante 3d10 horas +1 NE a los Chequeos basados en Empatía con personajes a quienes normalmente atraigan la especie y el género de quien lo bebe."
+  },
+  {
+    "id": "651fff6349960d00019bcbf3",
+    "name": "Néctar de veracidad",
+    "description": "Una hora después de beberlo comienza un periodo de 3d10 horas en el que cada mentira exige superar un Chequeo Difícil (−20) de Frialdad."
+  },
+  {
+    "id": "651fffe249960d00019bcbf4",
+    "name": "Néctar de vitalidad",
+    "description": "Tras 1 Asalto, confiere el Rasgo de criatura Regenerar durante 3d10 minutos."
+  },
+  {
+    "id": "6520001649960d00019bcbf5",
+    "name": "Panacea Universalis",
+    "description": "Surte efecto tras 1d10 Asaltos. Recuperas el triple de tu BR en Heridas y eliminas todos los Estados de Sangrando y Fatigado. Un Chequeo Normal (+20) de Aguante con éxito cura las enfermedades. También puede eliminar una lesión crítica según la tabla de la panacea."
+  },
+  {
+    "id": "6520010b49960d0001d1e43b",
+    "name": "Brebaje de vigor",
+    "description": "Tras 1d10 Asaltos, aumenta en 2 tus Bonificadores por Fuerza y Resistencia y otorga +2 NE a los Chequeos basados en ambos Atributos. Dura 1d10 horas."
+  },
+  {
+    "id": "6520016e49960d0001d1e43c",
+    "name": "Poción de vuelo (v2)",
+    "description": "Al cabo de 1d10 Asaltos, obtienes el Rasgo de criatura Vuelo (20) durante 1d10 minutos."
+  },
+  {
+    "id": "6520021749960d0001d1e43d",
+    "name": "Poción de fortuna",
+    "description": "Tras 1 Asalto puedes hacer un Chequeo Fácil (+40) de Augurio. Si no tienes esa Habilidad, utiliza Inteligencia."
+  },
+  {
+    "id": "6520026f49960d0001d1e43e",
+    "name": "Poción de invisibilidad",
+    "description": "Tras 1d10 Asaltos te vuelves invisible durante 1d10 minutos. Quienes posean Clarividencia pueden detectarte, pero sufren −2 NE en su Chequeo de Percepción."
+  },
+  {
+    "id": "652004a849960d00019bcbf6",
+    "name": "Vino de los sueños",
+    "description": "Vino para augurios. Si fallas un Chequeo Desafiante (+0) de Consumir alcohol, obtienes Sexto sentido y Sentir magia, +2 NE a los Chequeos de Intuición y, a elegir, 1 punto de Fortuna adicional o una tirada en la tabla de Augurio con Inteligencia en vez de la Habilidad. Beberlo supone exposición menor a la Corrupción. Si fallas un Chequeo Normal (+20) de Frialdad, oyes la llamada. Si la oyes más veces que tu Bonificador por Voluntad, abandonas tu vida y partes hacia los viñedos de las Montañas Grises."
+  },
+  {
+    "id": "652012db49960d0001346eb5",
+    "name": "Yelmo de gromril",
+    "description": "Yelmo abierto de gromril."
+  },
+  {
+    "id": "6520142249960d0001346eb7",
+    "name": "Yelmo de gromril (v2)",
+    "description": "Yelmo abierto de gromril con el perfil revisado de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "652015eb49960d0001346eb8",
+    "name": "Daga mágica",
+    "description": "Daga cuyos ataques cuentan como Mágicos."
+  },
+  {
+    "id": "6520359d49960d0001346ebb",
+    "name": "Catalejo encantado",
+    "description": "Catalejo de Arabia que permite ver a través de cualquier ocultación, incluso mágica."
+  },
+  {
+    "id": "652035db49960d0001346ebc",
+    "name": "Chaqueta de piel de jarl",
+    "description": "Protege al portador de las temperaturas extremas naturales, tanto del frío como del calor."
+  },
+  {
+    "id": "6520364d49960d0001346ebd",
+    "name": "Reloj lunar de Roth",
+    "description": "Instrumento que permite seguir los movimientos de Morrslieb."
+  },
+  {
+    "id": "652316c449960d00019a7f90",
+    "name": "Capa de plumas",
+    "description": "Confiere al portador los Rasgos de criatura Vuelo (45) y Resistencia a la magia (2)."
+  },
+  {
+    "id": "6523180f49960d00019a7f91",
+    "name": "Espada de la plaga",
+    "description": "Cada vez que hiere a una criatura, esta debe superar un Chequeo Complicado (−10) de Aguante o sufrir 1 Estado de Envenenado."
+  },
+  {
+    "id": "65514de249960d00015ca2fa",
+    "name": "Elixir reparador",
+    "description": "Elixir de raíz extraña. Durante 1d10 × 10 minutos concede +10 a los Chequeos de Voluntad e impone −10 a los de Agilidad, Iniciativa e Inteligencia."
+  },
+  {
+    "id": "65514ee749960d00015ca2fc",
+    "name": "Filtro de concentración",
+    "description": "Otorga +20 a los Chequeos de Inteligencia y Aguante durante 1d10 horas. Al terminar, causa 1 Estado de Fatigado que dura al menos un día."
+  },
+  {
+    "id": "65514f8549960d00015ca2fd",
+    "name": "Cordial de Katya",
+    "description": "Concede los beneficios del Talento Atractivo durante 1d10 horas. Después impone −20 a todos los Chequeos de Empatía durante 1d10 días."
+  },
+  {
+    "id": "6551502c49960d00015ca2ff",
+    "name": "Licor de la suerte",
+    "description": "Ganas 1 punto de Fortuna durante 1d10 minutos. Si lo gastas, tira 1d100; con dobles lo recuperas. Al terminar el efecto pierdes todos tus puntos de Fortuna y sufres 1 Estado de Fatigado durante al menos un día."
+  },
+  {
+    "id": "6551515549960d00015ca300",
+    "name": "La maravillosa mezcla medicinal",
+    "description": "Para tragarla hay que superar un Chequeo Normal (+20) de Frialdad. Si lo consigues, sufres 1 Estado de Fatigado que solo se elimina tras una buena noche de descanso. No tiene más efectos."
+  },
+  {
+    "id": "6551520c49960d00015ca301",
+    "name": "Reconstituyente de reflejos",
+    "description": "Impide sufrir el Estado de Sorprendido durante 1d10 horas. Al disiparse, causa 1 Estado de Fatigado durante un día como mínimo."
+  },
+  {
+    "id": "6551529249960d00015ca302",
+    "name": "Tónico de la visión más allá de la vista",
+    "description": "Tira 1d10 para determinar el Talento que obtienes durante 1d10 minutos: 1–2, Sentidos desarrollados (vista); 3–4, Visiones sagradas; 5–6, Sentir magia; 7–8, Clarividencia; 9–10, todos los anteriores."
+  },
+  {
+    "id": "65529df449960d00015ca31b",
+    "name": "Disolvente de bezoar",
+    "description": "Antídoto en forma de poción. No tiene efecto por sí solo; al vincularlo a un veneno, se convierte en antídoto exclusivo de ese veneno."
+  },
+  {
+    "id": "65529e1d49960d00015ca31c",
+    "name": "Ceguera de sangre",
+    "description": "Preparado, en bruto o en poción, que confiere el Rasgo de criatura Sin dolor durante 1 hora."
+  },
+  {
+    "id": "6553fd5849960d0001ceb9af",
+    "name": "Fuego de Carroburgo",
+    "description": "Poción que concede un uso del Rasgo de criatura Aliento +10 (fuego). Acto seguido, el personaje debe superar un Chequeo Difícil (−20) de Aguante o sufrir 1 Estado de Ardiendo."
+  },
+  {
+    "id": "6554019249960d0001ceb9b1",
+    "name": "Mente clara",
+    "description": "Poción que confiere el Rasgo De sangre fría. Puedes invertir los dados de cualquier Chequeo fallido basado en Voluntad. Si quedas Sorprendido, conservas el Estado la primera vez que deberías perderlo."
+  },
+  {
+    "id": "655402ad49960d0001ceb9b2",
+    "name": "Ampolla de carne",
+    "description": "Veneno en bruto, poción o ungüento. Un impacto que cause al menos 1 Herida inflige 1d10 Heridas adicionales. La ingestión exige un Chequeo Difícil (−20) de Aguante para evitar un impacto crítico inmediato en el Cuerpo."
+  },
+  {
+    "id": "6555321549960d0001d0f7b7",
+    "name": "Escudo de la forja",
+    "description": "Durante 1 hora, este ungüento concede 4 PA contra todo Daño por fuego e inmunidad al Estado de Ardiendo, pero impone −20 a Agilidad e Iniciativa."
+  },
+  {
+    "id": "6555339549960d0001d0f7b8",
+    "name": "Último suspiro",
+    "description": "La poción permite formular 3 preguntas a un cadáver de no más de 1 día. Si se le hace una cuarta, se alza convertido en una Cosa del Bosque Muerto."
+  },
+  {
+    "id": "6555349149960d0001d0f7b9",
+    "name": "Fuego líquido",
+    "description": "Poción que arde al tocar cualquier superficie. En combate cuenta como Incendiaria. Los Estados de Ardiendo que causa no pueden extinguirse durante 3 Asaltos."
+  },
+  {
+    "id": "6555384449960d0001d0f7bc",
+    "name": "Sueño largo",
+    "description": "Veneno en forma de poción. Los Chequeos para detectarlo sufren −40. Si la víctima falla un Chequeo Difícil (−20) de Aguante, siente cansancio antes de lo normal. Al dormirse repite el Chequeo; si vuelve a fallar, muere en sueños por causas aparentemente naturales."
+  },
+  {
+    "id": "6555396249960d0001d0f7bd",
+    "name": "Cura de Laurek",
+    "description": "Antídoto en forma de poción. En menos de 1 minuto devuelve la sobriedad, pero causa el Estado de Fatigado durante 10 − BR horas."
+  },
+  {
+    "id": "6555422349960d0001d0f7c1",
+    "name": "Furia del preyton",
+    "description": "Preparado en bruto, poción o ungüento. Confiere Frenesí durante 1d10 Asaltos."
+  },
+  {
+    "id": "655542b949960d0001d0f7c2",
+    "name": "Ardor cortante",
+    "description": "Poción o ungüento que crea fuego mágico. Como Incendiaria, el ataque cuenta como Mágico. El ungüento encanta un arma durante 1d10 Asaltos: sus ataques son Mágicos e infligen 1 Estado de Ardiendo por impacto."
+  },
+  {
+    "id": "655543ee49960d0001d0f7c4",
+    "name": "Licor de serpiente vidente",
+    "description": "Preparado en poción o ungüento. Si superas un Chequeo de Consumir alcohol, durante la hora siguiente puedes gastar 1 punto de Fortuna para invertir los dados de cualquier Chequeo fallido."
+  },
+  {
+    "id": "65592fd149960d0001acc287",
+    "name": "Rencor",
+    "description": "Poción que exige un Chequeo Complicado (−10) de Aguante. Si fallas, sufres 2 Estados de Envenenado. Si lo superas, adquieres el Rasgo Sangre corrosiva durante 3 + NE Asaltos."
+  },
+  {
+    "id": "6559309249960d0001acc288",
+    "name": "Amparo del ciervo",
+    "description": "Poción que otorga inmunidad a todos los venenos durante 1 hora."
+  },
+  {
+    "id": "6559311c49960d0001acc289",
+    "name": "Sangre de marea",
+    "description": "La poción causa 3 Estados de Envenenado irresistibles, recupera tantas Heridas como el BR y concede Regenerar hasta que desaparezca el último Estado de Envenenado."
+  },
+  {
+    "id": "6559322049960d0001acc28a",
+    "name": "Fusión arbórea",
+    "description": "Ungüento que cambia el color de la piel cubierta para imitar el entorno. Otorga +40 a los Chequeos de Movimiento silencioso que dependan de la vista."
+  },
+  {
+    "id": "655932fb49960d0001acc28b",
+    "name": "Ácido de trol",
+    "description": "Preparado extremadamente corrosivo, en bruto o en poción. Su perfil de combate tiene Daño +9, la Cualidad Perforante y el Defecto Peligrosa."
+  },
+  {
+    "id": "6559347449960d0001acc28c",
+    "name": "Tintura bicéfala",
+    "description": "Antídoto en poción o ungüento que concede +40 para resistir los efectos de cualquier veneno."
+  },
+  {
+    "id": "655935aa49960d0001acc28e",
+    "name": "Polvo de las venas",
+    "description": "Como ungüento elimina todos los Estados de Sangrando sin Chequeo de Sanar. La poción elimina 1 Estado de Sangrando al final de cada Asalto durante 1 hora. Además, los vampiros no recuperan Heridas al beber la sangre del personaje."
+  },
+  {
+    "id": "6559372c49960d0001acc28f",
+    "name": "Jadeo",
+    "description": "Veneno en poción. Durante 6 horas, cualquier esfuerzo moderado causa 1 Estado de Fatigado y lo que normalmente causaría uno provoca 2. Al final de cada hora, un Chequeo Desafiante (+0) de Aguante con éxito impide adquirir más Estados por este efecto."
+  },
+  {
+    "id": "6559383b49960d0001acc290",
+    "name": "Azote de brujas",
+    "description": "La poción concede Resistencia a la magia (3) durante 1 hora. Cada dosis adicional aumenta la resistencia en 1 y la duración en 1 hora, pero exige un Chequeo Desafiante (+0) de Aguante. Si fallas, sufres 1 Estado de Envenenado por Asalto durante 10 Asaltos. Al cabo de esos 10 Asaltos desaparecen todos los Estados de Envenenado."
+  },
+  {
+    "id": "6559395949960d0001acc291",
+    "name": "Beso de la serpiente alada",
+    "description": "Veneno en ungüento. Si un impacto causa al menos 1 Herida, la víctima debe superar un Chequeo de Aguante o perder 5 Heridas adicionales que ignoran Resistencia y PA. El efecto sobre el arma se evapora en 2 + 1d10 Asaltos."
+  },
+  {
+    "id": "6559d9d849960d0001acc29a",
+    "name": "Hoja de disformidad",
+    "description": "Arma del clan Skryre que ignora la armadura metálica. Si causa al menos 1 Herida, la víctima debe superar un Chequeo Normal (+20) de Aguante o sufrir 1 Estado de Aturdido."
+  },
+  {
+    "id": "655a410049960d0001acc2bc",
+    "name": "Daga mágica (copia)",
+    "description": "Esta daga cuenta como arma Mágica."
+  },
+  {
+    "id": "655a411249960d0001acc2bd",
+    "name": "Garra de águila",
+    "description": "Daga enana tallada en una garra de águila gigante."
+  },
+  {
+    "id": "655a427549960d0001acc2be",
+    "name": "Daga funesta",
+    "description": "Cada vez que inflige al menos 1 Herida, el objetivo sufre de inmediato 1 Estado de Envenenado, resistible con un Chequeo Complicado (−10) de Aguante. La daga se hace añicos al agotarse el veneno."
+  },
+  {
+    "id": "655a439449960d0001acc2bf",
+    "name": "Espada de empuñadura de asta",
+    "description": "La empuñadura es de asta de gran ciervo. Puede corroerse, agrietarse o doblarse, pero jamás se rompe en batalla."
+  },
+  {
+    "id": "655a446849960d0001acc2c0",
+    "name": "Espada de empuñadura de asta sangrante",
+    "description": "Espada con empuñadura de asta de gran ciervo. Aunque se corroa, agriete o doble, nunca se rompe en batalla. Cada Herida crítica que causa inflige 1 Estado de Sangrando tanto al portador como a la víctima."
+  },
+  {
+    "id": "655a44d949960d0001acc2c1",
+    "name": "Coraza de leviatán",
+    "description": "Placas para el Cuerpo, aligeradas por las escamas o el caparazón de leviatán. Llevar placas impone −10 a Movimiento silencioso. Usa las reglas de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "655a45a049960d0001acc2c2",
+    "name": "Grebas de leviatán",
+    "description": "La escama o el caparazón de leviatán aligeran estas placas para las Piernas. Imponen el −10 habitual a Movimiento silencioso por llevar placas. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "655a462949960d0001acc2c3",
+    "name": "Yelmo de leviatán",
+    "description": "Yelmo abierto de escama o caparazón de leviatán, más ligero de lo habitual. Impone −10 a Percepción y −10 a Movimiento silencioso por llevar placas. Perfil de Archivos del Imperio, vol. III."
+  },
+  {
+    "id": "655a509f49960d0001acc2c4",
+    "name": "Flecha con plumas de grifo",
+    "description": "Los maestros flecheros de Ostermark emplean plumas de grifo en estas flechas."
+  },
+  {
+    "id": "655a516949960d0001acc2c6",
+    "name": "Virote con plumas de grifo",
+    "description": "Obra de los maestros flecheros de Ostermark, célebre por su emplumado de grifo."
+  },
+  {
+    "id": "655a537f49960d0001acc2c7",
+    "name": "Savia de tregara",
+    "description": "Concede la Cualidad Perforante a un máximo de 6 virotes o flechas. Al cabo de 1 día, los proyectiles afectados quedan inservibles."
+  },
+  {
+    "id": "655a544949960d0001acc2c8",
+    "name": "Virote con punta de esquirla",
+    "description": "Si el impacto causa al menos 1 Herida, provoca además 1 Estado de Sangrando."
+  },
+  {
+    "id": "655a54b849960d0001acc2c9",
+    "name": "Flecha con punta de esquirla",
+    "description": "Todo ataque que inflija 1 Herida o más causa también 1 Estado de Sangrando."
+  },
+  {
+    "id": "655a759c49960d0001acc2ce",
+    "name": "Quebrantahuesos",
+    "description": "Martillo Contundente o Perforante. Cuando mata a un oponente, toda criatura viva a 10 yardas o menos, excepto el portador, debe superar un Chequeo Desafiante (+0) de Aguante o sufrir 1 Estado de Ensordecido y perder 1d10 Heridas que ignoran los PA."
+  },
+  {
+    "id": "655a764949960d0001acc2cf",
+    "name": "Espada del silencio",
+    "description": "Espada bien equilibrada con cabello de sirena en la empuñadura. Su portador no puede hablar, gritar ni emitir sonidos con la voz."
+  },
+  {
+    "id": "655a778349960d0001acc2d0",
+    "name": "Daga del silencio",
+    "description": "El cabello de sirena que encierra su empuñadura priva al portador de la voz, incluso de la capacidad de gritar."
+  },
+  {
+    "id": "655a787d49960d0001acc2d1",
+    "name": "Visión de los difuntos",
+    "description": "Permite ver a los Muertos vivientes tal como eran en vida. Para el portador pierden el Rasgo Miedo, salvo que la criatura ya lo poseyera de forma natural en vida."
+  },
+  {
+    "id": "655a793749960d0001acc2d2",
+    "name": "Guantes del estrangulador",
+    "description": "En los Chequeos Enfrentados de Fuerza, el portador cuenta como si tuviera una categoría de Tamaño más."
+  },
+  {
+    "id": "655a795149960d0001acc2d3",
+    "name": "Manto del lobo",
+    "description": "La capa confiere Miedo (2) frente a lobos, leones, cabras y quimeras."
+  },
+  {
+    "id": "655a7b0349960d0001acc2d5",
+    "name": "El último brindis",
+    "description": "Copa hecha con el cráneo de un Muerto viviente. Beber de ella permite ver a los fantasmas y espíritus y hablar con ellos durante 1 minuto. Otros sorbos prolongan el efecto."
+  },
+  {
+    "id": "655a7c0a49960d0001acc2d6",
+    "name": "La piedra sedienta",
+    "description": "Rubí mágico que absorbe sangre y otorga Custodiado (9+) durante 1d10 Asaltos. Si el portador queda Sangrando, debe superar un Chequeo Desafiante (+0) de Aguante o la piedra se adhiere a la herida e impide eliminar el Estado. Desprenderla requiere superar un Chequeo Normal (+20) de Fuerza."
+  },
+  {
+    "id": "6643c6eb49960d000155733e",
+    "name": "Taller de magia",
+    "page": "p. 57",
+    "description": "Taller con ingredientes y herramientas de toda clase para la investigación mágica."
+  },
+  {
+    "id": "6643c74b49960d000155733f",
+    "name": "Biblioteca de magia",
+    "page": "p. 57",
+    "description": "Colección de libros y tratados sobre magia."
+  },
+  {
+    "id": "6643d69c49960d0001557341",
+    "name": "Miasma encantado",
+    "description": "El frasco libera una nube que causa 1 Estado de Cegado a todos los presentes en la habitación. Quienes fallen un Chequeo Normal (+20) de Aguante sufren además el síntoma Convulsiones durante 1d10 Turnos."
+  },
+  {
+    "id": "6643d87e49960d0001557342",
+    "name": "Vial de Schlaf",
+    "description": "Este veneno causa habla pastosa, apatía, somnolencia y pesadez de ojos, con los bordes enrojecidos. Un personaje con formación médica puede identificarlo mediante un Chequeo Difícil (−20) de Sabiduría (medicina). Si la víctima falla un Chequeo Difícil (−20) de Aguante, sufre 1 Estado de Fatigado por dosis."
+  },
+  {
+    "id": "6646fc0349960d00019aeda5",
+    "name": "Escabullida",
+    "description": "La piedra bruja y el loto negro inducen un trance de dicha que puede durar días. Si fallas un Chequeo Muy difícil (−30) de Resistencia quedas Inconsciente 2 horas por cada nivel de fracaso, con un mínimo de 4. Cada dosis supone exposición menor a la Corrupción, o moderada si duermes más de 8 horas. Al despertar, si fallas un Chequeo Difícil (−20) de Resistencia sufres 1 Estado de Fatigado durante 3 días o hasta la siguiente dosis."
+  },
+  {
+    "id": "6646fc5649960d00019aeda6",
+    "name": "Mayal incensario",
+    "description": "Mayal militar de ascuas ardientes. Cada objetivo impactado sufre tantos Estados de Ardiendo como NE del ataque."
+  },
+  {
+    "id": "66478fbc49960d0001694c80",
+    "name": "Bala y pólvora encantadas",
+    "description": "La bala ignora la armadura mágica e impone −8 NE al lanzamiento de hechizos mientras esté alojada en la víctima. Extraerla requiere el Talento Cirugía y un Chequeo Prolongado Desafiante (+0) de Sanar con 8 NE. Cada tirada lleva media hora."
+  },
+  {
+    "id": "6664167f49960d0001e73ac9",
+    "name": "Kozaz colgantez",
+    "description": "Pulsera o colgante de huesos, dientes y otras chucherías de los chamanes orcos y goblins. Permite repetir 1 Chequeo de Lanzamiento."
+  },
+  {
+    "id": "6664642a49960d0001359d5a",
+    "name": "Efigie de Gork",
+    "description": "El chamán puede repetir cualquier Chequeo de Cuerpo a cuerpo realizado para atacar a un oponente."
+  },
+  {
+    "id": "6664645949960d0001359d5b",
+    "name": "Efigie de Mork",
+    "description": "El chamán puede repetir cualquier Chequeo de Esquivar o de Cuerpo a cuerpo para oponerse a un ataque."
+  },
+  {
+    "id": "666464f949960d0001359d5c",
+    "name": "Amuleto verde reluciente",
+    "description": "Concede al chamán el Talento Resistencia a la magia (2). Cada vez que sea objetivo de un hechizo, tira 1d100. Con 01 pierde 1d10 Heridas que ignoran BR y armadura y queda Tumbado."
+  },
+  {
+    "id": "6664659a49960d0001359d5d",
+    "name": "Bastón de cobre",
+    "description": "Aísla al chamán de orcos y goblins. Sufre −2 NE a Canalización y Lanzamiento. Al tirar en la tabla de disfunciones del ¡Waaagh!, ignora la presencia de orcos, hobgoblins y goblins."
+  },
+  {
+    "id": "6664677149960d0001359d5e",
+    "name": "Bastón de chamán",
+    "description": "Tira 1d10 una vez por bastón. Al canalizar, lanzar hechizos o tirar en la tabla de disfunciones del ¡Waaagh!, el chamán cuenta como si hubiera ese número de orcos en un radio de tantas yardas como su Bonificador por Voluntad."
+  },
+  {
+    "id": "66646be649960d0001359d5f",
+    "name": "Setas de chamán",
+    "description": "Brotan de los cuerpos de chamanes goblins nocturnos infestados. Durante 2d10 Asaltos, al canalizar, lanzar hechizos o tirar en la tabla de disfunciones del ¡Waaagh!, el chamán cuenta como si hubiera 2d10 orcos en un radio de tantas yardas como su Bonificador por Voluntad."
+  },
+  {
+    "id": "67180ecc49960d0001f4573f",
+    "name": "Coraza de gromril",
+    "description": "Placas enanas de la más alta calidad para el Cuerpo."
+  },
+  {
+    "id": "6718102b49960d0001f45740",
+    "name": "Yelmo abierto de gromril",
+    "description": "Yelmo de placas de factura enana excepcional. Impone −10 % a Percepción."
+  },
+  {
+    "id": "671810bc49960d0001f45741",
+    "name": "Brazales de gromril",
+    "description": "Placas para los Brazos de la mejor artesanía enana."
+  },
+  {
+    "id": "6718113149960d0001f45742",
+    "name": "Grebas de gromril",
+    "description": "Placas enanas de calidad suprema para las Piernas. Imponen −10 a Movimiento silencioso."
+  },
+  {
+    "id": "671811a949960d0001f45743",
+    "name": "Yelmo de gromril (v3)",
+    "description": "Yelmo de la mejor armadura de placas enana. Impone −20 % a Percepción."
+  },
+  {
+    "id": "6718122549960d0001f45744",
+    "name": "Falda de malla",
+    "description": "Armadura enana de malla para las Piernas. Llevar malla impone −10 a Movimiento silencioso."
+  },
+  {
+    "id": "6718128249960d0001f45745",
+    "name": "Yelmo abierto de minero",
+    "description": "Yelmo de placas con soportes para velas. Impone −10 a Percepción y −10 a Movimiento silencioso por llevar placas. Las versiones avanzadas llevan un quinqué orientable."
+  },
+  {
+    "id": "671aa9fe49960d0001fac3ac",
+    "name": "Hacha enana",
+    "description": "Versión mejorada del hacha corriente, bien equilibrada y eficaz contra las armaduras."
+  },
+  {
+    "id": "671aaa2f49960d0001fac3ae",
+    "name": "Martillo de guerra enano",
+    "description": "Mejora enana del martillo de guerra, equilibrada y Contundente."
+  },
+  {
+    "id": "671aab8049960d0001fac3af",
+    "name": "Hojas giratorias de la muerte",
+    "description": "Hachas encadenadas de los buscadores de la muerte de Grimnir."
+  },
+  {
+    "id": "671aac7749960d0001fac3b0",
+    "name": "Gran hacha enana",
+    "description": "Versión enana del hacha de batalla de dos manos."
+  },
+  {
+    "id": "671aae7649960d0001fac3b1",
+    "name": "Gran martillo enano",
+    "description": "Enorme martillo de batalla enano del grupo de dos manos."
+  },
+  {
+    "id": "671aaee749960d0001fac3b2",
+    "name": "Pico enano",
+    "description": "Gran pico de minero. Suele venderse con un puñado de velas para disponer de luz en caso de necesidad."
+  },
+  {
+    "id": "671ab1f049960d0001c3284f",
+    "name": "Taladro de vapor",
+    "description": "Ingenio de perforación que representa lo más avanzado de la técnica enana."
+  },
+  {
+    "id": "671ab2c449960d0001c32850",
+    "name": "Hacha de engranajes",
+    "description": "Pieza única de la ingeniería enana, capaz de atrapar el arma del adversario."
+  },
+  {
+    "id": "671ab3b449960d0001c32851",
+    "name": "Guantelete de vapor",
+    "description": "Sofisticado ingenio enano de enorme potencia que también permite oponerse a ataques."
+  },
+  {
+    "id": "671c02ab49960d0001e0022b",
+    "name": "Arcabuz enano (v2)",
+    "description": "Arma enana de dos manos y alcance medio. Más fiable que un arcabuz corriente, solo sufre un fallo de disparo con un 100."
+  },
+  {
+    "id": "671c042549960d0001e0022c",
+    "name": "Pistola enana (v2)",
+    "description": "Pistola enana compacta de una mano y recarga sencilla. Solo sufre un fallo de disparo con un 100."
+  },
+  {
+    "id": "671c05fc49960d0001e0022d",
+    "name": "Ballesta enana (v2)",
+    "description": "Obra de maestros artesanos enanos, más mortífera que la mayoría de las ballestas corrientes."
+  },
+  {
+    "id": "671c08f349960d0001e00230",
+    "name": "Cañón de fuego de draco",
+    "description": "Arma enana de fuego de draco que inflige el Estado de Ardiendo a los objetivos afectados."
+  },
+  {
+    "id": "671c0a6f49960d0001e00231",
+    "name": "Torpedo martillatroles",
+    "description": "Munición alternativa del cañón de fuego de draco. Su perfil pierde Perforante y sustituye Recarga 4 por Recarga 6."
+  },
+  {
+    "id": "671c0e8b49960d0001e00232",
+    "name": "Arcabuz enano de repetición",
+    "description": "Modelo de factura enana con 3 disparos disponibles antes de la Recarga."
+  },
+  {
+    "id": "671c106049960d0001e00234",
+    "name": "Pistola de fuego de draco (v2)",
+    "description": "Arma enana muy rara y poderosa que inflige el Estado de Ardiendo a los objetivos afectados."
+  },
+  {
+    "id": "671c137549960d0001e00236",
+    "name": "Barreagravios",
+    "description": "Escopeta doble de factura enana."
+  },
+  {
+    "id": "671cef6749960d0001648a08",
+    "name": "Carga de voladura",
+    "description": "Equipo minero enano que inflige el Estado de Ardiendo a los objetivos afectados."
+  },
+  {
+    "id": "671cf21b49960d0001648a09",
+    "name": "Bomba de cenizas (v3)",
+    "description": "Tercera versión de la bomba enana de efecto devastador, habitual en los combates de los túneles."
+  },
+  {
+    "id": "671cf41e49960d0001648a0a",
+    "name": "Hacha arrojadiza enana",
+    "description": "Hacha del grupo Arrojadizas especialmente eficaz contra las armaduras."
+  },
+  {
+    "id": "671cf90f49960d0001648a0c",
+    "name": "Candelabro",
+    "description": "Soporte para varias velas. Incluye una docena e ilumina hasta 15 yardas cuando está encendido."
+  },
+  {
+    "id": "671cf9cd49960d0001648a0d",
+    "name": "Brasero",
+    "description": "Gran fuente de luz que ilumina hasta 40 yardas."
+  },
+  {
+    "id": "671d08ae49960d000159f3b6",
+    "name": "Estandarte de batalla",
+    "description": "Enseña de guerra de una hueste enana."
+  },
+  {
+    "id": "671d08b549960d000159f3b7",
+    "name": "Láminas metálicas",
+    "description": "Planchas finas y flexibles en las que los escribas rúnicos conservan registros semipermanentes."
+  },
+  {
+    "id": "671d093a49960d000159f3b8",
+    "name": "Registro del contable de agravios",
+    "description": "Tablillas de piedra en las que se graban los agravios pendientes."
+  },
+  {
+    "id": "671d09cb49960d000159f3b9",
+    "name": "Herramientas de oficio - Cervecero",
+    "description": "Incluyen ollas, cubos, calderos y botellas, entre otros utensilios.",
+    "page": "p. 305"
+  },
+  {
+    "id": "671d0a4149960d000159f3ba",
+    "name": "Herramientas de oficio - Albañil",
+    "description": "Martillo de albañil, cinceles, pico, escarpias y tenazas de acero, entre otros útiles.",
+    "page": "p. 305"
+  },
+  {
+    "id": "671d0abb49960d000159f3bb",
+    "name": "Tablilla de piedra",
+    "description": "Soporte para grabar registros que resistan el paso del tiempo."
+  },
+  {
+    "id": "671d0afb49960d000159f3bc",
+    "name": "Taller - Cervecero",
+    "description": "La cervecería suele contar con molinos, depósitos, barriles y equipo de embotellado.",
+    "page": "p. 305"
+  },
+  {
+    "id": "671d0b4349960d000159f3bd",
+    "name": "Taller - Albañil",
+    "description": "Taller equipado para acometer los proyectos de albañilería más ambiciosos.",
+    "page": "p. 305"
+  },
+  {
+    "id": "671d0c4a49960d000159f3be",
+    "name": "Plataforma de escudo",
+    "description": "Algunos señores enanos combaten en alto sobre esta plataforma. Requiere 2 porteadores."
+  },
+  {
+    "id": "671d0cf849960d000159f3bf",
+    "name": "Piedra del juramento",
+    "description": "Roca rúnica que el enano lleva desde su montaña natal. Una Acción de Movimiento permite plantarla y subirse a ella. Encima, obtiene +20 para resistir desplazamientos forzosos, incluido el Estado de Quebrantado. Los adversarios no reciben bonificadores por superioridad numérica en cuerpo a cuerpo ni por ataques de flanco o retaguardia. El enano sufre −20 a todos los Chequeos de Esquivar."
+  },
+  {
+    "id": "671d120449960d000159f3c2",
+    "name": "Yunque del destino",
+    "description": "Yunque legendario indispensable para crear las runas más poderosas y activar las runas del destino. Concede +20 a los Chequeos Prolongados de forja rúnica. Todo enano a 2 yardas o menos recibe +20 a los Chequeos para disipar magia mediante Resistencia a la magia."
+  },
+  {
+    "id": "676e695849960d0001cf1287",
+    "name": "Talismán de ámbar",
+    "description": "Amuleto mágico de los sacerdotes de Taal que confiere Custodiado (1)."
+  },
+  {
+    "id": "676e6b7149960d0001cf1288",
+    "name": "Bolsa de semillas de tarrabeth",
+    "description": "Los perros rastreadores a 5 yardas o menos hacen un Chequeo Normal (+20) de Voluntad. Si fallan, investigan la bolsa durante 1d10 Asaltos antes de reanudar el rastreo. Con un Fracaso asombroso (−6 NE o peor), pierden el rastro por completo."
+  },
+  {
+    "id": "676e6caf49960d0001cf1289",
+    "name": "Bolsa de hollín",
+    "description": "Oscurece la piel y el equipo en la penumbra. Quienes intenten detectar o identificar al personaje sufren −1 NE en los Chequeos de Percepción basados en la vista."
+  },
+  {
+    "id": "676e6d3049960d0001cf128a",
+    "name": "Abrojos (juego de 12)",
+    "description": "Por 1 Acción, el conjunto crea una zona peligrosa de 2 yardas que dificulta el movimiento. Entrar exige un Chequeo Difícil (−20) de Atletismo, o Normal (+20) si se camina con cautela. Un fallo causa 1d10 de Daño en una Pierna al azar y el Estado de Sorprendido."
+  },
+  {
+    "id": "676e6e9249960d0001cf128b",
+    "name": "Crampones (par)",
+    "description": "Se necesitan ambos. Conceden +2 NE para trepar por roca o madera y +1 NE por cuerda. Fuera de la escalada imponen −1 NE a Atletismo y Agilidad, −2 NE a Movimiento silencioso y −2 NE a los demás Chequeos de movimiento."
+  },
+  {
+    "id": "676e806749960d0001441dda",
+    "name": "Cortavidrios",
+    "description": "Abrir un hueco en un panel de vidrio requiere un Chequeo Normal (+20) de Arte (grabado). Si obtienes menos de 1 NE, consulta la tabla de contratiempos de Deft Steps, Light Fingers."
+  },
+  {
+    "id": "67717fc049960d0001c95565",
+    "name": "Periscopio",
+    "description": "Instrumento de espejos para ver tras esquinas u obstáculos. Permite realizar Chequeos de Percepción visual sin abandonar la cobertura."
+  },
+  {
+    "id": "6771804649960d0001c95566",
+    "name": "Bomba de humo",
+    "description": "Crea una nube de humo de 10 yardas de diámetro durante 2d10 Asaltos, el doble en espacios cerrados. Dentro, la visibilidad se reduce a 1 yarda y los personajes deben hacer Chequeos de Asfixia."
+  },
+  {
+    "id": "677180f449960d0001c95567",
+    "name": "Palanca de acero",
+    "description": "Herramienta especializada para superar cierres sin un Chequeo de Forzar cerraduras. Requiere un Chequeo Difícil (−20) de Prestidigitación. Con menos de 1 NE, consulta la tabla de contratiempos de Deft Steps, Light Fingers."
+  },
+  {
+    "id": "6771820649960d0001c95568",
+    "name": "Vara telescópica",
+    "description": "Pértiga extensible de hasta 12 pies (4 yardas). Permite hacer Chequeos de Destreza para manipular objetos distantes con −2 NE."
+  },
+  {
+    "id": "6772524a49960d00012259c9",
+    "name": "Atuendo de cazador",
+    "description": "Ropa que se confunde con el entorno. En el terreno apropiado concede +2 NE a los Chequeos de Movimiento silencioso."
+  },
+  {
+    "id": "67dda19249960d0001be2d0b",
+    "name": "Coraza de dragón",
+    "description": "Placas élficas para el Cuerpo que protegen del fuego según la Guía del jugador alto elfo. Llevar placas impone −10 a Movimiento silencioso."
+  },
+  {
+    "id": "67dddaa749960d0001be2d19",
+    "name": "Yelmo abierto de dragón",
+    "description": "Yelmo élfico con las protecciones contra el fuego de la Guía del jugador alto elfo. Impone −10 a Percepción y −10 a Movimiento silencioso por llevar placas."
+  },
+  {
+    "id": "67dddc4149960d0001be2d1b",
+    "name": "Brazales de dragón",
+    "description": "Protección élfica para los Brazos con las defensas contra el fuego de la Guía del jugador alto elfo. Llevar placas impone −10 a Movimiento silencioso."
+  },
+  {
+    "id": "67ddde0549960d0001be2d1c",
+    "name": "Grebas de dragón",
+    "description": "Protegen las Piernas y ofrecen las defensas contra el fuego de la Guía del jugador alto elfo. Su −10 a Movimiento silencioso se suma al −10 general por llevar placas."
+  },
+  {
+    "id": "67dddfb149960d0001be2d1f",
+    "name": "Yelmo de dragón",
+    "description": "Yelmo élfico cerrado con las protecciones contra el fuego de la Guía del jugador alto elfo. Impone −20 a Percepción y −10 a Movimiento silencioso por llevar placas."
+  },
+  {
+    "id": "67dde21149960d0001be2d20",
+    "name": "Capa de piel de león blanco",
+    "description": "Los leones blancos son naturales de los reinos más septentrionales de los altos elfos, en especial Chrace. Su piel da nombre a esta capa."
+  },
+  {
+    "id": "67ddeaf249960d0001be2d22",
+    "name": "Coraza de ithilmar",
+    "description": "Armadura élfica de ithilmar para el Cuerpo. Llevar placas impone −10 a Movimiento silencioso."
+  },
+  {
+    "id": "67ddeb9549960d0001be2d23",
+    "name": "Yelmo abierto de ithilmar",
+    "description": "Yelmo élfico abierto. Impone −10 a Percepción y −10 a Movimiento silencioso por llevar placas. Suma 1 de Impedimenta si no se lleva puesto."
+  },
+  {
+    "id": "67ddecd149960d0001be2d24",
+    "name": "Brazales de ithilmar",
+    "description": "Placas élficas de ithilmar para los Brazos. Llevar placas impone −10 a Movimiento silencioso."
+  },
+  {
+    "id": "67dded0f49960d0001be2d25",
+    "name": "Grebas de ithilmar",
+    "description": "Placas de ithilmar para las Piernas. Su −10 a Movimiento silencioso se añade al −10 general por llevar placas."
+  },
+  {
+    "id": "67dded5b49960d0001be2d26",
+    "name": "Yelmo de ithilmar",
+    "description": "Yelmo élfico cerrado de ithilmar. Impone −20 a Percepción y −10 a Movimiento silencioso por llevar placas. Suma 1 de Impedimenta si no se lleva puesto."
+  },
+  {
+    "id": "67ddede149960d0001be2d27",
+    "name": "Yelmo de ithiltaen",
+    "description": "Yelmo cerrado de ithiltaen de factura élfica. Impone −20 a Percepción y −10 a Movimiento silencioso por llevar placas. Si no está puesto, añade 1 de Impedimenta."
+  },
+  {
+    "id": "67e07e2249960d00011d512a",
+    "name": "Espada de los altos elfos",
+    "description": "Espada muy equilibrada de factura asur. Es Común en Ulthuan, pero no en otras tierras."
+  },
+  {
+    "id": "67e07f1b49960d00011d512b",
+    "name": "Daga de los altos elfos",
+    "description": "Daga de los artesanos asur, Común en Ulthuan y poco habitual en el extranjero."
+  },
+  {
+    "id": "67e07fd149960d00011d512c",
+    "name": "Escudo de los altos elfos",
+    "description": "Escudo de factura asur. Es Común en Ulthuan, a diferencia de lo que ocurre fuera de la isla."
+  },
+  {
+    "id": "67e0804449960d00011d512d",
+    "name": "Lanza de caballería de los altos elfos",
+    "description": "Rara en Ulthuan y más aún fuera de allí. Si se ataca sin Cargar, cuenta como arma improvisada (Daño BF + 1, Inofensiva)."
+  },
+  {
+    "id": "67e0810849960d00011d512e",
+    "name": "Alabarda de los altos elfos",
+    "description": "Arma de asta fabricada por los asur. Común en Ulthuan, escasea en otras tierras."
+  },
+  {
+    "id": "67e081e149960d00011d512f",
+    "name": "Lanza de los altos elfos",
+    "description": "Lanza de factura asur cuya Disponibilidad solo es Común en Ulthuan."
+  },
+  {
+    "id": "67e0826649960d00011d5130",
+    "name": "Gran hacha de los altos elfos",
+    "description": "Hacha de excelente equilibrio. Es Escasa en Ulthuan y aún más difícil de encontrar fuera de allí."
+  },
+  {
+    "id": "67e0830249960d00011d5131",
+    "name": "Mandoble de Hoeth",
+    "description": "Espada élfica de equilibrio perfecto, casi tan larga como un elfo de alto. Los adornos de hoja y empuñadura hacen de cada una una obra de arte única. Su forja requiere magia, aunque la espada en sí no es mágica. Es indispensable para la danza de la espada de los maestros de Hoeth."
+  },
+  {
+    "id": "67e133e949960d00011b8840",
+    "name": "Hoja de corazón",
+    "description": "Al arder, el tallo seco despide un olor penetrante y una luz intensa. Un dragón que inhale el humo pierde 1 Estado de Fatigado. Todo dragón despierto percibe de inmediato la planta encendida. Los antiguos aliados de los elfos pueden responder bien a una petición respetuosa y seria; los salvajes u hostiles rara vez son amistosos."
+  },
+  {
+    "id": "67e2762049960d00011b8863",
+    "name": "Vino de narinocha",
+    "description": "Vino élfico de vainas de narinocha que relaja y provoca visiones. Haz un Chequeo Desafiante (+0) de Consumir alcohol. Si un elfo falla, tira en esta tabla de embriaguez; los penalizadores a Percepción duran hasta recuperar la sobriedad. 1–2: espejismo reconfortante, Yenlui luminoso y −1 NE. 3–4: ilusión inquietante, Yenlui oscuro y −1 NE. 5–6: confusión caleidoscópica, −4 NE. 7–8: visión de los Anulii, Yenlui equilibrado. 9: sueño del bucólico Avelorn, Yenlui oscuro y −2 NE. 10: pesadilla de Mirai, Yenlui oscuro y −2 NE."
+  },
+  {
+    "id": "67e2771749960d00011b8864",
+    "name": "Vial de extracto de raíz solar",
+    "description": "Contiene 10 dosis de tónico. Una dosis con agua de manantial da una bebida refrescante. Su consumo habitual concede +20 a los Chequeos para evitar contraer enfermedades."
+  },
+  {
+    "id": "67e277d549960d00011b8865",
+    "name": "Paliativo viridiscente",
+    "description": "Líquido verde pálido con el que los elfos calman sus deseos. Cada vial contiene 1 dosis. Durante 12 horas impide el Frenesí, equilibra el Yenlui, anula los bonificadores y penalizadores de Sueños y Obsesiones, permite repetir los Chequeos fallidos de Frialdad contra Miedo o Terror y obliga a ignorar Prejuicios, Animosidad y Odio."
+  },
+  {
+    "id": "67e2952d49960d00011b886a",
+    "name": "Eterolabio",
+    "description": "Instrumento de discos de latón entrelazados y lentes de cristal de los magos de la Torre Blanca de Hoeth. Un Chequeo Desafiante (+0) de Sabiduría (magia) revela las concentraciones relativas de los Vientos de la Magia de la zona. Uno Difícil (−20) señala la concentración más cercana de un Viento concreto."
+  },
+  {
+    "id": "67e2959949960d00011b886b",
+    "name": "Pluma de fénix flamígero",
+    "description": "Conserva su ardor durante cerca de un año. Ilumina como una linterna y prende objetos con la misma facilidad que una antorcha."
+  },
+  {
+    "id": "67e295f349960d00011b886c",
+    "name": "Pluma de fénix glacial",
+    "description": "Permanece helada cerca de un año. Su tenue luz fría equivale a la de una vela y el frío bajo cero que irradia refrigera tanto como un bloque de hielo."
+  },
+  {
+    "id": "67e2965e49960d00011b886d",
+    "name": "Bastón de olmo nocturno",
+    "description": "Los olmos nocturnos prosperaban en Ellyrion antes de las guerras entre asur y druchii. El portador obtiene Resistencia a la magia (3) contra hechizos de Brujería, Demonología, Nigromancia, Magia oscura o cualquier Saber del Caos que lo tengan como objetivo. También se conoce esta madera en las armas de asta."
+  },
+  {
+    "id": "67e296cd49960d00011b886e",
+    "name": "Vara de la Arboleda Eterna",
+    "description": "En la Arboleda Eterna de Eataine, los Vientos de la Magia bañan árboles de crecimiento lento y madera durísima. Fabricar objetos con ella impone −4 NE. Los arcos y armas de asta de esta madera obtienen Duradero 4."
+  },
+  {
+    "id": "67e2971d49960d00011b886f",
+    "name": "Fragmento de piedra guía",
+    "description": "Fragmento o pequeña piedra guía portátil con esencia de almas élficas que protege de los dioses depredadores. Solo se vende a personas de confianza. Ayuda a navegar las nieblas de Yvresse y meditar sobre el Yenlui. Un Chequeo Desafiante (+0) de Rezar permite sentir la dirección de la piedra guía más cercana."
+  },
+  {
+    "id": "6815e35f49960d000122f6db",
+    "name": "Amuleto de piedra bruja",
+    "description": "Otorga a un skaven el Talento Suerte (3). Para cualquier otro personaje, cada hora que lo lleve supone una exposición moderada a la Corrupción."
+  }
 ]

@@ -7,8 +7,8 @@ import { useTheme } from '@/hooks/useTheme';
 import { useTranslation, useLocale } from '@/i18n';
 import { OriginEditor } from '@/components/wfrp4e/OriginEditor';
 import { useWfrpLibrary } from '@/hooks/useWfrpLibrary';
-import { applyOrigin, type GrantedTalent } from '@/types/wfrp4e';
-import { getContentByNames } from '@/db/queries';
+import { applyOrigin } from '@/types/wfrp4e';
+import { bookSkills, talentLookup } from './bookGrants';
 import { hoverTitle } from '@/lib/a11y';
 import type { Wfrp4eCharacter, WfrpOriginDef } from '@/types/wfrp4e';
 
@@ -27,24 +27,19 @@ export function OriginPicker({ visible, character, onChange, onClose }: Props) {
   const { origins, addOrigin } = useWfrpLibrary();
   const [editing, setEditing] = useState(false);
 
-  async function buildLookup(def: WfrpOriginDef): Promise<Map<string, GrantedTalent>> {
-    const records = await getContentByNames(db, 'talent', def.talents ?? [], locale);
-    return new Map(records.map(r => [
-      r.name.toLowerCase(),
-      { name: r.name, description: r.description as string | undefined, tests: r.tests as string | undefined },
-    ]));
-  }
-
   async function applyDef(def: WfrpOriginDef) {
-    onChange(applyOrigin(character, def, uuidv4, await buildLookup(def)));
+    const [lookup, skills] = await Promise.all([
+      talentLookup(db, def.talents ?? [], locale),
+      bookSkills(db, def.skills ?? [], locale),
+    ]);
+    onChange(applyOrigin(character, { ...def, skills }, uuidv4, lookup));
     onClose();
   }
 
   async function handleCreate(def: WfrpOriginDef) {
     addOrigin(def);
-    onChange(applyOrigin(character, def, uuidv4, await buildLookup(def)));
     setEditing(false);
-    onClose();
+    await applyDef(def);
   }
 
   return (

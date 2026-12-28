@@ -4,12 +4,14 @@ import {
   StyleSheet, KeyboardAvoidingView, Platform, ActivityIndicator,
 } from 'react-native';
 import { useSQLiteContext } from 'expo-sqlite';
-import { Search, X } from 'lucide-react-native';
+import { Info, Search, X } from 'lucide-react-native';
 import { v4 as uuidv4 } from 'uuid';
 import { useTheme } from '@/hooks/useTheme';
 import { useTranslation, useLocale, type Locale } from '@/i18n';
 import { searchContent, getContentByIds } from '@/db/queries';
-import { mergeGrantedSkills, mergeGrantedTalents, mergeGrantedTrappings, type GrantedTalent } from '@/types/wfrp4e';
+import { careerStatus, mergeGrantedSkills, mergeGrantedTalents, mergeGrantedTrappings } from '@/types/wfrp4e';
+import { bookTalent } from './bookGrants';
+import { WikiModal } from './WikiModal';
 import { classTrappingsForClass } from '@/data/wfrp-class-trappings';
 import type { Wfrp4eCharacter, CharacteristicKey } from '@/types/wfrp4e';
 import type { ContentRecord } from '@/data/wfrp-content';
@@ -28,6 +30,7 @@ export type Level = {
   standing?: number;
   skills?: string[];
   talents?: string[];
+  items?: string;
 };
 
 type LevelRow = {
@@ -35,10 +38,6 @@ type LevelRow = {
   record: ContentRecord;
   levelIdx: number;
   levelName: string;
-};
-
-const TIER_BY_STATUS: Record<number, Wfrp4eCharacter['status']['tier']> = {
-  1: 'Brass', 2: 'Silver', 3: 'Gold',
 };
 
 // Resolve a career level's skill/talent id lists into character grants (skills carry
@@ -55,16 +54,15 @@ export async function applyCareerLevel(
   ]);
   const grantedSkills = skillRecs.map((s: ContentRecord) => ({
     name: s.name,
+    contentId: s.id,
+    description: s.description,
+    page: s.page,
+    isAdvanced: !!s.isAdvanced,
     characteristic: ((s.characteristic as CharacteristicKey) ?? 'ws'),
-  }));
-  const grantedTalents: GrantedTalent[] = talentRecs.map((tl: ContentRecord) => ({
-    name: tl.name,
-    description: tl.description as string | undefined,
-    tests: tl.tests as string | undefined,
   }));
   return {
     skills: mergeGrantedSkills(character.skills, grantedSkills, uuidv4),
-    talents: mergeGrantedTalents(character.talents, grantedTalents, uuidv4),
+    talents: mergeGrantedTalents(character.talents, talentRecs.map(bookTalent), uuidv4),
   };
 }
 
@@ -90,6 +88,9 @@ export function CareerPicker({ visible, character, onChange, onClose }: Props) {
   const [query, setQuery] = useState('');
   const [rows, setRows] = useState<LevelRow[]>([]);
   const [loading, setLoading] = useState(false);
+  const [preview, setPreview] = useState<LevelRow | null>(null);
+  const previewItems = preview && (locale === 'en' || preview.record.page)
+    ? (preview.record.levels as Level[])[preview.levelIdx].items : null;
 
   useEffect(() => { if (!visible) return; setQuery(''); }, [visible]);
 
@@ -117,16 +118,15 @@ export function CareerPicker({ visible, character, onChange, onClose }: Props) {
     const grants = level
       ? await applyCareerLevel(db, character, level, locale)
       : { skills: character.skills, talents: character.talents };
-    const status = level?.status
-      ? { tier: TIER_BY_STATUS[level.status] ?? character.status.tier, standing: level.standing ?? 0 }
-      : character.status;
+    const status = careerStatus(level, character.status);
     const trappings = mergeGrantedTrappings(
       character.trappings,
-      classTrappingsForClass(row.record.class as number | undefined),
+      classTrappingsForClass(row.record.class as number | undefined, locale),
       uuidv4,
     );
     onChange({
       currentCareer: row.record.name,
+      careerId: row.record.id,
       careerRank: (row.levelIdx + 1) as Wfrp4eCharacter['careerRank'],
       careerPath,
       status,
@@ -170,7 +170,7 @@ export function CareerPicker({ visible, character, onChange, onClose }: Props) {
               query.trim() ? (
                 <TouchableOpacity
                   style={[styles.customRow, { borderColor: t.colors.accent }]}
-                  onPress={() => { onChange({ currentCareer: query.trim(), careerRank: 1, careerPath: [] }); onClose(); }}
+                  onPress={() => { onChange({ currentCareer: query.trim(), careerId: undefined, careerRank: 1, careerPath: [] }); onClose(); }}
                   activeOpacity={0.6}
                 >
                   <Text style={[styles.customText, { color: t.colors.accentFg }]} numberOfLines={1}>
@@ -185,22 +185,27 @@ export function CareerPicker({ visible, character, onChange, onClose }: Props) {
                 : <Text style={[styles.empty, { color: t.colors.textMuted }]}>{tr('wfrp.contentPicker.noMatches')}</Text>
             }
             renderItem={({ item }) => (
-              <TouchableOpacity
-                style={[styles.rowItem, { borderBottomColor: t.colors.border }]}
-                onPress={() => handleSelect(item)}
-                activeOpacity={0.6}
-              >
-                <Text style={[styles.levelName, { color: t.colors.text }]} numberOfLines={1}>
-                  {item.levelName}
-                </Text>
-                <Text style={[styles.careerSub, { color: t.colors.textSecondary }]} numberOfLines={1}>
-                  {item.record.name} · Rank {item.levelIdx + 1}
-                </Text>
-              </TouchableOpacity>
+              <View style={[styles.rowItem, { borderBottomColor: t.colors.border }]}>
+                <TouchableOpacity style={{ flex: 1, paddingVertical: 12 }} onPress={() => handleSelect(item)}>
+                  <Text style={[styles.levelName, { color: t.colors.text }]}>{item.levelName}</Text>
+                  <Text style={[styles.careerSub, { color: t.colors.textSecondary }]}>
+                    {[item.record.name, tr('wfrp.header.rank', { n: item.levelIdx + 1 }), item.record.page].filter(Boolean).join(' · ')}
+                  </Text>
+                </TouchableOpacity>
+                <TouchableOpacity style={{ padding: 12 }} onPress={() => setPreview(item)}
+                  accessibilityRole="button" accessibilityLabel={tr('wfrp.wiki.infoFor', { name: item.levelName })}>
+                  <Info size={20} color={t.colors.accentFg} />
+                </TouchableOpacity>
+              </View>
             )}
           />
         </View>
       </KeyboardAvoidingView>
+      <WikiModal visible={!!preview} onClose={() => setPreview(null)}
+        title={preview?.record.name ?? ''}
+        subtitle={[preview?.levelName, preview?.record.page].filter(Boolean).join(' · ')}
+        body={[preview?.record.description, previewItems && `${tr('wfrp.trappings.title')}: ${previewItems}`].filter(Boolean).join('\n\n')}
+      />
     </Modal>
   );
 }
@@ -216,7 +221,7 @@ const styles = StyleSheet.create({
   empty: { textAlign: 'center', marginTop: 24, fontSize: 13, paddingHorizontal: 20 },
   customRow: { paddingVertical: 12, paddingHorizontal: 12, borderWidth: 1, borderRadius: 8, borderStyle: 'dashed', marginBottom: 6 },
   customText: { fontSize: 14, fontWeight: '700' },
-  rowItem: { paddingVertical: 12, borderBottomWidth: StyleSheet.hairlineWidth },
+  rowItem: { flexDirection: 'row', alignItems: 'center', borderBottomWidth: StyleSheet.hairlineWidth },
   levelName: { fontSize: 15, fontWeight: '600' },
   careerSub: { fontSize: 12, marginTop: 2 },
 });

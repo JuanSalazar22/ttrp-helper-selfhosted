@@ -1,11 +1,14 @@
 import { useState } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { BookOpen } from 'lucide-react-native';
 import { useTheme } from '@/hooks/useTheme';
-import { useTranslation, type TKey } from '@/i18n';
+import { useLocale, useTranslation, type TKey } from '@/i18n';
+import { findReference, localizeReference } from '@/data/wfrp-content/references';
 import { SheetIdentity } from '@/components/ui/SheetLayout';
 import { SpeciesPicker } from '@/components/wfrp4e/SpeciesPicker';
 import { OriginPicker } from '@/components/wfrp4e/OriginPicker';
-import { CareerPicker } from '@/components/wfrp4e/CareerPicker';
+import { CareerPicker, type Level } from '@/components/wfrp4e/CareerPicker';
+import { ContentPicker } from './ContentPicker';
 import { CareerAdvanceModal } from '@/components/wfrp4e/CareerAdvanceModal';
 import { StatusEditModal } from '@/components/wfrp4e/StatusEditModal';
 import { woundsMax, type Wfrp4eCharacter } from '@/types/wfrp4e';
@@ -24,6 +27,8 @@ const TIER_KEYS: Record<Wfrp4eCharacter['status']['tier'], TKey> = {
 export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChange }: Props) {
   const t = useTheme();
   const tr = useTranslation();
+  const { locale } = useLocale();
+  const [libraryOpen, setLibraryOpen] = useState(false);
   const [speciesPickerOpen, setSpeciesPickerOpen] = useState(false);
   const [originPickerOpen, setOriginPickerOpen] = useState(false);
   const [careerPickerOpen, setCareerPickerOpen] = useState(false);
@@ -32,7 +37,9 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
 
   // The rank-specific career title (e.g. "Doktor" at rank 3) lives in careerPath;
   // currentCareer stays the base career name for advance/search lookups.
-  const careerTitle = character.careerPath?.[character.careerRank - 1] || character.currentCareer;
+  const career = findReference('career', character.currentCareer, character.careerId);
+  const levels = career ? localizeReference(career, locale).levels as Level[] : undefined;
+  const careerTitle = levels?.[character.careerRank - 1]?.name || character.careerPath?.[character.careerRank - 1] || character.currentCareer;
 
   return (
     <SheetIdentity character={character} onChange={onChange} portraitUri={portraitUri} onPortraitChange={onPortraitChange}
@@ -41,7 +48,15 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
         { label: tr('wfrp.pairs.fate'), value: character.fate.current },
         { label: tr('wfrp.pairs.resolve'), value: character.resolve.current },
       ]}
+      action={
+        <TouchableOpacity onPress={() => setLibraryOpen(true)} accessibilityRole="button"
+          accessibilityLabel={tr('wfrp.wiki.title')} style={{ padding: 11 }}>
+          <BookOpen size={22} color={t.colors.accentFg} />
+        </TouchableOpacity>
+      }
     >
+      <ContentPicker visible={libraryOpen} category="skill" title={tr('wfrp.wiki.title')} onClose={() => setLibraryOpen(false)} />
+
       <View style={styles.metaRow}>
         <TouchableOpacity onPress={() => setSpeciesPickerOpen(true)} activeOpacity={0.7} hitSlop={6} style={styles.field}>
           <Text style={[styles.meta, styles.editable, { color: t.colors.textSecondary, borderBottomColor: t.colors.accent + '59' }]}>
@@ -97,6 +112,7 @@ export function Wfrp4eHeader({ character, onChange, portraitUri, onPortraitChang
       <CareerAdvanceModal
         visible={careerAdvanceOpen}
         character={character}
+        levels={levels}
         onChange={onChange}
         onClose={() => setCareerAdvanceOpen(false)}
       />

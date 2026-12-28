@@ -10,6 +10,7 @@ import { useTranslation, type TKey } from '@/i18n';
 import { Section } from '@/components/ui/Section';
 import { EditableNumber } from '@/components/ui/EditableNumber';
 import { ContentPicker } from '@/components/wfrp4e/ContentPicker';
+import { findReference } from '@/data/wfrp-content/references';
 import { WikiModal } from '@/components/wfrp4e/WikiModal';
 import { confirmRemove } from '@/lib/confirm';
 import { hoverTitle } from '@/lib/a11y';
@@ -320,7 +321,8 @@ export function Trappings({ character, onChange }: Props) {
           qty: 1,
           notes: '',
           equipped: false,
-          capacity: defaultContainerCapacity(r.name),
+          // Capacities are keyed by the English book name, whatever language was picked.
+          capacity: defaultContainerCapacity(findReference('trapping', r.name, r.id)?.name ?? r.name),
           description: (r.description as string) ?? undefined,
           page: (r.page as string) ?? undefined,
         })}

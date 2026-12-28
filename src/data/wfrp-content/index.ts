@@ -14,7 +14,7 @@ import rune from './rune.json';
 import career from './career.json';
 import critical_wound from './critical_wound.json';
 
-export const CONTENT_SEED_VERSION = '2';
+export const CONTENT_SEED_VERSION = '4';
 
 export type ContentCategory =
   | 'skill' | 'talent' | 'spell' | 'prayer' | 'trapping'
@@ -24,6 +24,9 @@ export type ContentCategory =
 export type ContentRecord = {
   id: string;
   name: string;
+  description?: string;
+  page?: string;
+  tests?: string;
   characteristic?: string | null;
   [key: string]: unknown;
 };

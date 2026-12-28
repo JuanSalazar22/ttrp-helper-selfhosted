@@ -1,0 +1,1594 @@
+{
+  "5ce813fe0cbaa7441c5b994e": {
+    "description": "You are able to disarm an opponent with a careful flick of the wrist or a well-aimed blow to the hand. For your Action, you may attempt an Opposed Melee/Melee test. If you win, your opponent loses a held weapon, which flies 1d10 feet in a random direction (with further effects as determined by the GM). If you win by 2 SL, you can determine how far the weapon is flung instead of rolling randomly; if you win by 4 SL, you can also choose the direction the weapon goes in; if you win by 6 SL or more, you can take your opponent’s weapon if you have a free hand, plucking it from the air with a flourish. This Talent is of no use if your opponent has no weapon, or is a larger Size than you (see page 341).",
+    "tests": "Melee Tests concerning this Talent",
+    "page": "p. 136"
+  },
+  "5ce1184c0f123f1f14a4cc68": {
+    "description": "Called ‘opening your mouth and letting your belly rumble’ in Nordland, or simply ‘bullshitting’ in Ostland, blathering involves talking rapidly and incessantly, or talking volubly and at-length, about inconsequential or nonsense matters, and is used to verbally confuse and confound a target. You use your Charm Skill to Blather. Attempt an Opposed Charm/Intelligence Test. Success gives your opponent a Stunned Condition. Further, for each level you have in Blather, your opponent gains another Stunned Condition. Targets Stunned by Blather may do nothing other than stare at you dumbfounded as they try to catch-up with or understand what you are saying. Once the last Stunned Condition comes to an end, the target finally gets a word in, and may not be best pleased with you — after all, you have been talking about nothing or nonsense for some time. Should you stop talking, your opponent immediately loses all Stunned Conditions caused by your Blather. Generally, you can only attempt to Blather at a character once per scene, or perhaps longer as determined by the GM, as the target soon wises up to your antics.",
+    "tests": "Charm to Blather",
+    "page": "p. 133-134"
+  },
+  "5ce1be3d84577f3a58e9b5db": {
+    "description": "You are a master of politics and see conspiracy around every corner. Once per session, you may ask the GM one question regarding a political situation or entangled web of social connections; the GM will perform a secret Intelligence Test and provide you some observations regarding the situation based upon your SL.",
+    "tests": "Intelligence Tests concerning this Talent",
+    "page": "p. 144"
+  },
+  "5ce1ba8a84577f3a58e9b5d5": {
+    "description": "You are skilled at skimming money from your employers without being detected. Whenever you secure money when Earning (during play or performing an Income Endeavour), you may attempt an Opposed Intelligence Test with your employer (assuming you have one). If you win, you skim 2d10 + SL brass pennies, 1d10 + SL silver shillings, or 1 + SL gold crowns (depending upon the size of the business in question, as determined by the GM) without being detected. If your employer wins by 6+ SL, you gain the money, but your embezzling is detected; what then happens is left to the GM. Any other result means you have failed to embezzle any money.",
+    "tests": "Intelligence (Embezzling)",
+    "page": "p. 136-137"
+  },
+  "5ce818070cbaa7441c5b9950": {
+    "description": "Conforming to ‘the best defence is offence’, you respond to an incoming attack with a lightning-fast counterstrike of your own. If your weapon has the Fast quality, you may cause Damage when you are attacked, just as if it was your Action. You can Riposte a number of attacks per round equal to your Riposte level.",
+    "tests": "Melee when defending",
+    "page": "p. 143"
+  },
+  "5ce96ca4fa0e2a2ae876c4ee": {
+    "description": "You are used to getting into, and preferably out of, trouble. You may attempt an Intuition Test to spot those seeking to cause trouble or seeking to cause you harm, even if normally you would not be allowed a Test (because of Talents or a Spell, for example). This Test will likely be Opposed if others are hiding, and the GM may prefer to take this Test on your behalf in secret so you do not know the results should you fail. If any troublemakers you spot start combat, you may ignore any Surprised Condition they would normally inflict.",
+    "tests": "Any Test to spot Troublemakers",
+    "page": "p. 141"
+  },
+  "5ce96d5dfa0e2a2ae876c4ef": {
+    "description": "When you have your mind set on a target, there is nothing anyone can do to stop you reaching them. If you use Advantage when Disengaging, you may keep a number of Advantage equal to your level of Relentless. Further, you may use Advantage to Disengage even if you have lower Advantage than your opponents.\n\nSupplement variant: The Advantage cost of the Flee from Harm action is reduced to 1.",
+    "page": "p. 142"
+  },
+  "5ce9b1fac831083940ff5848": {
+    "description": "You can reload blackpowder weapons with practiced ease. Add SL equal to your level in Gunner to any Extended Test to reload a Blackpowder weapon.\n\nSupplement variant: When reloading in combat, treat reloading as an Assess action. Gain +1 Advantage when making an Assess Test to reload.",
+    "page": "p. 138"
+  },
+  "5cea9b3bba626c52981c279f": {
+    "description": "You can perceive the shifting Winds of Magic that course from the Chaos Gates at the poles of the world. You now have the Sight (see page 233).",
+    "tests": "Any Test to detect the Winds of Magic",
+    "page": "p. 144"
+  },
+  "5cea9cfbba626c52981c27a1": {
+    "description": "You get a strange feeling when you are threatened, and can react accordingly. The GM may warn you if you are walking into danger; this will normally come after a secret Intuition Test on your behalf. Further, you may ignore Surprise if you pass an Intuition Test.",
+    "tests": "Intuition Tests involving your Sixth Sense",
+    "page": "p. 145"
+  },
+  "5cf98037c611a9288474f5c8": {
+    "description": "You can blend in socially with the chosen group (Guild: Engineer) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Engineer)",
+    "page": "p. 137"
+  },
+  "5d0fc51dff5ffa6a34fd1588": {
+    "description": "You can blend in socially with the chosen group (Servants) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Servants)",
+    "page": "p. 137"
+  },
+  "5d12682ba5009175446b7001": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Beasts) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1268bfa5009175446b7006": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Shadow) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1523e7756229452808496a": {
+    "description": "You are used to getting by with less, and know how to survive lean times. You can subsist on half the amount of food required without any negative penalties (bar feeling really hungry), and need only test for Starvation every 3 days, not 2 (see page 181).",
+    "tests": "Endurance Tests to resist hunger",
+    "page": "p. 145"
+  },
+  "5d168d1d339d63247c167c83": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Ulric). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d187ae223353e73dca2ec5f": {
+    "description": "You can blend in socially with the chosen group (Guilders) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guilders)",
+    "page": "p. 137"
+  },
+  "5d18f932eeb0ed74f060f696": {
+    "description": "Your prayers drip with the hatred you feel for your blasphemous enemies. You deal +1 Damage with Miracles for each level in this Talent.",
+    "page": "p. 138"
+  },
+  "5ce6eaa19eaf2a1e6c0a5cba": {
+    "description": "You have trained how to make false attacks in close combat to fool your opponent. You may now make a Feint for your Action against any opponent using a weapon. This is resolved with an Opposed Melee (Fencing)/Melee Test. If you win, and you attack the same opponent before the end of the next Round, you may add the SL of your Feint to your attack roll.",
+    "tests": "Melee (Fencing) for Feints",
+    "page": "p. 137"
+  },
+  "5ce8618fe0055a4d2822cb2a": {
+    "description": "You are a skilled hunter and know all the best techniques to find game. When travelling through well-stocked lands, you are automatically assumed to be able to hunt down enough game to feed yourself and a number of others equal to your level in Hunter’s Eye, so long as you have time and the correct equipment. You may secure more food in addition to this using the normal rules for foraging (see page 127).",
+    "tests": "Any Test to trail or capture game",
+    "page": "p. 138-139"
+  },
+  "5ce9b28bc831083940ff5849": {
+    "description": "You are a very capable fisherman and know all the best ways to land fish. Assuming a large enough body of water is available, you are automatically assumed to be able to fish enough to feed yourself and a number of others equal to your level in Fisherman, assuming you choose to spend at least an hour or so with a line and bait. You may secure more fish in addition to this using the normal rules for foraging (see page 127).",
+    "tests": "Any Test involving fishing",
+    "page": "p. 138"
+  },
+  "5ceaa110ba626c52981c27a4": {
+    "description": "You are resistant to magic. The SL of any spell affecting you is reduced by 2 per point you have in this Talent. The SL of a spell is only modified by the highest Magic Resistance Talent within its target area. Further, you may never learn the Arcane Magic, Bless, Invoke, Petty Magic, or Witch! Talents.",
+    "page": "p. 140"
+  },
+  "5caddffba48cc24ecc4eca9e": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Lore) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (chosen Lore)",
+    "page": "p. 143"
+  },
+  "5d0f370ba6b5ad5d006b21ef": {
+    "description": "You have true creative talent. Add the Trade (Explosives) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Explosives)",
+    "page": "p. 135"
+  },
+  "5d168cfd339d63247c167c82": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Taal). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d189d4923353e73dca2ec7f": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Hearing), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Hearing)",
+    "page": "p. 132"
+  },
+  "5d18d381cce7347958f03026": {
+    "description": "You are better able to control your Frenzy in combat. You can end your Frenzy with a successful Cool Test at the end of the round.",
+    "tests": "Melee Tests when Frenzied",
+    "page": "p. 133"
+  },
+  "5cadd28c828dc9389cc7b170": {
+    "description": "You are a skilled businessman who knows how to close a deal. When using the Haggle skill, you reduce or increase the price of the products by an extra 10%.\n\nNote: The GM may put a lower limit on prices here to show a seller refusing to sell below cost.",
+    "tests": "Haggle",
+    "page": "p. 135"
+  },
+  "5cac67c0b56ded2b4cbcad1f": {
+    "description": "You are an exceptional shot and know where to shoot an enemy in order to inflict maximum damage. You deal your Accurate Shot level in extra Damage with all ranged weapons.",
+    "page": "p. 132"
+  },
+  "5ce1bb6584577f3a58e9b5d6": {
+    "description": "Like Ranald the Trickster God, you blend truth and lies as if there were no difference. When using Charm to lie, listeners do not get to oppose your Charm with their Intuition to detect if there is something fishy in what you say.",
+    "tests": "Charm when lying",
+    "page": "p. 134"
+  },
+  "5cadd21e828dc9389cc7b16f": {
+    "description": "You are an active criminal making money from illegal sources, and you’re not always quiet about it. For the purposes of securing money, either when Earning during play or performing an Income Endeavour, refer to the following table:\n\nCareer Level — Bonus Money per time the Talent is taken\n1: +2d10 brass pennies\n2: +1d10 silver shillings\n3: +2d10 silver shillings\n4: +1 gold crown\n\nBecause of your obvious criminal nature, others consider you lower Status than them unless they also have the Criminal Talent, where Status is compared as normal — perhaps you have gang tattoos, look shifty, or are just rough around the edges, it’s your choice. Because of this, local law enforcers are always suspicious of you and suspect your motivations, which only gets worse the more times you have this Talent, with the exact implications determined by the GM. Lawbreakers without the Criminal Talent earn significantly less coin but are not obviously the sort to be breaking the law, so maintain their Status. With GM consent, you may spend XP to remove levels of the Criminal Talent for the same XP it cost to buy.",
+    "page": "p. 135"
+  },
+  "5ce96e19fa0e2a2ae876c4f1": {
+    "description": "Anyone sane thinks twice before approaching you. If you wish, you have a Fear Rating of 1 (see page 190). Add +1 to this number per extra time you have this Talent.",
+    "page": "p. 138"
+  },
+  "5ce97cea1140dc340416969d": {
+    "description": "You are able to sense the Winds of Magic in others. You may attempt an Average (+20) Intuition Test whenever you encounter a spellcaster. If you pass, you sense the target is a witch. Further, if you score an Astounding Success (+6), can also determine the target’s highest Channelling Specialisation.",
+    "tests": "Intuition Tests to detect Wizards",
+    "page": "p. 140"
+  },
+  "5ce9d0c1179ba450886fba86": {
+    "description": "You are an expert at quickly breaking down doors and forcing entry. You may add +1 Damage for each level in this Talent when determining damage against inanimate objects such as windows, chests, doors, and similar.",
+    "tests": "Melee when forcing or breaking inanimate objects",
+    "page": "p. 134"
+  },
+  "5ce9d216179ba450886fba88": {
+    "description": "You can move your hands with surprising dexterity. Bystanders get no passive Perception Tests to spot your use of the Sleight of Hand Skill, instead they only get to Oppose your Sleight of Hand Tests if they actively suspect and are looking for your movements. Further, attempts to use Melee (Brawling) to simply touch an opponent gain a bonus of +10 × your level in Fast Hands.",
+    "tests": "Sleight of Hand, Melee (Brawling) to touch an opponent",
+    "page": "p. 137"
+  },
+  "5ce9e1f70573c70904e29440": {
+    "description": "You are nimble and balanced like a cat, and are able to fall much greater distances unharmed than others might. Whenever you fall, you attempt an Athletics Test. If successful, reduce the distance fallen by 1 yard, +1 extra yard per +1 SL scored, for the purposes of calculating Damage.",
+    "tests": "Athletics when falling",
+    "page": "p. 134"
+  },
+  "5cea59420bf34d4a646aa975": {
+    "description": "You know how to get the most out of your animals. When an animal you control is Fleeing or Running, it gains +1 Movement if you are using a whip.",
+    "tests": "Drive or Ride Tests when Fleeing or Running",
+    "page": "p. 135"
+  },
+  "5ceb25a45e89305300c4bdbd": {
+    "description": "Whether it’s your piercing eyes, your strong frame, or maybe the way you flash your perfect teeth, you know how to make the best use of what the gods gave you. When you successfully use Charm to influence those attracted to you, you can choose to either use your rolled SL, or the number rolled on your units die. So, a successful roll of 38 could be used for +8 SL.",
+    "tests": "Charm Tests to influence those attracted to you",
+    "page": "p. 133"
+  },
+  "5cebcaa6e1eba33c449de812": {
+    "description": "You gain a permanent +5 bonus to your starting Weapon Skill Characteristic (doesn’t count as Advances).",
+    "page": "p. 147"
+  },
+  "5cf98269c611a9288474f5ca": {
+    "description": "You are an undisputed master in your field, able to create work of such incredible complexity others can but sit back and marvel at your genius. Each time you take this Talent you may create a single, extraordinary work of art with one of your Art or Trade Skills. This work is unrivalled in your field, a unique piece that will always impress, giving bonuses as determined by the GM, most commonly to Fellowship Tests from those who have witnessed your astounding work. Selling the piece will net you at least ten times its normal value, and sometimes significantly more than this.",
+    "page": "p. 140"
+  },
+  "5cfbf54ef85c764dd8a5e909": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Local) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Local)",
+    "page": "p. 143"
+  },
+  "5ce8571506ad2230542604e7": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain (Woodlands). Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the terrain (Woodlands)",
+    "page": "p. 145"
+  },
+  "5cadca10828dc9389cc7b165": {
+    "description": "You have true creative talent. Add the Trade (Apothecary) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Apothecary)",
+    "page": "p. 135"
+  },
+  "5ce9b96ac831083940ff584c": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Greenskins), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Greenskins)",
+    "page": "p. 138"
+  },
+  "5d0f311fa6b5ad5d006b21e8": {
+    "description": "You can blend in socially with the chosen group (Nobles) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Nobles)",
+    "page": "p. 137"
+  },
+  "5d1267baa5009175446b7000": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1269a0a5009175446b700a": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Witchcraft) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d17ec916dcd9568649b11dd": {
+    "description": "You can blend in socially with the chosen group (Guild: River Pilot) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: River Pilot)",
+    "page": "p. 137"
+  },
+  "5d1878dc23353e73dca2ec5e": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain (Marshes). Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the terrain (Marshes)",
+    "page": "p. 145"
+  },
+  "5ce1beb684577f3a58e9b5dc": {
+    "description": "You are fabulously wealthy, and are rarely ever short of coin. When Earning (including Income Endeavours) you secure +1 GC per time you have this Talent.",
+    "page": "p. 147"
+  },
+  "5ce82305b51ee94b1c1dd827": {
+    "description": "You are an expert at striking your enemies’ most vulnerable areas. You inflict your level of Strike to Injure in additional Wounds when you cause a Critical Wound.\n\nSupplement variant: When rolling on a Critical Damage table, roll twice and choose which result to use.",
+    "page": "p. 146"
+  },
+  "5ce8676ce0055a4d2822cb31": {
+    "description": "You are as tough as old boots and just soak up damage. You reduce all incoming Damage by an extra +1 per time you have taken the Robust Talent, even if the Damage cannot normally be reduced, but still suffer a minimum of 1 Wound from any Damage source.",
+    "page": "p. 143"
+  },
+  "5ce96dbafa0e2a2ae876c4f0": {
+    "description": "You are the epitome of determination and resolve. Add your level in Strong Minded to your maximum Resolve pool.",
+    "page": "p. 146"
+  },
+  "5ce9b06fc831083940ff5845": {
+    "description": "You have a strong back that is used to hard work. You may add your levels in Strong Back to your SL in any Opposed Strength Tests, and can carry additional Encumbrance points of trappings (see page 293) equal to your level of Strong Back.",
+    "tests": "Row and Swim",
+    "page": "p. 146"
+  },
+  "5cea9e7eba626c52981c27a3": {
+    "description": "You have a brawny physique, or are very used to carrying things. Increase the number of Encumbrance Points you can carry by your Sturdy level x 2.",
+    "tests": "Strength Tests when lifting",
+    "page": "p. 146"
+  },
+  "5cebc9a1e1eba33c449de810": {
+    "description": "You have perfect pitch, able to replicate notes perfectly and identify them without even making a Test. Further, add Entertain (Sing) to any Career you enter; if it is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Entertain (Sing), Language (Tonal Languages, such as Elthárin, Cathayan, and Magick)",
+    "page": "p. 142"
+  },
+  "5cec2eec488ae64fb84c0484": {
+    "description": "You are a seasoned drinker and know how to party hard. You may reverse the dice of any failed Consume Alcohol Test if this will score a Success.",
+    "tests": "Charm at Parties, Gossip at Parties, Consume Alcohol",
+    "page": "p. 134"
+  },
+  "5d066f1748a38f3b4c12ef56": {
+    "description": "You are an experienced seaman, and are very used to sea life. You can ignore all negative modifiers to Tests at sea derived from poor weather, rolling ships, and similar. Further, you count as two seamen towards the minimum number of crew to pilot a sea-going vessel.",
+    "tests": "Sail (any Sea-worthy Vessels)",
+    "page": "p. 141"
+  },
+  "5d066fa848a38f3b4c12ef57": {
+    "description": "You know how to hit hard! You deal your level of Strike Mighty Blow in extra Damage with melee weapons.",
+    "page": "p. 145"
+  },
+  "5cadd2c8828dc9389cc7b171": {
+    "description": "You can blend in socially with the chosen group (Guild: Apothecary) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Apothecary)",
+    "page": "p. 137"
+  },
+  "5caddf7aa48cc24ecc4eca9d": {
+    "description": "You are exceptionally skilled at your Trade (Poisoner) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Poisoner) Tests",
+    "page": "p. 140"
+  },
+  "5d0eb12dc773f26d50fcc95a": {
+    "description": "When you talk about your cause, case, or religion, your words fill with passion and fervent zeal. You may double your Fellowship for the purposes of determining the number of people influenced by your Public Speaking (see page 142) when talking about your cause.",
+    "tests": "Charm when speaking about your cause",
+    "page": "p. 139"
+  },
+  "5d0fef0b8332bf4c94ed6e9f": {
+    "description": "You have been trained to fight shoulder-to-shoulder with other soldiers. If an enemy causes you to lose Advantage when standing beside an active ally with the Drilled Talent, you may keep 1 lost Advantage for each time you’ve taken the Drilled Talent.\n\nSupplement variant: Characters with Drilled count as two when determining whether Advantage is lost.",
+    "tests": "Melee Tests when beside an ally with Drilled",
+    "page": "p. 136"
+  },
+  "5d168402339d63247c167c74": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Sigmar) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d16870b339d63247c167c79": {
+    "description": "You clearly see the great works of the Gods all around you. You automatically know when you enter Holy Ground, and may take an Intuition Test to receive visions (often obscure, and seen through the paradigm of your cult or individual belief-system) regarding the local area if significant events have occurred there in the past.",
+    "tests": "Intuition Tests when on holy ground",
+    "page": "p. 138"
+  },
+  "5d187cc923353e73dca2ec62": {
+    "description": "You have true creative talent. Add the Trade (Boatbuilder) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Boatbuilder)",
+    "page": "p. 135"
+  },
+  "5d18980123353e73dca2ec7a": {
+    "description": "You are trained to cast magic while in the thick of combat. On your Turn, you may cast one Spell with a Casting Number of 5 or less for free without using your Action. However, if you do this, you may not cast another spell this Turn.",
+    "page": "p. 147"
+  },
+  "5d18d3b2cce7347958f03027": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Heretics) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Heretics)",
+    "page": "p. 137"
+  },
+  "5ce1bc6584577f3a58e9b5d8": {
+    "description": "You gain a permanent +5 bonus to your starting Initiative Characteristic (this does not count towards your Advances).",
+    "page": "p. 144"
+  },
+  "5ce8688be0055a4d2822cb34": {
+    "description": "You know how to find the weak spots in a target’s armour. When you hit a target with a Ranged weapon, you may ignore Armour Points equal to your Sure Shot level.",
+    "page": "p. 146"
+  },
+  "5cec3001488ae64fb84c0486": {
+    "description": "You can tell what people are saying by simply watching their lips; you do not need to hear what they are saying. If you have an unobstructed view of the speaker’s lower face, you can attempt a Perception Test to understand what they are saying.",
+    "tests": "Perception Tests concerning this Talent",
+    "page": "p. 140"
+  },
+  "5cadcaaf828dc9389cc7b167": {
+    "description": "You can blend in socially with the chosen group (Scholars) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Scholars)",
+    "page": "p. 137"
+  },
+  "5ce9583844513151e8862aec": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Witches) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Witches)",
+    "page": "p. 137"
+  },
+  "5cf97fc4c611a9288474f5c7": {
+    "description": "You have true creative talent. Add the Trade (Engineer) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Engineer)",
+    "page": "p. 135"
+  },
+  "5d168421339d63247c167c75": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Taal) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168d39339d63247c167c84": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Verena). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d1875bd23353e73dca2ec5a": {
+    "description": "You are used to playing, and winning, at cards, although your methods may involve a little cheating. When you successfully use Gamble or Sleight of Hand when playing cards, you can choose to either use your rolled SL, or the number rolled on your units die. So, a successful roll of 28 could be used for +8 SL. If you play a real card game to represent what is happening in-game, you may receive an extra number of cards per deal equal to your level in Cardsharp, then discard down to the appropriate hand-size before each round of play.",
+    "tests": "Gamble and Sleight of Hand when playing card games",
+    "page": "p. 134"
+  },
+  "5d18888d23353e73dca2ec6f": {
+    "description": "You have true creative talent. Add the Trade (Herbalist) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Herbalist)",
+    "page": "p. 135"
+  },
+  "5d18a02323353e73dca2ec82": {
+    "description": "You can blend in socially with the chosen group (Guild: Artisan) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Artisan)",
+    "page": "p. 137"
+  },
+  "5d18c7017209656444284f53": {
+    "description": "You hurl yourself at your enemies with reckless abandon, using the force of your charge to add weight to your strikes. When you Charge, you gain +1 Damage to all Melee attacks per level in this Talent.",
+    "tests": "Melee on a Round when you Charge",
+    "page": "p. 133"
+  },
+  "5caddbe1a48cc24ecc4eca92": {
+    "description": "You are as at home in a library as a seaman at sea or a farmer a-farming. When using Research, you may reverse the dice of any failed Test if this will score a success.",
+    "tests": "Research",
+    "page": "p. 134"
+  },
+  "5ce1bcde84577f3a58e9b5d9": {
+    "description": "You have an indomitable will of iron, and will never willingly bow down before another. Use of the Intimidate skill does not cause Fear in you, and will not stop you speaking out against the intimidating party.",
+    "tests": "Cool Tests to oppose Intimidate",
+    "page": "p. 140"
+  },
+  "5ce6edd39eaf2a1e6c0a5cbc": {
+    "description": "You react like a flash of lightning. Add 10 to your Initiative for each level in this Talent when determining Combat Initiative.",
+    "page": "p. 135"
+  },
+  "5ce97e031140dc340416969e": {
+    "description": "Your soul is pure, quite resistant to the depredations of Chaos. You may gain extra Corruption points equal to your level of Pure Soul before having to Test to see if you become corrupt.",
+    "page": "p. 142"
+  },
+  "5ce9bb16c831083940ff584e": {
+    "description": "You are used to the rolling motion of the oceans, and are very unlikely to get sea sick, even in the worst storms. Under normal conditions at sea, you need never Test to see if you become Sea Sick. At other times (such as a storm, or a magically induced bout of Sea Sickness), you can ignore any penalties to Tests to avoid Sea Sickness.",
+    "tests": "All those taken to resist Sea Sickness",
+    "page": "p. 144"
+  },
+  "5ce9bc04c831083940ff5850": {
+    "description": "You have earned an air of respectability despite your nefarious ways. You may ignore the Status loss of the Criminal Talent.",
+    "page": "p. 140"
+  },
+  "5ce9e2640573c70904e29441": {
+    "description": "You are an exceptional climber. You can attempt to climb even seemingly impossible surfaces such as sheer fortifications, ice shelves, plastered walls, and similar, and you ignore any penalties to Climb Tests derived from the difficulty of the surface climbed.",
+    "tests": "Climb",
+    "page": "p. 144"
+  },
+  "5ce9e2c40573c70904e29442": {
+    "description": "You have strong legs able to carry you great distances when you jump. Add your Strong Legs level to your SL in any Athletics Tests involving Leaping (see page 166).",
+    "page": "p. 146"
+  },
+  "5cea597d0bf34d4a646aa976": {
+    "description": "You gain a permanent +5 bonus to your starting Agility Characteristic (this does not count towards your Advances).",
+    "page": "p. 140"
+  },
+  "5cebc6cfe1eba33c449de80e": {
+    "description": "You have a good ear for accents and dialects, and can reproduce them accurately. You may replicate any accent you are exposed to for at least a day with an Initiative Test; this Test may be attempted once per day. Once passed, you may always mimic the accent, and locals will believe you to be one of their own.",
+    "tests": "Entertain (Acting) Tests where accents are important",
+    "page": "p. 141"
+  },
+  "5d06713c48a38f3b4c12ef58": {
+    "description": "You are a skilled orator and know how to work large groups of people. Refer to the following table to see how many people you can now influence with your Charm Skill (see page 120) when Public Speaking.\n\nTalent Taken — Number influenced\n1: As normal × 5\n2: As normal × 10\n3: As normal × 20\n4: As normal × 50\n5: As normal × 100\n6: As normal × 200\n7: As normal × 500\n8: As normal × 1000\n9: All who can hear your golden voice",
+    "page": "p. 142"
+  },
+  "5d0692cf4c58df585c1bc30f": {
+    "description": "You are made of sturdy stuff and can weather even the strongest blows. Whenever you gain one or more Stunned Conditions, you may make an immediate Challenging (+0) Endurance Test to not take one of them, with each SL removing an extra Stunned Condition.",
+    "tests": "Endurance tests to resist Stunned",
+    "page": "p. 139"
+  },
+  "5ce8659ce0055a4d2822cb2d": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose your Enemy’s Intimidate, Fear, and Terror",
+    "page": "p. 137"
+  },
+  "5d06810e48a38f3b4c12ef5c": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Road Wardens) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Road Wardens)",
+    "page": "p. 137"
+  },
+  "5d0eafeac773f26d50fcc958": {
+    "description": "You are used to arguing your points and winning. If you roll a successful Charm Test to debate with an opponent, you can choose to either use your rolled SL, or the number rolled on your units die. So, a successful roll of 24 could be used for +4 SL.",
+    "tests": "Charm Tests when arguing and debating",
+    "page": "p. 133"
+  },
+  "5d0f35a0a6b5ad5d006b21ed": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain (Rocky). Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the terrain (Rocky)",
+    "page": "p. 145"
+  },
+  "5d168329339d63247c167c6f": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Morr) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168aa5339d63247c167c7b": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Manann). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d18885323353e73dca2ec6e": {
+    "description": "You are exceptionally skilled at your Trade (Herbalist) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Herbalist) Tests",
+    "page": "p. 140"
+  },
+  "5ce1bd7184577f3a58e9b5da": {
+    "description": "They say when you were born, Ranald smiled. Your maximum Fortune Points now equal your current Fate points plus the number of times you’ve taken Luck.",
+    "page": "p. 140"
+  },
+  "5ce4733c099f0c36546bdde2": {
+    "description": "You are trained to make sharp controlled blows to your opponent’s weapon, creating an opening for an attack or simply impeding an incoming attack. For your Action, you can choose to Beat Blade before rolling. Perform a Melee Test; if successful, your opponent loses 1 Advantage, and loses a further 1 per SL you score. This Test is not Opposed. This Talent is of no use if your opponent has no weapon, or has a larger Size than you (see page 341).\n\nSupplement variant: With Group Advantage, a successful Test removes 1 Advantage from the opposing pool, plus 1 more if you score 6 SL.",
+    "tests": "Melee for a Beat Blade",
+    "page": "p. 133"
+  },
+  "5ce82181b51ee94b1c1dd825": {
+    "description": "You have an imposing presence. When using the Intimidate Skill, gain a SL bonus equal to your levels of Menacing.",
+    "tests": "Intimidate",
+    "page": "p. 140"
+  },
+  "5ce8567406ad2230542604e5": {
+    "description": "You are at home roaming the wild places. When using Stealth in a rural environment, bystanders do not get passive Perception Tests to detect you; they can only spot you if they are specifically on look-out, or watching for hidden spies.",
+    "tests": "Stealth Tests in a Rural environment",
+    "page": "p. 143"
+  },
+  "5ce9d01d179ba450886fba85": {
+    "description": "You know where to hit an opponent to bring him down fast. You ignore the ‘Called Shot’ penalty to strike the Head Hit Location when using a melee weapon with the Pummel Quality (see page 298). Further, you count all improvised weapons as having the Pummel Quality.",
+    "tests": "Melee Tests when Striking to Stun",
+    "page": "p. 146"
+  },
+  "5cea5a860bf34d4a646aa977": {
+    "description": "You are at home in the saddle in even the most difficult of circumstances, and know how to get the best out of your mount during conflict. Assuming you have the Ride skill, you can direct your mount to take an Action, not just a Move, without a Ride test.\n\nSupplement variant: For the purpose of resisting Fear and Terror caused by your opponent’s Size, use your mount’s Size instead of your own.",
+    "tests": "Ride (Horse) when in combat",
+    "page": "p. 143"
+  },
+  "5cea5b8b0bf34d4a646aa979": {
+    "description": "You are capable of amazing feats of agility on horseback. You can use any of your Performer Skills and unmodified Dodge skill when on horseback. Further, when mounted, you can make your Move at the start of the Round instead of on your Turn.",
+    "tests": "Dodge Tests on Horseback, Ride (Horse)",
+    "page": "p. 147"
+  },
+  "5cea673b1fe52f242cc2887e": {
+    "description": "Your rousing words and pleas can turn the tide of a battle. Refer to the following table to see how many people you can now influence with your Leadership Skill (see page 126) when at war.\n\nTalent Taken — Number of soldiers influenced\n1: As normal × 5\n2: As normal × 10\n3: As normal × 20\n4: As normal × 50\n5: As normal × 100\n6: As normal × 200\n7: As normal × 500\n8: As normal × 1000\n9: All who can hear your inspiring voice\n\nExample: Abbess Birgitte van der Hoogenband’s monastery is under attack by Greenskins, and things are going badly. So, she decides to bolster her soldiers’ spirits with a Leadership Test, granting them +10 to all Psychology Tests. Her Leadership Test scores 3 SL. Given she has a Fellowship Bonus of 6, and she can influence her Fellowship Bonus + SL of her soldiers using Leadership, she bolsters 9 soldiers. However, as she has Inspiring 3, that number is multiplied by 20, meaning 180 of her soldiers take heart from her screamed encouragement to, ‘HOLD THE LINE!’",
+    "tests": "Leadership during war",
+    "page": "p. 139"
+  },
+  "5cec35740921e637eca76a07": {
+    "description": "You maintain a secret identity that allows you to appear richer, or perhaps poorer, than you actually are. With GM permission, choose any one Career. As long as you are dressed appropriately, you may use the Social Status of the chosen Career you masquerade as rather than your own for modifying Fellowship Tests, and can even ignore the Criminal Talent. However, maintaining this identity will require Entertain (Acting) rolls when you encounter those who may recognise your falsehood. You may create a new Secret Identity for each level you have in this Talent.",
+    "tests": "Entertain (Acting) Tests to support your secret identities",
+    "page": "p. 144"
+  },
+  "5caddcc6a48cc24ecc4eca95": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat, such as Magic, Poison, Disease, Mutation, every session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All those to resist the associated Threat",
+    "page": "p. 143"
+  },
+  "5ce9b2e0c831083940ff584a": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Wreckers) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Wreckers)",
+    "page": "p. 137"
+  },
+  "5d0f2d26a6b5ad5d006b21e6": {
+    "description": "You are skilled at firing up crowds. You gain a gain a SL bonus equal to your levels of Master Orator to any Charm Test when Public Speaking before a crowd.",
+    "page": "p. 140"
+  },
+  "5d1268aaa5009175446b7005": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Metal) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1268f6a5009175446b7008": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Life) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d126983a5009175446b7009": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Hedgecraft) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d153cc5a5ec9b6f484a2ef1": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Criminals) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Criminals)",
+    "page": "p. 137"
+  },
+  "5d167f20339d63247c167c6c": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Theology) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Theology)",
+    "page": "p. 143"
+  },
+  "5d16836f339d63247c167c70": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Myrmidia) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d1683c1339d63247c167c72": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Rhya) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168bd1339d63247c167c7f": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Rhya). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d17eb396dcd9568649b11da": {
+    "description": "You gain +1 to your Movement Attribute.",
+    "page": "p. 138"
+  },
+  "5d17eb786dcd9568649b11db": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Outlaws), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Outlaws)",
+    "page": "p. 138"
+  },
+  "5caddf31a48cc24ecc4eca9c": {
+    "description": "You gain a permanent +5 bonus to your starting Willpower Characteristic this does not count towards your Advances.",
+    "page": "p. 135"
+  },
+  "5ce1bc2184577f3a58e9b5d7": {
+    "description": "You are well versed with the different coinage of the Old World, and are adept at determining their value. You can judge the true value of a coin by experience alone, not even requiring a Test. Further, you can identify forged coins with a Simple Evaluate Test; it is never Opposed by the SL of the Forger.",
+    "tests": "Evaluate to establish the worth of coins",
+    "page": "p. 141"
+  },
+  "5ce9bbcac831083940ff584f": {
+    "description": "Your presence fills others with hushed awe and admiration. Such is your aura of authority, those with a lower Status may not resist your Leadership tests with their Willpower. Of course, enemies are still no more likely to respect or obey you, but the common folk rarely stand against you.",
+    "tests": "Leadership",
+    "page": "p. 135"
+  },
+  "5cec35d90921e637eca76a08": {
+    "description": "You are an expert at taking on the appearance and mannerisms of others. With nothing but posture changes, face twisting, and careful use of appropriate clothing, you no longer look like yourself without having to use a Disguise Kit.",
+    "tests": "Entertain (Acting) when being someone else",
+    "page": "p. 140"
+  },
+  "5d069e3abbde575820bf30a1": {
+    "description": "You are skilled at using your shield to manoeuvre others in combat so you can take advantage of a desperate situation. When using a Shield to defend, you gain Advantage equal to the number of levels you have in Shieldsman if you lose the Opposed Test.\n\nSupplement variant: Once per Turn when defending with a shield, you may spend 2 Advantage to cause Damage as if it were your Action, or to push your opponent 2 yards directly back and end the engagement.",
+    "tests": "Any Test to defend with a shield",
+    "page": "p. 145"
+  },
+  "5ce856d206ad2230542604e6": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain. Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the Terrain",
+    "page": "p. 145"
+  },
+  "5ce9b8e7c831083940ff584b": {
+    "description": "You are consumed with hatred for something in the Old World, as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Group)",
+    "page": "p. 138"
+  },
+  "5caddeaaa48cc24ecc4eca9b": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Taste), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Taste)",
+    "page": "p. 132"
+  },
+  "5caddc7aa48cc24ecc4eca94": {
+    "description": "You are exceptionally skilled at your Trade (Apothecary) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Apothecary) Tests",
+    "page": "p. 140"
+  },
+  "5cade04fa48cc24ecc4eca9f": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Apothecary) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Apothecary)",
+    "page": "p. 143"
+  },
+  "5caddd16a48cc24ecc4eca96": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat (Poison) each session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All Tests to resist the associated threat (Poison)",
+    "page": "p. 143"
+  },
+  "5d0fb0057cdabd5a64f9b77a": {
+    "description": "You are a swift runner. Your Movement Attribute counts as 1 higher when Running.",
+    "tests": "Athletics Tests concerning Running",
+    "page": "p. 145"
+  },
+  "5d0fb1fe7cdabd5a64f9b77b": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Bounties) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Bounties)",
+    "page": "p. 137"
+  },
+  "5d0fc6a0ff5ffa6a34fd1589": {
+    "description": "You are a dicing master, and all claims you cheat are clearly wrong. When you successfully use Gamble or Sleight of Hand when playing with dice, you can choose to either use your rolled SL, or the number rolled on your units die. So, a successful roll of 06 could be used for +6 SL. If you play any real-life dice games to represent in-game dice games, always roll extra dice equal to your Diceman level and choose the best results.",
+    "tests": "Gamble and Sleight of Hand when playing dice games",
+    "page": "p. 135-136"
+  },
+  "5d12688fa5009175446b7004": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Heavens) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1269dda5009175446b700c": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Necromancy) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d14fffa2407427648a7654e": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Outlaws) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Outlaws)",
+    "page": "p. 137"
+  },
+  "5d1683df339d63247c167c73": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Shallya) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d16868a339d63247c167c78": {
+    "description": "You are used to treating wounds quickly. If you fail a Heal Test when using Bandages, you may reverse the result if this will score a success; however, if you do so, you may not score more than +1 SL as you focus on speed over accuracy.",
+    "tests": "Heal during combat Rounds",
+    "page": "p. 138"
+  },
+  "5d168bfc339d63247c167c80": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Shallya). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d18bd077209656444284f47": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Herbs) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Herbs)",
+    "page": "p. 143"
+  },
+  "5d18ebc7eeb0ed74f060f684": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Riverwardens) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Riverwardens)",
+    "page": "p. 137"
+  },
+  "5cadcb0d828dc9389cc7b168": {
+    "description": "You are one of the rare literate individuals in the Old World. You are assumed to be able to read and write (if appropriate) all of the Languages you can speak.",
+    "page": "p. 142"
+  },
+  "5ce1bf5984577f3a58e9b5dd": {
+    "description": "You gain a permanent +5 bonus to your starting Fellowship Characteristic (this does not count towards your Advances).",
+    "page": "p. 146"
+  },
+  "5ce6f0509eaf2a1e6c0a5cbe": {
+    "description": "You are used to desperate combats, able to turn even the direst circumstances to your Advantage. If you win an Opposed Melee Test, instead of gaining +1 Advantage, you may take all your opponent’s Current Advantage. If you do this, you do not cause any Damage, even if it is your Turn in the Round.\n\nSupplement variant: With Group Advantage, instead of gaining +1 Advantage for winning the Opposed Melee Test, you may transfer 1 Advantage from the opposing pool to your own. You deal no Damage, even on your Turn.",
+    "tests": "Melee when defending",
+    "page": "p. 143"
+  },
+  "5ce855d206ad2230542604e4": {
+    "description": "You gain a permanent addition to your Wounds, equal to your Toughness Bonus. If your Toughness Bonus should increase, then the number of Wounds Hardy provides also increases.",
+    "page": "p. 138"
+  },
+  "5ce8663ee0055a4d2822cb2f": {
+    "description": "You can make aimed shots of exceptional accuracy. You ignore any negative Difficulty modifiers to Ranged Tests due to the size of your target.",
+    "page": "p. 145"
+  },
+  "5ce90a933f5a0e36c0a4bab9": {
+    "description": "You launch into attacks with grim determination. Add your level of Resolute to your Strength Bonus when you Charge.",
+    "page": "p. 143"
+  },
+  "5ceb284b5e89305300c4bdbe": {
+    "description": "You have a natural affinity for languages. Given a month’s exposure to any Language, you count the associated Language Skill as a Basic Skill with a successful Intelligence Test (which can be attempted once per month). Note: Linguistics only works for languages used to frequently communicate with others, so does not work with Language (Magick).",
+    "tests": "Language (All)",
+    "page": "p. 140"
+  },
+  "5cebca36e1eba33c449de811": {
+    "description": "You have a gift for calculation and can work out the solution to most mathematical problems with ease. You may use a simple calculator to represent what your PC is capable of mentally computing.",
+    "tests": "Evaluate, Gamble",
+    "page": "p. 146"
+  },
+  "5cf982c7c611a9288474f5cb": {
+    "description": "You can reload ranged weapons with practiced ease. You add SL equal to your level in Rapid Reload to any Test to reload a ranged weapon.\n\nSupplement variant: When reloading in combat, treat reloading as an Assess action. Gain +1 Advantage when making an Assess Test to reload.",
+    "page": "p. 142"
+  },
+  "5d069f06bbde575820bf30a2": {
+    "description": "Your blows follow one another in quick succession, raining down on your opponents with the fury of Ulric. Once per Round, if you hit an opponent in close combat, you may immediately spend an Advantage or your Move to make an extra attack (assuming you have your Move remaining).",
+    "tests": "Melee when making extra attacks",
+    "page": "p. 138"
+  },
+  "5ce9d0fe179ba450886fba87": {
+    "description": "You can blend in socially with the chosen group (Criminals) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Criminals)",
+    "page": "p. 137"
+  },
+  "5d0fbd54ff5ffa6a34fd1581": {
+    "description": "You can blend in socially with the chosen group (Guild: Boatmen) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Boatmen)",
+    "page": "p. 137"
+  },
+  "5d0fc920ff5ffa6a34fd158b": {
+    "description": "You are hard to keep down. You may perform a Challenging (+0) Athletics Test to immediately regain your feet whenever you gain a Prone Condition. This Athletics Test is often modified by the Strength behind the blow that knocks you down: for every +10 Strength the blow has over your Toughness, you suffer a penalty of –10 to the Athletics Test, and vice versa.",
+    "page": "p. 140"
+  },
+  "5d0fca28ff5ffa6a34fd158c": {
+    "description": "No matter how bad things get, you always seem to come back for more. You may attempt a Cool Test to remove a Broken Condition at the end of each of your Turns as well as at the end of the Round (see page 168 for more on this).",
+    "tests": "Cool Tests to remove Broken Conditions",
+    "page": "p. 145"
+  },
+  "5d0ff01a8332bf4c94ed6ea0": {
+    "description": "You have learned to make the most benefit out of fighting in enclosed spaces. You ignore penalties to Melee caused by confined spaces such as tunnels, the frontline, small fighting pits, and similar, and can use the Dodge Skill, even if it would normally be disallowed due to lack of space.",
+    "tests": "Dodge in enclosed environments",
+    "page": "p. 137"
+  },
+  "5d1269c9a5009175446b700b": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Daemonology) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d169606339d63247c167c8c": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Medicine) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Medicine)",
+    "page": "p. 143"
+  },
+  "5d18c8a97209656444284f54": {
+    "description": "You can Frenzy as described on page 190.",
+    "page": "p. 138"
+  },
+  "5ce86822e0055a4d2822cb33": {
+    "description": "You are much shorter than most folk in the Old World. The full rules for different Sizes are found in Chapter 12: Bestiary on page 341.",
+    "page": "p. 145"
+  },
+  "5ce9572044513151e8862aeb": {
+    "description": "You are skilled at following people without being spotted. You may use the Shadowing rules on page 130 without doing a Combined Test. Instead you test against just your Perception or your Stealth Skill, whichever is higher.",
+    "tests": "Any Test involving Shadowing",
+    "page": "p. 144"
+  },
+  "5cec2f68488ae64fb84c0485": {
+    "description": "You just like talking to other folk and it seems they like talking to you. You may reverse any failed Gossip Test if this allows the Test to succeed.",
+    "tests": "Gossip Tests with travellers",
+    "page": "p. 138"
+  },
+  "5cf984b3c611a9288474f5cd": {
+    "description": "You are a jaded veteran who has survived more than one hail of shots from Blackpowder weapons. You need only take a Cool Test to resist a Broken Condition if you are successfully wounded by a Blackpowder weapon, not just if you are shot at.",
+    "tests": "Cool Tests to resist Blackpowder panic",
+    "page": "p. 147"
+  },
+  "5d0677a148a38f3b4c12ef5b": {
+    "description": "You have been taught all the dirty tricks of unarmed combat. You may choose to cause an extra +1 Damage for each level in Dirty Fighting with any successful Melee (Brawling) hit.\n\nNote: using this Talent will be seen as cheating in any formal bout.",
+    "tests": "Melee (Brawling)",
+    "page": "p. 136"
+  },
+  "5d069f90bbde575820bf30a3": {
+    "description": "It takes a lot to finish you off. You can ignore the Wound loss from a Bleeding Condition. Each level in this Talent lets you ignore the Wound loss from an extra Bleeding Condition.",
+    "page": "p. 139"
+  },
+  "5d0f38dea6b5ad5d006b21f0": {
+    "description": "You are at home in tunnels, sewers, and other underground environments. When using Stealth in an underground environment, bystanders do not get passive Perception Tests to detect you; they can only spot you if they are specifically on look-out, or watching for hidden others.",
+    "tests": "Stealth Tests when underground",
+    "page": "p. 147"
+  },
+  "5d0fc1e9ff5ffa6a34fd1584": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat (Disease) each session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All Tests to resist the associated threat (Disease)",
+    "page": "p. 143"
+  },
+  "5d1268daa5009175446b7007": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Light) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d168156339d63247c167c6d": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d16839d339d63247c167c71": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Ranald) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168460339d63247c167c77": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Verena) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168c4d339d63247c167c81": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Sigmar). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d169471339d63247c167c8a": {
+    "description": "You can blend in socially with the chosen group (Guild: Physician) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Physician)",
+    "page": "p. 137"
+  },
+  "5d187d1623353e73dca2ec63": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Riverways) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Riverways)",
+    "page": "p. 143"
+  },
+  "5caddd36a48cc24ecc4eca97": {
+    "description": "You gain a permanent +5 bonus to your starting Intelligence Characteristic (this does not count towards your Advances).",
+    "page": "p. 144"
+  },
+  "5ce474c7099f0c36546bdde3": {
+    "description": "You are trained in simple movements to distract or startle your opponent, drawing eyes from your true intent. You may use your Move to perform a Distraction. This is resolved by an Opposed Athletics/Cool Test. If you win, your opponent can gain no Advantage until the end of the next Round.\n\nSupplement variant: With Group Advantage, your opponent cannot generate Advantage for their pool until the end of the next Round.",
+    "tests": "Athletics to Distract",
+    "page": "p. 136"
+  },
+  "5ce6ed129eaf2a1e6c0a5cbb": {
+    "description": "You are skilled at being where enemy weapons are not. If you use Dodge to defend against an incoming attack and win the Opposed Test, you may move up to 2 yards as you dive away, and no longer count as Engaged. None of your opponents will gain a Free Attack when you do this.",
+    "tests": "Dodge Tests to activate this Talent",
+    "page": "p. 145"
+  },
+  "5ce8579906ad2230542604e8": {
+    "description": "You are skilled at spotting and using traps. You may take a Perception Test to spot traps automatically without having to tell the GM of your intention; the GM may prefer to make some of these Tests on your behalf in private.",
+    "tests": "Perception Tests to spot traps, Set Trap",
+    "page": "p. 147"
+  },
+  "5ce9afe0c831083940ff5844": {
+    "description": "You are an especially strong swimmer and used to holding your breath for a long time underwater. Gain a bonus of your level in Strong Swimmer to your Toughness Bonus for the purposes of holding your breath.",
+    "tests": "Swim",
+    "page": "p. 146"
+  },
+  "5ce9cf59179ba450886fba83": {
+    "description": "You are at home in shadowy backstreets. When using Stealth (Urban), you may reverse the dice of any failed Test if this will score a Success.",
+    "tests": "Stealth (Urban)",
+    "page": "p. 132"
+  },
+  "5cea588b0bf34d4a646aa974": {
+    "description": "You are used to scanning the battlefield to make snap decisions informed by the shifting tides of war. You may take a Challenging (+0) Perception Test to ignore Surprise, which is modified by circumstance as normal.",
+    "tests": "Perception during melee",
+    "page": "p. 134"
+  },
+  "5cec52930e6e5834986ea455": {
+    "description": "A recollection technique first instigated by the Cult of Verena, reputedly from Elven practices taught by the Loremasters of Hoeth, Tower of Memories allows you to perfectly recall a sequence of facts by storing them in an imaginary spire. You can recall a sequence as long as your Intelligence without having to make a Test. For every 10 more items you attempt to memorise, you must make an increasingly difficult Intelligence Test to recall the list correctly, starting at Very Easy (+60) for +10, Easy (+40) for +20, Average (+20) for +30, and so on. Beyond its obvious utility for Gamble Tests, where having this Talent adds a bonus of +20 to +60 depending upon how useful recalling sequences is to the game at hand, the GM can apply bonuses to other Tests as appropriate. Each time you take this Talent you may recall an extra sequence without having to forget a previously stored one.",
+    "page": "p. 146-147"
+  },
+  "5cfab63b6cae6e5698164c48": {
+    "description": "The high and mighty pay no attention to your presence, knowing you are well beneath their notice. Assuming you are properly attired and not in an incongruous position, those of a higher Status Tier will normally ignore you unless your presence becomes inappropriate, which can make it very easy to listen into conversations you perhaps shouldn’t. Further, characters with a higher Status Tier than you gain no Advantage for striking or wounding you in combat, as there is nothing to be gained for defeating such a lowly cur.",
+    "tests": "Stealth when in plain sight",
+    "page": "p. 133"
+  },
+  "5cadca84828dc9389cc7b166": {
+    "description": "You can blend in socially with the chosen group so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Social Group)",
+    "page": "p. 137"
+  },
+  "5ce86683e0055a4d2822cb30": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Monsters) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Monsters)",
+    "page": "p. 137"
+  },
+  "5ce93f64d836af2ec4248aae": {
+    "description": "You can blend in socially with the chosen group (Guild: Merchant) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Merchant)",
+    "page": "p. 137"
+  },
+  "5cea9c1dba626c52981c27a0": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Sight), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Sight)",
+    "page": "p. 132"
+  },
+  "5d0fc27eff5ffa6a34fd1585": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Rats) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Rats)",
+    "page": "p. 137"
+  },
+  "5d128ce0885e20745c066d58": {
+    "description": "You have the spark to cast magic within you and have mastered techniques to control it at a basic level. When you take this Talent, you manifest, and permanently memorise, a number of spells equal to your Willpower Bonus. You can learn extra Petty spells for the following cost in XP.\n\nNumber of Petty spells currently known — XP cost for a new spell\nUp to Willpower Bonus × 1: 50 XP\nUp to Willpower Bonus × 2: 100 XP\nUp to Willpower Bonus × 3: 150 XP\nUp to Willpower Bonus × 4: 200 XP\n...and so on.\n\nSo, if your Willpower Bonus is 3 and you had 3 Petty spells, it will cost you 50 XP for the first learned spell, then 100 XP for the next three, and so on. Full rules for learning new spells are provided in Chapter 8: Magic.",
+    "page": "p. 142"
+  },
+  "5d168b11339d63247c167c7c": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Morr). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d189cf223353e73dca2ec7e": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Touch), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Touch)",
+    "page": "p. 132"
+  },
+  "5d18b5d97209656444284f41": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Skaven) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Skaven)",
+    "page": "p. 137"
+  },
+  "5cadc98d828dc9389cc7b163": {
+    "description": "You are skilled at making potions, philtres, and draughts on the go. You may take one free Crafting Endeavour to use Lore (Apothecary) without need of a Workshop. Other Crafting Endeavours use the normal rules.\n\nSupplement variant: You may take one free Crafting or Brew Potion Endeavour to use Trade (Apothecary) or Trade (Alchemy) without a Workshop. Other Crafting Endeavours follow the usual rules.",
+    "tests": "Lore (Apothecary)",
+    "page": "p. 135"
+  },
+  "5ce6f11b9eaf2a1e6c0a5cbf": {
+    "description": "You can use your off-hand far better than most folk, either by training or innate talent. You only suffer a penalty of –10 to Tests relying solely on your secondary hand, not –20. If you have this Talent twice, you suffer no penalty at all.",
+    "page": "p. 132"
+  },
+  "5cadd302828dc9389cc7b172": {
+    "description": "You are highly skilled at pharmacy, better able than most to make pills, ointments, unguents, oils, creams, and more. You may reverse any failed Trade (Apothecary) test if this allows the Test to succeed.",
+    "tests": "Trade (Apothecary)",
+    "page": "p. 142"
+  },
+  "5ce9e1600573c70904e2943f": {
+    "description": "You gain a permanent +5 bonus to your starting Dexterity (this does not count towards your Advances).",
+    "page": "p. 141"
+  },
+  "5cea5d960bf34d4a646aa97a": {
+    "description": "Your stern gaze and inspiring words motivate your soldiers to fight on to the end. All subordinates able to see you may add your level in War Leader to their SL in one Willpower Test per Round. This bonus does not stack.",
+    "tests": "Leadership Tests during War",
+    "page": "p. 147"
+  },
+  "5cea99b6ba626c52981c279e": {
+    "description": "You gain a permanent +5 bonus to your starting Toughness Characteristic (this does not count towards your Advances).",
+    "page": "p. 147"
+  },
+  "5ceb25235e89305300c4bdbc": {
+    "description": "You have a natural talent for art, able to produce precise sketches with nothing but time and appropriate media. This ability has several in-game uses, ranging from creating Wanted Posters to sketching accurate journals, and has spot benefits as determined by the GM. Further to this, add Art (Any) to any Career you enter; if it is already in Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Art (Any)",
+    "page": "p. 133"
+  },
+  "5cebc846e1eba33c449de80f": {
+    "description": "You are either born into the nobility, or otherwise elevated to it by in-game events. Assuming you are dressed appropriately, you are always considered of higher Status than others unless they also have the Noble Blood Talent, where Status is compared as normal.",
+    "tests": "Any Test influenced by your Status",
+    "page": "p. 141"
+  },
+  "5cf97f6ac611a9288474f5c6": {
+    "description": "You are somewhat of a Johann-of-all-trades, able to repair almost anything. You count all non-magical Trade Skills as Basic when repairing broken items.",
+    "tests": "Trade Tests to repair broken items",
+    "page": "p. 146"
+  },
+  "5cadc9cc828dc9389cc7b164": {
+    "description": "You have true creative talent. Add the associated Trade Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (any one)",
+    "page": "p. 135"
+  },
+  "5cf980cdc611a9288474f5c9": {
+    "description": "You are exceptionally skilled at your Trade (Engineer) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Engineer) Tests",
+    "page": "p. 140"
+  },
+  "5d066e5648a38f3b4c12ef55": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain (Coastal). Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the terrain (Coastal)",
+    "page": "p. 145"
+  },
+  "5d126874a5009175446b7003": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Fire) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d1689f4339d63247c167c7a": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles. Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d18977823353e73dca2ec79": {
+    "description": "You are able to sense when magic lies within an artefact. You may attempt an Intuition Test for any magical artefact touched. If successful, you sense the item is magical; further, each SL also provides a specific special rule the item uses, if it has any. Normally, you may only attempt this Test once per artefact touched.",
+    "tests": "Intuition tests to detect magical artefacts",
+    "page": "p. 135"
+  },
+  "5ce861e0e0055a4d2822cb2b": {
+    "description": "You gain a permanent +5 bonus to your starting Ballistic Skill (this does not count towards your Advances).",
+    "page": "p. 140"
+  },
+  "5ce9ba43c831083940ff584d": {
+    "description": "You are skilled at leading vessels through dangerous waters. If you fail a Test to pass through dangerous waters, you may reverse the result if it will score a success; however, if you do so, you may not score more than +1 SL as you catch the incoming danger at the last moment.",
+    "tests": "Row or Sail Tests while navigating unsure waters",
+    "page": "p. 142"
+  },
+  "5ce9cf95179ba450886fba84": {
+    "description": "When your life is on the line you are capable of impressive bursts of speed. Your Movement Attribute counts as 1 higher when Fleeing (see page 165).\n\nSupplement variant: The +1 Movement bonus also applies when you are the Quarry in a pursuit.",
+    "tests": "Athletics when Fleeing",
+    "page": "p. 138"
+  },
+  "5cac6e6325ce892b4c4a91a9": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense, as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Sense)",
+    "page": "p. 132"
+  },
+  "5cac6f3825ce892b4c4a91aa": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Smell), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Smell)",
+    "page": "p. 132"
+  },
+  "5cfbf5dbf85c764dd8a5e90a": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Local: Altdorf) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Local: Altdorf)",
+    "page": "p. 143"
+  },
+  "5d0eb17dc773f26d50fcc95b": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Law) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Law)",
+    "page": "p. 143"
+  },
+  "5d0fc7a1ff5ffa6a34fd158a": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Intruders) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Intruders)",
+    "page": "p. 137"
+  },
+  "5d12684ea5009175446b7002": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Death) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "5d128e86885e20745c066d59": {
+    "description": "You have learned magic through trial and error. Add Language (Magick) to any Career you enter; if it is already in your Career, you may purchase the Skill for 5 XP fewer per Advance. Further, you may spend 1 Resilience point to immediately cast any spell as if it were one of your Arcane Lore spells; you also instantly memorise that spell as one of your Arcane Lore spells for 0 XP. You can do this a number of times equal to your level in this Talent.",
+    "page": "p. 147"
+  },
+  "5d1682c2339d63247c167c6e": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Manann) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168443339d63247c167c76": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Ulric) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "5d168b6b339d63247c167c7d": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Myrmidia). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d17e1296dcd9568649b11d4": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Beastmen) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Beastmen)",
+    "page": "p. 137"
+  },
+  "5d17ed936dcd9568649b11de": {
+    "description": "You know all the tricks for navigating dangerous rivers. You don’t need to Test for passing through dangerous stretches of water until the Difficulty for doing so is –10 or lower — you automatically pass all Tests easier than this. Further, if you have the appropriate Lore (Local) Skill, you need never Test for navigating dangerous waters — you are assumed to know the route through.",
+    "tests": "Any Lore Test concerning river matters",
+    "page": "p. 143"
+  },
+  "5d187d9323353e73dca2ec64": {
+    "description": "You are exceptionally skilled at your Trade (Boatbuilder) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Boatbuilder) Tests",
+    "page": "p. 140"
+  },
+  "5d18b5667209656444284f40": {
+    "description": "You can blend in socially with the chosen group (Guild: Rat Catcher) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Rat Catcher)",
+    "page": "p. 137"
+  },
+  "5d18d2eecce7347958f03025": {
+    "description": "You have dedicated your pain to the service of your God. Each day, you must spend half a bell (half an hour) praying as you maintain a number of Wounds suffered equal to your level in Flagellant. Until you next sleep, if you have the Frenzy Talent you may enter Frenzy immediately without testing.\n\nThe Frenzy Talent is added to the Talent list of any career you are in. Should you fail to flagellate yourself on any given day, or allow your castigated flesh to be healed, you may not spend any Resilience or Resolve until you flagellate yourself again.",
+    "tests": "Any for resisting the Ruinous Powers",
+    "page": "p. 138"
+  },
+  "5d18f44deeb0ed74f060f692": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Everything) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Everything)",
+    "page": "p. 137"
+  },
+  "5d18f602eeb0ed74f060f693": {
+    "description": "When determining Damage use your opponent’s Toughness Bonus as your Strength Bonus if it is higher; always determine this before any other rules modify your Strength or Strength Bonus. Further, if your target is larger than you, and you score a Critical (see page 159), multiply all melee Damage you cause by the number of steps larger your target is (so, 2 steps = ×2, 3 steps = ×3, and so on); this multiplication is calculated after all modifiers are applied. See page 341 for more about Size.",
+    "page": "p. 145"
+  },
+  "5ce86238e0055a4d2822cb2c": {
+    "description": "You always hit an opponent right between the eyes… or wherever else you intended to hit. Instead of reversing the dice to determine which Hit Location is struck with your ranged weapons, you may pick a location.",
+    "page": "p. 135"
+  },
+  "5ce867eee0055a4d2822cb32": {
+    "description": "Distance is of no import to your shooting skills, and you are just as adept at picking off far away targets as those nearby. You suffer no penalties for shooting at Long range, and half the penalties for Extreme range.",
+    "tests": "Ranged (Long–Extreme Range)",
+    "page": "p. 145"
+  },
+  "5ce9b0b1c831083940ff5846": {
+    "description": "You gain a permanent +5 bonus to your starting Strength Characteristic (this does not count towards your Advances).",
+    "page": "p. 147"
+  },
+  "5ce9b187c831083940ff5847": {
+    "description": "You are an experienced freshwater sailor and are well-versed with river vessels. You can ignore all negatives to your Tests when onboard a barge derived from rolling waters, swaying vessels, unsure footing, and similar. Further, you count as two boatmen towards the minimum number of crew to pilot a river vessel.",
+    "tests": "Sail Tests for river-going vessels",
+    "page": "p. 147"
+  },
+  "5ceaa1acba626c52981c27a5": {
+    "description": "At the age of 10, a Priest of Morr called a Doomsayer took you aside to foretell your death in an incense-laden, coming-of-age ritual called the Dooming. In conjunction with your GM, come up with a suitable Dooming. Should your character die in a fashion that matches your Dooming, your next character gains a bonus of half the total XP your dead character accrued during play.",
+    "page": "p. 136"
+  },
+  "5cea5af90bf34d4a646aa978": {
+    "description": "You can blend in socially with the chosen group (Soldiers) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Soldiers)",
+    "page": "p. 137"
+  },
+  "5cf983d0c611a9288474f5cc": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Engineer) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Engineer)",
+    "page": "p. 143"
+  },
+  "5d128f7d885e20745c066d5a": {
+    "description": "Your experience, talent or training lets you more safely manipulate the Winds of Magic. You do not suffer a Miscast if you roll a double on a successful Channel Test.",
+    "tests": "Channelling (Any)",
+    "page": "p. 132"
+  },
+  "5d168b8d339d63247c167c7e": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Ranald). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "5d18c42e7209656444284f4f": {
+    "description": "You can bend and manipulate your body in a myriad of seemingly unnatural ways. This allows you to squeeze through unlikely gaps and bend your body in crazy ways, giving benefits determined by the GM, possibly with a successful Agility test.",
+    "tests": "Perform and Agility Tests when contorting helps",
+    "page": "p. 135"
+  },
+  "5d18c8ec7209656444284f55": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Heretics), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Heretics)",
+    "page": "p. 138"
+  },
+  "5ce1b92584577f3a58e9b5d4": {
+    "description": "You are an exceedingly skilled briber. The GM should reduce the base cost of any required bribe by 10% per level you have in Briber, to a minimum of 10% of the original amount.",
+    "tests": "Bribery",
+    "page": "p. 134"
+  },
+  "5ce6ef879eaf2a1e6c0a5cbd": {
+    "description": "If you have a loaded ranged weapon, you can fire it outside the normal Initiative Order before any other combatant reacts in the following Round. You roll to hit using all the normal modifiers. Employing Fast Shot requires both your Action and Move for your upcoming turn, and these will count as having been spent when your next turn arrives. If two or more characters use Fast Shot, the character who has taken this Talent most goes first. If any characters have taken Fast Shot an equal number of times, both shots are fired simultaneously, and should both be handled at the same time.",
+    "tests": "Ranged when making a Fast Shot",
+    "page": "p. 137"
+  },
+  "5ce8211db51ee94b1c1dd824": {
+    "description": "Your accumulated years of combat experience allow you to keep lesser fighters at bay. For each level in this Talent, you count as one more person for the purposes of determining if one side outnumbers the other. This Talent only comes into play when you are out-numbered. See page 162 for the rules for out-numbering.",
+    "page": "p. 134-135"
+  },
+  "5ce913021791174db82de458": {
+    "description": "You are an inquisitive soul who has travelled far and wide, learning all manner of local information. Add Lore (Local) to any Career you enter; if it is already in Career, you may purchase the Skill, both times — a different Speciality each time, such as Altdorf, Vorbergland, or Ubersreik — for 5 XP fewer per Advance.",
+    "tests": "Any Lore Test concerning local detail",
+    "page": "p. 144"
+  },
+  "5ceb053217a52337d0e46300": {
+    "description": "Wild animals feel comfortable in your presence, and often follow your lead. All creatures with the Bestial Trait not trained to be belligerent will automatically be calm in your presence unless they have a reason not to be, such as pain, an attack, being naturally hyper-aggressive, or having nearby young.",
+    "tests": "Charm Animal",
+    "page": "p. 133"
+  },
+  "5cfab9cd6cae6e5698164c4a": {
+    "description": "You read books at a voracious pace. You may reverse a failed Research Test if this will grant success. If the speed at which you read is important during combat, a successful Language Test lets you read and fully comprehend a number of pages per Round equal to your SL plus Speedreader level (minimum of 1, even if you fail the Test).",
+    "tests": "Research and Language Tests where speed of reading is important",
+    "page": "p. 145"
+  },
+  "5caddc1ba48cc24ecc4eca93": {
+    "description": "You are exceptionally skilled at your specified Trade skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Any appropriate Extended Trade Tests",
+    "page": "p. 140"
+  },
+  "5ce865d8e0055a4d2822cb2e": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Animals) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Animals)",
+    "page": "p. 137"
+  },
+  "5cea9dd8ba626c52981c27a2": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat (Chaos) each session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All Tests to resist the associated threat (Chaos)",
+    "page": "p. 143"
+  },
+  "5d128bbf885e20745c066d57": {
+    "description": "You instinctively understand the language of Magick, and are capable of articulating the most complex phrases rapidly without error. You do not suffer a Miscast if you roll a double on a successful Language (Magick) Test.",
+    "tests": "Language (Magick) when casting",
+    "page": "p. 139"
+  },
+  "5d1695a4339d63247c167c8b": {
+    "description": "You are a surgeon, able to open and close the flesh in order to heal others. You can treat any Critical Wound marked as needing Surgery. You can also perform surgery to resolve internal issues with an Extended Challenging (+0) Heal Test with a target SL determined by the GM (usually 5–10) depending upon the difficulty of the procedure at hand. This will cause 1d10 Wounds and 1 Bleeding Condition per Test, meaning surgery has a high chance of killing a patient if the surgeon is not careful. After surgery, the patient must pass an Average (+20) Endurance Test or gain a Minor Infection (see page 187).",
+    "tests": "Heal Tests outside combat rounds; i.e. when you have time to do it ‘properly’",
+    "page": "p. 146"
+  },
+  "5d16a5ab9ae1c87a18017576": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Watchmen) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Watchmen)",
+    "page": "p. 137"
+  },
+  "5d18844c23353e73dca2ec68": {
+    "description": "You are used to anticipating the needs of others, and yourself. A number of times per session equal to your level of Well-Prepared, you may pull the trapping required for the current situation from your backpack (or similar) as long as it is Encumbrance 0, could feasibly have been bought recently, and doesn’t stretch credibility too far. This could be anything from a flask of spirits to fortify a wounded comrade to a pfennig-whistle needed by a passing entertainer. Whenever you do this, you must deduct the cost for the prepared item from your purse, representing the coin you spent earlier.",
+    "page": "p. 147"
+  },
+  "5d18edcfeeb0ed74f060f687": {
+    "description": "You can blend in socially with the chosen group (Guild: Stevedore) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Stevedore)",
+    "page": "p. 137"
+  },
+  "5ce816dc0cbaa7441c5b994f": {
+    "description": "When armed with two weapons, you may attack with both for your Action. Roll to hit with the weapon held in your primary hand. If you hit, determine Damage as normal, but remember to keep your dice roll, as you will use it again. If the first strike hits, once it is resolved, the weapon in your secondary hand can then target an available opponent of your choice using the same dice roll for the first strike, but reversed. So, if you rolled 34 to hit with the first weapon, you use 43 to hit with the second. Remember to modify this second roll by your off-hand penalty (–20 unless you have the Ambidextrous Talent). This second attack is Opposed with a new defending roll, and damage for this second strike is calculated as normal. The only exception to this is if you roll a Critical for your first strike. If this happens, use the roll on the Critical Table to also act as the roll for the second attack. So, if you scored a critical to the head and rolled 56 on the Critical table for a Major Eye Wound, your second attack would then strike out with a to-hit value of 56. If you choose to attack with both weapons, all your defensive rolls until the start of your next Turn suffer a penalty of –10. You do not gain an Advantage when you successfully strike or Wound an opponent when Dual Wielding unless both attacks hit.",
+    "tests": "Melee or Ranged when attacking with two weapons",
+    "page": "p. 136"
+  },
+  "5ce82293b51ee94b1c1dd826": {
+    "description": "Your fast reactions have allowed you to fell many opponents before they have even swung their blades. When you are Charged, you may attempt a Challenging (+0) Initiative Test to gain an immediate Free Attack outside the normal turn sequence. This attack is resolved with whatever weapon you are carrying in your primary hand. You may make as many Reaction Strikes in a Round as you have levels in this Talent, but can only attack each individual charger once each.",
+    "tests": "Initiative Tests concerning this Talent",
+    "page": "p. 142"
+  },
+  "5ce9bc77c831083940ff5851": {
+    "description": "You have an instinctual feel for direction. You automatically know which direction is north with a glimpse at the stars, trees, or whatever other signs you are familiar with.",
+    "tests": "Navigation",
+    "page": "p. 141"
+  },
+  "5ce9e13a0573c70904e2943e": {
+    "description": "You can see very well in natural darkness. Assuming you have at least a faint source of light (such as starlight, moonlight, or bioluminescence) you can see clearly for 20 yards per level of Night Vision. Further, you can extend the effective illumination distance of any light sources by 20 yards per level of Night Vision.",
+    "tests": "Perception tests in low-light conditions",
+    "page": "p. 141"
+  },
+  "5cfab7f86cae6e5698164c49": {
+    "description": "You never give up, no matter how impossible your travails appear. You can double the length of time successful Endurance Tests allow you to endure a hardship. This includes enduring prolonged riding, exposure, rituals, and similar adversities.",
+    "tests": "Endurance Tests for enduring hardships",
+    "page": "p. 146"
+  },
+  "5d0691d64c58df585c1bc30e": {
+    "description": "You are skilled at drawing in close to an opponent. You suffer no penalties for fighting against an opponent with a longer weapon than you. Further, if you use the optional rules for In-fighting (see page 297), gain a bonus of +10 to hit your opponent.",
+    "tests": "Melee when in-fighting, or to enter in-fighting",
+    "page": "p. 139"
+  },
+  "5d0eb02bc773f26d50fcc959": {
+    "description": "You can blend in socially with the chosen group (Guild: Lawyer) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Lawyer)",
+    "page": "p. 137"
+  },
+  "5d0f2b6ba6b5ad5d006b21e4": {
+    "description": "You are a skilled beggar, able to get even the most jaded individual to contribute to your cause. You can perform a Charm Test every half hour when Begging, not every hour (see page 120).",
+    "tests": "Charm (Begging)",
+    "page": "p. 141"
+  },
+  "5d0f365ea6b5ad5d006b21ee": {
+    "description": "You are skilled at hitting your enemy exactly where you want to, either at range or in melee. You may modify your Hit Location result by up to +/–10 per time you have this Talent. So, if you had this Talent twice and hit location 34, the Right Arm, you could modify this down to 14, the Left Arm, or up to 54, the Body (see page 159).",
+    "page": "p. 134"
+  },
+  "5d152558756229452808496b": {
+    "description": "You know what to say and when to make the most impact upon your superiors. When you successfully use a social Skill to influence those with a higher Status tier, you can choose to either use your rolled SL, or the number rolled on your units die. So, a successful roll of 46 could be used for +6 SL.",
+    "tests": "Social Tests to influence a superior",
+    "page": "p. 146"
+  },
+  "5d167edd339d63247c167c6b": {
+    "description": "You can blend in socially with the chosen group (Cultists) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Cultists)",
+    "page": "p. 137"
+  },
+  "5d189d6723353e73dca2ec80": {
+    "description": "One of your primary five senses is highly developed, allowing you to spot what others miss. You may take Perception Tests to detect normally imperceptible details with the associated sense (Taste or Touch), as dictated by the GM. This could include: seeing an eagle beyond everyone else’s eyeshot, smelling an almost odourless poison, hearing the breath of an unmoving mouse within a wall, feeling a worn away letter in a carving, or tasting that two beers from the same brewer have been drawn from two different barrels.",
+    "tests": "Perception (Taste or Touch)",
+    "page": "p. 132"
+  },
+  "636f5f1da223180b94f16cab": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Moot terrain) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Moot terrain)",
+    "page": "p. 143"
+  },
+  "636f61b1a223180b94f16cac": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Local: Moot) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Local: Moot)",
+    "page": "p. 143"
+  },
+  "636f62570c40139be515afee": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Dwarf Holds and Routes) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Dwarf Holds and Routes)",
+    "page": "p. 143"
+  },
+  "63716d250c40139be515b00c": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Undead) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Undead)",
+    "page": "p. 137"
+  },
+  "63716d580c40139be515b00d": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Undead), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Undead)",
+    "page": "p. 138"
+  },
+  "63b89e29d059011ad48a867e": {
+    "description": "You can blend in socially with the chosen group (Guild: Cartographer) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Cartographer)",
+    "page": "p. 137"
+  },
+  "63b8a5add059011ad48a8680": {
+    "description": "You are exceptionally skilled at your Trade (Cartography) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Cartography) Tests",
+    "page": "p. 140"
+  },
+  "63b9c9d86b8788597fb6de10": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Chaos) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Chaos)",
+    "page": "p. 137"
+  },
+  "63b9f11a6b8788597fb6de16": {
+    "description": "You can blend in socially with the chosen group (Mercenaries) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Mercenaries)",
+    "page": "p. 137"
+  },
+  "63baddda4a012bd3a878aa50": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Cavalry) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Cavalry)",
+    "page": "p. 137"
+  },
+  "63e4265d79b42d19391ffb42": {
+    "description": "You have true creative talent. Add the Trade (Alchemy) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Alchemy)",
+    "page": "p. 135"
+  },
+  "63e427e379b42d19391ffb46": {
+    "description": "You can blend in socially with the chosen group (Guild: Alchemy) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Alchemy)",
+    "page": "p. 137"
+  },
+  "63e4283179b42d19391ffb47": {
+    "description": "You are exceptionally skilled at your Trade (Alchemy) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Alchemy) Tests",
+    "page": "p. 140"
+  },
+  "63e4288c79b42d19391ffb48": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Alchemy) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Alchemy)",
+    "page": "p. 143"
+  },
+  "63e42c2379b42d19391ffb4d": {
+    "description": "You have true creative talent. Add the Trade (Blacksmith, Goldsmith, or Engineer) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Blacksmith, Goldsmith, or Engineer)",
+    "page": "p. 135"
+  },
+  "63e42c7a6450a8143fabca66": {
+    "description": "You have true creative talent. Add the Trade (Blacksmith) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Blacksmith)",
+    "page": "p. 135"
+  },
+  "63e42ca979b42d19391ffb4e": {
+    "description": "You have true creative talent. Add the Trade (Goldsmith) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Goldsmith)",
+    "page": "p. 135"
+  },
+  "63e42fb179b42d19391ffb51": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat (Poison or Disease) each session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All Tests to resist the associated threat (Poison or Disease)",
+    "page": "p. 143"
+  },
+  "63eea9e7af86ce22afb0f5b6": {
+    "description": "Your strong constitution allows you to more readily survive a specific threat. You may automatically pass the first Test to resist the specified threat (Ingested Poison) each session. If SL is important, use your Toughness Bonus as SL for the Test.",
+    "tests": "All Tests to resist the associated threat (Ingested Poison)",
+    "page": "p. 143"
+  },
+  "63eeac74021463a5afe8b288": {
+    "description": "You can blend in socially with the chosen group (Slims) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.\n\n“Slims” is Ogre slang for non-Ogres.",
+    "tests": "Charm and Gossip (Slims)",
+    "page": "p. 137"
+  },
+  "63eeaccbaf86ce22afb0f5b8": {
+    "description": "You are experienced in traversing difficult ground. You ignore all movement penalties when crossing over or through a specified terrain (Mountains). Typical specialities include: Coastal, Deserts, Marshes, Rocky, Tundra, Woodlands.",
+    "tests": "Athletics Tests to traverse the terrain (Mountains)",
+    "page": "p. 145"
+  },
+  "63eead3e021463a5afe8b289": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Large Beasts) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Large Beasts)",
+    "page": "p. 137"
+  },
+  "63eeae12af86ce22afb0f5b9": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (The Great Maw) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "6403d738158b7635aa0fb162": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Handrich) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "6403d779158b7635aa0fb163": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Handrich). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "6403d822158b7635aa0fb164": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Solkan) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "6403d86a158b7635aa0fb165": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Solkan). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "6403d8d48e7eb33df28ad4dd": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Chaos), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Chaos)",
+    "page": "p. 138"
+  },
+  "6403d91a158b7635aa0fb166": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Magic Users) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Magic Users)",
+    "page": "p. 137"
+  },
+  "642c4290ba6680a279153525": {
+    "description": "By accident or design you have lost a portion of your soul to one of the Dark Gods, and can now practice the foul magics of Chaos. Your ruinous patron immediately grants you access to a single spell from the chosen Lore (most commonly the Nurgle, Slaanesh, or Tzeentch Lores) and you gain a Corruption point as the spell infiltrates your mind, never to be forgotten.\n\nEach time you take this Talent, which always costs 100 XP per time instead of the normal cost, you learn another spell from your chosen Lore and gain a Corruption point. For more about the available spells, see Chapter 8: Magic. Under normal circumstances, you may only ever know one Lore of Chaos Magic.\n\nSupplement variant: Choose one spell from the Arcane or Chaos Arcane spells or from your chosen Chaos Lore.",
+    "page": "p. 134"
+  },
+  "642c4374ba6680a279153527": {
+    "description": "By accident or design you have lost a portion of your soul to one of the Dark Gods, and can now practice the foul magics of Chaos. Your ruinous patron immediately grants you access to a single spell from the chosen Lore (Nurgle) and you gain a Corruption point as the spell infiltrates your mind, never to be forgotten.\n\nEach time you take this Talent, which always costs 100 XP per time instead of the normal cost, you learn another spell from your chosen Lore and gain a Corruption point. For more about the available spells, see Chapter 8: Magic. Under normal circumstances, you may only ever know one Lore of Chaos Magic.\n\nSupplement variant: Choose one spell from the Arcane or Chaos Arcane spells or from your chosen Chaos Lore.",
+    "page": "p. 134"
+  },
+  "642c440dba6680a279153528": {
+    "description": "By accident or design you have lost a portion of your soul to one of the Dark Gods, and can now practice the foul magics of Chaos. Your ruinous patron immediately grants you access to a single spell from the chosen Lore (Slaanesh) and you gain a Corruption point as the spell infiltrates your mind, never to be forgotten.\n\nEach time you take this Talent, which always costs 100 XP per time instead of the normal cost, you learn another spell from your chosen Lore and gain a Corruption point. For more about the available spells, see Chapter 8: Magic. Under normal circumstances, you may only ever know one Lore of Chaos Magic.\n\nSupplement variant: Choose one spell from the Arcane or Chaos Arcane spells or from your chosen Chaos Lore.",
+    "page": "p. 134"
+  },
+  "642c4453ba6680a279153529": {
+    "description": "By accident or design you have lost a portion of your soul to one of the Dark Gods, and can now practice the foul magics of Chaos. Your ruinous patron immediately grants you access to a single spell from the chosen Lore (Tzeentch) and you gain a Corruption point as the spell infiltrates your mind, never to be forgotten.\n\nEach time you take this Talent, which always costs 100 XP per time instead of the normal cost, you learn another spell from your chosen Lore and gain a Corruption point. For more about the available spells, see Chapter 8: Magic. Under normal circumstances, you may only ever know one Lore of Chaos Magic.\n\nSupplement variant: Choose one spell from the Arcane or Chaos Arcane spells or from your chosen Chaos Lore.",
+    "page": "p. 134"
+  },
+  "6443fb57299189654234bd0a": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Coasts and Tides) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Coasts and Tides)",
+    "page": "p. 143"
+  },
+  "6443ff0f299189654234bd11": {
+    "description": "You can blend in socially with the chosen group (Crew) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Crew)",
+    "page": "p. 137"
+  },
+  "644416ce299189654234bd16": {
+    "description": "You can blend in socially with the chosen group (Guild: Sea Navigators) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Sea Navigators)",
+    "page": "p. 137"
+  },
+  "64444954299189654234bd25": {
+    "description": "You are watched over by one of the Gods and can empower simple prayers. You can now deploy the Blessings of your deity (Stromfels) as listed in Chapter 7: Religion and Belief. Under normal circumstances, you may only ever know one Divine Lore for the Bless Talent.",
+    "page": "p. 134"
+  },
+  "644449b3299189654234bd26": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (Stromfels). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "64444ea0299189654234bd2c": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Followers of Stromfels), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Followers of Stromfels)",
+    "page": "p. 138"
+  },
+  "6444ee7e299189654234bd64": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Followers of Manann), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Followers of Manann)",
+    "page": "p. 138"
+  },
+  "6444eea7299189654234bd65": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Followers of Manann or Chaos), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Followers of Manann or Chaos)",
+    "page": "p. 138"
+  },
+  "646145829439abb2698d7c33": {
+    "description": "You have true creative talent. Add the Trade (Farmer) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Farmer)",
+    "page": "p. 135"
+  },
+  "646148089439abb2698d7c35": {
+    "description": "You have true creative talent. Add the Trade (Cook) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Cook)",
+    "page": "p. 135"
+  },
+  "646148a19439abb2698d7c36": {
+    "description": "You can blend in socially with the chosen group (Burghers) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Burghers)",
+    "page": "p. 137"
+  },
+  "64e3cdbe49960d0001be47eb": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Beasts or Heavens) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "64eca80549960d0001e67a83": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Tzeentch) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Tzeentch)",
+    "page": "p. 143"
+  },
+  "64ecaebd49960d0001e67a85": {
+    "description": "By accident or design you have lost a portion of your soul to one of the Dark Gods, and can now practice the foul magics of Chaos. Your ruinous patron immediately grants you access to a single spell from the chosen Lore (Chaos Undivided) and you gain a Corruption point as the spell infiltrates your mind, never to be forgotten.\n\nEach time you take this Talent, which always costs 100 XP per time instead of the normal cost, you learn another spell from your chosen Lore and gain a Corruption point. For more about the available spells, see Chapter 8: Magic. Under normal circumstances, you may only ever know one Lore of Chaos Magic.\n\nSupplement variant: Choose one spell from the Arcane or Chaos Arcane spells.",
+    "page": "p. 134"
+  },
+  "64f4d15949960d00010ac36b": {
+    "description": "You can blend in socially with the chosen group (Beastmen) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Beastmen)",
+    "page": "p. 137"
+  },
+  "64f4d1d649960d00010ac36c": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Tzeentch) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "6506247149960d0001bf7114": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Slaanesh) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "65183eae49960d00019f14df": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Ruin) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.\n\nOnly Skaven can take this specialisation.",
+    "page": "p. 133"
+  },
+  "65183f2649960d00019f14e0": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Plague) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.\n\nOnly Skaven can take this specialisation.",
+    "page": "p. 133"
+  },
+  "65183f4049960d00019f14e1": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Stealth) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.\n\nOnly Skaven can take this specialisation.",
+    "page": "p. 133"
+  },
+  "651e8e7b49960d00017d8748": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Little Waaagh!) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "65258fe549960d00019a7fbf": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (WAAAGH!) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "6726803d49960d00011f3258": {
+    "description": "You have true creative talent. Add the Trade (Brewer) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Brewer)",
+    "page": "p. 135"
+  },
+  "6726b99d49960d00018f1ad0": {
+    "description": "You are exceptionally skilled at your Trade (Brewer) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Brewer) Tests",
+    "page": "p. 140"
+  },
+  "6726ba1c49960d00018f1ad1": {
+    "description": "You are exceptionally skilled at your Trade (Cook) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Cook) Tests",
+    "page": "p. 140"
+  },
+  "6727d06949960d00013447ab": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (All) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (All)",
+    "page": "p. 137"
+  },
+  "677182f249960d0001c9556a": {
+    "description": "You can blend in socially with the chosen group (Ranaldans) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Ranaldans)",
+    "page": "p. 137"
+  },
+  "6771834549960d0001c9556b": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (The Night Prowler, an aspect of Ranald). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "67718a9549960d0001c9556f": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (The Gamester, an aspect of Ranald). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "67718f1249960d0001c95573": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (The Deceiver, an aspect of Ranald). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "6771af9549960d00019506c9": {
+    "description": "You are blessed by one of the Gods and can empower one of your Cult’s Miracles (The Protector, an aspect of Ranald). Further, you may purchase extra miracles for 100 XP per miracle you currently know. So, if you already know 3 miracles, your next miracle costs 300 XP to purchase. Full rules for learning new miracles are provided in Chapter 7: Religion and Belief. Under normal circumstances, you may not learn more than one Invoke (Divine Lore) Talent. Further, you may not learn the Petty Magic or Arcane Magic Talents when you have the Invoke Talent. You can unlearn this Talent for 100 XP, but will lose all of your miracles if you do so, and will also garner the extreme disfavour of your God, with effects determined by your GM.",
+    "page": "p. 139"
+  },
+  "6771b22449960d00019506cf": {
+    "description": "You have true creative talent. Add the Trade (Art) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Art)",
+    "page": "p. 135"
+  },
+  "6771b24049960d00019506d0": {
+    "description": "You have true creative talent. Add the Trade (Blacksmith or Art) Skill to any Career you enter. If the Trade Skill is already in your Career, you may instead purchase the Skill for 5 XP fewer per Advance.",
+    "tests": "Trade (Blacksmith or Art)",
+    "page": "p. 135"
+  },
+  "6771b86249960d00019506d3": {
+    "description": "You can blend in socially with the chosen group (Guild: Muleskinner) so long as you are dressed and acting appropriately. Example social groups for this Talent are: Criminals, Cultists, Guilders, Nobles, Scholars, Servants, and Soldiers. If you do not have the Talent, those with it will note your discomfort in the unfamiliar environment. This is primarily a matter for roleplaying, but may confer a bonus to Fellowship Tests at the GM’s discretion.",
+    "tests": "Charm and Gossip (Guild: Muleskinner)",
+    "page": "p. 137"
+  },
+  "67f54cb749960d0001cbdc14": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Oceans) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Oceans)",
+    "page": "p. 143"
+  },
+  "67f6605249960d0001cbdc2b": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Dark Elves) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Dark Elves)",
+    "page": "p. 137"
+  },
+  "67f6633a49960d0001cbdc2f": {
+    "description": "You are either brave enough or crazy enough that fear of certain enemies has become a distant memory. With a single Average (+20%) Cool Test, you may ignore any Intimidate, Fear, or Terror effects from the specified enemy (Sea Monsters) when encountered. Typical enemies include Beastmen, Greenskins, Outlaws, Vampires, Watchmen, and Witches.",
+    "tests": "Cool to oppose Intimidate, Fear, and Terror (Sea Monsters)",
+    "page": "p. 137"
+  },
+  "6801600f49960d0001615c6f": {
+    "description": "You either study one of the 8 Arcane Lores of Magic — Beasts, Death, Fire, Heavens, Metal, Shadow, Light, or Life — or practice a lesser known Lore, such as Hedgecraft or Necromancy. You may now memorise spells from your chosen Lore (Wind of Magic) for the following cost in XP.\n\nNumber of spells currently known — XP cost for a new spell\nUp to Intelligence Bonus × 1: 100 XP\nUp to Intelligence Bonus × 2: 200 XP\nUp to Intelligence Bonus × 3: 300 XP\nUp to Intelligence Bonus × 4: 400 XP\n...and so on.\n\nSo, if your Intelligence Bonus is 4, it will cost you 100 XP for the first spell, and the next 4, then 200 XP for the next 4, and so on. Full rules for learning new spells are provided in Chapter 8: Magic. Under normal circumstances, you may not learn more than one Arcane Magic (Lore) Talent. Further, you may not learn the Bless or Invoke Talents when you have the Arcane Magic Talent. You can unlearn this Talent for 100 XP, but will immediately lose all of your spells if you do so.",
+    "page": "p. 133"
+  },
+  "6801616d49960d0001615c70": {
+    "description": "You are exceptionally learned, and have a significant degree of specialised knowledge in a single field of study. You automatically know a number of pieces of correct information equal to your Savant (Magic) level about a relevant issue without having to test your Lore Skill. Testing, as always, will provide yet more information as normal as determined by the GM.",
+    "tests": "Lore (Magic)",
+    "page": "p. 143"
+  },
+  "680169d449960d0001615c72": {
+    "description": "You are exceptionally skilled at your Trade (Blacksmith) Skill. You reduce the required SL of any Extended Test using your Trade Skill by the level of your Master Tradesman Talent.",
+    "tests": "Extended Trade (Blacksmith) Tests",
+    "page": "p. 140"
+  },
+  "687cfce949960d000127b6d6": {
+    "description": "You are consumed with hatred for a particular group in the Old World (Dark Elves), as described on page 190. Each time you take this Talent you develop hatred for a new group. Examples you could take include: Beastmen, Greenskins, Monsters, Outlaws, Sigmarites, Undead, Witches.\n\nYou will never socially interact with someone or something you hate in this manner. On encountering the object of your Hatred, you must attempt a Psychology Test. If failed, you are subject to Hatred. At the end of every subsequent Round, you may attempt another Psychology Test to bring the Hatred to an end. Whether you do or not, the effects of Hatred naturally come to an end when all members of the specified group in your line of sight are dead or gone, or you gain the Unconscious condition. While subject to Hatred, you must immediately attempt to destroy the hated group by the fastest and most deadly means possible. You gain a bonus of +1 SL on all combat Tests against the specified group, and are immune to Fear and Intimidate (but not Terror) caused by your hated foe.",
+    "tests": "Willpower (Resist Dark Elves)",
+    "page": "p. 138"
+  },
+  "637171850c40139be515b00f": {
+    "page": "p. 138, 143",
+    "description": "Choose one Talent: River Guide (page 143) or Gunner (page 138)."
+  }
+}

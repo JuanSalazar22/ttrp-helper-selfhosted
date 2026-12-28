@@ -5,7 +5,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Ability to make and understand clandestine  signs known only to a closed group.",
+    "description": "You’ve been taught how to use clandestine markings only intelligible to members of a select group. There are all manner of reasons why someone may want to leave a secret message: vagabonds might indicate which homeowners are likely to offer alms, thieves may want to indicate weaknesses, or likely marks, while scouts may want to warn one another about a dangerous monster’s lair nearby.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.\n\nSpecialisations: Grey Order, Guild (any one), Ranger, Scout, Thief, Vagabond",
     "page": "p. 129"
   },
   {
@@ -23,7 +23,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": true,
-    "description": "Proficiency at riding animals.",
+    "description": "How proficient you are at riding a particular group of animals; Ride (Horse), for example, will let you ride Horses, Mules, Donkeys, and similar. You’ll only need to make a Test when doing something out of the ordinary, such as racing, dressage, traversing dangerous terrain, or charging into combat. Otherwise, if you have at least one Advance in the Skill, you are presumed to be able to ride around without need of a Test.\n\nIf mounted on a steed, you move using the steed’s Movement statistic; if you wish to run, jump, or leap, you use your Ride Skill, not Athletics. An extended Ride Test may be needed if you are racing somewhere, the target SL depending on the length of the journey, the number of Tests indicating how long you take to arrive. A Ride Test may be modified by environmental conditions, and the temperament of your mount. For more information on mounts, see Chapter 12: Bestiary.\n\nThe Ride skill can be used extensively in combat. See Chapter 5: Rules, for more on mounted combat.\n\nSpecialisations: Demigryph, Great Wolf, Griffon, Horse, Pegasus",
     "page": "p. 129"
   },
   {
@@ -50,7 +50,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Ability to speak a particular language other  than native one.",
+    "description": "The Language Skill grants you access to extra languages beyond your native tongue. All characters are automatically assumed to be able to speak ‘Reikspiel’ — the language of the Empire — and their native language (if your character has one different to Reikspiel), without ever having to Test. If your game is not set in the Empire, replace Reikspiel with the local language.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.\n\nNote: Language (Magick) is used to cast spells and may occasionally be Tested, with… unpleasant consequences if failed. Refer to Chapter 8: Magic, for more on this.\n\nSpecialisations: Battle Tongue, Bretonnian, Classical, Guilder, Khazalid, Magick, Thief, Tilean\n\nOptions: Battle Tongue\n\nBattle Tongue represents a series of simple commands and gestures that may be made in the heat of combat. Players with Language (Battle Tongue) may communicate briefly with one another during combat without penalty. Those without the Skill cannot quickly coordinate their attacks or discuss strategy once combat begins.",
     "page": "p. 124"
   },
   {
@@ -59,7 +59,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "You can play an instrument. The SL of the Play Test shows how much others like your performance.",
+    "description": "Your ability to make music with an instrument, hopefully well enough to impress others. A successful Play Test lets you entertain those near enough to see and hear you; the SL indicates the quality of the piece played.\n\nSpecialties: Bagpipe, Lute, Harpsichord, Horn, Violin\n\nThe Old World’s a Stage…\n\nWhile there is some overlap between the Skills of Entertain, Perform, and Play, each reflects a distinct group of Skills.\n\nEntertain is a Basic Skill using Fellowship. It represents those Skills of entertainment that anyone can attempt, even without training, such as singing or telling stories. Perform is an Advanced Skill using Agility. Perform Specialisations require training to attempt, and rely on physical speed and coordination. Play is also an Advanced Skill, this time using Dexterity. It represents training in specific musical instruments, all of which need teaching and practice to perform well.\n\nYou should choose carefully when determining whether your chosen Specialisation belongs to Entertain, Perform, or Play; consider how the character will physically enact the Skill, and whether an untrained beginner could do so with any success. After all, someone without any musical training could feasibly sing beautifully, but hand them a set of bagpipes…",
     "page": "p. 128"
   },
   {
@@ -68,8 +68,8 @@
     "characteristic": "t",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Ability to handle alcohol without  suffering its negative consequences.",
-    "page": "p. 120"
+    "description": "Your ability to handle alcohol without letting it cloud your judgment or render you senseless.\n\nAfter each alcoholic drink make a Consume Alcohol Test, modified by the strength of the drink. For each Test you fail, you suffer a –10 penalty to WS, BS, Ag, Dex, and Int, to a maximum of –30 per Characteristic. After you fail a number of Tests equal to your Toughness Bonus, you are Stinking Drunk. Roll on the following table to see what happens:\n\n1d10 — Stinking Drunk\n1-2: ‘Marienburgher’s Courage!’: Gain a bonus of +20 to your Cool Skill.\n3-4: ‘You’re My Besht Mate!’: Ignore all your existing Prejudices and Animosities (see page 190).\n5-6: ‘Why’s Everything Wobbling!’: On your Turn, you can either Move or take an Action, but not both (see page 157).\n7-8: ‘I’ll Take Yer All On!’: Gain Animosity (Everybody!) (see page 190).\n9-10: ‘How Did I Get here?’: You wake up the next day, massively hungover, with little memory of what transpired. The GM and other players with you will fill in the embarrassing gaps if you investigate. Pass a Consume Alcohol Test or also gain a Poisoned Condition (see page 169).\n\nAfter not drinking for an hour, enact a Challenging (+0) Consume Alcohol Test. The effects of being drunk will wear off after 10–SL hours, with any Characteristic modifiers for being drunk lost over that time. After all effects wear off, enact another Challenging (+0) Consume Alcohol Test. You now gain a hangover, which is a Fatigued Condition that cannot be removed for 5–SL hours.\n\nYou may expend 1 Resolve point to ignore the negative modifiers of being drunk until the end of the next round (see page 171).",
+    "page": "p. 121"
   },
   {
     "id": "5cadd044828dc9389cc7b16c",
@@ -77,8 +77,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows to quickly find useful gossips and spread rumors efficiently.",
-    "page": "p. 122"
+    "description": "You can quickly ferret out interesting and useful news, and spread rumours of your own. A successful Gossip Test means you have found out one useful piece of information, which your GM can impart to you, about the local area. Each SL either offers you an additional piece of information, or the chance to spread a rumour to a number of individuals equal to your Fellowship Bonus. The time required for a Gossip Test depends on how circumspect the players are being, and how busy the area is, as determined by the GM.\n\nIt is unlikely that Gossip will be much use in combat, but if your attacker happens to be local, and you happen to know something really juicy…\n\nHalf-heard Whispers\n\nWhile it may be expedient for GMs to quickly share information gleaned from Gossip Tests to all players at once, it is often more fun to share the information only with individual players (either through a note, or through briefly taking them aside). This means the players must relate this information to one another in-character — aiding the immersive roleplaying experience — which allows for mistakes and misunderstandings, sometimes leading to hilarious, or horrific, results.",
+    "page": "p. 123"
   },
   {
     "id": "5ce8518006ad2230542604e3",
@@ -86,7 +86,7 @@
     "characteristic": "i",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You can recognize the most subtle signs that allows you to follow others.\nThis Skill can be also used to hide your own trail. Whoever is following you will have to take Track Test Opposed by your Track Test.\nTracking usually requires an Extended Test with the Difficulty modified by factors such as: how fresh the trail is, etc.\nGM my chose to use Pursuit rules to check if you are able to track down a fleeing animal.",
+    "description": "Your ability to follow subtle trails left by others. Track is used to follow difficult trails across the wilderness. This is not a skill for following a set of footprints in the snow — a simple Perception test covers that — Track involves deeper knowledge and awareness used to recognise the subtle signs of a quarry’s passage. You can also attempt to hide your trail, in which case use your Track skill to oppose your pursuer’s Track Test.\n\nOften an Extended Track Test is required to follow a trail, with the Difficulty modified by how fresh the tracks are, and how suitable the ground is: damp earth betrays passage better than stony ground. The GM may also use the Pursuit rules to determine if you manage to track down a fleeing quarry (see page 166).",
     "page": "p. 131"
   },
   {
@@ -95,7 +95,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Allows to care for animals, and heal them.",
+    "description": "The Animal Care Skill lets you tend and care for animals, and heal them should they fall sick or become wounded.\n\nHaving a single Advance in Animal Care means you can keep animals healthy without needing to Test. You can also enact an Animal Care Test to identify and resolve problems with animals, such as:\n• Spotting an illness.\n• Understanding reasons for fractiousness or discomfort.\n• Determining the quality of the animal.\n• Heal Intelligence Bonus + SL Wounds (Note: an animal can only benefit from one healing roll after each encounter).\n• Staunching a Bleeding condition.\n• Preparing the animal for display.\n\nIn combat, you may appraise an enemy animal with an Animal Care Test. If successful, you and all you inform gain +10 to hit when attacking that animal — or anyone using it as a mount — until the end of your next turn, as you point out loose tack, a limp from a niggling wound, or highlight some other weakness or vulnerability. Animal Care may only provide a maximum of +10 to hit per animal, no matter how many Tests are made to spot weaknesses.\n\nAnimals\n\nWhether a creature does, or does not come under the auspices of Animal Care and Animal Training is up to your GM. While certain creatures — Dog, Horse, Demigryph — seem obvious, others are less so. You may argue that Dragon should be covered under Animal Training, but try telling that to the Dragon…",
     "page": "p. 118-119"
   },
   {
@@ -104,7 +104,7 @@
     "characteristic": "s",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You can swim. Swimming in calm water does not need a Test to succeed.\nThe test is required if there are any adverse conditions such as: currents, cold water, extra encumbrance, etc.\nIn combat, Swim is used when fighting in the water (deep). It replaces skills like Athletics to govern Movement. Your swim speed is half of your Movement speed.",
+    "description": "Your ability to swim in water without drowning. If you have the Swim Skill, you are automatically presumed to be able to swim freely without a Test. But if you find yourself in difficult currents, racing, or fleeing from an oversized shark sent by Stromfels, the God of Drowning, a Test will be required. This may be modified by the condition of the water, or how encumbered you are by clothes, armour, and other trappings.\n\nSwim is only used in combat if you happen to be fighting in the water, where it replaces Skills like Athletics to govern Movement. If exact speeds are required, you swim at half your Movement rate, using the normal rules for moving found on page 164.",
     "page": "p. 131"
   },
   {
@@ -122,7 +122,7 @@
     "characteristic": "s",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "By having a level in this Skill, you are automatically assumed to be able to row in calm water.\nThe Row Skill Test is usually necessary when rowing in some adverse conditions or racing.",
+    "description": "Your prowess at pulling an oar and moving a boat through the water. The Row Skill is typically only used when racing, navigating rapids, desperately avoiding Bog Octopuses, or similar unusual or dangerous feats. Anyone with the Skill is automatically presumed to be able to scull about a pond, or over a gentle river, without a Test. Those without the skill may have to make a Test for anything but the most basic manoeuvres.",
     "page": "p. 129"
   },
   {
@@ -140,7 +140,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a broad knowledge and possibly a formal training in engineering.",
+    "description": "You have studied engineering, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -167,7 +167,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Flail group.",
+    "description": "You have specific training with weapons of the Flail group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -176,7 +176,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to operate a Cog or a similar ship. You are automatically presumed to be able to sail in calm water. \nTest is usually necessary when sailing in adverse conditions or racing.\nYou can use Sail as a basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a Cog or a similar vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.",
     "page": "p. 129"
   },
   {
@@ -194,7 +194,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a broad knowledge and possibly a formal training in law.",
+    "description": "You have studied law, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -203,7 +203,7 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Makes people think better of you and your actions.",
+    "description": "Charm makes people think favourably of you, your opinions, and proposed actions. Passing an Opposed Charm/Cool Test allows you to influence the behaviour of one or more targets, up to a maximum number equal to your Fellowship Bonus + SL, affecting those with the lowest Willpower first. If a target is amenable to your Charm, the Test will be uncontested.\n\nYour GM may permit you to use Charm in Combat if they think your foes might be susceptible to you pleading for your life or making persuasive arguments to stop the violence (although good luck charming a Goblin)!\n\nIf you use Charm as your Action, calculate the number of targets affected as normal. If you use it to defend, you only affect your attacker. If you succeed, any affected targets will not attack you this round and you gain +1 Advantage as normal. You may do this in successive rounds until you choose to stop or fail a Charm Test, after which your words carry no more weight.\n\nPublic Speaking\n\nThe Charm Skill can be used to make impressive speeches to sway multiple targets to your way of thinking. Assuming they can hear you and are inclined to listen, you can influence up to your Fellowship Bonus + SL targets with a single Charm Test, influencing targets with the lowest Willpower first. If the crowd is unruly, or not receptive to your words, the Test is Opposed by the crowd’s average Willpower (typically 35). A failure shows the crowd is unconvinced.\n\nThe Public Speaking and Master Orator Talents can significantly increase the number of people you affect with public speaking. An Astounding Failure (-6) (see page 152) in a Charm Test means your crowd quickly becomes an angry mob, with you as the target of their ire…\n\nBegging\n\nThe Charm Skill can be used to beg on the streets. A successful Test will scrounge Fellowship Bonus × SL brass pennies per hour from passers-by, with the Difficulty modified by the pitch chosen for begging, and how much sympathy your appearance can elicit. If you score no SL, but still pass the Skill Test, you only manage to scrounge a single pfennig. An Astounding Failure (-6) means you may have attracted problems from the local Watchmen, found some trouble with other, local beggars, or suffer some other significant set-back.\n\nNote: characters who are caught begging by their peers or associates will likely lose Status unless they are already in the Beggar, or in some other destitute, career.",
     "page": "p. 120"
   },
   {
@@ -212,8 +212,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Magick language. This skill allows you to use The Winds of Magic to cast spells.",
-    "page": "p. 124"
+    "description": "Spoken by wizards; a tonal language used to shape the Winds of Magic into material effects. The academic form of the language taught by the Colleges of Magic is called the Lingua Praestantia, which is quite different to the debased form of the language used by witches and the untrained. It is not a language used for communication.\n\nNote: Language (Magick) is used to cast spells and may occasionally be Tested, with… unpleasant consequences if failed. Refer to Chapter 8: Magic, for more on this.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d16930b339d63247c167c87",
@@ -230,8 +230,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Norse language (spoken by the folk of Norsca).",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Norsca. Norse is commonly spoken across the north of the Empire in Nordland and Ostland, and is well-known in the Wasteland and Kislev, too.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5f5e931d807c850c3dcd01b9",
@@ -239,8 +239,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Reikspiel (Empire) language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of the Empire. Reikspiel is the primary language used in most WFRP games. It manifests in uncounted discrete dialects from across the Empire, most of which are mutually intelligible. It is the modern version of the tongue once spoken by the God-King Sigmar when he still walked as a mortal over two thousand five hundred years ago.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5ce986db1140dc34041696a1",
@@ -248,7 +248,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Your ability to operate a particular kind of vessel.  You are automatically presumed to be able to sail in calm water. Test is usually necessary when sailing in adverse conditions or racing.\nHaving a level in any specialisation of Sail, allows you to use Sail as basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a sailing vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.\n\nSpecialisations: Barge, Caravel, Cog, Frigate, Wolfship",
     "page": "p. 129"
   },
   {
@@ -275,8 +275,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Let you estimate the value of rare artifacts, works of art, and other unusual goods.",
-    "page": "p. 121"
+    "description": "Lets you determine the value of rare artefacts, unusual trade goods, and works of art. Everybody is assumed to know the relative worth of general items, but a successful use of the Evaluate allows you to identify the value of curious and unique items. A successful Evaluate Test may also alert you if the goods (or coins) you are studying are counterfeit — this Test will usually be Opposed by the forger’s SL on their Art or Trade Test. Your GM may apply modifiers based on just how rare or obscure the item is, or on your character’s particular expertise or background.",
+    "page": "p. 122"
   },
   {
     "id": "5d068f634c58df585c1bc30c",
@@ -284,7 +284,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Entangling group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Entangling group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -302,7 +302,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Red Wind spells (The Lore of Fire). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Aqshy, the red Wind of the Lore of Fire. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -320,7 +320,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You are a great dancer. Your skill can be used to entertain patrons or (with permission of your GM) to give you an extra edge in combat.",
+    "description": "You’ve learned dancing, perhaps as a way of making a living, maybe as a street entertainer or as part of a travelling carnival. A successful use of the Perform Skill allows you to entertain all patrons close enough to see and hear you; the SL indicate how well you have done.\n\nIn combat, certain physical Perform specialisations may give you an edge. Perform Skills may be useful in distracting foes, perhaps gaining you an Advantage if you can come up with a creative way to do so. And some Perform skills can be directly used as a weapon if you have the correct trappings, such as Perform (Firebreathing)!",
     "page": "p. 127"
   },
   {
@@ -338,8 +338,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a vast knowledge of Herbs.",
-    "page": "p. 126"
+    "description": "Lore (Herbs): If you are instead gathering herbs using Lore (Herbs), a success gathers enough for a dose of the sought herb (see page 307), with each SL adding an extra dose. Gathering tests are modified by herb Availability: Common (0), Scarce (–10), Rare (–20), or Exotic (–30).",
+    "page": "p. 127"
   },
   {
     "id": "5cea88faadaed446d44365e2",
@@ -347,8 +347,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": true,
-    "description": "You can use it to entertain people near you with your talents such as stories, songs, acting, etc. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "description": "Allows you to delight crowds with the spoken word, perhaps by singing, acting, or attempting a few jokes. A successful use of the Entertain Skill means you have entertained patrons near enough to hear you; the SL indicates how well you have done.\n\nIn combat, it is unlikely that Entertain will be of much use, although you may come up with an interesting way to use Entertain (Acting) to confuse or mislead your opponents.\n\nSpecialisations: Acting, Comedy, Singing, Storytelling",
+    "page": "p. 122"
   },
   {
     "id": "5ce46ed8099f0c36546bddda",
@@ -356,7 +356,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Parry group.",
+    "description": "You have specific training with weapons of the Parry group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -365,7 +365,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to operate a Barge or a similar ship. You are automatically presumed to be able to sail in calm water. \nTest is usually necessary when sailing in adverse conditions or racing.\nYou can use Sail as a basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a Barge or a similar vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.",
     "page": "p. 129"
   },
   {
@@ -374,7 +374,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you hide and move undetected in a urban environment. Stealth Test is Opposed by opponent's Perception Skill. The Test is modified by a number of situational factors such as: lighting condition, your camouflage, etc.\nIn combat, Stealth can be used to prepare for an Ambush.",
+    "description": "Allows you to creep quietly and conceal yourself in shadows more readily than most in an urban environment. Stealth is generally Opposed by an opponent’s Perception Skill, and Tests will be modified by how dark or well concealed your route is, as well as how circumspectly you are dressed. An Impressive or Astounding Failure on a Stealth Test will likely draw the immediate attention of the enemies you were trying to avoid in the first place.\n\nStealth has many potential applications in combat, most usefully to hide oneself in preparation for an Ambush, or to creep around an opponent in order to attack from behind. See Chapter 5: Rules for the implications of this. Of course, you can also use the Skill to escape a conflict unseen…",
     "page": "p. 130"
   },
   {
@@ -392,7 +392,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You can play Violin. The SL of the Play Test shows how much others like your performance.",
+    "description": "Your ability to make music with the violin, hopefully well enough to impress others. A successful Play Test lets you entertain those near enough to see and hear you; the SL indicates the quality of the piece played.",
     "page": "p. 128"
   },
   {
@@ -401,8 +401,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Eltharin language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Athel Loren, the Laurelorn, and visiting merchants from Ulthuan. Elthárin is the language of the Elves. The tonal language has many dialects, and is notoriously difficult for non-Elves to learn.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d06765048a38f3b4c12ef5a",
@@ -419,7 +419,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a vast knowledge and possible a formal training in history.",
+    "description": "You have studied history, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -428,7 +428,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel White Wind spells (The Lore of Light). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Hysh, the white Wind of the Lore of Light. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -447,7 +447,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can use it to entertain people near you with your lectures. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5f26706140ec5f788f3ab085",
@@ -455,7 +455,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to operate a Caravel or a similar ship. You are automatically presumed to be able to sail in calm water. \nTest is usually necessary when sailing in adverse conditions or racing.\nYou can use Sail as a basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a Caravel or a similar vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.",
     "page": "p. 129"
   },
   {
@@ -464,7 +464,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to operate a Wolfship or a similar ship. You are automatically presumed to be able to sail in calm water. \nTest is usually necessary when sailing in adverse conditions or racing.\nYou can use Sail as a basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a Wolfship or a similar vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.",
     "page": "p. 129"
   },
   {
@@ -482,7 +482,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Describes how good one is at conducting research. Research requires Read/Write talent.",
+    "description": "How adept you are at pulling useful and frequently obscure knowledge from libraries and other such storehouses of information. Research requires you have the Read/Write Talent (see page 142).\n\nSimply possessing the Research Skill indicates you can find straightforward information from a clearly indexed library without a Test given enough time. If you are seeking specific, less well-known information, or you are in a rush, you will be required to make an Extended Research Test, with the Difficulty modified by the library size, and the target SL depending upon the obscurity of the topic.\n\nResearch has no use in combat beyond perhaps finding you a useful manual on sword-fighting techniques.\n\nResearch and Libraries\n\nLibraries of the Old World vary from small personal libraries of a few dozen books to vast archives found in the universities and temples of the towns and cities.\n\nUsing a Research Test in a small library, perhaps to find a specific book, only takes about 5 minutes. By comparison, Research Tests in large libraries can easily takes an hour or more per Test, but are far more likely to find esoteric lore.",
     "page": "p. 128-129"
   },
   {
@@ -491,7 +491,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Describes how well you move and perform physical activities such as jumping or running.",
+    "description": "Your ability to run, jump and move with speed or grace, and to perform any general physical activity. Refer to Moving (see page 164) for details on using Athletics in combat movement.",
     "page": "p. 119"
   },
   {
@@ -500,7 +500,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Represents your understanding of pigeons, and the ability to train them.",
+    "description": "Animal Training represents your understanding of pigeons, and your ability to train them. A successful use of the Skill allows you to identify the Trained abilities possessed by an animal belonging to your Specialisation (see page 118). The Animal Training Skill also allows you to undertake the Animal Training Endeavour between adventures (see page 196).\n\nIn combat, a successful Opposed Animal Training/Willpower Test allows you to intimidate a single animal belonging to your Specialisation; you cause Fear in the animal targeted until the end of your next turn (see page 190). When causing Fear in this way, you may subsequently use your Animal Training Skill instead of Melee when defending against your target; with your GM’s approval you may also use Animal Training to attack your target, issuing specific commands.",
     "page": "p. 119"
   },
   {
@@ -509,8 +509,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Classical language.",
-    "page": "p. 124"
+    "description": "Spoken by Human academics of all kinds. It is the first recorded Human language of the Old World — over 3,000 years old — used in most scholarly texts of the Empire including wizard grimoires and many holy books.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5cea8a3aadaed446d44365e6",
@@ -518,7 +518,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a vast knowledge and possible a formal training in geology.",
+    "description": "You have studied geology, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -527,8 +527,8 @@
     "characteristic": "wp",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows to resist influence of others (such as Charm or Intimidate).",
-    "page": "p. 120"
+    "description": "Cool allows you to remain calm under stress, resist fear when faced with horror, and stick to your convictions.\n\nCool is generally used to resist other Skills — Charm, Intimidate, and similar — but you may also be required to make a Cool Test when faced with anything forcing you to do something you would rather not. Cool is also the primary Skill used to limit Psychology (see page 190).",
+    "page": "p. 121"
   },
   {
     "id": "5ce909163f5a0e36c0a4bab5",
@@ -536,7 +536,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Brawling group.",
+    "description": "You have specific training with weapons of the Brawling group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -545,7 +545,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": true,
-    "description": "Lets you create works of art. To use Art without extra penalties you have to have access to appropriate Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create works of art in your chosen medium.\n\nNot having access to appropriate Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.\n\nExample: Irina has been commissioned to paint a portrait of a local noble, whose favour her party is currying. Her GM determines this requires a total of 10 SL in an Extended Art Test, with each Test representing a week’s work.\n\nSpecialisations: Cartography, Engraving, Mosaics, Painting, Sculpture, Tattoo, Weaving",
     "page": "p. 119"
   },
   {
@@ -554,8 +554,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Thief language.",
-    "page": "p. 124"
+    "description": "Spoken by street folk of the Old World. Expressions of this language are highly localised and individual to each realm; e.g. Tileans sport a completely different ‘Thieves Tongue’ to folk of the Empire.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5ce47011099f0c36546bdddd",
@@ -572,7 +572,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Represents your understanding of dogs, and the ability to train them.",
+    "description": "Animal Training represents your understanding of dogs, and your ability to train them. A successful use of the Skill allows you to identify the Trained abilities possessed by an animal belonging to your Specialisation (see page 118). The Animal Training Skill also allows you to undertake the Animal Training Endeavour between adventures (see page 196).\n\nIn combat, a successful Opposed Animal Training/Willpower Test allows you to intimidate a single animal belonging to your Specialisation; you cause Fear in the animal targeted until the end of your next turn (see page 190). When causing Fear in this way, you may subsequently use your Animal Training Skill instead of Melee when defending against your target; with your GM’s approval you may also use Animal Training to attack your target, issuing specific commands.\n\nExample: Facing a slavering war-hound, Ilse passes an Opposed Animal Training (Dog) roll, in the first round of combat, causing Fear in the beast, and gaining +1 Advantage. In the next round she ‘attacks’ her target with her Animal Training Skill, beating the dog’s defence. Her GM allows her to instruct the beast to flee, which it does, its tail between its legs.",
     "page": "p. 119"
   },
   {
@@ -590,7 +590,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Fencing group.",
+    "description": "You have specific training with weapons of the Fencing group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -608,7 +608,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Dark Magic spells. It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Dhar, the power of Dark Magic. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -617,8 +617,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Estalian language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Estalia, people of the hot, southern-western kingdoms known for their bitter politics and worship of the goddess Myrmidia.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d167ce1339d63247c167c68",
@@ -626,7 +626,7 @@
     "characteristic": "fel",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Lets you commune with your deity. In combat, each round you pray, you gain 1 Advantage point up to a maxim of your Fellowship Bonus. If you opponents can understand you and fear your deity, you can use pray as if it was Intimidate Skill.",
+    "description": "Your ability to invoke, or otherwise commune with, a deity. For more information on using the Pray Skill to seek divine intervention, see Chapter 7: Religion & Belief.\n\nIn combat, if your GM deems it appropriate considering your circumstances and faith, you may use Pray to meditate and focus your mind. Each round you spend praying in combat — and making a successful Pray Test — gives you +1 Advantage. You can gain additional Advantage this way, up to a maximum of your Fellowship Bonus.\n\nFurther, if your enemies understand your language and recognise (and fear) your deity, the GM may allow you to use Pray in lieu of the Intimidate Skill.",
     "page": "p. 128"
   },
   {
@@ -680,7 +680,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You know how to set and disarm traps. Everyone with this Skill can set and disarm traps without any Test if given enough time.\nThe test is necessary if trap is unusually complex or if there is a time pressure.\nMost traps require Average (+20) Set Trap Test to succeed. More complex traps may require an extended Test that needs multiple SL over a number of rounds.",
+    "description": "From a simple snare, or bear-trap, to more spectacular devices like Von Grizzel’s Thief-Render, players are unlikely to venture far in the Old World without encountering traps. The Set Trap Skill measures your ability to set and disarm traps of all varieties. Anyone with the skill is automatically assumed to be able to activate and disarm traps given enough time. A Test is normally only required if attempting to use the Skill swiftly or if otherwise under pressure, or if the trap is especially complex. A selection of simple traps can be found in Chapter 11: Consumers’ Guide. Setting or disarming most traps requires an Average (+20%) Set Trap Test, but more complex devices may require an extended Test, needing several SL over multiple rounds to set.",
     "page": "p. 130"
   },
   {
@@ -689,7 +689,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Represents your understanding of demigryphs, and the ability to train them.",
+    "description": "Animal Training represents your understanding of demigryphs, and your ability to train them. A successful use of the Skill allows you to identify the Trained abilities possessed by an animal belonging to your Specialisation (see page 118). The Animal Training Skill also allows you to undertake the Animal Training Endeavour between adventures (see page 196).\n\nIn combat, a successful Opposed Animal Training/Willpower Test allows you to intimidate a single animal belonging to your Specialisation; you cause Fear in the animal targeted until the end of your next turn (see page 190). When causing Fear in this way, you may subsequently use your Animal Training Skill instead of Melee when defending against your target; with your GM’s approval you may also use Animal Training to attack your target, issuing specific commands.",
     "page": "p. 119"
   },
   {
@@ -698,7 +698,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a broad knowledge and possibly a formal training in science.",
+    "description": "You have studied science, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -707,8 +707,8 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Ability to guide basic vehicles such as carts and lumbering coaches.",
-    "page": "p. 121"
+    "description": "Drive lets you guide vehicles — most commonly simple carts and lumbering coaches, not to mention the more ‘experimental’ creations of the Imperial Engineers — along the roads of the Empire with as little incident as possible.\n\nUnder normal circumstances, if you possess the Drive Skill, there is no need to Test. If conditions are less than ideal — perhaps the road is in poor condition, or the weather is terrible — a Drive Test will be required. If you do not possess the Drive Skill, you may be required to make a Test to carry out even basic manoeuvres. An Astounding Failure (-6) on a Drive Test means something bad has happened. Roll on the following table:\n\n1d10 — Result\n1-2: Snapped Harness: One horse (or equivalent) breaks free; reduce speed accordingly.\n3-5: Jolted Carriage: Passengers suffer 1 Wound and fragile cargos might be damaged.\n6-8: Broken Wheel: Pass a Drive Test every round to avoid Crashing. Two-wheeled vehicles with a Broken Wheel Crash automatically.\n9-10: Broken Axle: The vehicle goes out of control and Crashes.\n\nCrashing: Occupants of Crashing vehicles usually suffer 2d10 Wounds modified by Toughness Bonus and Armour Points unless the vehicle was moving slowly (as determined by the GM). Crashed vehicles must be repaired by someone with an appropriate Trade Skill, such as Trade (Carpenter) or Trade (Cartwright). Spare wheels can be installed by anyone with a Drive Test or with an appropriate Trade Test.\n\nIn combat, Drive may be used if circumstances allow — for instance, if the party is in a coach being raided by outlaws, and you wish to ram an enemy, or outrun them (see page 165).",
+    "page": "p. 122"
   },
   {
     "id": "5cea55d10bf34d4a646aa973",
@@ -716,7 +716,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a broad knowledge and possibly a formal training in heraldry.",
+    "description": "You have studied heraldry, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -734,8 +734,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Mootish language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of the Mootland; i.e.: the Halfling grand province in the Empire. This language is little known outside the Moot.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d0eab9ec773f26d50fcc953",
@@ -752,7 +752,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you hide and move undetected in an underground environment.  Stealth Test is Opposed by opponent's Perception Skill. The Test is modified by a number of  situational factors such as: lighting condition, your camouflage, etc.\nIn combat, Stealth can be used to prepare for an Ambush.",
+    "description": "Allows you to creep quietly and conceal yourself in shadows more readily than most in an underground environment. Stealth is generally Opposed by an opponent’s Perception Skill, and Tests will be modified by how dark or well concealed your route is, as well as how circumspectly you are dressed. An Impressive or Astounding Failure on a Stealth Test will likely draw the immediate attention of the enemies you were trying to avoid in the first place.\n\nStealth has many potential applications in combat, most usefully to hide oneself in preparation for an Ambush, or to creep around an opponent in order to attack from behind. See Chapter 5: Rules for the implications of this. Of course, you can also use the Skill to escape a conflict unseen…",
     "page": "p. 130"
   },
   {
@@ -761,7 +761,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You know how to build boats.",
+    "description": "You know how to build boats.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).",
     "page": "p. 131"
   },
   {
@@ -770,7 +770,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Purple Wind spells (The Lore of Death). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Shyish, the purple Wind of the Lore of Death. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -779,7 +779,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Grey Wind spells (The Lore of Shadows). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Ulgu, the grey Wind of the Lore of Shadows. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -788,7 +788,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Represents your understanding of horses, and the ability to train them.",
+    "description": "Animal Training represents your understanding of horses, and your ability to train them. A successful use of the Skill allows you to identify the Trained abilities possessed by an animal belonging to your Specialisation (see page 118). The Animal Training Skill also allows you to undertake the Animal Training Endeavour between adventures (see page 196).\n\nIn combat, a successful Opposed Animal Training/Willpower Test allows you to intimidate a single animal belonging to your Specialisation; you cause Fear in the animal targeted until the end of your next turn (see page 190). When causing Fear in this way, you may subsequently use your Animal Training Skill instead of Melee when defending against your target; with your GM’s approval you may also use Animal Training to attack your target, issuing specific commands.",
     "page": "p. 119"
   },
   {
@@ -807,7 +807,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can use it to entertain people near you with insults and sarcastic comments. The SL of the Entertain Test shows how much others like your taunts.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5d18736823353e73dca2ec59",
@@ -824,8 +824,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Tilean language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Tilea, who are most commonly encountered in the Empire as traders or mercenaries. The Tilean Princedoms to the south are notorious for their deadly politics and their veneration of Myrmidia.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5f5e925b13ccf32ae905fc92",
@@ -833,8 +833,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Grumbarth language (language of the Ogres).",
-    "page": "p. 124"
+    "description": "Spoken by Ogres; few others learn this simple tongue, though some mercenary commanders find it useful for communicating with any Ogres they may hire.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5cadc77c828dc9389cc7b15c",
@@ -842,7 +842,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Having Lore skill in a discipline means that you have a broad knowledge of it. It usually means you have a formal training in that field.",
+    "description": "Having a Lore Skill means you’ve been formally taught, or have somehow otherwise learned, a branch of specialist knowledge. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.\n\nSpecialisations: Engineering, Geology, Heraldry, History, Law, Magick, Metallurgy, Science, Theology",
     "page": "p. 126"
   },
   {
@@ -860,7 +860,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you hide and move undetected in a rural environment.  Stealth Test is Opposed by opponent's Perception Skill. The Test is modified by a number of  situational factors such as: lighting condition, your camouflage, etc.\nIn combat, Stealth can be used to prepare for an Ambush.",
+    "description": "Allows you to creep quietly and conceal yourself in shadows more readily than most in a rural environment. Stealth is generally Opposed by an opponent’s Perception Skill, and Tests will be modified by how dark or well concealed your route is, as well as how circumspectly you are dressed. An Impressive or Astounding Failure on a Stealth Test will likely draw the immediate attention of the enemies you were trying to avoid in the first place.\n\nStealth has many potential applications in combat, most usefully to hide oneself in preparation for an Ambush, or to creep around an opponent in order to attack from behind. See Chapter 5: Rules for the implications of this. Of course, you can also use the Skill to escape a conflict unseen…",
     "page": "p. 130"
   },
   {
@@ -887,7 +887,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You can attempt to pick locks. These require an Extended Test.",
+    "description": "You know the mechanisms of locks and how to open them without their proper keys. Picking a lock is often an Extended Test, with the number of SL required to open the lock dependent on the complexity of the lock.\n\nLocks and Lock Picks\n\nLock Difficulty ratings assume the use of lock picks. Improvised picks such as hairpins and nails can be used at –10 penalty. Each Test normally takes a Round to complete, though the GM may determine some locks are particularly stiff or rusted, and take longer. If the GM deems a lock is sufficiently simple, unskilled characters can attempt a single Very Hard (–30) Dexterity Test to pick the lock. The following provides some standard difficulties for locks typically encountered in the Old World.\nLock Type | Difficulty | SL\nLatch | Average (+20) | 0\nNormal Door | Challenging (+0) | 2\nSecure Door | Difficult (–10) | 2\nTreasure Chest | Hard (–20) | 5\nVault Door | Very Hard (–30) | 10",
     "page": "p. 127"
   },
   {
@@ -896,7 +896,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Let's you perform nimble hand movements that allow to pick pockets, perform car/coin tricks, etc. Test of this Skill is usually Opposed by the Perception of your target.\nYou can also use this Skill in gambling.  Before any round you may attempt Sleight of Hand Test (Opposed if other are suspecting you). If you succeed to may reverse your Gamble Test tat round if necessary.",
+    "description": "Lets you pick pockets, palm objects, and perform minor tricks of prestidigitation, as well as cheating with games of chance. This Skill is typically Opposed by the Perception Skill of your target; success means you have palmed the object, picked the pocket, or swapped the cards, while a Marginal Success (+0 to +1) may suggest that your nefarious misdeeds have left your opponent suspicious.\n\nYou can also use Sleight of Hand to ‘help’ your Gamble Skill when playing appropriate games of chance. Before any round (or similar, depending upon the game at hand) you can attempt a Sleight of Hand Test (which will be opposed if others suspect). If successful, you may reverse your Gamble Test for the round if this will score a Success. If failed, your opponents may not be best pleased…\n\nSleight of Hand and combat rarely mix, though inventive players may be able to conjure an impressive distraction with GM approval, perhaps even gaining Advantage by making a Dagger seemingly appear from nowhere, surprising a superstitious foe.",
     "page": "p. 130"
   },
   {
@@ -905,7 +905,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Engineering group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Engineering group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -941,7 +941,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Ability to understand and speak jargon used by members of a  particular guild.",
+    "description": "You can understand and speak the jargon of a particular guild.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
     "page": "p. 124"
   },
   {
@@ -969,7 +969,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can entertain people near you by telling them prophecies. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5f5e910a807c850c3dcd01b7",
@@ -977,7 +977,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to operate a Frigate or a similar ship. You are automatically presumed to be able to sail in calm water. \nTest is usually necessary when sailing in adverse conditions or racing.\nYou can use Sail as a basic Skill with any other Specialisations.",
+    "description": "Your ability to operate and manoeuvre a Frigate or a similar vessel — including knotwork, steering, gauging the wind, and more. Assuming you have enough trained crew for your vessel, you only use the Sail Skill when you must push your vessel to perform, either by racing, navigating particularly dangerous shoals, struggling against bad weather, or similar difficulties. Simply sailing with a gentle wind, or guiding a ship downriver, doesn’t require a Test for those with Sail. The skill can also be used for sailing-related activities like tying knots, or tying others up in knots.\n\nAs sailing one ship is not so different to sailing another, having any Sail Speciality makes all other Sail Specialities Basic Skills for you.",
     "page": "p. 129"
   },
   {
@@ -986,8 +986,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Gospodarinyi (spoken in Kislev) language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Kislev, a hardy people from the frozen oblasts to the east of the Empire. The language is often called ‘Kislevarin’ or ‘Kislevite’ by outsiders.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5ce470dd099f0c36546bdddf",
@@ -995,7 +995,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "You know a physical type of art. You can use it to entertain people near you.",
+    "description": "You’ve learned a physically demanding art, perhaps as a way of making a living, maybe as a street entertainer or as part of a travelling carnival. A successful use of the Perform Skill allows you to entertain all patrons close enough to see and hear you; the SL indicate how well you have done.\n\nIn combat, certain physical Perform specialisations may give you an edge. With your GM’s permission, Perform (Acrobatics) may be used in lieu of Dodge. Other Perform Skills may be useful in distracting foes, perhaps gaining you an Advantage if you can come up with a creative way to do so. And some Perform skills can be directly used as a weapon if you have the correct trappings, such as Perform (Firebreathing)!\n\nSpecialisations: Acrobatics, Clowning, Dancing, Firebreathing, Juggling, Miming, Rope Walking",
     "page": "p. 127"
   },
   {
@@ -1004,7 +1004,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Training and experience with a particular type of ranged weapon.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. Each Ranged Specialisation is specific to a group of ranged weapons. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.\n\nSpecialisations: Blackpowder, Bow, Crossbow, Engineering, Entangling, Explosives, Sling, Throwing",
     "page": "p. 128"
   },
   {
@@ -1013,8 +1013,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Can diagnose and heal injuries and diseases.",
-    "page": "p. 122"
+    "description": "You’ve been trained to deal with injuries and diseases. A successful Heal Test allows you to do one of the following:\n• Diagnose an illness, infection, or disease.\n• Treat a disease (see page 188).\n• Heal wounds equal to your Intelligence Bonus + SL (Note: a patient can only benefit from one Heal roll after each encounter). If sterile liquids or appropriate poultices and dressings are used, no Infection will develop from the injury (see page 181).\n• Staunch a Bleeding Condition, with each SL removing an extra Bleeding Condition.\n\nA Failed Heal Test can potentially cause Wounds if your Intelligence Bonus + SL totals less than 0. On an Astounding Failure, your patient will also contract a Minor Infection (see page 187).\n\nIf administering to someone who has a disease, a successful Heal Test ensures that you do not contract the disease for that day. Each SL also prevents one other character encountering the patient that day from catching the disease. For each full day the patient spends resting under your care, the duration of the disease is reduced by one, to a minimum of one. For more information see Disease and Infection in Chapter 5: Rules.\n\nCertain injuries require Surgery; see the Surgery Talent for details. For more information on healing wounds, refer to Injury in Chapter 5: Rules.\n\nYour GM may apply modifiers to Heal Tests to reflect the virulence of the disease, the suitability of conditions and materials, or the stress of your circumstances. If healing during combat, Tests will likely be Challenging (+0) at the very least.",
+    "page": "p. 123"
   },
   {
     "id": "5caddae3a48cc24ecc4eca8e",
@@ -1022,7 +1022,7 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "How well can you lead others and command their respect.",
+    "description": "A measure of your ability to lead others and command their respect. While most often associated with martial situations, a resolute leader can quickly direct a fast response to a fire or other such calamity, and nobles use the Skill frequently to command their lessers.\n\nA successful Leadership Test allows you to issue orders to a number of targets equal to your Fellowship Bonus + SL. If the targets are your natural subordinates — a noble commanding serfs, or a sergeant commanding his troops — commands are usually unopposed. If there is no natural hierarchy in place, or the order is particularly challenging — such as ordering your soldiers to charge a Hydra head on — the Test is Opposed by your targets’ Cool.\n\nIn combat, you may use Leadership to encourage your subordinates. A successful Leadership Test confers a bonus of +10 to all Psychology Tests until the end of the next round (see page 190).\n\nFurther, Leadership can be used to transfer Advantage to allies able to hear you; following a successful Leadership Test, you may transfer an Advantage to one ally of your choice, plus a further +1 Advantage per SL scored, which can again go to any allies of your choice within earshot.\n\nExample: Lord Ludwig von Schemp has been watching his two bodyguards discourse with some ruffians for three Rounds, using his Intuition Skill to build up 3 Advantage. Feeling it is going nowhere, he issues a peremptory order to attack the ringleader; passing his Leadership Test with 5 SL, he gives one bodyguard 2 of his Advantage, and the remaining bodyguard 1 Advantage, hoping this will bring a swift end to proceedings.\n\nWho’s the Boss?\n\nGMs should be aware that having Players issue orders to other Players may cause friction within the party. If you have Players who are of differing social class, or military ranks, be sure to discuss how this will be reflected in your intraparty dynamics to ensure a smooth and enjoyable game for everyone.",
     "page": "p. 126"
   },
   {
@@ -1031,7 +1031,7 @@
     "characteristic": "wp",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows you to befriend or subjugate animals.\nTake an Opposed Charm Animal/Willpower test. If the animal(s) is docile, this Test is not Opposed. You can influence WP Bonus + SL animals at once.\nIn combat, if you succeed, any affected animals will not attack you this round and you gain +1 Advantage. You can use this skill every Round until you fail the Test. After failing, you cannot use it on the same animals anymore.",
+    "description": "Your aptitude for befriending, quickly calming, or subjugating animals.\n\nPassing a Charm Animal Test allows you to influence the behaviour of one or more animals, to a maximum of Willpower Bonus + SL. If the target animals are naturally docile, this Test may be uncontested, but it will generally be Opposed by the target’s Willpower.\n\nIn combat, you may use Charm Animal when facing animals. If you succeed, any affected targets will not attack you this Round and you gain +1 Advantage. You may do this in successive rounds until you choose to stop or fail a Charm Test, after which the creature’s instincts take over and you have no further influence.",
     "page": "p. 121"
   },
   {
@@ -1040,7 +1040,7 @@
     "characteristic": "i",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Help with orientation in wilderness using any means available: maps, landmarks, stars, etc.",
+    "description": "Navigation allows you to find your way in the wilderness using landmarks, stellar bodies or maps. Possessing the Navigation Skill means you know roughly where you are, and can find your way between well-known landmarks without a Test. A Test is only required if you are disoriented or travelling far from the beaten path, with success showing you the correct direction, or allowing you to avoid mishap.\n\nIf you are navigating a long journey, your GM may ask for an extended Navigation Test, modified by conditions, visible landmarks, and access to reliable geographical information. The SL required to succeed depends on how far the destination is, with each Test representing between an hour and a day’s travel, depending on the nature of the journey.",
     "page": "p. 126"
   },
   {
@@ -1085,8 +1085,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Ability to use and understand secret markings  used by a particular guild members.",
-    "page": "p. 129"
+    "description": "These signs are used by guilders. Many of the larger guilds, from masons to stevedores, have an array of marks and signs used to identify matters of importance to their members.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "5d18810423353e73dca2ec67",
@@ -1121,7 +1121,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the  Blackpowder group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Blackpowder group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -1130,8 +1130,8 @@
     "characteristic": "s",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Determines how good you are at climbing.",
-    "page": "p. 120"
+    "description": "The ability to ascend steep or vertical surfaces.\n\nIf time isn’t an issue, and a climb is relatively easy, anyone with Climb Skill is automatically assumed to be able to climb any reasonably small height.\n\nFor any other climbing, refer to page 165, which also handles Climbing during combat. You may even find yourself climbing large opponents, though whether that is prudent is debatable.",
+    "page": "p. 121"
   },
   {
     "id": "5ce302d497b74e3c4cebdbbe",
@@ -1139,8 +1139,8 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Dodge allows you to avoid harm by ducking, diving, sidestepping, etc.",
-    "page": "p. 121"
+    "description": "Dodge is your ability to avoid things, through ducking, diving, and moving quickly, and is used extensively to sidestep falling rocks, incoming weapons, unexpected traps, and the like.\n\nIn combat, Dodge is generally used to resist attacks or avoid damage. Refer to Chapter 5: Rules for more on this.",
+    "page": "p. 122"
   },
   {
     "id": "5cadddb1a48cc24ecc4eca98",
@@ -1148,8 +1148,8 @@
     "characteristic": "s",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "You can fight and coerce others to influence their behavior.",
-    "page": "p. 122-123"
+    "description": "Allows you to coerce or frighten sentient creatures. The precise manner of initiating an Intimidate Test depends on context: while it is generally accompanied by an overt threat, sometimes a subtle implication or even a look is enough. Intimidate is almost always Opposed by your target’s Cool Skill; if successful, you can intimidate a number of targets up to your Strength Bonus + SL. Each will react to Intimidate based on their individual personalities and how successful you were in menacing them, but in all cases, they will back down or move out of the way and will not speak out against you, or they will alternatively accept combat is the only way forward and prepare their weapons.\n\nIn combat, you cause Fear (see page 190) in all Intimidated targets. You may also use your Intimidate Skill instead of Melee when defending against those afraid of you, causing the Intimidated parties to back away from the fight with your will and posture alone. Further, with your GM’s approval, you may use Intimidate to ‘attack’ such targets, issuing specific commands, such as ‘drop your weapons’ or ‘get out of here!’. However, if you fail any of these subsequent Intimidate Tests, you no longer Intimidate (or cause Fear) in affected opponents. With your GM’s permission you may try to Intimidate them again in a later Round, but this will incur a negative modifier, as they are less likely to fear you having seen through your bravado once already.\n\nExample: Facing a group of footpads, Svetlana the Strong rolls 4 SL on her Intimidate Test. Combined with her SB of 5, this means she can affect up to 9 targets, more than enough to impact all three footpads who now Fear Svetlana. As she has won by 3 SL, she gains +1 Advantage point until the end of her next turn. In the next round, she ‘attacks’ the footpads using her Intimidate, intending to scare them into leaving her be. However, she fails the Test, and the footpads realise they outnumber her, and are armed…\n\nOptions: Alternative Characteristics for Intimidate\n\nWhile Strength is the default stat for Intimidate Tests, the GM may decree certain situations may allow you to use a different Characteristic: a steely witch hunter may use Willpower to stare down an inquisitive bystander, or an academic may use Intelligence to cow a lowly student with his intimidating knowledge, for instance.",
+    "page": "p. 123-124"
   },
   {
     "id": "5ce843d83ec45d1a88e3323f",
@@ -1157,7 +1157,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Sling group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Sling group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -1184,7 +1184,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Polearm group.",
+    "description": "You have specific training with weapons of the Pole-Arm group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -1211,8 +1211,8 @@
     "characteristic": "i",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you get a sense when something is wrong or when people might be hiding something from you.",
-    "page": "p. 123"
+    "description": "The Intuition Skill allows you to get a feel for your surroundings, leading you to notice when something is wrong, and gives you a sense of when people may be hiding something from you. A successful use of the Intuition Skill gives you subtle or implicit intelligence relating to your environment, determined by your GM. This may be information such as whether someone believes what they are saying, what the general attitude is towards the local noble, or if the helpful local’s motives are as pure as they seem. If someone is actively trying to hide their intent, they may resist your Intuition with Cool or Entertain (Acting).\n\nIn combat, a successful Intuition Test may be used to give you +1 Advantage as you weigh the environment and your opponents. You may continue building Advantage in subsequent turns providing you are able to observe your targets and are not interrupted (such as being attacked); you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
+    "page": "p. 124"
   },
   {
     "id": "5cadc89d828dc9389cc7b161",
@@ -1220,7 +1220,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You posses practical apothecary knowledge that allows you to use trade tools, recognize ingredients, and brew medical potions.",
+    "description": "You know how to use an apothecary’s tools, recognise ingredients, and brew medicinal potions.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).",
     "page": "p. 131"
   },
   {
@@ -1229,7 +1229,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Proficiency at riding horses.",
+    "description": "Ride (Horse) will let you ride Horses, Mules, Donkeys, and similar. You’ll only need to make a Test when doing something out of the ordinary, such as racing, dressage, traversing dangerous terrain, or charging into combat. Otherwise, if you have at least one Advance in the Skill, you are presumed to be able to ride around without need of a Test.\n\nIf mounted on a steed, you move using the steed’s Movement statistic; if you wish to run, jump, or leap, you use your Ride Skill, not Athletics. An extended Ride Test may be needed if you are racing somewhere, the target SL depending on the length of the journey, the number of Tests indicating how long you take to arrive. A Ride Test may be modified by environmental conditions, and the temperament of your mount. For more information on mounts, see Chapter 12: Bestiary.\n\nThe Ride skill can be used extensively in combat. See Chapter 5: Rules, for more on mounted combat.",
     "page": "p. 129"
   },
   {
@@ -1238,7 +1238,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Basic group.",
+    "description": "You have specific training with weapons of the Basic group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -1247,7 +1247,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Crossbow group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Crossbow group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -1256,8 +1256,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "You can use it to entertain people near you with your singing. The SL of the Entertain Test shows how much others like your songs.",
-    "page": "p. 121"
+    "description": "Allows you to delight crowds by singing. A successful use of the Entertain Skill means you have entertained patrons near enough to hear you; the SL indicates how well you have done.\n\nIn combat, it is unlikely that Entertain will be of much use, although you may come up with an interesting way to use Entertain (Acting) to confuse or mislead your opponents.",
+    "page": "p. 122"
   },
   {
     "id": "5cec2d07488ae64fb84c0482",
@@ -1265,8 +1265,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "You can use it to entertain people near you with your acting. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "description": "Allows you to delight crowds by acting. A successful use of the Entertain Skill means you have entertained patrons near enough to hear you; the SL indicates how well you have done.\n\nIn combat, it is unlikely that Entertain will be of much use, although you may come up with an interesting way to use Entertain (Acting) to confuse or mislead your opponents.",
+    "page": "p. 122"
   },
   {
     "id": "5cea87e2adaed446d44365df",
@@ -1274,8 +1274,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Bretonnian language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Bretonnia, who are commonly encountered in the Reikland. Bretonnia is a chivalric realm to the south-west of the Empire.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d066de248a38f3b4c12ef54",
@@ -1283,7 +1283,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You know your way around timber. You know how to use various tools and building techniques.",
+    "description": "You know how to work with timber, using a variety of tools and construction techniques.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).",
     "page": "p. 131"
   },
   {
@@ -1293,7 +1293,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can use it to entertain people near you with your speeches. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5d0eaec0c773f26d50fcc957",
@@ -1310,7 +1310,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to channel Witchery spells. It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel spells from the Lore of Witchcraft, as well as Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1346,7 +1346,7 @@
     "characteristic": "ag",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You know acrobatics. It can be used to entertain patrons or (with permission of your GM) in lieu of Dodge.",
+    "description": "You’ve learned acrobatics, perhaps as a way of making a living, maybe as a street entertainer or as part of a travelling carnival. A successful use of the Perform Skill allows you to entertain all patrons close enough to see and hear you; the SL indicate how well you have done.\n\nIn combat, certain physical Perform specialisations may give you an edge. With your GM’s permission, Perform (Acrobatics) may be used in lieu of Dodge. Other Perform Skills may be useful in distracting foes, perhaps gaining you an Advantage if you can come up with a creative way to do so. And some Perform skills can be directly used as a weapon if you have the correct trappings, such as Perform (Firebreathing)!",
     "page": "p. 127"
   },
   {
@@ -1364,8 +1364,8 @@
     "characteristic": "int",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows to estimate probability of winning and improve chances of winning.",
-    "page": "p. 121"
+    "description": "Allows you to measure the likelihood that a bet will pay off, as well as successfully engage in various games of chance.\n\nTo represent a gambling match, all players make a Gamble Test — applying any appropriate modifiers for familiarity with the game — and the player with the highest SL wins. On a tie, any lower scoring players drop out, and those remaining enact another Gamble Test, repeating this process until you have a winner.\n\nIf you wish to influence the game through less honest mechanics, see Sleight of Hand.\n\nOptions\n\nSome players prefer to use immersive mini-games at the table, playing real card or dice games to aid the roleplaying experience. If you do this, a successful Gamble Test will allow you to influence the game once — by drawing an extra card, or rerolling a die for example — as the GM dictates. Each SL affords you another opportunity to influence the game.",
+    "page": "p. 122"
   },
   {
     "id": "5d0eab36c773f26d50fcc952",
@@ -1373,7 +1373,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a broad knowledge and possibly a formal training in theology.",
+    "description": "You have studied theology, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -1391,7 +1391,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Blue Wind spells (The Lore of Heavens). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Azyr, the blue Wind of the Lore of Heavens. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1400,7 +1400,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Amber Wind spells (The Lore of Beasts). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Ghur, the amber Wind of the Lore of Beasts. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1409,7 +1409,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Jade Wind spells (The Lore of Life). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Ghyran, the jade Wind of the Lore of Life. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1437,7 +1437,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can entertain people near you by predicting their future. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5d18f16beeb0ed74f060f68d",
@@ -1454,7 +1454,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "The Trade Skill is the ability to craft, or provide a service. It also includes professional knowledge about your craft.",
+    "description": "Most folk of the Reikland follow a trade; even adventurers often have a more reliable, or respectable career to fall back on, between bouts of hair-raising, bowel-loosening excitement.\n\nThe Trade Skill represents your ability to create something or provide a service, as well as your knowledge of the relevant lore surrounding your trade.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).\n\nSpecialisations: Apothecary, Calligrapher, Chandler, Carpenter, Cook, Embalmer, Smith, Tanner",
     "page": "p. 131"
   },
   {
@@ -1463,7 +1463,7 @@
     "characteristic": "i",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Ability to notice with any sense available.",
+    "description": "Your ability to notice things with your senses — sight, smell, hearing, touch, and taste, and any other senses you may possess, such as magical or non-Human senses. Your GM may ask for a Perception Test to detect something, like movement behind the treeline, the presence of a trap, or someone following you, modified by how easy it is to notice. Perception is also used to resist attempts to hide things through Skills such as Sleight of Hand or Stealth.\n\nPerception has multiple uses in combat, most commonly to notice important details beyond the immediately obvious about the surrounding environment and your opponents, as determined by the GM.",
     "page": "p. 127"
   },
   {
@@ -1481,8 +1481,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Battle tongue. Battle Tongue is a set of simple commands and gestures that enable efficient coordination in combat situation.",
-    "page": "p. 124"
+    "description": "Spoken by warriors of the Old World. It is very common amongst soldiers and mercenaries and is used for giving orders swiftly during battle. It was supposedly developed by the goddess Myrmidia when she walked the Old World as a mortal.\n\nOptions: Battle Tongue\n\nBattle Tongue represents a series of simple commands and gestures that may be made in the heat of combat. Players with Language (Battle Tongue) may communicate briefly with one another during combat without penalty. Those without the Skill cannot quickly coordinate their attacks or discuss strategy once combat begins.",
+    "page": "p. 124-125"
   },
   {
     "id": "5cf97de1c611a9288474f5c4",
@@ -1499,8 +1499,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to use and understand secret Thief markings.",
-    "page": "p. 129"
+    "description": "These signs are used by thieves and rogues. The various gangs and criminal outfits of the towns and cities use a variety of marks to point out bolt holes, easy marks, well-patrolled areas, and more.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "5d0f3bb5a6b5ad5d006b21f2",
@@ -1508,7 +1508,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Two Handed group.",
+    "description": "You have specific training with weapons of the Two-Handed group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -1517,7 +1517,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Your ability to channel Gold Wind spells (The Lore of Metal). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel Chamon, the gold Wind of the Lore of Metal. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1544,7 +1544,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Throwing group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Throwing group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -1562,7 +1562,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Represents understanding of a particular type of animal, and the ability to train them.",
+    "description": "Animal Training represents your understanding of a particular type of animal, and your ability to train them. A successful use of the Skill allows you to identify the Trained abilities possessed by an animal belonging to your Specialisation (see page 118). The Animal Training Skill also allows you to undertake the Animal Training Endeavour between adventures (see page 196).\n\nIn combat, a successful Opposed Animal Training/Willpower Test allows you to intimidate a single animal belonging to your Specialisation; you cause Fear in the animal targeted until the end of your next turn (see page 190). When causing Fear in this way, you may subsequently use your Animal Training Skill instead of Melee when defending against your target; with your GM’s approval you may also use Animal Training to attack your target, issuing specific commands.\n\nExample: Facing a slavering war-hound, Ilse passes an Opposed Animal Training (Dog) roll, in the first round of combat, causing Fear in the beast, and gaining +1 Advantage. In the next round she ‘attacks’ her target with her Animal Training Skill, beating the dog’s defence. Her GM allows her to instruct the beast to flee, which it does, its tail between its legs.\n\nSpecialisations: Demigryph, Dog, Horse, Pegasus, Pigeon",
     "page": "p. 119"
   },
   {
@@ -1571,7 +1571,7 @@
     "characteristic": "int",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Indicates how good you are in surviving in the wilderness.",
+    "description": "The Outdoor Survival Skill is used to survive in the wild, including the ability to fish, hunt, forage, and build fires and shelters. Experienced travellers are skilled at reading the signs of incoming inclement weather and finding the spoor of various dangerous beasts.\n\nWhen camping, make an Outdoor Survival Test, modified by the harshness of conditions — for instance, a Test is Challenging (+0) if it is raining, Hard (–20) in a storm. A successful Test indicates you can provide yourself sustenance and shelter for the night. Each SL allows you to provide for one more character. If the Test is failed, you must make a Challenging (+0) Endurance Test or receive the Fatigued Condition. If you suffer an Astounding Failure, something untoward has happened, as determined by the GM; perhaps your camp is attacked in the night?\n\nWhen fighting in the wilderness, you may make an Outdoor Survival Test to receive +1 Advantage, in the same way as Intuition, to a maximum number of Advantage equal to your Intelligence Bonus, as you spy out treacherous and advantageous terrain that you can best use to your advantage.\n\nOptions: Gathering Food and Herbs\n\nGathering food or herbs normally takes around 2 hours. Hunting and foraging parties make one Assisted Outdoor Survival Test for the group, with the Difficulty determined by the circumstances.\n• Foraging: A success grants enough food for one character. Every SL yields sufficient extra food for one more person.\n• Hunting and Fishing: If you have appropriate bows, spears, fishing rods, or nets, a successful Test feeds two people, and an extra two people per SL.\n• Trapping: Use the Set Trap Skill to place Animal traps (see page 303). Feeds the same number of people as Hunting and Fishing.\n• Lore (Herbs): If you are instead gathering herbs using Lore (Herbs), a success gathers enough for a dose of the sought herb (see page 307), with each SL adding an extra dose. Gathering tests are modified by herb Availability: Common (0), Scarce (–10), Rare (–20), or Exotic (–30).",
     "page": "p. 126-127"
   },
   {
@@ -1580,7 +1580,7 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows you to guess how likely someone is to accept a bribe, and how to best offer it.",
+    "description": "Your ability to judge how likely a person is to accept a bribe, and how best to offer the bribe so they will accept it.\n\nA successful Bribery Test tells you if a target may be bribed. If so, your GM will secretly determine the price of their cooperation using the target’s Earnings (see page 52), increasing the amount according to their usual honesty and the risk involved in taking the bribe. You then guess that target amount and the GM will tell you if the price is higher, lower, or equal. Each SL from your initial Bribery Test gives you another guess. At the end of this process, you determine how much money to offer, based on what you have gleaned.\n\nExample: Snorri is trying to bribe his way past a city watchman; a character of the Brass Tier 2, meaning they roll 4d10 Brass for Income. The GM decides the guard can be bribed and secretly rolls 21 on the 4d10, meaning the price for bribing the guard is 21 Brass. Letting Snorri through isn’t too risky for the watchman, and he does it often, so the GM doesn’t increase the bribe required. Snorri rolls 1 SL on his Bribery Test; so, he knows the watchman is open to a bribe, and has 2 guesses as to his price. Snorri’s first guess is 15 Brass, to which his GM replies ‘higher’. His second guess is 40, to which his GM replies ‘lower’. Snorri now knows he must bribe the watchman between 15 and 40 Brass, so decides to aim high, and offers 30. Smiling, the watchman waves Snorri through.\n\nIn combat, you may use Bribery as above to try to stop the fight, but treat the Test as Hard (–20) owing to the stress of the situation. If your target is not susceptible, you cannot afford the fee, or your foes do not speak your tongue, your pathetic attempts to buy them off will be doomed to fail. Of course, if they have the advantage of numbers, what’s to prevent them from taking all of your money?",
     "page": "p. 120"
   },
   {
@@ -1589,7 +1589,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Bow group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Bow group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -1607,8 +1607,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "You can use it to entertain people near you with your stories. The SL of the Entertain Test shows how much others like your stories.",
-    "page": "p. 121"
+    "description": "Allows you to delight crowds by telling stories. A successful use of the Entertain Skill means you have entertained patrons near enough to hear you; the SL indicates how well you have done.\n\nIn combat, it is unlikely that Entertain will be of much use, although you may come up with an interesting way to use Entertain (Acting) to confuse or mislead your opponents.",
+    "page": "p. 122"
   },
   {
     "id": "5cea54be0bf34d4a646aa971",
@@ -1616,7 +1616,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Training and experience with the weapons from Cavalry group.",
+    "description": "You have specific training with weapons of the Cavalry group. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.",
     "page": "p. 126"
   },
   {
@@ -1625,7 +1625,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Your ability to channel spells of a particular colour (one of eight Lores). It also lets you channel Petty and Arcane Spells.",
+    "description": "You can channel spells of a single colour, corresponding to one of the eight Lores of Magic. You can also channel Petty and Arcane spells.\n\nThe Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.",
     "page": "p. 120"
   },
   {
@@ -1634,7 +1634,7 @@
     "characteristic": "wp",
     "isAdvanced": true,
     "isGroup": true,
-    "description": "Your ability to channel spells.",
+    "description": "The Channelling Skill measures your ability to call upon and control the various Winds of Magic, and is solely used by the magic rules. Channelling is a special skill in that it is both Grouped, allowing for Specialisations, and also ungrouped, for those not properly trained to channel magic. See Chapter 8: Magic for details concerning this.\n\nSpecialisations: Aqshy, Azyr, Chamon, Dhar, Ghur, Ghyran, Hysh, Shyish, Ulgu (each is a different Wind of Magic, see Chapter 8: Magic for more on this).",
     "page": "p. 120"
   },
   {
@@ -1643,7 +1643,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a vast knowledge of Magic in general.",
+    "description": "You have studied magic, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -1652,8 +1652,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to use and understand secret Vagabond markings.",
-    "page": "p. 129"
+    "description": "These signs are used by wandering vagabonds and pedlars. Vagabond signs are mostly used to identify safe places to sleep, villages to avoid, and sources of food and water.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "5d1887b223353e73dca2ec6c",
@@ -1670,8 +1670,8 @@
     "characteristic": "t",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Describes how well you endure physical hardships. Endurance is Tested to resist or recover from various Conditions and helps to recover lost Wounds.",
-    "page": "p. 121"
+    "description": "The Endurance Skill is called upon when you must endure hardship, withstand deprivation, sit without moving for long periods of time, or survive harsh environments. In particular, Endurance is Tested to resist or recover from various Conditions (see page 167) and helps you recover lost Wounds. Refer to Chapter 5: Rules for more on this.",
+    "page": "p. 122"
   },
   {
     "id": "5cadcbf8828dc9389cc7b16a",
@@ -1679,8 +1679,8 @@
     "characteristic": "fel",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Allows to negotiate a better deal.",
-    "page": "p. 122"
+    "description": "Haggle allows you to secure better deals when negotiating with others. In general, Haggle is used to see whether you do, or do not, make a good deal, most commonly with an Opposed Haggle Test. Specifically, it can be used when shopping to secure better prices. For information on this, refer to Chapter 11: Consumers’ Guide.",
+    "page": "p. 123"
   },
   {
     "id": "5cea8a5badaed446d44365e7",
@@ -1688,7 +1688,7 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You have a vast knowledge and possible a formal training in metallurgy.",
+    "description": "You have studied metallurgy, whether through formal teaching or by other means. Possessing a Lore Skill means you are broadly knowledgeable in the specialisation and don’t need to make a Test in order for the GM to supply you with relevant facts. If you are seeking specific, less well-known information, you will be required to make a Lore Test, modified by how obscure the information is, with the SL indicating how much detail you recall.\n\nIn combat, successful Lore Tests may afford you +1 Advantage if appropriate (with your GM’s approval). For instance, Lore (Geology) may give you an edge if fighting in a rocky cavern, or Lore (Engineering) may help you if fighting a foe armed with a complex mechanical device. You may continue building Advantage in subsequent turns providing the circumstances are correct (as determined by the GM) and you are not interrupted; you may gain a maximum Advantage equal to your Intelligence Bonus in this manner.",
     "page": "p. 126"
   },
   {
@@ -1697,8 +1697,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Wastelander language.",
-    "page": "p. 124"
+    "description": "Spoken by the rural folk of the Wasteland, a windswept territory to the west of the Reikland. The official language of the Wasteland’s capital, Marienburg, is Reikspiel, a reminder that the realm was once part of the Empire.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5cea884aadaed446d44365e1",
@@ -1715,8 +1715,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak Khazalid language.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of Karaz Ankor, the Dwarf kingdoms in the mountains. This language is also wide-spread through the Cult of Sigmar, which venerates the strong relationship Sigmar had with the Dwarfs when he was mortal.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "5d18789223353e73dca2ec5d",
@@ -1734,7 +1734,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can use it to entertain people near you with your rhetoric skills (art of persuasion). The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "5d18b7957209656444284f43",
@@ -1778,7 +1778,7 @@
     "characteristic": "ws",
     "isAdvanced": false,
     "isGroup": true,
-    "description": "Training and experience with a particular type of melee weapon.",
+    "description": "The Melee Skill represents specific training with a single type of close combat weaponry. Each Melee Specialisation indicates training in using a specific class of weapon. If you don’t have the correct Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide for the correct weapon entry, and what penalties you will suffer. See Chapter 5: Rules for more detail about combat and using the Melee Skill.\n\nSpecialisations: Basic, Brawling, Cavalry, Fencing, Flail, Parry, Pole-Arm, Two-Handed",
     "page": "p. 126"
   },
   {
@@ -1787,7 +1787,7 @@
     "characteristic": "ag",
     "isAdvanced": false,
     "isGroup": true,
-    "description": "Lets you hide and move undetected in a particular type on environment.  Stealth Test is Opposed by opponent's Perception Skill. The Test is modified by a number of  situational factors such as: lighting condition, your camouflage, etc.\nIn combat, Stealth can be used to prepare for an Ambush.",
+    "description": "Allows you to creep quietly and conceal yourself in shadows more readily than most. Stealth is generally Opposed by an opponent’s Perception Skill, and Tests will be modified by how dark or well concealed your route is, as well as how circumspectly you are dressed. An Impressive or Astounding Failure on a Stealth Test will likely draw the immediate attention of the enemies you were trying to avoid in the first place.\n\nStealth has many potential applications in combat, most usefully to hide oneself in preparation for an Ambush, or to creep around an opponent in order to attack from behind. See Chapter 5: Rules for the implications of this. Of course, you can also use the Skill to escape a conflict unseen…\n\nSpecialisations: Rural, Underground, Urban\n\nOptions: Shadowing\n\nShadowing is following someone secretly. To do this requires a Combined Perception and Stealth Test (see page 155). If the target is actively trying to lose a tail, it is Opposed with the target’s Stealth Skill.\n\nIf you pass the Perception Test, and fail the Stealth Test you follow your target, but are spotted. If you fail the Perception Test, yet pass the Stealth Test, you lose your target, but go unnoticed.",
     "page": "p. 130"
   },
   {
@@ -1814,7 +1814,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You posses vast cooking experience that means you can easily recognize ingredients and know when to get them from.\nYou know a great number of delicious recipes, and the best way to use them.",
+    "description": "You know a great many recipes, how to prepare them, how to identify ingredients, and where to obtain them.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).",
     "page": "p. 131"
   },
   {
@@ -1868,8 +1868,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to use and understand secret Ranger markings.",
-    "page": "p. 129"
+    "description": "These signs are used by woodsmen and other rural folk. Ranger signs are mostly used to mark territory, point out areas of importance or danger, and indicate safe paths.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "636f759be8373533abe494b0",
@@ -1886,8 +1886,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to use and understand secret Scout markings.",
-    "page": "p. 129"
+    "description": "These signs are used by scouts, particularly those employed by armies and mercenary companies. The signs are mostly used to point out foraging areas, routes for supply trains, and significant dangers ahead.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "636f7633e8373533abe494b2",
@@ -1931,7 +1931,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You can play Drum. The SL of the Play Test shows how much others like your performance.",
+    "description": "Your ability to make music with the horn, hopefully well enough to impress others. A successful Play Test lets you entertain those near enough to see and hear you; the SL indicates the quality of the piece played.",
     "page": "p. 128"
   },
   {
@@ -2003,7 +2003,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you create particularly beautiful maps. To use Art - Cartography without extra penalties you have to have access to writing Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create maps.\n\nNot having access to appropriate writing Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.",
     "page": "p. 119"
   },
   {
@@ -2534,7 +2534,7 @@
     "characteristic": "dex",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "You are a trained blacksmith. You can use blacksmith tools to work with metal.",
+    "description": "You are a trained smith and can use a blacksmith’s tools to work metal.\n\nHaving the Skill is enough to automatically perform the tasks associated with your trade, assuming you have the correct resources and tools. You need only Test your Trade Skill if you are seeking to create something quickly, conditions are adverse, or you are seeking to invent or create a high-quality item.\n\nOften Trade Tests of this type are extended Tests, with the SL and time required depending upon the scope or scale of what is being produced; a quick meal with Trade (Cook) to impress a local lord will take far less time than constructing a warship with Trade (Shipwright).\n\nYou may also make a Trade Test as a Lore Skill, to determine information relevant to the trade in question. In such circumstances, the GM may prefer to use Int over Dex as the base Characteristic, though often this is ignored to keep play simple.\n\nWhile most Trade Skills have little function in combat, there are as many Trade Skills as there are trades, and some may be of use depending upon the circumstances. For example, a successful Trade (Apothecary) Test may be useful if fighting in an Apothecary’s shop as you identify some astringent chemicals to hurl at your foes.\n\nThe Trade Skill is also used for enacting a Crafting Endeavour (see page 197).",
     "page": "p. 131"
   },
   {
@@ -2561,8 +2561,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to use and understand secret Grey Order markings.",
-    "page": "p. 129"
+    "description": "These signs are used by Grey Wizards. The secretive Greys use a complex array of signs, many only perceptible to wizards. They mark the land for their wandering wizards, highlighting safe houses, places of danger, areas where wizards are unwelcome, and much more besides.\n\nThis Skill does not usually need to be Tested — you can decipher any appropriate signs you can see if you have this Skill. But if the signs have been disturbed, worn away, or if you are pressed for time, then a Test will likely be required. Most messages are very simple, no more than three words.",
+    "page": "p. 129-130"
   },
   {
     "id": "63e42ebe6450a8143fabca67",
@@ -2570,7 +2570,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you create particularly beautiful engravings. To use Art - Engraving without extra penalties you have to have access to engraving Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create engravings.\n\nNot having access to appropriate Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.",
     "page": "p. 119"
   },
   {
@@ -2598,7 +2598,7 @@
     "isAdvanced": false,
     "isGroup": false,
     "description": "You can use it to entertain people near you with your deep voice. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "63ee6da2dcbb1970798de45f",
@@ -2687,8 +2687,8 @@
     "characteristic": "int",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Ability to speak the language of the Under-Empire. Used by the Skaven and their many slaves.",
-    "page": "p. 124"
+    "description": "Spoken by the folk of the Under-Empire. Used by the Skaven and their many slaves. Few admit to speaking it, or even being aware of its existence.\n\nIf you possess a Language Skill, you are generally able to make yourself understood in that language, or to understand simple concepts. You will be asked to Test your Language Skill when a particularly difficult concept must be conveyed, or an obscure dialect or vocabulary is employed.",
+    "page": "p. 124-125"
   },
   {
     "id": "6443c0a11474dc011058d112",
@@ -3074,7 +3074,7 @@
     "characteristic": "bs",
     "isAdvanced": true,
     "isGroup": false,
-    "description": "Training and experience with weapons from the Explosives group.",
+    "description": "Whilst anyone can throw a rock simply using their Ballistic Skill, it takes training and practice to use weapons like bows and pistols. This Ranged Specialisation covers the Explosives group. If you don’t have the Ranged Specialisation for a weapon you wish to use, refer to Chapter 11: Consumers’ Guide to see what penalties you will suffer when using the weapon. See Chapter 5: Rules for full detail about ranged combat.",
     "page": "p. 128"
   },
   {
@@ -3218,7 +3218,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you create particularly beautiful tatoos. To use Art - Engraving without extra penalties you have to have access to Tatoo Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create tattoos.\n\nNot having access to appropriate Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.",
     "page": "p. 119"
   },
   {
@@ -3228,7 +3228,7 @@
     "isAdvanced": false,
     "isGroup": true,
     "description": "You can use it to entertain people near you with your talents such as stories, songs, acting, etc. The SL of the Entertain Test shows how much others like your performance.",
-    "page": "p. 121"
+    "page": "p. 122"
   },
   {
     "id": "67267fc949960d00011f3257",
@@ -3281,7 +3281,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you create particularly beautiful sculptures. To use Art - Sculpture without extra penalties you have to have access to sculpting Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create sculptures.\n\nNot having access to appropriate Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.",
     "page": "p. 119"
   },
   {
@@ -3515,7 +3515,7 @@
     "characteristic": "dex",
     "isAdvanced": false,
     "isGroup": false,
-    "description": "Lets you create particularly beautiful paintings. To use Art - Painting without extra penalties you have to have access to painting Trade Tools. Large projects might require extended Tests. SL determines the quality of your work.",
+    "description": "Create paintings.\n\nNot having access to appropriate Trade Tools will incur a penalty to your Test. The SL achieved determines the quality of the final piece. For complicated or large works of art, an Extended Test may be required. The Art Skill has little use in combat, but marble busts make marvellous improvised weapons.\n\nExample: Irina has been commissioned to paint a portrait of a local noble, whose favour her party is currying. Her GM determines this requires a total of 10 SL in an Extended Art Test, with each Test representing a week’s work.",
     "page": "p. 119"
   },
   {
@@ -3551,8 +3551,8 @@
     "characteristic": null,
     "isAdvanced": false,
     "isGroup": true,
-    "description": "You know how Haggle or Gamble.",
-    "page": "p. 128"
+    "description": "Choose one Skill: Haggle (page 123) or Gamble (page 122).",
+    "page": "p. 122-123"
   },
   {
     "id": "67f6880b49960d0001cbdc35",
