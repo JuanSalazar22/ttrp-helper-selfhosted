@@ -24,12 +24,10 @@ async function enrichFromContentLibrary(
 ): Promise<Wfrp4eCharacter> {
   const talentNames = character.talents.map(t => t.name);
   const skillNames = character.skills.map(s => s.name);
-  const [talentRecords, skillRecords] = await Promise.all([
+  const [talentByName, skillByName] = await Promise.all([
     queries.getContentByNames(db, 'talent', talentNames, locale),
     queries.getContentByNames(db, 'skill', skillNames, locale),
   ]);
-  const talentByName = new Map(talentRecords.map(r => [String(r.name).toLowerCase(), r]));
-  const skillByName = new Map(skillRecords.map(r => [String(r.name).toLowerCase(), r]));
 
   return {
     ...character,
@@ -37,14 +35,15 @@ async function enrichFromContentLibrary(
       const r = talentByName.get(t.name.toLowerCase());
       return r ? {
         ...t,
-        description: (r.description as string) ?? t.description,
-        tests: (r.tests as string) ?? undefined,
-        page: (r.page as string) ?? undefined,
+        name: r.name, contentId: r.id,
+        description: t.description || r.description || '',
+        tests: t.tests || r.tests,
+        page: r.page,
       } : t;
     }),
     skills: character.skills.map(s => {
       const r = skillByName.get(s.name.toLowerCase());
-      return r ? { ...s, description: (r.description as string) ?? s.description } : s;
+      return r ? { ...s, name: r.name, contentId: r.id, description: s.description || r.description, page: r.page } : s;
     }),
   };
 }

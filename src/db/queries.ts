@@ -6,9 +6,10 @@ import {
   type ContentCategory, type ContentRecord,
 } from '../data/wfrp-content';
 import { WFRP_CONTENT_ES, ES_CONTENT_SEED_VERSION } from '../data/wfrp-content/es';
+import { applyOverlay, findReference, matchingIds, type ContentOverlay } from '../data/wfrp-content/references';
 import type { Locale } from '@/i18n/types';
 
-export type { ContentRecord };
+export { applyOverlay, type ContentRecord, type ContentOverlay };
 
 // ─── Characters ───────────────────────────────────────────────────────────────
 
@@ -236,14 +237,6 @@ export async function seedContentLibrary(db: SQLite.SQLiteDatabase): Promise<voi
   await setSetting(db, SEED_VERSION_KEY, CONTENT_SEED_VERSION);
 }
 
-/** Partial display-field overlay stored per (content_id, locale). */
-export type ContentOverlay = Partial<ContentRecord>;
-
-/** Pure merge: overlay translated fields onto a base record. Null overlay → base. */
-export function applyOverlay(base: ContentRecord, overlay: ContentOverlay | null): ContentRecord {
-  return overlay ? { ...base, ...overlay } : base;
-}
-
 /** Resolve content records by id, overlaying the given locale's translations when present. */
 export async function getContentByIds(
   db: SQLite.SQLiteDatabase,
@@ -274,27 +267,24 @@ export async function getContentByNames(
   category: ContentCategory,
   names: string[],
   locale: Locale = 'en'
-): Promise<ContentRecord[]> {
-  if (names.length === 0) return [];
-  const placeholders = names.map(() => '?').join(',');
-  const lowered = names.map(n => n.toLowerCase());
-  const rows = await db.getAllAsync<{ data: string; overlay: string | null }>(
-    `SELECT c.data AS data, t.overlay AS overlay
-       FROM content_library c
-       LEFT JOIN content_translations t ON t.content_id = c.id AND t.locale = ?
-      WHERE c.category = ? AND lower(c.name) IN (${placeholders})`,
-    [locale, category, ...lowered]
-  );
-  return rows.map((r) =>
-    applyOverlay(JSON.parse(r.data) as ContentRecord, r.overlay ? JSON.parse(r.overlay) : null)
-  );
+): Promise<Map<string, ContentRecord>> {
+  const ids = new Map<string, string>();
+  for (const name of names) {
+    const record = findReference(category, name);
+    if (record) ids.set(name.toLowerCase(), record.id);
+  }
+  const records = await getContentByIds(db, [...new Set(ids.values())], locale);
+  const byId = new Map(records.map(record => [record.id, record]));
+  // Key by the original input, even when a localized display name is returned.
+  const result = new Map<string, ContentRecord>();
+  for (const [name, id] of ids) {
+    const record = byId.get(id);
+    if (record) result.set(name, record);
+  }
+  return result;
 }
 
-/** Case-insensitive name search within one category, overlaying locale translations on
- *  results. `limit` should comfortably exceed the category's total row count when the
- *  caller means to let the user browse everything (e.g. an empty query) — the query
- *  itself is a plain indexed-friendly LIKE scan, so a generous limit costs nothing on a
- *  local SQLite DB; it's the row COUNT actually returned to the UI that matters. */
+/** Search titles and career ranks, never the long description or equipment list. */
 export async function searchContent(
   db: SQLite.SQLiteDatabase,
   category: ContentCategory,
@@ -302,43 +292,15 @@ export async function searchContent(
   limit = 30,
   locale: Locale = 'en'
 ): Promise<ContentRecord[]> {
-  const trimmed = query.trim();
-  const q = `%${trimmed}%`;
-  const nameExpr = 'COALESCE(t.name, c.name)';
-  // Careers carry rank-specific level names inside `data` (e.g. "Doktor" for Physician);
-  // match those too so a search by rank title finds the parent career.
-  const matchData = category === 'career';
-  const dataClause = matchData ? ' OR c.data LIKE ? COLLATE NOCASE' : '';
-  // Once there's something to match, rank exact hits ahead of prefix hits ahead of plain
-  // substring hits (still alphabetical within each tier) — so typing more of a name
-  // surfaces it immediately instead of it being buried among hundreds of alphabetically
-  // earlier matches in a large category (e.g. Trappings, 600+ entries). An empty query
-  // (browsing) has nothing to rank against, so it stays plain alphabetical.
-  const orderBy = trimmed
-    ? `CASE WHEN ${nameExpr} LIKE ? COLLATE NOCASE THEN 0 WHEN ${nameExpr} LIKE ? COLLATE NOCASE THEN 1 ELSE 2 END, ${nameExpr}`
-    : nameExpr;
-  const params: (string | number)[] = [locale, category, q, q];
-  if (matchData) params.push(q);
-  if (trimmed) params.push(trimmed, `${trimmed}%`);
-  params.push(limit);
-  const rows = await db.getAllAsync<{ data: string; overlay: string | null }>(
-    `SELECT c.data AS data, t.overlay AS overlay
-       FROM content_library c
-       LEFT JOIN content_translations t ON t.content_id = c.id AND t.locale = ?
-      WHERE c.category = ? AND (c.name LIKE ? COLLATE NOCASE OR t.name LIKE ? COLLATE NOCASE${dataClause})
-      ORDER BY ${orderBy} LIMIT ?`,
-    params
-  );
-  return rows.map((r) =>
-    applyOverlay(JSON.parse(r.data) as ContentRecord, r.overlay ? JSON.parse(r.overlay) : null)
-  );
+  const ids = matchingIds(category, query, locale, limit);
+  const records = await getContentByIds(db, ids, locale);
+  const byId = new Map(records.map(record => [record.id, record]));
+  return ids.flatMap(id => byId.get(id) ?? []);
 }
 
 /**
  * Seed per-locale content overlays from an optional bundle. No-op for English or an
  * empty bundle. Gated by a per-locale seed-version setting so it runs once per version.
- * No Spanish bundle ships today; this exists so content can be slotted in without
- * touching the resolver.
  */
 export async function seedContentTranslations(
   db: SQLite.SQLiteDatabase,
@@ -371,11 +333,8 @@ export async function seedContentTranslations(
   await setSetting(db, key, version);
 }
 
-/** Seed the bundled Spanish name overlays. Idempotent (gated by ES_CONTENT_SEED_VERSION). */
+/** Seed all Spanish display fields, including tests, spell targets and career ranks. */
 export async function seedWfrpContentTranslations(db: SQLite.SQLiteDatabase): Promise<void> {
-  const bundle = WFRP_CONTENT_ES.map((r) => ({
-    id: r.id,
-    overlay: { name: r.name, description: r.description, page: r.page, range: r.range, duration: r.duration },
-  }));
+  const bundle = WFRP_CONTENT_ES.map(({ id, ...overlay }) => ({ id, overlay }));
   await seedContentTranslations(db, 'es', bundle, ES_CONTENT_SEED_VERSION);
 }

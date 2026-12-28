@@ -1,0 +1,412 @@
+[
+  {
+    "id": "6736255049960d0001998c55",
+    "name": "Runa de hendir",
+    "description": "NE necesarios: 10\n+1 al Daño por cada Runa de hendir."
+  },
+  {
+    "id": "6736256149960d0001998c56",
+    "name": "Runa de retribución",
+    "description": "NE necesarios: 12\nPuedes sumar +20 a las tiradas en una tabla de Heridas críticas por cada Runa de retribución."
+  },
+  {
+    "id": "673625e849960d0001998c57",
+    "name": "Runa de corte",
+    "description": "NE necesarios: 10\nCuando impactas, puedes ignorar 2 puntos de Armadura por cada Runa de corte."
+  },
+  {
+    "id": "6736266149960d0001998c58",
+    "name": "Runa de intimidación",
+    "description": "NE necesarios: 14\nAl desenvainar el arma que lleva esta runa, obtienes el Rasgo de criatura Miedo con una intensidad igual al número de Runas de intimidación. Si ya causas Miedo, su intensidad aumenta en +1 por cada runa."
+  },
+  {
+    "id": "673626b449960d0001998c59",
+    "name": "Runa de fuego",
+    "description": "NE necesarios: 16\nAl desenvainar el arma, su hoja se envuelve en llamas que iluminan un radio de 20 yardas. Inflige 1 Estado de Ardiendo a los enemigos a los que causa Daño. Con dos o tres Runas de fuego puedes efectuar ataques a distancia usando tu Habilidad de proyectiles, con un Alcance igual a tu Bonificador por Voluntad y la Cualidad Explosiva (4). Este ataque no causa Daño, pero inflige 1 Estado de Ardiendo por cada Runa de fuego."
+  },
+  {
+    "id": "6736277c49960d0001998c5a",
+    "name": "Runa de furia",
+    "description": "NE necesarios: 15\nObtienes 1 nivel del Talento Empuñar dos armas por cada Runa de furia, aunque superes el máximo del Talento. Para activarlo puedes contar un arma con esta runa como dos armas distintas, una en cada mano. Así puedes atacar a dos objetivos aunque no lleves una segunda arma."
+  },
+  {
+    "id": "6736281649960d0001998c5b",
+    "name": "Runa del agravio",
+    "description": "NE necesarios: 10\nElige un enemigo con el que tengas un agravio de sangre. Por cada Runa del agravio, el arma obtiene +10 para impactar y +1 al Daño contra ese enemigo. Si muere, puedes elegir otro al final de la aventura."
+  },
+  {
+    "id": "6736287b49960d0001998c5c",
+    "name": "Runa de poder",
+    "description": "NE necesarios: 10\nAl atacar a un objetivo de mayor Tamaño que tú, el arma inflige +3 de Daño por cada Runa de poder."
+  },
+  {
+    "id": "6736293649960d0001998c5d",
+    "name": "Runa de velocidad",
+    "description": "NE necesarios: 10\n+10 a la Iniciativa por cada Runa de velocidad."
+  },
+  {
+    "id": "6736298249960d0001998c5e",
+    "name": "Runa de impacto",
+    "description": "NE necesarios: 14\nAl atacar con esta arma, obtienes +10 a la Habilidad Cuerpo a cuerpo correspondiente al arma por cada Runa de impacto."
+  },
+  {
+    "id": "67362d5049960d0001998c60",
+    "name": "Runa magistral de Alaric el Loco",
+    "description": "NE necesarios: 30\nEl arma ignora los puntos de Armadura del objetivo, las Cualidades de su armadura y cualquier otro beneficio que ésta le proporcione."
+  },
+  {
+    "id": "67362db849960d0001998c61",
+    "name": "Runa magistral de ruptura",
+    "description": "NE necesarios: 20\nCuando ganas un Chequeo Enfrentado de Cuerpo a cuerpo, tanto al atacar como al defenderte, se destruye cualquier arma mágica que tu oponente haya usado en ese Chequeo."
+  },
+  {
+    "id": "67362f3449960d0001998c63",
+    "name": "Runa magistral de vuelo",
+    "description": "NE necesarios: 20\nPuedes usar el arma como arma a distancia Arrojadiza, con un Alcance de BF × 3. Obtiene la Cualidad Precisa y vuelve a tu mano tras infligir Daño."
+  },
+  {
+    "id": "67362f7a49960d0001998c64",
+    "name": "Runa magistral de Skalf Martillonegro",
+    "description": "NE necesarios: 28\nTodo ataque con éxito efectuado con esta arma cuenta como un Crítico."
+  },
+  {
+    "id": "67362f9549960d0001998c65",
+    "name": "Runa magistral del matador",
+    "description": "NE necesarios: 20\nElige un tipo concreto de enemigo, como demonios o muertos vivientes. Al atacar a un enemigo de ese tipo, puedes invertir cualquier Chequeo de ataque y cualquier tirada que haga ese enemigo en una tabla de Heridas críticas."
+  },
+  {
+    "id": "6736306849960d0001998c66",
+    "name": "Runa magistral de Snorri Yelmodestellante",
+    "description": "NE necesarios: 22\nTodo Chequeo fallido de Cuerpo a cuerpo cuenta como un éxito con 0 NE. El ataque sólo falla si el objetivo obtiene más NE en su Chequeo Enfrentado."
+  },
+  {
+    "id": "673630da49960d0001998c67",
+    "name": "Runa magistral de celeridad",
+    "description": "NE necesarios: 20\nEl arma obtiene una versión mejorada de la Cualidad Rápida. Todos los Chequeos de Cuerpo a cuerpo para defenderse de ella sufren un penalizador de -30 en lugar de -10."
+  },
+  {
+    "id": "673795c349960d000106de8a",
+    "name": "Runa de fuerza",
+    "description": "NE necesarios: 14\nSi aciertas con un ataque cuerpo a cuerpo durante una Carga, por cada runa infliges tanto Daño adicional como puntos de Armadura tenga tu ubicación mejor protegida."
+  },
+  {
+    "id": "6737986449960d000106de8b",
+    "name": "Runa de fortaleza",
+    "description": "NE necesarios: 14\n+10 a la Resistencia por cada Runa de fortaleza."
+  },
+  {
+    "id": "673798da49960d000106de8c",
+    "name": "Runa de hierro",
+    "description": "NE necesarios: 12\nObtienes +2 Heridas por cada Runa de hierro. Al quitarte la armadura pierdes esas Heridas, lo que puede provocar una Herida crítica."
+  },
+  {
+    "id": "6737a21d49960d000106de8f",
+    "name": "Runa de resistencia",
+    "description": "NE necesarios: 12\nPor cada Runa de resistencia, obtienes +10 a los Chequeos para oponerte a un ataque cuerpo a cuerpo."
+  },
+  {
+    "id": "6737a27a49960d000106de90",
+    "name": "Runa de protección",
+    "description": "NE necesarios: 12\nEl Daño que recibes de ataques a distancia y hechizos se reduce en 2 por cada Runa de protección."
+  },
+  {
+    "id": "6737a2e249960d000106de91",
+    "name": "Runa de piedra",
+    "description": "NE necesarios: 10\nLa armadura obtiene +1 punto de Armadura por cada Runa de piedra. Las armaduras que sólo llevan una o más Runas de piedra están exentas de la regla del orgullo: siguen funcionando aunque otra armadura rúnica idéntica se acerque a 100 yardas o menos."
+  },
+  {
+    "id": "6737a36a49960d000106de92",
+    "name": "Runa magistral de adamantina",
+    "description": "NE necesarios: 22\nPuedes invertir la tirada en la tabla de Heridas críticas."
+  },
+  {
+    "id": "6737a43e49960d000106de93",
+    "name": "Runa magistral de gromril",
+    "description": "NE necesarios: 20\nLa armadura pierde el Defecto Puntos débiles. Sólo puede sufrir Daño por un Defecto rúnico y sus puntos de Armadura nunca se reducen por Talentos ni por efectos como la Cualidad Perforante."
+  },
+  {
+    "id": "6737a48a49960d000106de94",
+    "name": "Runa magistral de acero",
+    "description": "NE necesarios: 20\nCada vez que sufres Daño de una única fuente, puedes perder un máximo de 10 Heridas."
+  },
+  {
+    "id": "6737a50249960d000106de95",
+    "name": "Runa de visión clara",
+    "description": "NE necesarios: 8\nAl acercarte el talismán al ojo ignoras los penalizadores por vapores no mágicos, como niebla, nubes o bruma. Con dos runas ves también a través de vapores mágicos. Con tres ves con claridad en la oscuridad total."
+  },
+  {
+    "id": "6737a65b49960d000106de96",
+    "name": "Runa de visión clara (variante 2)",
+    "description": "Los Chequeos de Percepción hechos con una lente que lleve esta runa no se ven afectados por las reglas de Visibilidad. No permite ver a través de las ilusiones, pero revela su naturaleza mágica al teñirlas de verde."
+  },
+  {
+    "id": "6737a7e649960d000106de98",
+    "name": "Runa de la verdad",
+    "description": "NE necesarios: 8\nEl talismán brilla intensamente al tocar un objeto imitado, falsificado, adulterado o cuyo valor se haya reducido deliberadamente. Dos runas identifican también las ilusiones o duplicados mágicos. Tres revelan al portador el método exacto del engaño."
+  },
+  {
+    "id": "6738679549960d00017aac68",
+    "name": "Runa de visión lejana",
+    "description": "NE necesarios: 10\nAl acercarte el talismán al ojo, las imágenes se amplían y puedes ver con claridad hasta a 1 milla de distancia. Dos runas amplían la distancia a 2 millas y tres a 4 millas."
+  },
+  {
+    "id": "673868a049960d00017aac69",
+    "name": "Runa del horno",
+    "description": "NE necesarios: 10\nEres inmune al calor. No puedes sufrir el Estado Ardiendo y reduces en 4 el Daño recibido por fuego y ataques flamígeros por cada Runa del horno."
+  },
+  {
+    "id": "673869a949960d00017aac6a",
+    "name": "Runa de la suerte",
+    "description": "NE necesarios: 10\nObtienes 1 punto de Fortuna por cada Runa de la suerte, incluso por encima de tu máximo habitual. Al quitarte el talismán pierdes esos puntos adicionales, hasta un mínimo de 0, y no puedes recuperarlos hasta la siguiente sesión."
+  },
+  {
+    "id": "67386a1249960d00017aac6b",
+    "name": "Runa de restauración",
+    "description": "NE necesarios: 10\nTras dormir bien una noche, recuperas tantas Heridas como tu Bonificador por Resistencia por cada Runa de restauración."
+  },
+  {
+    "id": "67386a7b49960d00017aac6c",
+    "name": "Runa rompehechizos",
+    "description": "NE necesarios: 10\nCuando usas el Talento Resistencia a la magia, puedes activar esta runa para obtener automáticamente un 01 en tu Chequeo de Voluntad. Cada Runa rompehechizos sólo puede activarse una vez por aventura y debes decidirlo antes de tirar."
+  },
+  {
+    "id": "67386b0d49960d00017aac6d",
+    "name": "Runa devorahechizos",
+    "description": "NE necesarios: 10\nSi disipas un hechizo con el Talento Resistencia a la magia, el hechicero no puede volver a lanzarlo durante tantos Asaltos como tu Bonificador por Voluntad. Con dos runas, la duración se mide en horas en vez de Asaltos; con tres, en semanas."
+  },
+  {
+    "id": "67386c0349960d00017aac6e",
+    "name": "Runa de custodia",
+    "description": "NE necesarios: 15\nLos Chequeos de ataque y de Lanzamiento que te tengan como objetivo sufren un penalizador de -10 por cada Runa de custodia."
+  },
+  {
+    "id": "67386c7d49960d00017aac6f",
+    "name": "Runa magistral del equilibrio",
+    "description": "NE necesarios: 20\nCuando un enemigo en tu línea visual lanza un hechizo, puedes invertir su Chequeo de Lanzamiento o tu Chequeo Enfrentado de Voluntad."
+  },
+  {
+    "id": "67386ccb49960d00017aac70",
+    "name": "Runa magistral de la laboriosidad",
+    "description": "NE necesarios: 20\nPuedes llevar a cabo una Empresa adicional entre aventuras."
+  },
+  {
+    "id": "67386ced49960d00017aac71",
+    "name": "Runa magistral de la realeza",
+    "description": "NE necesarios: 24\nPuedes invertir cualquier Chequeo de Carisma, Intimidar o Mando dirigido a un enano o a un grupo compuesto mayoritariamente por enanos."
+  },
+  {
+    "id": "67386d5249960d00017aac72",
+    "name": "Runa magistral del paso",
+    "description": "NE necesarios: 20\nAl moverte a paso de marcha puedes atravesar objetos sólidos e inmóviles, como árboles, roca o metal. No puedes atravesar criaturas, ni vivas ni muertas vivientes. Debes terminar el Movimiento fuera del objeto."
+  },
+  {
+    "id": "67386e1249960d00017aac73",
+    "name": "Runa magistral del rencor",
+    "description": "NE necesarios: 24\nCada vez que sufres Daño, el atacante sufre 2d10 de Daño en una ubicación aleatoria, reducido de la forma habitual por su Bonificador por Resistencia y sus puntos de Armadura."
+  },
+  {
+    "id": "6738734149960d0001bb1b03",
+    "name": "Runa de alarma",
+    "description": "NE necesarios: 8\nEl objeto emite un sonido fuerte y estridente cuando una criatura de Tamaño Pequeño o mayor entra en su área de efecto. Con 2 runas puede emitir en su lugar un mensaje grabado previamente. Con 3 puede enviar un mensaje telepático al creador o a su descendiente vivo más cercano, a cualquier distancia."
+  },
+  {
+    "id": "673873ca49960d0001bb1b04",
+    "name": "Runa de batalla",
+    "description": "NE necesarios: 18\nLos aliados afectados empiezan el combate con 1 Ventaja por cada Runa de batalla."
+  },
+  {
+    "id": "673873ea49960d0001bb1b05",
+    "name": "Runa del valor",
+    "description": "NE necesarios: 14\nLos aliados afectados obtienen +10 a los Chequeos de Psicología por cada Runa del valor."
+  },
+  {
+    "id": "6738cd0349960d0001db3963",
+    "name": "Runa del descubrimiento",
+    "description": "NE necesarios: 8\nPor cada Runa del descubrimiento, el artesano elige un metal o una gema concretos, como oro, diamante o gromril. El objeto rúnico brilla intensamente si ese material se encuentra en su área de efecto."
+  },
+  {
+    "id": "6738cd7b49960d0001db3964",
+    "name": "Runa de cierre",
+    "description": "NE necesarios: 6\nEsta runa protege cerraduras. Con una runa sólo se pueden abrir mediante magia o con la llave correspondiente; no se pueden forzar ni abrir con ganzúas. Con dos runas también son inmunes a la magia. Con tres, ni siquiera sirve la llave: sólo el artesano o su descendiente vivo más cercano pueden abrir la cerradura."
+  },
+  {
+    "id": "6738ce2f49960d0001db3965",
+    "name": "Runa de purificación",
+    "description": "NE necesarios: 10\nLos aliados afectados obtienen +20 por cada Runa de purificación a los Chequeos para resistir las toxinas del aire y del agua."
+  },
+  {
+    "id": "6738ce4949960d0001db3966",
+    "name": "Runa de retribución",
+    "description": "NE necesarios: 8\nQuien profane un cadáver en el área de efecto, por ejemplo robando a los muertos o lanzando un hechizo nigromántico, sufre inmediatamente 1 Estado de Ardiendo por cada Runa de retribución."
+  },
+  {
+    "id": "6738cf1149960d0001db3967",
+    "name": "Runa del santuario",
+    "description": "NE necesarios: 10\nLos aliados afectados obtienen +10 por runa a los Chequeos de Voluntad para disipar hechizos con el Talento Resistencia a la magia."
+  },
+  {
+    "id": "6738cf5a49960d0001db3968",
+    "name": "Runa de lentitud",
+    "description": "NE necesarios: 12\nLos enemigos que se traben en combate con los aliados afectados reducen su distancia de Carrera en 4 yardas por cada Runa de lentitud, sin que pueda quedar por debajo de su distancia de Marcha."
+  },
+  {
+    "id": "6738d04f49960d0001db3969",
+    "name": "Runa exterminadora de alimañas",
+    "description": "NE necesarios: 10\nTodos los roedores, incluidos los skaven y las ratas ogro, pierden 2 Heridas por cada runa al entrar en el área de efecto o empezar su Turno en ella. Se ignoran el Bonificador por Resistencia y los puntos de Armadura."
+  },
+  {
+    "id": "6738d0fc49960d0001db396a",
+    "name": "Runa magistral de expulsión del Caos",
+    "description": "NE necesarios: 20\nAl luchar contra un enemigo Demoníaco con el Rasgo Inestable, los aliados afectados cuentan con +2 Ventajas al calcular las Heridas que pierde por Inestable. Los aliados en el área de efecto pueden invertir cualquier Chequeo para resistir la Corrupción o evitar una mutación por Corrupción, así como las tiradas en las tablas de Corrupción física y mental."
+  },
+  {
+    "id": "6738d1b849960d0001db396b",
+    "name": "Runa magistral de Grimnir",
+    "description": "NE necesarios: 22\nPuedes invertir cualquier Chequeo de Lanzamiento de un enemigo dirigido contra los aliados afectados."
+  },
+  {
+    "id": "6738d1dc49960d0001db396c",
+    "name": "Runa magistral de Stromni Barbarroja",
+    "description": "NE necesarios: 20\nLos aliados afectados empiezan el combate con 1 Ventaja. El alcance de esta runa es de 12 yardas, o de 24 yardas si se ha forjado en un estandarte de batalla."
+  },
+  {
+    "id": "6738d23649960d0001db396d",
+    "name": "Runa magistral de Valaya",
+    "description": "NE necesarios: 22\nLos aliados en el área de efecto pueden usar el Talento Resistencia a la magia sin las limitaciones habituales, contra cualquier objetivo en su línea visual. También pueden usarlo para disipar hechizos persistentes e invertir cualquier Chequeo de Voluntad que hagan con él para oponerse a un Lanzamiento."
+  },
+  {
+    "id": "67391d2549960d00010b5cbc",
+    "name": "Runa de precisión",
+    "description": "NE necesarios: 14\nObtienes +10 para impactar por cada Runa de precisión."
+  },
+  {
+    "id": "67391d9149960d00010b5cbd",
+    "name": "Runa incendiaria",
+    "description": "NE necesarios: 16\nTodo lo que reciba un impacto de esta arma sufre 1 Estado de Ardiendo por cada Runa incendiaria."
+  },
+  {
+    "id": "67391dc249960d00010b5cbe",
+    "name": "Runa de la forja",
+    "description": "NE necesarios: 10\nTras una Pifia, un fallo de disparo o ambos, la dotación puede activar esta runa para anular sus efectos. Cada Runa de la forja puede activarse una vez por aventura."
+  },
+  {
+    "id": "673922b849960d00010b5cbf",
+    "name": "Runa de penetración",
+    "description": "NE necesarios: 14\nEl arma inflige +2 de Daño por cada Runa de penetración."
+  },
+  {
+    "id": "6739231949960d00010b5cc0",
+    "name": "Runa de recarga",
+    "description": "NE necesarios: 12\nCada runa reduce en 2 el valor de Recarga del arma. Si el valor queda en 0 o menos, el arma pierde el Defecto Recarga. Las armas con la Cualidad Salva no pueden bajar de Recarga 1."
+  },
+  {
+    "id": "6739236149960d00010b5cc1",
+    "name": "Runa buscadora",
+    "description": "NE necesarios: 10\nAl atacar a un enemigo en vuelo, obtienes +20 para impactar por cada Runa buscadora."
+  },
+  {
+    "id": "673923be49960d00010b5cc2",
+    "name": "Runa de la firmeza",
+    "description": "NE necesarios: 14\nLa dotación enana del arma empieza el combate con 1 Ventaja por cada Runa de la firmeza. Los personajes que abandonen la dotación o queden Trabados en combate cuerpo a cuerpo pierden esta Ventaja adicional."
+  },
+  {
+    "id": "6739241d49960d00010b5cc3",
+    "name": "Runa de la valentía",
+    "description": "NE necesarios: 10\nLa dotación enana del arma obtiene +10 a la Voluntad por cada Runa de la valentía."
+  },
+  {
+    "id": "6739245e49960d00010b5cc4",
+    "name": "Runa magistral de defensa",
+    "description": "NE necesarios: 20\nLa dotación del arma siempre se considera a cubierto tras una protección sólida. Los ataques a distancia contra ella sufren un penalizador de -30."
+  },
+  {
+    "id": "673924b149960d00010b5cc5",
+    "name": "Runa magistral de ocultación",
+    "description": "NE necesarios: 20\nEl arma es invisible para todos los enemigos hasta que dispara por primera vez. Luego permanece visible durante el resto del combate. La dotación sigue siendo visible de la forma habitual y mover la máquina sigue haciendo ruido."
+  },
+  {
+    "id": "6739bb8849960d0001fd63b9",
+    "name": "Runa magistral de inmolación",
+    "description": "NE necesarios: 20\nCualquier enano de la dotación puede activar la runa mediante una Acción gratuita para que el arma se autodestruya. Todas las criaturas a 6 yardas o menos sufren 15 de Daño en una ubicación aleatoria, reducido por el Bonificador por Resistencia y los puntos de Armadura, y 1 Estado de Ardiendo."
+  },
+  {
+    "id": "6739bc7e49960d0001fd63ba",
+    "name": "Runa magistral de empalamiento",
+    "description": "NE necesarios: 22\nPuedes activar esta runa para obtener automáticamente un 01 en el siguiente ataque. Si aciertas, también cuenta como Crítico y puedes elegir la Ubicación de impacto. Puedes activarla una vez por aventura y debes decidirlo antes de tirar."
+  },
+  {
+    "id": "6739bdb349960d0001fd63bb",
+    "name": "Runa del hogar y la familia",
+    "description": "Hasta el final del siguiente Asalto, todos los enanos a 25 yardas o menos del Yunque Rúnico obtienen automáticamente un 01 en cualquier Chequeo de Frialdad."
+  },
+  {
+    "id": "6739be1e49960d0001fd63bc",
+    "name": "Runa del juramento y el acero",
+    "description": "Hasta el final del siguiente Asalto, todos los enanos a 25 yardas o menos del Yunque Rúnico obtienen +2 puntos de Armadura en la armadura que lleven puesta."
+  },
+  {
+    "id": "6739be8c49960d0001fd63bd",
+    "name": "Runa de la ira y la ruina",
+    "description": "Todos los enemigos a 25 yardas o menos del Yunque Rúnico sufren 12 de Daño en una ubicación aleatoria, reducido por el Bonificador por Resistencia y los puntos de Armadura."
+  },
+  {
+    "id": "6739c2ff49960d0001005681",
+    "name": "Runa del azote de los goblins",
+    "description": "El arma obtiene la Cualidad Impactante contra orcos, goblins, snotlings y hobgoblins. Los goblins tratan al portador como si tuviera el Rasgo Miedo 1."
+  },
+  {
+    "id": "6739c31249960d0001005682",
+    "name": "Runa del salto",
+    "description": "El portador obtiene el Rasgo de criatura Rebotar."
+  },
+  {
+    "id": "673a0a6649960d00010cc678",
+    "name": "Runa de ruptura de hechizos",
+    "description": "Todo hechizo perjudicial dirigido contra el portador del arma sufre -2 NE."
+  },
+  {
+    "id": "673a0b7549960d00010cc679",
+    "name": "Runa de la firmeza (variante 2)",
+    "description": "El portador obtiene +2 NE en los Chequeos de Frialdad para resistir el Miedo y el Terror."
+  },
+  {
+    "id": "673a0ba449960d00010cc67a",
+    "name": "Runa magistral quebracráneos de Smednir",
+    "description": "Suma 40 al resultado de cualquier Impacto crítico que inflijas en la cabeza."
+  },
+  {
+    "id": "6873deeb49960d0001f7a998",
+    "name": "Runa de conservación",
+    "description": "La armadura pierde el Defecto Puntos débiles."
+  },
+  {
+    "id": "6873df3149960d0001f7a999",
+    "name": "Runa magistral de Skaldour",
+    "description": "La armadura reduce en 4 el Daño de los golpes recibidos. Un golpe de Daño 0 no causa Heridas."
+  },
+  {
+    "id": "6873df8149960d0001f7a99a",
+    "name": "Runa magistral del azote de los gigantes",
+    "description": "Al luchar contra gigantes, el portador puede invertir el Chequeo de ataque y cualquier tirada de Herida crítica."
+  },
+  {
+    "id": "6873e15749960d0001f7a99b",
+    "name": "Runa magistral de castigo",
+    "description": "Si el impacto causa Daño, inflige el doble de Heridas más 4 Heridas adicionales."
+  },
+  {
+    "id": "6873e20a49960d0001f7a99d",
+    "name": "Runa magistral del desaliento",
+    "description": "Al hacer sonar el cuerno, los enemigos que estén a una distancia en yardas igual o inferior al doble de tu Resistencia sufren -10 a todos los Chequeos, salvo que sean inmunes a la Psicología. Puede usarse una vez al día."
+  },
+  {
+    "id": "6873e2d849960d0001f7a99f",
+    "name": "Runa de parada",
+    "description": "El portador puede invertir los Chequeos con los que se oponga a ataques cuerpo a cuerpo usando esta arma."
+  },
+  {
+    "id": "6873e52349960d0001f7a9a3",
+    "name": "Runa magistral del matagoblins",
+    "description": "Al luchar contra goblins, el portador puede invertir el Chequeo de ataque y cualquier tirada de Herida crítica."
+  }
+]

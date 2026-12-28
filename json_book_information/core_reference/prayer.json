@@ -1,0 +1,318 @@
+{
+  "5f8e13e62b98839545650556": {
+    "description": "Your target does not need to breathe and ignores rules for suffocation.",
+    "page": "p. 221"
+  },
+  "5f935588921c53cf2df4f962": {
+    "description": "Crossing your fingers, you pose Ranald’s enigma and ask what, exactly, is luck? Gain +1 Fortune point. For every +2 SL you may gain an extra +1 Fortune point, which may take you beyond your normal maximum. You may not invoke this Miracle again until you reach 0 Fortune points.",
+    "page": "p. 224"
+  },
+  "5f90af6b35c2e89b5b1b12a0": {
+    "description": "You steal the wind from the sails of a ship or boat. It is completely becalmed. Even in stormy weather an area of eerie calm and smooth waters surrounds the vessel while gales, lashing rains and towering crests surge and crash around it. This area of calm extends for Initiative yards from the vessel, and if the ship is propelled by some other method, such as oars, the area of calm travels with it.",
+    "page": "p. 222"
+  },
+  "5f9352d55042d9bbac90715e": {
+    "description": "Your stalwart prayers incite Myrmidia to shield your allies in glittering, gossamer strands of light, warding enemy blows. All those affected gain +1 AP on all locations.",
+    "page": "p. 224"
+  },
+  "5f90ad8d3d895d8423328d2a": {
+    "description": "Your target heals +1 Wound.",
+    "page": "p. 221"
+  },
+  "5f8e13abd1949bb61bf0d3a5": {
+    "description": "Your target gains +10 WS.",
+    "page": "p. 221"
+  },
+  "5f90aea03d895d8423328d2c": {
+    "description": "Your target’s weapon counts as Magical.",
+    "page": "p. 221"
+  },
+  "5f90af1535c2e89b5b1b129f": {
+    "description": "Your target gains +10 Intelligence.",
+    "page": "p. 221"
+  },
+  "5f920811226f481f597a56bb": {
+    "description": "Gazing deeply into your target’s eyes while muttering a threnody to Morr, you are granted a vision of the target’s Doom, a glimpse of what the future holds. This is almost always related to the target’s death. This Miracle may only be performed on a character once, after which the Doomed Talent may be purchased with XP as if it were in the target’s Career.",
+    "page": "p. 223"
+  },
+  "5f934fd763b8813ad5b4d091": {
+    "description": "You touch the eyes of someone close to death and request Morr guide the soul within, but not take it. The target must have 0 Wounds and be willing. For the duration of the Miracle, the target gains the Unconscious Condition and will not deteriorate until the Miracle ends, staving off disease, ignoring critical wounds and poisons, and similar. This miracle comes to an end should appropriate healing be provided, or should you perform the last rights. If you do this, which takes about a minute, the target’s soul will pass through Morr’s portal upon death, and the resulting corpse may never be targeted by Necromancy.",
+    "page": "p. 223"
+  },
+  "5f93581163b8813ad5b4d095": {
+    "description": "You chant Rhya’s song of revitalisation. All affected targets have 1 Condition removed. If this removes all suffered Conditions, the targets feel as refreshed as if they had just awoken from a good night’s sleep, and gain a bonus of +10 to any tests on their next Turn.",
+    "page": "p. 225"
+  },
+  "5f9414f65b4b5f9347adcda7": {
+    "description": "You chant to Father Taal, and he grants you his favour, imbuing you with speed and agility. You gain +1 Movement and +1 Strong Legs Talent. Further, you automatically pass all Athletics Tests to jump with at least +0 SL; should you score lower, increase the SL to 0.",
+    "page": "p. 227"
+  },
+  "5f90aee035c2e89b5b1b129d": {
+    "description": "When your target next inflicts a Critical Wound, roll twice and choose the best result.",
+    "page": "p. 221"
+  },
+  "5f90acec3d895d8423328d29": {
+    "description": "Your target gains +10 Agility.",
+    "page": "p. 221"
+  },
+  "5f90ad7263028a6f2a6f7d24": {
+    "description": "Your target gains +10 Toughness.",
+    "page": "p. 221"
+  },
+  "5f90b19d35c2e89b5b1b12a2": {
+    "description": "Your targets are immediately drenched in saltwater, and reel as if on the rolling deck of a tempest-tossed vessel. Their hair is whipped by spectral winds, and a torrent of spray lashes their skin. They gain one each of the Blinded, Deafened, and Fatigued Conditions, and must attempt an Average (+20) Agility Test to use their Move. If they fail, they also gain a Prone Condition.",
+    "page": "p. 223"
+  },
+  "5f9362405042d9bbac907162": {
+    "description": "Your earnest prayers appeal to Shallya to grant the target the strength to endure. The target feels no pain, and suffers no penalties caused by Conditions.",
+    "page": "p. 225"
+  },
+  "5f9414885b4b5f9347adcda6": {
+    "description": "You chant a low prayer, and Taal answers with a wild animal appropriate for the surrounding area, which will act according to your wishes for the duration of the Miracle. See The Beasts of the Reikland on page 314 for sample animals that may be summoned.",
+    "page": "p. 227"
+  },
+  "5f9416a55b4b5f9347adcda9": {
+    "description": "You call on Taal to grant you the ferocious might of his kingdom. Gain the Bite (Strength Bonus+3) and Weapon (Strength Bonus+4) Creature Traits. These attacks are Magical.",
+    "page": "p. 227"
+  },
+  "5f941f915b4b5f9347adcdac": {
+    "description": "You pray to Verena to guide your blade to strike down the unjust. If wielding a sword, it ignores APs, and counts as Magical. Further, if struck opponents are criminals (as determined by the GM), they must make an Average (+20) Endurance or suffer an Unconscious Condition that lasts for at least Fellowship Bonus Rounds. If any crime is perpetrated on the unconscious opponents, you suffer +1 Sin point per crime.",
+    "page": "p. 228"
+  },
+  "5f9420755b4b5f9347adcdad": {
+    "description": "You call on Verena to instil you with her wisdom and knowledge. You gain a bonus of +20 on all Intelligence Tests while this Miracle is in effect. Further, your pupils dilate widely, and your gaze becomes piercing and unsettling: gain +1 Menacing and Acute Sense (Sight) Talent.",
+    "page": "p. 228"
+  },
+  "5f92062d226f481f597a56ba": {
+    "description": "Morr works through you, piercing the Portal to make his presence known to your foes. Your visage takes on a cadaverous mien, and you gain Fear 1.",
+    "page": "p. 223"
+  },
+  "5f9353b65042d9bbac90715f": {
+    "description": "You spin one of Ranald’s riddles concerning portals, and whether they exist if closed. A door, window, or hatch you target has one method of securing it undone — a lock unlocks, a latch unlatches, a rope unties. For every +2 SL you may target another method of securing the door, window, or hatch.",
+    "page": "p. 224"
+  },
+  "5f935666921c53cf2df4f964": {
+    "description": "Laying hands on the earth, you chant a prayer to Rhya appealing for her aid in understanding her Realm. This Miracle may only be invoked outdoors, outside settlements. You sense the presence and passing of all sentient creatures within Fellowship yards. Each +2 SL extents the area of effect by +Fellowship yards.",
+    "page": "p. 225"
+  },
+  "5f9358f6921c53cf2df4f965": {
+    "description": "You bless and consecrate the union between two souls. While the Miracle is in effect, if biologically possible, the couple will conceive a child.",
+    "page": "p. 225"
+  },
+  "5f93634d921c53cf2df4f967": {
+    "description": "In answer to your heartfelt prayers, Shallya draws a poison or disease into you and purges it, completely removing it from your target’s system. For every +2 SL you may purge another disease or poison. For each poison removed or disease cured in this manner, you suffer Wounds equal to 1d10 – your Fellowship Bonus, not modified for Toughness Bonus or Armour Points.",
+    "page": "p. 225"
+  },
+  "5f9366505042d9bbac907165": {
+    "description": "You call on Sigmar to protect those close to you from the fell influence of Chaos. Any spells that target anyone or anywhere within Fellowship Bonus yards suffer a penalty of –20 to Language (Magick) Tests, in addition to any other penalties. For every +2 SL, you may increase the area of effect by your Fellowship Bonus in yards.",
+    "page": "p. 226"
+  },
+  "5f90b1d735c2e89b5b1b12a3": {
+    "description": "You call on Manann to allow you to cross a stretch of open water as if it were solid ground. This only works on larger bodies of water that are at least 10 yards wide. Anything smaller is too far removed from Manann’s domain for it to be noticed.",
+    "page": "p. 223"
+  },
+  "5f934e81921c53cf2df4f95f": {
+    "description": "You chant a solemn requiem over a corpse. This miracle ensures that the soul is sent through the portal to Morr’s realm, and guarantees the cadaver may not be targeted by any Necromantic spells. If the Miracle targets a foe with the Undead and Construct Creature Traits, it will be destroyed.",
+    "page": "p. 223"
+  },
+  "5f935440921c53cf2df4f961": {
+    "description": "Does anything exist that cannot be seen? You riddle with Ranald, who sends a Divine Servant in the form of a cat as an answer. The cat looks like and has the capabilities of a normal cat, but cannot be harmed in any way. While the Miracle is in effect, you perceive everything the cat perceives — sight, sound, touch — and control its movement. Your senses are as sharp as a cat’s, but you do not have access to any of your own sense-enhancing Talents such as Night Vision. While the Miracle is in effect, you cannot perceive anything through your own senses, leaving you vulnerable.",
+    "page": "p. 224"
+  },
+  "5f93548e63b8813ad5b4d093": {
+    "description": "You call on Ranald to let your target negotiate the riddles of reality. Your target gains +10 Agility, +10 Stealth, and +1 Catfall Talent for the duration of the Miracle.",
+    "page": "p. 224"
+  },
+  "5f93679c63b8813ad5b4d099": {
+    "description": "You call the power of Sigmar to smite the enemies of the Empire. A holy fire explodes from your body blasting outwards for Fellowship Bonus yards. All targets within range take 1d10 Wounds ignoring Toughness Bonus and APs. Targets with the Undead and Daemon Creature Traits also gain the Ablaze Condition. For every +2 SL, you may increase the area of effect by +Fellowship Bonus yards, or cause an extra +2 Damage to any Greenskins, Undead, or servants of the Ruinous Powers affected.",
+    "page": "p. 226"
+  },
+  "5f941f02cfc445903fad399b": {
+    "description": "Your appeal to Verena, requesting her judgement concerning a suspected criminal. If your target committed a crime and claims they did not, while affected by this miracle they gain an Entangled Condition that cannot be removed for the duration. If you have falsely accused the target, Verena is displeased with your lack of wisdom: you gain +1 Sin point and must immediately roll on The Wrath of the Gods table.",
+    "page": "p. 228"
+  },
+  "5f90ae8663028a6f2a6f7d26": {
+    "description": "Your target may reduce the duration of 1 disease with which they are afflicted by 1 day. This prayer may only be attempted once per instance of a disease per person.",
+    "page": "p. 221"
+  },
+  "5f8e1456b771fd6aa7342dec": {
+    "description": "Your target gains +10 Fellowship.",
+    "page": "p. 221"
+  },
+  "5f9419e588af9b12a1ea0a53": {
+    "description": "You chant furious prayers, and Ulric’s ferocity spreads. Targets gain the Frenzy psychology.",
+    "page": "p. 227"
+  },
+  "5f90aef735c2e89b5b1b129e": {
+    "description": "Your target may remove 1 condition.",
+    "page": "p. 221"
+  },
+  "5f90b01763028a6f2a6f7d29": {
+    "description": "The target vessels’ sails fill with favourable winds, speeding them safely towards their destination. While this Miracle is active, the sailing vessel moves at top speed, no matter the prevailing wind, tide, or current, and all Tests made to steer the vessel gain a bonus of +10.",
+    "page": "p. 222"
+  },
+  "5f9368625042d9bbac907166": {
+    "description": "You invoke litanies to Sigmar, calling on him to smite his foes. A twin-tailed comet, blazing a trail of fire in its wake, plummets from the heavens to strike a point within Line of Sight and range. Everything within Fellowship Bonus yards of the point of impact suffers 1d10 + SL Damage, ignoring Toughness Bonus and Armour Points, and gains the Ablaze condition. The target location must be outdoors, and may only target those Sigmar would deem an enemy.",
+    "page": "p. 226"
+  },
+  "5f9355ed921c53cf2df4f963": {
+    "description": "You spin a complex conundrum concerning the reality of that which is unperceived. Targets affected by this Miracle may pass unnoticed and remarked, providing they do nothing to draw attention to themselves, such as touching, attacking, calling out to someone, casting a spell, or making a loud noise. You may only invoke this Miracle if no-one is looking directly at you.",
+    "page": "p. 225"
+  },
+  "5f94179388af9b12a1ea0a52": {
+    "description": "You call on Taal, chanting prayers to protect his wild places. Roots, vines, and creepers wrap themselves around your foes. All targets within Fellowship Bonus yards of the target point gain an Entangled Condition. For every +2 SL you may increase the area of effect by your Fellowship Bonus in yards, or inflict an extra Entangled Condition. Tanglefoot has a Strength equal to your Willpower for the purposes of breaking free.",
+    "page": "p. 227"
+  },
+  "5f94202688af9b12a1ea0a57": {
+    "description": "You intone prayers of Verena’s ability to find any truth. You may ask the targets a single question. It will be immediately answered truthfully and fully. If desired, targets may attempt to resist, by contesting your SL with an Average (+20) Cool Test. If successful, they may stubbornly refuse to answer. If they achieve +2 SL they may withhold minor information. +4 SL allows them to withhold significant information while +6 SL allows them to lie outright. You will know if they resist successfully, though you will lack specific knowledge about their deceit, or proof of their dishonesty.",
+    "page": "p. 228"
+  },
+  "5f90ac8963028a6f2a6f7d23": {
+    "description": "Your target gains +10 Dexterity.",
+    "page": "p. 221"
+  },
+  "5f90afb663028a6f2a6f7d28": {
+    "description": "You implore Manann to drown your foes. Your targets’ lungs continuously fill with saltwater while the Miracle is active, and their hair floats around their head as if submerged. Your targets gains a Fatigued Condition, and are subject to the rules for Drowning and Suffocation (page 181) while the Miracle is in effect. When the Miracle ends, your targets must attempt a Challenging (–20) Endurance Test. If a Failure is scored, also inflict a Prone Condition.",
+    "page": "p. 222"
+  },
+  "5f934f2663b8813ad5b4d090": {
+    "description": "You draw a line up to 8 yards long on the ground while incanting a dirge to Morr. Upon enacting the Miracle, an indistinct, shadowy portal seems to manifest to the hoarse croaking of ravens. Creatures with the Undead Creature Trait must pass a Challenging (+0) Willpower Test to cross the line. Creatures with both Undead and Construct simply cannot cross the line. The Miracle remains in effect until dawn.",
+    "page": "p. 223"
+  },
+  "5f9351b15042d9bbac90715c": {
+    "description": "You call on Myrmidia to send a Divine Servant to grant you knowledge of your enemies. A spectral Eagle manifests, soaring into the sky above. The eagle looks like and has the capabilities of a normal eagle, but cannot physically affect the world, or be harmed in any way. While the Miracle is in effect, you can see through the eagle’s eyes and control its flight, surveying the battlefield and spying upon your enemies. Your vision is acute, but you do not have access to any of your own sense-enhancing Talents such as Night Vision. While looking through the eagle’s eyes, you cannot see through your own eyes, leaving you potentially vulnerable.",
+    "page": "p. 223-224"
+  },
+  "5f9418015b4b5f9347adcdaa": {
+    "description": "You scream angry prayers, and cold Ulric answers. Your eyes gain a steely blue glint and the air around you grows unnaturally cold. You cause Fear (1) (see page 190) in all enemies, and all within your Fellowship yards range lose –1 Advantage at the start of each Round, as they are chilled to the bone.",
+    "page": "p. 227"
+  },
+  "5f941dbd5b4b5f9347adcdab": {
+    "description": "By calling Verena as your witness, the truth of your words shines out for all to see. For the duration of the Miracle, providing you speak only the truth, all listeners will believe you speak truly. This does not necessarily mean they will agree with your conclusions, of course.",
+    "page": "p. 228"
+  },
+  "5f90ac5c3d895d8423328d28": {
+    "description": "Your target must pass an Average (+20) Willpower Test to break any of the Strictures of your deity. If they fail, they are overcome with Shame and do not take the action.",
+    "page": "p. 221"
+  },
+  "5f90acd635c2e89b5b1b129b": {
+    "description": "Your target’s next failed test may be rerolled. The reroll must stand.",
+    "page": "p. 221"
+  },
+  "5f93524963b8813ad5b4d092": {
+    "description": "Your passionate prayers instil your allies with a furious disdain for their foes. All allies affected receive the Hatred Psychology towards any engaging them in combat.",
+    "page": "p. 224"
+  },
+  "5f935319921c53cf2df4f960": {
+    "description": "If wielding a spear, it gains the Impact Quality, and counts as Magical.",
+    "page": "p. 224"
+  },
+  "5f936295921c53cf2df4f966": {
+    "description": "You call on Shallya to calm the troubled mind of your targets. All Psychology traits are removed for the duration, and afterwards the targets enter deep and restful slumbers that last until next sunrise, assuming they are not disturbed. Unwilling targets may make a Challenging (+0) Cool Test to resist sleeping.",
+    "page": "p. 225"
+  },
+  "5f9363cd921c53cf2df4f968": {
+    "description": "You intone prayers concerning Shallya’s need to take on the world’s pain. Any Damage taken by your targets are instead suffered by you. If you suffer any Damage because of this Miracle, your Toughness Bonus is doubled for the purposes of calculating the Wounds suffered from that Damage.",
+    "page": "p. 226"
+  },
+  "5f93643a5042d9bbac907163": {
+    "description": "You passionately appeal to Shallya to spare a poor, wounded soul as tears flow freely down your cheeks. You pray for 10 – your Fellowship Bonus Rounds, at which point you heal the target of 1 Critical Wound. For every +2 SL you may heal another Critical Wound. If your prayer is interrupted, the target receives no benefit. This Miracle cannot reattach amputated body parts.",
+    "page": "p. 226"
+  },
+  "5f9366b363b8813ad5b4d098": {
+    "description": "You chant benedictions of Sigmar’s might. If wielding a warhammer, it counts as Magical, deals +Fellowship Bonus Damage, and any target struck receives the Ablaze and Prone Conditions.",
+    "page": "p. 226"
+  },
+  "5f941bafcfc445903fad399a": {
+    "description": "You call on Ulric to make manifest his disdain for the weak, the cowardly and the deceitful. The target suffers 1d10 wounds ignoring Toughness Bonus and Armour Points. If the GM rules that the target is neither weak, cowardly, or deceitful, you suffer the effects instead.",
+    "page": "p. 227-228"
+  },
+  "5f941e5d88af9b12a1ea0a56": {
+    "description": "You articulate prayers concerning Verena’s acute perceptions, able pierce through to the truth of all things. You may make a Simple Challenging (+0) Perception Test to see through spells and Miracles of involving illusion or misdirection. You may also make an Average (+20) Intuition Test to tell whether a character speaking to you is lying. Note: this will only tell you if the character believes they speak the truth, it will not alert you if they are mistaken.",
+    "page": "p. 228"
+  },
+  "5f90af2863028a6f2a6f7d27": {
+    "description": "Your target gains +10 Initiative.",
+    "page": "p. 221"
+  },
+  "5f93570f63b8813ad5b4d094": {
+    "description": "You chant to Rhya, and life springs forth. Edible fruit, vegetables, and fungi grow at the point where you touch. For each round in which the Miracle is in effect, you cause enough food to feed 1 person to grow. The type of food depends on your location: in a cavern you may grow mushrooms, while outdoors you may cause many different fruits and vegetables to spring forth.",
+    "page": "p. 225"
+  },
+  "5f9357a15042d9bbac907161": {
+    "description": "You sing one of Rhya’s hymns concerning shelter and safety. You may only invoke this Miracle outdoors and outside settlements. You discover a perfect natural shelter. Some combination of earth, and trees has formed a perfect location to camp for the night. The spot is protected from all naturally occurring wind and rain, and lasts as long as you remain camped there. The shelter is large enough for 1 person. For every +2 SL it fits another individual. When you break camp, the shelter cannot be rediscovered, as though it only existed through your goddess’s will.",
+    "page": "p. 225"
+  },
+  "5f94142688af9b12a1ea0a51": {
+    "description": "You intone chants describing Taal’s extraordinary senses, and calling upon him for aid. While the Miracle is in effect, you gain +1 Acute Sense (choose one) Talent and, if you rest, you will automatically awaken should any threats come within Initiative yards.",
+    "page": "p. 227"
+  },
+  "5f90ac7135c2e89b5b1b129a": {
+    "description": "Your target gains +10 Willpower.",
+    "page": "p. 221"
+  },
+  "5f90ada135c2e89b5b1b129c": {
+    "description": "Your target gains +10 Ballistic Skill.",
+    "page": "p. 221"
+  },
+  "5f90adbc63028a6f2a6f7d25": {
+    "description": "Your target gains +10 Strength.",
+    "page": "p. 221"
+  },
+  "5f90ae243d895d8423328d2b": {
+    "description": "Enemies must make an Average (+20) Willpower Test to attack your target as shame wells within for considering violence. If they fail, they must choose a different target, or a different Action.",
+    "page": "p. 221"
+  },
+  "5f9350615042d9bbac90715b": {
+    "description": "You call on Myrmidia to scour the battlefield of dishonourable foes, and a blinding flash of golden light bursts forth. All non-Myrmidians looking in your direction receive 1 Blinded Condition. For every +2 SL, they receive +1 Blinded Condition.",
+    "page": "p. 223"
+  },
+  "5f93527b5042d9bbac90715d": {
+    "description": "Your rousing prayers inspire discipline and coordination within the ranks. Affected targets gain the +1 Drilled Talent.",
+    "page": "p. 224"
+  },
+  "5f93588363b8813ad5b4d096": {
+    "description": "You lay hands upon an injured or diseased target as you sing your prayers. Choose one of the following effects:\n• Heal Fellowship Bonus wounds\n• Cure 1 naturally occurring disease\n\nFor every +2 SL, you may choose another effect, and may choose the same effect repeatedly. This Miracle is slow, with the effects taking at least 10 minutes to manifest. If interrupted, the Miracle will need to be attempted again.",
+    "page": "p. 225"
+  },
+  "5f93689a63b8813ad5b4d09a": {
+    "description": "Your prayers instil your chosen allies with a furious disdain for the enemies of Sigmar. All allies affected receive the Hatred Psychology towards Greenskins, Undead, and any associated with Chaos.",
+    "page": "p. 227"
+  },
+  "5f9355115042d9bbac907160": {
+    "description": "You smile at Ranald as you cheekily ask others what, exactly, is wealth? For each target affected, choose one option:\n• the target’s purse appears empty\n• the target’s purse appears full\n• the target’s attire appears cheap and unremarkable\n• the target’s attire appears rich and finely crafted\n• a single valuable item is impossible to perceive\n\nFor every +2 SL you may select an additional effect for one of your targets.",
+    "page": "p. 224"
+  },
+  "5f9365c95042d9bbac907164": {
+    "description": "As you bellow prayers in Sigmar’s name, you become infused with holy fire of righteousness. All allies with Line of Sight to you instantaneously remove all Broken Conditions, and gain the Fearless Talent while the Miracle is in effect and they remain in your Line of Sight. Any Greenskins with Line of Sight to you are subject to Fear 1.",
+    "page": "p. 226"
+  },
+  "5f9416215b4b5f9347adcda8": {
+    "description": "You call on Taal to guide you in the hunt for your quarry, which must be an animal you have seen, or an individual you know (as limited by the GM). While the Miracle is in effect, you cannot lose your quarry’s trail save by supernatural means. Should your quarry enter a settlement, the trail ends there. You also receive +10 bonus to all Tests regarding your quarry while under the influence of the Miracle.",
+    "page": "p. 227"
+  },
+  "5f9419a2cfc445903fad3999": {
+    "description": "You howl for Ulric’s aid, and he sends a minor Divine Servant in the form of a White Wolf. The wolf fights your enemies for the duration of the Miracle, before vanishing to Ulric’s Hunting Grounds with a spectral, blood-chilling howl. The White Wolves have the statistics of a Wolf (see page 317) with the Frenzy, Magical, and Size (Large) Creature Traits.",
+    "page": "p. 227"
+  },
+  "5f90b12535c2e89b5b1b12a1": {
+    "description": "You implore Manann to provide you with sustenance. Reaching into a body of water you catch enough fish to feed 1 person; if you reach into the sea, you provide enough fish for 2 people. For every +2 SL, you may feed another person.",
+    "page": "p. 222"
+  },
+  "5f9207898d7a4ff53f5ff3a4": {
+    "description": "You call the power of Morr to smite all Undead. A black fire ripples forth from your body in a perfect circle for Fellowship Bonus yards. All potential targets with the Undead Creature Trait lose 1d10 Wounds, ignoring Toughness Bonus and AP. Any Undead destroyed by this Miracle can never be raised with Necromancy again under normal conditions. For every +2 SL, you may increase the area of effect by +Fellowship Bonus yards.",
+    "page": "p. 223"
+  },
+  "5f9364f563b8813ad5b4d097": {
+    "description": "Laying hands on the afflicted, you beg Shallya to rid them of recently acquired corruption. The target loses 1 Corruption point, and can lose another per +2 SL scored. However, the Chaos Gods do not like to be so directly opposed. Should an attempt to invoke the Miracle Fumble, you and the target both gain 1d10 Corruption points on top of any other effects. This Miracle must be enacted within an hour of the target gaining a Corruption point.",
+    "page": "p. 226"
+  },
+  "5f941b1888af9b12a1ea0a54": {
+    "description": "Your bellowed prayers bring Ulric’s attention, allowing your targets to survive the bite of his realm. While targets still feel the pain and discomfort caused by cold and wintry weather, they suffer no mechanical penalties.",
+    "page": "p. 227"
+  },
+  "5f941cd388af9b12a1ea0a55": {
+    "description": "You roar prayers concerning Blitzbeil, Ulric’s ever-thirsty axe. If wielding an axe, it counts as Magical, causes an additional +SL Damage, and any living targets struck must make a Challenging (+0) Endurance Test or gain a Stunned Condition. Further, struck targets lose any Bleeding Conditions as their blood freezes; similarly, attacks from your axe cannot cause any Bleeding Conditions.",
+    "page": "p. 228"
+  }
+}

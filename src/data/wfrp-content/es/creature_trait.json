@@ -1,0 +1,886 @@
+[
+  {
+    "id": "66c7879249960d000155cf03",
+    "name": "Temor (elfos)",
+    "description": "La criatura sufre Miedo (0) hacia los elfos. Consulta la pág. 190 para las reglas de Miedo.",
+    "page": "p. 343"
+  },
+  {
+    "id": "6705383049960d000188c3a6",
+    "name": "Anfibio",
+    "description": "La criatura se encuentra como en casa en el agua. Puede sumar su Bonificador por Agilidad a los NE de todos los Chequeos de Nadar, y moverse con su Movimiento completo por el agua.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6705388749960d000188c3a7",
+    "name": "Arbóreo",
+    "description": "La criatura se encuentra como en casa en los bosques. En los bosques, suma su Bonificador por Agilidad a los NE de todos los Chequeos de Escalar y de Movimiento silencioso.",
+    "page": "p. 338"
+  },
+  {
+    "id": "670539a049960d000188c3a8",
+    "name": "Animosidad (elfos)",
+    "description": "A la criatura le desagradan los elfos. Consulta la pág. 190 para las reglas de Animosidad.",
+    "page": "p. 338"
+  },
+  {
+    "id": "67053a1049960d000188c3a9",
+    "name": "Armadura 1",
+    "description": "La criatura está protegida por armadura o por una piel gruesa. Dispone de 1 punto de Armadura en todas las Ubicaciones de impacto.",
+    "page": "p. 338"
+  },
+  {
+    "id": "67053a8d49960d000188c3aa",
+    "name": "Beligerante",
+    "description": "A la criatura le encanta ganar un combate. Mientras tenga más Ventaja que su oponente será inmune a la Psicología.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6708d5dd49960d000105db27",
+    "name": "Bestial",
+    "description": "La criatura carece de pensamiento racional o de idioma. Evita el fuego y sufre 1 Estado de Quebrantado si la golpean con fuego. Para su defensa, sólo utiliza la Habilidad de Esquivar. Si pierde más de la mitad de sus Heridas, intenta Huir a menos que proteja a sus crías o esté arrinconada, o a menos que tenga el Rasgo Territorial. Si lo tiene, entra en Furia (ver pág. 190). Las criaturas bestiales no tienen el atributo de Empatía.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6708d6b549960d000105db28",
+    "name": "Grande",
+    "description": "La criatura es un ejemplo de gran tamaño de su especie. Obtiene +10 a la Fuerza y a la Resistencia y -5 a la Agilidad.",
+    "page": "p. 340"
+  },
+  {
+    "id": "6708d70949960d000105db29",
+    "name": "Mordisco 1",
+    "description": "En su Turno, la criatura puede llevar a cabo un Ataque gratuito gastando 1 Ventaja. El ataque causa 1 de Daño, que ya incluye el Bonificador por Fuerza de la criatura.",
+    "page": "p. 341"
+  },
+  {
+    "id": "6708d81449960d000105db2a",
+    "name": "Bendito (Rhya)",
+    "description": "La criatura está bendita y puede llevar a cabo Bendiciones de Rhya.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6708d82349960d000105db2b",
+    "name": "Rebotar",
+    "description": "La criatura puede rebotar a gran altura, quizás con unas piernas poderosas, magia o unas alas cortas y regordetas. Cuando Carga o Corre, dobla su Atributo de Movimiento, y puede ignorar todo el terreno y los personajes que hay de por medio, saltando por encima.",
+    "page": "p. 341"
+  },
+  {
+    "id": "6708fa0d49960d000161ceb6",
+    "name": "Aliento 1 (frío)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Frío: los objetivos sufren +1 Estado de Aturdido por cada 5 Heridas completas sufridas (mínimo 1). Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fb8049960d000161ceb7",
+    "name": "Aliento 1 (corrosión)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Corrosión: todas las armaduras y las armas llevadas por los objetivos afectados sufren 1 Daño. Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fbe749960d000161ceb8",
+    "name": "Aliento 1 (fuego)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Fuego: todas las Heridas causadas ignoran los puntos de Armadura. Los objetivos sufren +1 Estado de Ardiendo. Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fc3649960d000161ceb9",
+    "name": "Aliento 1 (electricidad)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Electricidad: todas las Heridas causadas ignoran los puntos de Armadura. Los objetivos sufren +1 Estado de Aturdido. Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fc5749960d000161ceba",
+    "name": "Aliento 1 (veneno)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Veneno: todas las Heridas causadas ignoran los puntos de Armadura. Los objetivos sufren +1 Estado de Envenenado. Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fcc349960d000161cebb",
+    "name": "Aliento 1 (humo)",
+    "description": "El aliento de la criatura es un arma poderosa. En su turno, y al coste de 2 Ventajas, puede activar su Aliento como un Ataque gratuito. Elige 1 objetivo al que pueda ver a una distancia en yardas igual o menor que 20 + su Bonificador por Resistencia. Todos los personajes a una distancia en yardas de dicho objetivo igual o menor que su Bonificador por Fuerza resultan afectados, igual que todos los personajes que se encuentran entre la criatura y el objetivo. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una única tirada de la criatura enfrentada a cada objetivo individual). Todos los objetivos que fallan sufren 1 de Daño. Humo: la zona se llena de humo, bloqueando la línea visual durante tantos Asaltos como su Bonificador por Resistencia. Toda criatura es inmune a su propio Aliento. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708fcfb49960d000161cebc",
+    "name": "Bruto",
+    "description": "La criatura es pesada y brutal. Sufre -1 Movimiento, -10 Agilidad y obtiene +10 Fuerza y Resistencia.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6708fe3849960d000161cebd",
+    "name": "Campeón",
+    "description": "La criatura es un guerrero extraordinariamente hábil. Si gana un Chequeo Enfrentado defendiéndose en combate cuerpo a cuerpo, puede causar Daño como si fuera el atacante.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6708fe8f49960d000161cebe",
+    "name": "Agarrón frío",
+    "description": "El toque de la criatura hiela el alma de sus enemigos. Al coste de 2 Ventajas y de su Acción, puede intentar un Chequeo Enfrentado de Habilidad de armas/Cuerpo a cuerpo o de Esquivar. Si gana, su objetivo pierde 1d10 + NE Heridas, sin que se modifiquen debido al Bonificador por Resistencia o a los puntos de Armadura. Este ataque es Mágico.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6708ff3a49960d000161cebf",
+    "name": "Listo",
+    "description": "La criatura tiene una mente particularmente aguda. Obtiene +20 a Inteligencia y +10 a Iniciativa.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670900a949960d000161cec0",
+    "name": "De sangre fría",
+    "description": "La criatura tiene la sangre fría y es lenta en reaccionar. Puede invertir todos los Chequeos de Voluntad fallidos.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670900f449960d000161cec1",
+    "name": "Constrictor",
+    "description": "La criatura puede estrujar y aplastar a su presa. Toda tirada con éxito para impactar hace que el objetivo sufra 1 Estado de Enmarañado. A continuación, la criatura puede iniciar una Presa si lo desea. Ver pág. 163.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6709015849960d000161cec2",
+    "name": "Constructo",
+    "description": "La criatura es una construcción mágica, descerebrada, unida con tendones mágicos. Carece de los Atributos Inteligencia, Voluntad o Empatía, y no necesita nunca Chequearlos. Si no hay ningún hechicero controlándola, o no tiene el Rasgo Territorial, vagabundea descuidadamente, siguiendo los flujos de la magia ambiental. A efectos de calcular sus Heridas, utiliza su Bonificador por Fuerza siempre que se requiere el Bonificador por Voluntad. Todos sus ataques son Mágicos.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670a3df349960d00012d5ece",
+    "name": "Sangre corrosiva",
+    "description": "La sangre de la criatura es corrosiva. Cada vez que resulta herida, la sangre salpica y todos los objetivos Trabados con ella sufren 1d10 Heridas, modificadas por su Bonificador por Resistencia y sus puntos de Armadura, hasta un mínimo de 1.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670a3e6049960d00012d5ecf",
+    "name": "Corrupción 1",
+    "description": "La criatura está mancillada por el Caos o infundida de Magia Oscura. La potencia de su Corrupción es 1. Ver pág. 182.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670a3f4049960d00012d5ed0",
+    "name": "Astuto",
+    "description": "La criatura es excepcionalmente astuta. Obtiene +10 a Empatía, Inteligencia e Iniciativa.",
+    "page": "p. 338"
+  },
+  {
+    "id": "670a3f8f49960d00012d5ed1",
+    "name": "Visión en la oscuridad",
+    "description": "La criatura puede ver en la oscuridad igual que a la luz del día.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670a3fb649960d00012d5ed2",
+    "name": "Demoníaco",
+    "description": "La esencia de la criatura es magia pura y un icor impío recorre lo que se supone que son sus venas. Las criaturas demoníacas no requieren los prerrequisitos normales de la vida: comida, agua, aire… Todos sus ataques son Mágicos. Tira 1d10 después de que sufra cualquier golpe, si la criatura obtiene el número objetivo o mayor ignora el impacto, aunque sea un crítico. Si la criatura queda reducida a 0 Heridas, su alma vuelve de inmediato a los Reinos del Caos, eliminándola del juego.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670a408949960d00012d5ed3",
+    "name": "Difícil de matar",
+    "description": "No importa lo duro que se le pegue a la criatura, se levanta de nuevo. Todas las Heridas críticas que no resultan en su muerte se pueden curar; basta con fijar las partes del cuerpo necesarias en los lugares correctos, quizá con grapas o con clavos largos para mantenerlas en su sitio y puede seguir adelante. Incluso la ‘muerte’ se puede ‘curar’ si las partes apropiadas, como por ejemplo una cabeza perdida, se vuelven a unir al cuerpo. Si tiene lugar la muerte y todas sus partes están en su lugar, puede intentar un Chequeo Desafiante (+0) de Aguante que requiere un NE de 6 al inicio de cada asalto, durante tantos Asaltos como su Bonificador por Resistencia después de la muerte. Si un Chequeo tiene éxito, la criatura vuelve a la vida quedándole 1 Herida.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670a412e49960d00012d5ed4",
+    "name": "Enfermedad (peste negra)",
+    "description": "La criatura es portadora de la peste negra. Los demás tendrán que hacer los Chequeos apropiados para ver si la contraen. Ver pág. 186.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670a419e49960d00012d5ed5",
+    "name": "Molesto",
+    "description": "La criatura distrae o confunde a los enemigos, posiblemente exudando un almizcle soporífero o un hedor nauseabundo, o quizá su apariencia es extrañamente horrible. Todos los objetivos vivos a una distancia en yardas igual o menor que su Bonificador por Resistencia sufren un penalizador -20 a todos los Chequeos. Un objetivo tan sólo puede sufrir una vez este penalizador, no importa cuántos enemigos molestos hay.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670a41f449960d00012d5ed6",
+    "name": "Élite",
+    "description": "La criatura es un veterano curtido. Obtiene un +20 a la Habilidad de armas, a la Habilidad de proyectiles y a la Voluntad.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670a422549960d00012d5ed7",
+    "name": "Etéreo",
+    "description": "La forma de la criatura es insustancial, permitiéndole pasar a través de objetos sólidos. Sólo puede ser dañada con ataques Mágicos.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670a429649960d00012d5ed8",
+    "name": "Rápido",
+    "description": "La criatura se mueve de forma inesperadamente rápida. Obtiene +1 al Movimiento y +10 a la Agilidad.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670a42bc49960d00012d5ed9",
+    "name": "Miedo 1",
+    "description": "La criatura causa un Miedo sobrenatural de intensidad 1 en otras criaturas. Ver pág. 190.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670a42f649960d00012d5eda",
+    "name": "Vuelo 10",
+    "description": "Como Movimiento, la criatura puede volar hasta 10 yardas. Al volar, ignora todo el terreno, los obstáculos o los personajes que hay de por medio. Al final del movimiento, decide si aterriza o sigue volando. Puede utilizar este movimiento para Cargar. Si empieza su Turno volando, debe elegir Volar como Movimiento. Si no puede hacerlo, el DJ decide lo lejos que cae la criatura (ver pág. 166). Cuando la elijas como objetivo, mide la distancia horizontal de la forma habitual y después incrementa el alcance en un paso. Así, un disparo de Alcance Largo se convertiría en Alcance Extremo, y si fuera en Alcance Extremo no sería disparo alguno. Al volar, sufre un penalizador -20 a todos los intentos de combate a distancia mientras da vueltas por el aire y se lanza en picado.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670abcd549960d0001ea7966",
+    "name": "Furia",
+    "description": "La criatura puede entrar en Furia. Ver pág. 190.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670abd2549960d0001ea7967",
+    "name": "Frenesí",
+    "description": "La criatura puede provocarse a sí misma una rabia que absorbe toda su atención. Puede gastar toda su Ventaja (mínimo 1) para convertir en sujeto de su Odio a los oponentes que están en combate cercano. Si la criatura dispone por lo menos de 3 Ventajas, en vez de ello puede gastarla toda para entrar en Furia. Ver pág. 190.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670abdd149960d0001ea7968",
+    "name": "Aullido fantasmal",
+    "description": "La criatura puede emitir un aullido espeluznante, capaz de matar a quienes lo oyen. En su Turno, la criatura puede gastar toda su Ventaja (mínimo 2) para desatar un horrendo aullido como Ataque gratuito. Todos los objetivos vivos que estén a tantas yardas o menos como la Iniciativa de la criatura sufrirán de inmediato 3 Estados de Ensordecido y además 1d10 Heridas ignorando Bonificadores por Resistencia y puntos de Armadura. Los afectados deben también superar un Chequeo Normal (+20) de Aguante, o sufrir 1 Estado de Quebrantado.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670abe5549960d0001ea7969",
+    "name": "Resistente",
+    "description": "La criatura puede aguantar más Daño que la mayoría. Aumenta sus Heridas en un número igual a su Bonificador por Resistencia (aplicado antes de cualquier modificador por Tamaño).",
+    "page": "p. 341"
+  },
+  {
+    "id": "670abecd49960d0001ea796a",
+    "name": "Inexorable 1",
+    "description": "Al inicio de su Turno, si la criatura tiene menos de 1 Ventaja y no sufre los Estados Sorprendido, Inconsciente ni Enmarañado, su Ventaja aumenta a 1. Si se aplican las reglas de Ventaja de grupo de Up in Arms, la criatura genera Ventaja para la reserva de los adversarios."
+  },
+  {
+    "id": "670ac07049960d0001ea796c",
+    "name": "Odio (elfos)",
+    "description": "La criatura odia a los elfos. Ver Odio en la pág. 190.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670ae5eb49960d00019d253b",
+    "name": "Cuernos 1",
+    "description": "La criatura tiene cuernos u otro apéndice afilado. Cuando obtiene una Ventaja por Cargar, puede llevar a cabo un Ataque gratuito con sus Cuernos. Causa 1 de Daño, que ya incluye su Bonificador por Fuerza.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670ae64e49960d00019d253c",
+    "name": "Hambriento",
+    "description": "La criatura tiene siempre hambre de carne fresca. Si mata o incapacita a un oponente vivo (o se encuentra un cadáver reciente), debe superar un Chequeo Normal (+20) de Voluntad o darse un festín, perdiendo su siguiente Acción y Movimiento.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae6b249960d00019d253d",
+    "name": "Inmunidad (veneno)",
+    "description": "La criatura ignora todo el Daño causado por veneno, incluido el procedente de una Herida crítica.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae6f349960d00019d253e",
+    "name": "Inmunidad (fuego)",
+    "description": "La criatura ignora todo el Daño causado por fuego, incluido el procedente de una Herida crítica.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae71149960d00019d253f",
+    "name": "Inmunidad a la Psicología",
+    "description": "Ya sea por ser valiente, mentecata en exceso o simplemente por estar en el ardor del momento, la criatura carece totalmente de miedo. Ignora las reglas de Psicología. Ver pág. 190.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae74249960d00019d2540",
+    "name": "Infectado",
+    "description": "La criatura, o su arma, es portadora de una infección grave. Si hace que un oponente vivo pierda Heridas, éste deberá superar un Chequeo Fácil (+40) de Aguante o contraer una Herida supurante (ver pág. 187).",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae78549960d00019d2541",
+    "name": "Infestado",
+    "description": "La piel de la criatura está infestada de pulgas o parásitos similares. Todos los oponentes sufren un penalizador -10 al impacto en combate cuerpo a cuerpo puesto que los parásitos les distraen y les agobian.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae7a149960d00019d2542",
+    "name": "Líder",
+    "description": "La criatura es un líder experimentado. Obtiene un Bonificador +10 a la Empatía y a la Voluntad. Nota: este Rasgo no lo pueden adoptar criaturas con el Rasgo Bestial.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae7d049960d00019d2543",
+    "name": "Mágico",
+    "description": "La criatura está envuelta de magia. Todos sus ataques cuentan como Mágicos lo que significa que puede dañar a las criaturas que sólo son susceptibles a los ataques mágicos.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae7f649960d00019d2544",
+    "name": "Resistencia a la magia 1",
+    "description": "La magia tiene un efecto reducido sobre la criatura. Los NE de cualquier hechizo que la afecte se reducen en 1.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670ae82f49960d00019d2545",
+    "name": "Corrupción mental",
+    "description": "La criatura tiene el Caos en la mente. Tira en la Tabla de Corrupción Mental de la pág. 185.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670ae87149960d00019d2546",
+    "name": "Milagros (Rhya)",
+    "description": "La criatura puede hacer Milagros de Rhya.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670ae8ad49960d00019d2547",
+    "name": "Mutación",
+    "description": "La criatura ha sido ‘bendecida’ con una Mutación. Tira en la Tabla de Corrupción física de la pág. 184.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670ae8e749960d00019d2548",
+    "name": "Visión nocturna",
+    "description": "La criatura tiene el Talento Visión nocturna. Ver pág. 147.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670ae8fd49960d00019d2549",
+    "name": "Sin dolor",
+    "description": "La criatura no siente dolor alguno o puede ignorarlo. Todos los penalizadores que no son de amputación sufridos a partir de Heridas críticas se ignoran, aunque los Estados se sufren de la forma habitual.",
+    "page": "p. 341-342"
+  },
+  {
+    "id": "670c07fd49960d00016b0202",
+    "name": "Mirada petrificante",
+    "description": "La mirada de la criatura puede convertir la carne en piedra. Como su Acción, puede gastar toda su Ventaja (mínimo 1) para desatar su mirada. La criatura lleva a cabo un Chequeo Enfrentado de Habilidad de proyectiles/Iniciativa, sumando 1 NE por Ventaja gastada. Su oponente sufre 1 Estado de Aturdido por cada 2 NE por los que la criatura gana. Si gana por lo menos por 6 NE, su objetivo se convierte permanentemente en piedra. Si el objetivo es un hechicero, el Chequeo puede ser Enfrentado con Hablar idioma (magia) en lugar de Iniciativa, al lanzarse un contrahechizo.",
+    "page": "p. 340-341"
+  },
+  {
+    "id": "670c093c49960d00016b0203",
+    "name": "Prejuicios (elfos)",
+    "description": "A la criatura simplemente no le gustan los elfos. Consulta la pág. 190 para las reglas sobre Prejuicios.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670c098c49960d00016b0204",
+    "name": "A distancia 1",
+    "description": "La criatura dispone de un arma a distancia que causa 1 de Daño. El alcance se indica en yardas entre paréntesis.",
+    "page": "p. 338"
+  },
+  {
+    "id": "670c0b6149960d00016b0205",
+    "name": "Encabritarse",
+    "description": "Como su Movimiento, la criatura puede llevar a cabo un ataque de Pisoteo si es mayor que su oponente (ver Tamaño).",
+    "page": "p. 340"
+  },
+  {
+    "id": "670e917149960d0001b9bea2",
+    "name": "Regenerar",
+    "description": "La criatura es capaz de curarse a un ritmo extraordinario, incluso haciendo crecer de nuevo partes cercenadas. Al inicio de cada asalto, si tiene más de 0 Heridas, regenera automáticamente 1d10 Heridas. Si le quedan 0 Heridas, regenera 1 sola Herida si consigue sacar 8 o más en 1d10. Si saca un 10 para regenerar, regenera también por completo una Herida crítica, perdiendo todos los penalizadores y Estados asociados a la misma. Ninguna Herida crítica o Herida causada por el fuego se puede regenerar y debería anotarse aparte.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670e926749960d0001b9bea5",
+    "name": "Asustadizo",
+    "description": "La criatura se asusta fácilmente con la magia o los ruidos fuertes. Si ocurre semejante cosa, sufre +3 Estados de Quebrantado.",
+    "page": "p. 338"
+  },
+  {
+    "id": "670e92f049960d0001b9bea6",
+    "name": "Hechicero (Saber del Fuego)",
+    "description": "La criatura puede lanzar hechizos del Saber del Fuego.",
+    "page": "p. 340"
+  },
+  {
+    "id": "670e939d49960d0001b9bea7",
+    "name": "Sigiloso",
+    "description": "La criatura es especialmente sigilosa. Suma una cifra igual a su Bonificador por Agilidad a los NE de todos los Chequeos de Movimiento silencioso.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670e941d49960d0001b9bea8",
+    "name": "Tamaño (Pequeño)",
+    "description": "Tamaño: Pequeño. Ejemplos: rata gigante, halfling, niño humano. Heridas: (2 × BR) + BV.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e947249960d0001b9bea9",
+    "name": "Tamaño (Grande)",
+    "description": "Tamaño: Grande. Ejemplos: caballo, ogro, trol. Heridas: (BF + 2 × BR + BV) × 2.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e94a149960d0001b9beaa",
+    "name": "Tamaño (Muy pequeño)",
+    "description": "Tamaño: Muy pequeño. Ejemplos: gato, halcón, bebé humano. Heridas: BR.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e94b749960d0001b9beab",
+    "name": "Tamaño (Minúsculo)",
+    "description": "Tamaño: Minúsculo. Ejemplos: mariposa, ratón, paloma. Heridas: 1.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e94d349960d0001b9beac",
+    "name": "Tamaño (Enorme)",
+    "description": "Tamaño: Enorme. Ejemplos: grifo, serpiente alada, mantícora. Heridas: (BF + 2 × BR + BV) × 4.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e94ec49960d0001b9bead",
+    "name": "Tamaño (Monstruoso)",
+    "description": "Tamaño: Monstruoso. Ejemplos: dragón, gigante, demonio mayor. Heridas: (BF + 2 × BR + BV) × 8.\nSi es mayor, sus armas obtienen la Cualidad Dañina por un paso de diferencia o Impactante por dos o más. Multiplica el Daño, tras aplicar los modificadores, por la diferencia de Tamaño en pasos. Cada impacto activa Golpe mortal, aunque el objetivo sobreviva. La criatura mayor puede abandonar el combate sin Destrabarse y gastar 1 Ventaja para Pisotear como Ataque gratuito con Cuerpo a cuerpo (pelea), con un Daño igual a su BF. Si se muestra agresiva, causa Miedo por un paso de diferencia o Terror por dos o más, con una intensidad igual a la diferencia en pasos. La criatura menor obtiene +10 al impacto y sufre -2 NE por paso al defenderse con Cuerpo a cuerpo. En Chequeos Enfrentados de Fuerza, la mayor gana automáticamente, salvo que sólo sea un paso mayor y la menor obtenga un Crítico; en tal caso se comparan los NE de la forma habitual.",
+    "page": "p. 342-343"
+  },
+  {
+    "id": "670e950d49960d0001b9beae",
+    "name": "Zancada",
+    "description": "La criatura tiene una zancada larga, quizá debido a ser un cuadrúpedo o a tener patas especialmente largas. Multiplica por 1,5 el Movimiento de Carrera.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670e991449960d0001b9beaf",
+    "name": "Bobo",
+    "description": "Si bien no está enteramente desprovista de consciencia de sí misma (y por lo tanto carece del rasgo Bestial), la criatura es muy corta de luces. Si está cerca de aliados sin el Rasgo Bobo, estos la guían y no pasa nada. De lo contrario, debe superar un Chequeo Fácil (+40) de Inteligencia al inicio de cada Asalto, o quedarse muy confundida. Si esto sucede, empezará a babear, quizá quedándose sentada o hurgándose en la nariz, haciendo poca cosa de utilidad y perdiendo tanto su Movimiento como su Acción durante ese Turno.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670e999549960d0001b9beb1",
+    "name": "Zancada del pantano",
+    "description": "La criatura se encuentra como en casa en un pantano. No sufre penalización alguna al Movimiento debido a moverse por terreno cenagoso.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670e9a0549960d0001b9beb2",
+    "name": "Plaga",
+    "description": "Las plagas son grandes números de la misma criatura actuando como una sola. Las Plagas ignoran todas las reglas relativas al Rasgo de criatura Tamaño. Una plaga cuenta como una sola Criatura, que ignora las reglas de Psicología (ver pág. 190) y puede ignorar las reglas de Trabado cuando utiliza su Movimiento. Si la Plaga acierta a un oponente, activa la regla de Golpe mortal (incluso si no ha matado a dicho oponente, ver pág. 160). Todos los oponentes Trabados con una Plaga pierden automáticamente 1 Herida al final de cada Asalto puesto que la Plaga abruma a cualquier cosa cercana. La Plaga tiene cinco veces las Heridas de un ejemplar normal de la criatura y obtiene un +10 a su Habilidad de armas. Todo intento de acertar a la Plaga con un disparo tiene un bonificador +40 al impacto.",
+    "page": "p. 341"
+  },
+  {
+    "id": "670e9b3f49960d0001b9beb3",
+    "name": "Coletazo 1",
+    "description": "La cola de la criatura es capaz de derribar de un golpe a sus enemigos. En su turno, puede llevar a cabo un Ataque gratuito gastando 1 Ventaja. El Coletazo hace 1 de Daño, que ya incluye su Bonificador por Fuerza. Los oponentes de menor Tamaño que la criatura y que sufren cualquier Herida a causa del ataque también pasan al Estado Tumbado.",
+    "page": "p. 339"
+  },
+  {
+    "id": "670e9ccf49960d0001b9beb4",
+    "name": "2 Tentáculos (1)",
+    "description": "La criatura dispone de 2 tentáculos. Obtiene una Acción de Ataque gratuito por tentáculo. El ataque de cada tentáculo hace 1 de Daño, que ya incluye su Bonificador por Fuerza. Si causa Daño, también puede imponer a su oponente 1 Estado de Enmarañado, lo que inicia una Presa entre el objetivo y dicho tentáculo. Si un tentáculo está haciendo una Presa, usa la Acción de Ataque gratuito de dicho tentáculo para resolverla, no la Acción de la criatura (ver pág. 341).",
+    "page": "p. 343"
+  },
+  {
+    "id": "670e9e2949960d0001b9beb5",
+    "name": "Territorial",
+    "description": "Esta criatura protege un área o ubicación en particular. Luchará a muerte para protegerla y, normalmente, no perseguirá a sus enemigos si huyen de la misma.",
+    "page": "p. 343"
+  },
+  {
+    "id": "670e9e8649960d0001b9beb6",
+    "name": "Terror 1",
+    "description": "La criatura causa un Terror escalofriante de origen sobrenatural y de intensidad 1 en otras criaturas. Ver pág. 191.",
+    "page": "p. 343"
+  },
+  {
+    "id": "671172f749960d0001cb3e2d",
+    "name": "Adiestrado (Domado)",
+    "description": "El animal ha sido adiestrado para ignorar su Rasgo Bestial. Obtiene 2d10 de Empatía."
+  },
+  {
+    "id": "6711733f49960d0001cb3e2e",
+    "name": "Adiestrado (Tirar)",
+    "description": "El animal ha sido adiestrado para tirar de una diligencia, carreta, arado, calesa o similar.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6711736849960d0001cb3e2f",
+    "name": "Adiestrado (Entretener)",
+    "description": "El animal ha sido adiestrado para entretener a la gente. Suma un bonificador +10 a los Chequeos apropiados de Actuar, Animar o Tocar (instrumento).",
+    "page": "p. 338"
+  },
+  {
+    "id": "6711738349960d0001cb3e30",
+    "name": "Adiestrado (Trae)",
+    "description": "El animal ha sido adiestrado para ir a buscar cosas. Esto suele reservarse para los perros y similares.",
+    "page": "p. 338"
+  },
+  {
+    "id": "671173a049960d0001cb3e31",
+    "name": "Adiestrado (Protege)",
+    "description": "El animal ha sido adiestrado para quedarse en un sitio y merodear por él como guardia, lo que le concede el Rasgo Territorial.",
+    "page": "p. 338"
+  },
+  {
+    "id": "671173bb49960d0001cb3e32",
+    "name": "Adiestrado (Casa)",
+    "description": "El animal ha sido adiestrado para volver a casa si se le suelta o se pierde.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6711740b49960d0001cb3e33",
+    "name": "Adiestrado (Magia)",
+    "description": "El animal está adiestrado para ignorar el Rasgo Asustadizo en relación a la Magia, lo que suele ser conveniente para la mayoría de caballos que utilizan los hechiceros.",
+    "page": "p. 338"
+  },
+  {
+    "id": "6711742649960d0001cb3e34",
+    "name": "Adiestrado (Montura)",
+    "description": "El animal aceptará un jinete. Algunas criaturas son especialmente beligerantes y no aceptarán un jinete que carezca de la habilidad correcta. Así, para montar un grifo, necesitas la Habilidad Montar (grifo).",
+    "page": "p. 338"
+  },
+  {
+    "id": "6711744649960d0001cb3e35",
+    "name": "Adiestrado (Guerra)",
+    "description": "El animal ha sido adiestrado para la guerra, obteniendo un +10 a su Habilidad de armas. También puede ignorar el Rasgo Asustadizo para ruidos fuertes.",
+    "page": "p. 338"
+  },
+  {
+    "id": "671175dd49960d0001cb3e37",
+    "name": "Ataque de lengua 1 (5)",
+    "description": "La lengua prensil de la criatura se puede enroscar alrededor de su presa, arrastrándola a un macabro final. En su turno, puede llevar a cabo un Ataque gratuito gastando 1 Ventaja. Se trata de un ataque A distancia que causa 1 de Daño y tiene un alcance de 5 yardas. Si el ataque impacta, el objetivo sufre 1 Estado de Enmarañado y, si es de un Tamaño menor, se ve arrastrado hacia la criatura y queda Trabado en combate cuerpo a cuerpo. Entonces, la criatura puede elegir entre liberar al objetivo, llevar a cabo un Ataque gratuito utilizando su Rasgo Arma, o mantener el objetivo envuelto en su lengua, iniciando una Presa (ver pág. 163).",
+    "page": "p. 338-339"
+  },
+  {
+    "id": "6711773d49960d0001cb3e38",
+    "name": "Recio",
+    "description": "La criatura resiste mucho más daño de lo normal y es poco probable que se eche para atrás. Obtiene un +10 a la Resistencia y a la Voluntad.",
+    "page": "p. 341"
+  },
+  {
+    "id": "6711778849960d0001cb3e39",
+    "name": "Rastreador",
+    "description": "Los rastreadores son hábiles en seguir a su presa, por lo general mediante el olfato o el oído. Suman tantos NE como su Bonificador por Iniciativa a todos los Chequeos de Seguir rastros.",
+    "page": "p. 341"
+  },
+  {
+    "id": "671177bc49960d0001cb3e3a",
+    "name": "Muerto viviente",
+    "description": "Los muertos vivientes no están vivos ni muertos, lo que significa que no necesitan los prerrequisitos habituales de la vida: aire, comida, agua... Este Rasgo suele utilizarse comúnmente cuando un hechizo, milagro u otra aptitud afecta sólo a los muertos vivientes.",
+    "page": "p. 341"
+  },
+  {
+    "id": "671177e149960d0001cb3e3b",
+    "name": "Inestable",
+    "description": "El cuerpo de la criatura se mantiene tan solo debido a una magia repugnante que es inherentemente inestable en el mundo material. Cada vez que acaba un Asalto Trabada con uno o más oponentes que tienen mayor Ventaja, la criatura se ve obligada a retroceder y la magia que la mantiene unida se debilita. Pierde tantas Heridas como la diferencia entre su Ventaja y la Ventaja mayor de entre quienes se enfrentan con ella. Así, si la criatura tenía 1 Ventaja y su oponente 3, la criatura perdería 2 Heridas. Si la criatura llega a 0 Heridas, la magia que la mantiene unida se desmorona y ‘muere’.",
+    "page": "p. 340"
+  },
+  {
+    "id": "6711790949960d0001cb3e3c",
+    "name": "Vampírico",
+    "description": "La criatura se alimenta de sangre y extrae una gran fuerza física de dicho acto. Siempre que acierta con un ataque de Mordisco contra un oponente apropiado, se cura tantas Heridas como las que pierde su oponente. Beber sangre de esta forma es la única manera en que se puede curar.",
+    "page": "p. 343"
+  },
+  {
+    "id": "6711798c49960d0001cb3e3d",
+    "name": "Veneno (Desafiante)",
+    "description": "Los ataques de la criatura están envenenados. Cuando causan Heridas, el oponente sufre 1 Estado de Envenenado. Resistir el Veneno requiere un Chequeo Desafiante (+0) de Aguante. Ver pág. 168.",
+    "page": "p. 343"
+  },
+  {
+    "id": "67117adc49960d0001cb3e3e",
+    "name": "Vómito",
+    "description": "La criatura puede vomitar un chorro de corrupción corrosiva, recubriendo a su oponente de porquería espesa y a medio digerir. En su turno, gastando 3 Ventajas, la criatura puede activar su Vómito como un Ataque gratuito. La criatura elige 1 objetivo al que puede ver, a una distancia en yardas igual o menor que su Bonificador por Resistencia y lo suelta; todos los objetivos a dos yardas o menos de éste también resultan afectados. La criatura lleva a cabo un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos los objetivos afectados (una sola tirada del atacante enfrentada individualmente por cada objetivo). El Chequeo es típicamente Fácil (+40) para la criatura que vomita, debido a la distancia corta y Desafiante (+0) para sus oponentes. Todos los objetivos que pierden sufren un impacto con un Daño por Arma igual al Bonificador por Resistencia +4 de la criatura y sufren 1 Estado de Aturdido. Todas las armas y armaduras de los objetivos afectados sufren 1 Daño puesto que el vómito ácido las corroe.",
+    "page": "p. 343"
+  },
+  {
+    "id": "67117c6149960d0001cb3e40",
+    "name": "Custodiado 10",
+    "description": "Quizá porque es mágica, porque lleva un talismán especial o simplemente porque tiene suerte, algunos golpes parecen fallarle a la criatura de forma inesperada. Tira 1d10 después de que la criatura sufra un impacto; si sacas un 10, la criatura ignora el golpe, incluso si es un crítico.",
+    "page": "p. 339"
+  },
+  {
+    "id": "6712025949960d000139252a",
+    "name": "Trepador de paredes",
+    "description": "La criatura puede escalar sin esfuerzo superficies verticales e incluso cruzar techos, lista para dejarse caer sobre presas incautas. Se mueve a su Movimiento completo a través de cualquier superficie apropiada y automáticamente supera todos los Chequeos de Escalar.",
+    "page": "p. 343"
+  },
+  {
+    "id": "6712029949960d000139252b",
+    "name": "Arma 5",
+    "description": "La criatura lleva un arma cuerpo a cuerpo, o bien utiliza dientes, zarpas o cosas similares en combate. El arma causa 5 de Daño, que ya incluye el Bonificador por Fuerza de la criatura.",
+    "page": "p. 338"
+  },
+  {
+    "id": "671202e949960d000139252c",
+    "name": "Telaraña 1",
+    "description": "La criatura puede crear telarañas para atrapar a enemigos incautos. Siempre que acierta, sus oponentes sufren 1 Estado de Enmarañado, con una Fuerza de 1. Ver pág. 168.",
+    "page": "p. 343"
+  },
+  {
+    "id": "6712043249960d000139252d",
+    "name": "Excavar 30",
+    "description": "La criatura puede desplazarse hasta 30 yardas excavando túneles bajo tierra. Las reglas detalladas figuran en Imperial Zoo, pág. 23 (EN)."
+  },
+  {
+    "id": "6712065149960d000139252e",
+    "name": "Absorber",
+    "description": "Al final del Asalto, si tiene más Ventaja que todos los oponentes Trabados con ella, la criatura absorbe a uno de ellos de Tamaño igual o inferior al suyo. La víctima sufre tantos Estados de Enmarañado como el Bonificador por Fuerza de la criatura y queda atrapada en una Presa. Al final de cada Asalto, la víctima pierde tantas Heridas como el Bonificador por Resistencia de la criatura, y ésta recupera esa misma cantidad. Todo ataque que impacte en la criatura causa el mismo Daño a la víctima absorbida. Si la víctima muere, la criatura se retira para digerir el cadáver durante los días siguientes."
+  },
+  {
+    "id": "6712087449960d0001392530",
+    "name": "Amorfo",
+    "description": "La criatura es una masa informe. Reduce a la mitad todo el Daño que no proceda del fuego, del frío o de la magia. No puede sufrir Heridas críticas. Si queda reducida a 0 Heridas, entra en letargo durante 1d10 Asaltos y después regenera 1 Herida."
+  },
+  {
+    "id": "6712b2d049960d00018528c9",
+    "name": "Portador de la plaga (peste negra)",
+    "description": "Si la criatura toca a la víctima, ésta debe superar el Chequeo para evitar contraer la peste negra con una dificultad dos pasos mayor de lo habitual. Si contrae la enfermedad, la Incubación es instantánea."
+  },
+  {
+    "id": "6712b34e49960d00018528ca",
+    "name": "Ladrón de carne",
+    "description": "Requiere también el Rasgo Demoníaco. La criatura puede preparar y vestir la piel de cualquier humano al que mate, lo que le permite suplantarlo a la perfección. Las reglas detalladas figuran en Enemy in Shadows, pág. 148 (EN)."
+  },
+  {
+    "id": "6712b40249960d00018528cb",
+    "name": "Sin mente",
+    "description": "La criatura carece por completo de mente. No tiene Iniciativa, Inteligencia, Voluntad ni Empatía. Para calcular sus Heridas, utiliza su Bonificador por Fuerza en lugar de su Bonificador por Voluntad. Siempre actúa en último lugar en cada Asalto."
+  },
+  {
+    "id": "6712b4b749960d00018528cc",
+    "name": "División",
+    "description": "Cuando la criatura pierde todas sus Heridas o sufre una Herida crítica, dos horrores azules ocupan su lugar."
+  },
+  {
+    "id": "6712b58149960d00018528cd",
+    "name": "Fuego de Tzeentch",
+    "description": "Todas las criaturas del mismo tipo que se encuentren cerca aúnan su poder. Uno de los horrores actúa como hechicero y puede lanzar 1 hechizo de Tzeentch durante el Asalto. Los horrores rosas lanzan Fuego rosa de Tzeentch; las demás criaturas, Fuego azul de Tzeentch. Cada criatura adicional aporta +1 NE, hasta un máximo de +9 NE."
+  },
+  {
+    "id": "6712b6c349960d00018528ce",
+    "name": "Saliva analgésica",
+    "description": "El mordisco de la criatura no causa dolor, por lo que puede adherirse a su víctima sin que ésta lo note. Una vez que la criatura se desprende, el efecto dura tantos Asaltos como 10 menos el Bonificador por Resistencia de la víctima."
+  },
+  {
+    "id": "6712b73049960d00018528cf",
+    "name": "Saliva anticoagulante",
+    "description": "El mordisco de la criatura causa 1 Estado de Sangrando."
+  },
+  {
+    "id": "6712bf4749960d00018528d0",
+    "name": "Acuático",
+    "description": "La criatura puede respirar bajo el agua y moverse en ella a toda velocidad. No puede desplazarse por tierra."
+  },
+  {
+    "id": "6712bf8349960d00018528d1",
+    "name": "Adherirse y alimentarse",
+    "description": "La criatura puede adherirse a su víctima y chuparle la sangre. Las reglas detalladas figuran en Death on the Reik Companion, pág. 90 (EN)."
+  },
+  {
+    "id": "6712c02a49960d00018528d2",
+    "name": "Caprichoso",
+    "description": "Cuando hagas un Chequeo de Empatía para tratar con esta criatura, tira 1d10 y modifica el resultado del Chequeo: 1, -2 NE; 2–3, -1 NE; 4–7, sin efecto; 8–9, +1 NE; 10, +2 NE."
+  },
+  {
+    "id": "6712c0b149960d00018528d3",
+    "name": "Reptante",
+    "description": "La criatura no puede Correr."
+  },
+  {
+    "id": "6712c0fa49960d00018528d4",
+    "name": "Engullir",
+    "description": "La criatura engulle a la víctima cada vez que acierta con un ataque. Las reglas detalladas figuran en Death on the Reik Companion, pág. 90 (EN)."
+  },
+  {
+    "id": "6712c16649960d00018528d5",
+    "name": "Alucinógeno",
+    "description": "Quien se encuentre a 2 yardas o menos de la criatura debe superar un Chequeo Normal (+20) de Voluntad o sufrir 1 Estado de Aturdido por cada nivel de fracaso."
+  },
+  {
+    "id": "6712c28849960d00018528d6",
+    "name": "Telepatía animal",
+    "description": "El familiar animal puede comunicarse telepáticamente con el hechicero al que está vinculado espiritualmente a una distancia máxima de 4 yardas."
+  },
+  {
+    "id": "6712c2e149960d00018528d7",
+    "name": "Mensajero",
+    "description": "El familiar animal puede llevar mensajes a una distancia máxima en millas igual a su Inteligencia."
+  },
+  {
+    "id": "6712c31c49960d00018528d8",
+    "name": "Sentidos compartidos",
+    "description": "El hechicero vinculado espiritualmente al familiar animal puede ver, oír y oler a través de los sentidos de éste."
+  },
+  {
+    "id": "6712c3ac49960d00018528d9",
+    "name": "Invisibilidad",
+    "description": "Una vez al día, el familiar animal puede hacerse invisible durante tantas horas como su Bonificador por Voluntad. No puede poner fin al efecto antes de tiempo. Los Chequeos de Percepción para detectarlo son Muy difíciles (-30). Si se esconde, sólo los personajes con el Talento Sentir magia pueden descubrirlo."
+  },
+  {
+    "id": "6712c58c49960d00018528da",
+    "name": "Ojo funesto",
+    "description": "El ojo único del fimir le concede el Talento Clarividencia. Obtiene +2 NE en todos los Chequeos de Habilidad que empleen Clarividencia y +1 NE en los de Hablar idioma (magia) y Canalización. Cuando sufre una Disfunción, hace un Chequeo Complicado (-10) de Percepción. Si lo supera, el hechizo sigue fallando, pero no sufre los efectos de la Disfunción."
+  },
+  {
+    "id": "6712c8fe49960d00018528db",
+    "name": "Aliento 1 (fuego disforme)",
+    "description": "La criatura puede gastar 2 Ventajas para usar su Aliento como Ataque gratuito. Elige un oponente a una distancia máxima de 20 + BR yardas. Resultan afectados todos los personajes a BF yardas o menos del objetivo y todos los que se encuentren entre éste y la criatura. Haz un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todos ellos. Quien falle sufre 1 de Daño. Los efectos del fuego disforme se detallan en Empire in Ruins Companion, pág. 21 (EN)."
+  },
+  {
+    "id": "6713a32849960d0001d9e150",
+    "name": "Telepatía",
+    "description": "La criatura puede transmitir sus pensamientos directamente a la mente de otros y leer sus pensamientos. Para resistirse hay que superar un Chequeo Normal (+20) de Frialdad."
+  },
+  {
+    "id": "6713a34449960d0001d9e151",
+    "name": "Camaleónico",
+    "description": "La criatura puede cambiar de color para confundirse con su entorno. Los Chequeos de Percepción para detectarla sufren -4 NE si está inmóvil o -2 NE si se mueve. Los Chequeos de A distancia para dispararle también sufren -2 NE."
+  },
+  {
+    "id": "6713a61449960d0001d9e152",
+    "name": "Marca de Chotec",
+    "description": "La criatura lleva la marca de Chotec y ha sido elegida para un gran destino. Esta marca es exclusiva de los hombres lagarto. Obtiene +10 a la Iniciativa y a la Agilidad y el Talento Reflejos de combate."
+  },
+  {
+    "id": "6713a61849960d0001d9e153",
+    "name": "Marca de Huanchi",
+    "description": "La criatura lleva la marca de Huanchi y ha sido elegida para un gran destino. Esta marca es exclusiva de los eslizones y los saurios. Obtiene +5 a la Iniciativa, +10 a la Agilidad, el Talento Sombra y los Rasgos Visión en la oscuridad y Sigiloso."
+  },
+  {
+    "id": "6713a66a49960d0001d9e154",
+    "name": "Marca de Itzl",
+    "description": "La criatura lleva la marca de Itzl y ha sido elegida para un gran destino. Esta marca es exclusiva de los eslizones y los saurios. Obtiene +5 a la Iniciativa y a la Empatía y el Talento Afinidad animal."
+  },
+  {
+    "id": "6713a69849960d0001d9e155",
+    "name": "Marca de Quetzl",
+    "description": "La criatura lleva la marca de Quetzl y ha sido elegida para un gran destino. Esta marca es exclusiva de los hombres lagarto. Obtiene +5 a la Resistencia, +1 a la Armadura, el Talento Implacable y el Rasgo Resistente."
+  },
+  {
+    "id": "6713a6fb49960d0001d9e156",
+    "name": "Marca de Sotek",
+    "description": "La criatura lleva la marca de Sotek y ha sido elegida para un gran destino. Esta marca es exclusiva de los hombres lagarto. Obtiene +10 a la Habilidad de armas, +5 a la Fuerza, el Talento Carga bersérker y los Rasgos Odio (skaven) e Inmunidad (veneno)."
+  },
+  {
+    "id": "6713a73f49960d0001d9e157",
+    "name": "Marca de Tepok",
+    "description": "La criatura lleva la marca de Tepok y ha sido elegida para un gran destino. Esta marca es exclusiva de los eslizones y los saurios. Obtiene +5 a la Iniciativa, +15 a la Inteligencia, el Talento Sexto sentido y el Rasgo Resistencia a la magia 1."
+  },
+  {
+    "id": "6713a78a49960d0001d9e158",
+    "name": "Marca de Tlazcotl",
+    "description": "La criatura lleva la marca de Tlazcotl y ha sido elegida para un gran destino. Esta marca es exclusiva de los hombres lagarto. Obtiene +10 a la Voluntad y los Talentos Intrépido (muertos vivientes) e Intrépido (seres de sangre caliente)."
+  },
+  {
+    "id": "6713a7d649960d0001d9e159",
+    "name": "Marca de Tzunki",
+    "description": "La criatura lleva la marca de Tzunki y ha sido elegida para un gran destino. Esta marca es exclusiva de los hombres lagarto. Obtiene +5 a la Habilidad de proyectiles y a la Agilidad, el Talento Sentidos desarrollados (vista) y el Rasgo Anfibio."
+  },
+  {
+    "id": "6713a88d49960d0001d9e15a",
+    "name": "Marca de los Ancestrales",
+    "description": "La criatura lleva la marca de los Ancestrales y ha sido elegida para un gran destino. Esta marca es exclusiva de los eslizones y los saurios. Obtiene +15 a la Empatía, el Talento Suerte y el Rasgo Líder."
+  },
+  {
+    "id": "6713ac0349960d0001d9e15b",
+    "name": "Portal viviente",
+    "description": "El demonio puede hacer un Chequeo Desafiante (+0) de Voluntad. Si tiene éxito, invoca a 1d10 demonios menores de su dios. Si sufre alguna Herida, debe superar un Chequeo Normal (+20) de Frialdad para poder volver a invocar. Puede intentar este Chequeo cada Asalto. Si obtiene un Fracaso Impresionante, pierde por completo esta aptitud."
+  },
+  {
+    "id": "6713afa149960d0001d9e15c",
+    "name": "Criatura marina",
+    "description": "La criatura se mueve a toda velocidad en el agua. Fuera de ella, su Movimiento baja a 1 y sufre -2 NE en todos sus Chequeos. Además, hay que empaparla con agua o empezará a asfixiarse."
+  },
+  {
+    "id": "6713afa549960d0001d9e15d",
+    "name": "Marca de Khorne",
+    "description": "La criatura obtiene los Talentos Furia y Etiqueta (seguidores de Khorne). Siente Animosidad hacia los seguidores de Slaanesh, que también la sienten hacia ella si ven la marca. No puede usar las Habilidades Hablar idioma (magia) ni Canalización salvo para disipar un hechizo."
+  },
+  {
+    "id": "6713b24f49960d0001d9e15e",
+    "name": "Engaño (zorro)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Parloteo e Intrigante. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b25349960d0001d9e15f",
+    "name": "Adivinación (búho)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Visiones sagradas y Sexto sentido. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b26b49960d0001d9e160",
+    "name": "Percepción (armiño)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Ojo de cazador y Sombra. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b28b49960d0001d9e161",
+    "name": "Entereza (tejón)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Robusto y Tenaz. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b2a449960d0001d9e162",
+    "name": "Sigilo (gato)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Gato callejero y Errante. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b2b549960d0001d9e163",
+    "name": "Transformación (cuervo)",
+    "description": "Rasgo de familiar animal. Mientras el familiar esté a 4 yardas o menos, el hechicero vinculado espiritualmente a él puede usar los Talentos Olfato para los problemas y Maestro del disfraz. Si ya tiene alguno de ellos, obtiene +1 NE al usarlo."
+  },
+  {
+    "id": "6713b44449960d0001d9e164",
+    "name": "Fácil de confundir",
+    "description": "Cada vez que cambien las circunstancias inmediatas de la criatura, debe superar un Chequeo Fácil (+40) de Inteligencia o sufrir 1 Estado de Aturdido. Cada Asalto puede intentar otro Chequeo Fácil (+40) de Inteligencia para eliminar este Estado."
+  },
+  {
+    "id": "6713b52d49960d0001d9e165",
+    "name": "Inflamable",
+    "description": "La criatura sufre -20 a todos los Chequeos para evitar el Estado Ardiendo. Sufre el doble de Heridas por ese Estado."
+  },
+  {
+    "id": "6713b65a49960d0001d9e166",
+    "name": "Atacante inmóvil",
+    "description": "La criatura tiene Inmunidad a la Psicología. Sólo puede realizar acciones relacionadas con sus ataques y Rasgos. La Longitud de sus ataques depende de su Tamaño: Minúsculo o Muy pequeño, Muy corta; Pequeño, Corta; Normal, Normal; Grande, Larga; Enorme, Muy larga; Monstruoso, Enorme."
+  },
+  {
+    "id": "6713b78b49960d0001d9e167",
+    "name": "Fuente de llamas",
+    "description": "Si la criatura no dispone de suficiente Ventaja para utilizar el Rasgo Aliento, tira 1d10. Con un resultado de 8 o más, puede utilizarlo de todos modos."
+  },
+  {
+    "id": "6713b8de49960d0001d9e168",
+    "name": "Horror sin forma",
+    "description": "Exclusivo del Cambiante de Tzeentch. Una vez por Asalto puede adoptar la forma de un ejemplar típico de cualquier criatura. Para imitar a un individuo concreto debe haberlo estudiado durante tantas horas como el Bonificador por Inteligencia de dicho individuo. Obtiene todos sus Rasgos, pero no sus recuerdos."
+  },
+  {
+    "id": "6713cf5a49960d0001da5880",
+    "name": "Marca de Tzeentch",
+    "description": "La criatura obtiene 1d10/3 mutaciones, redondeando hacia arriba y alternando entre físicas y mentales, de la tabla de Enemy in Shadows Companion, pág. 66 (EN). Obtiene el Talento Etiqueta (seguidores de Tzeentch) y siente Animosidad hacia los seguidores de Nurgle, que también la sienten hacia ella si ven la marca."
+  },
+  {
+    "id": "6713d13a49960d0001da5881",
+    "name": "Mirada penetrante",
+    "description": "La criatura puede percibir los defectos de cualquier cosa, ya se trate de organizaciones, objetos o personas. Si dedica su Acción a estudiar a un oponente en combate, el ataque que efectúe en su siguiente Acción ignorará tanto el Bonificador por Resistencia como los puntos de Armadura del oponente."
+  },
+  {
+    "id": "6713d32a49960d0001da5882",
+    "name": "Hechicero imprevisible",
+    "description": "Cuando la atacan, la criatura puede lanzar hechizos de un Saber aleatorio que cambia cada Asalto. Para determinar el Saber, consulta la tabla de Winds of Magic, pág. 214 (EN), o de Empire in Ruins Companion, pág. 18 (EN)."
+  },
+  {
+    "id": "6713d38d49960d0001da5883",
+    "name": "Cambiaformas (gran felino)",
+    "description": "La criatura puede alternar a voluntad entre su forma habitual y la de un gran felino. Las reglas detalladas figuran en Enemy in Shadows Companion, pág. 87 (EN)."
+  },
+  {
+    "id": "6713d49749960d0001da5884",
+    "name": "Sifón de hechizos",
+    "description": "Cada vez que se lanza un hechizo, la criatura puede hacer un Chequeo Enfrentado de Voluntad contra el hechicero. Si gana, tira 1d10. Con 1–2 no ocurre nada; con 3–7, la criatura lanza el hechizo en lugar del hechicero; con 8–9, ambos lo lanzan; con 10, ambos quedan en el centro de una explosión con la Cualidad Explosiva (5) y Daño 6."
+  },
+  {
+    "id": "6713d5ac49960d0001da5885",
+    "name": "Mirada vampírica",
+    "description": "Si el vampiro gana un Chequeo Enfrentado de Voluntad/Frialdad, el objetivo queda bajo su control durante 1 + NE horas. Si se le obliga a hacer algo que normalmente le resultaría moral o físicamente repugnante, el objetivo puede intentar un Chequeo Normal (+20) de Frialdad."
+  },
+  {
+    "id": "6815e1e749960d000122f6d8",
+    "name": "Aliento (fuego de azufre)",
+    "description": "La criatura puede gastar 2 Ventajas para activar su Aliento como Ataque gratuito. Elige 1 objetivo visible a un máximo de 20 + BR yardas y hace un Chequeo Enfrentado de Habilidad de proyectiles/Esquivar contra todas las criaturas a BF yardas o menos de ese objetivo. La criatura hace una única tirada a la que se opone cada objetivo por separado. Quienes pierdan sufren un Daño igual al valor del ataque, ignorando la Armadura, y reciben 1 Estado de Ardiendo, 1 de Cegado y 2 de Envenenado. La criatura es inmune a su propio Aliento. Este ataque es Mágico."
+  },
+  {
+    "id": "6815e20d49960d000122f6d9",
+    "name": "Mandíbulas extensibles",
+    "description": "El ataque de Mordisco de la criatura obtiene la Cualidad Enmarañante."
+  },
+  {
+    "id": "6815e23b49960d000122f6da",
+    "name": "Dientes reemplazables",
+    "description": "Si la criatura pierde los dientes, le vuelven a crecer en 1d10 días."
+  }
+]

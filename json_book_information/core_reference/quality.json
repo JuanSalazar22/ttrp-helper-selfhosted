@@ -1,0 +1,246 @@
+{
+  "5cebd749e1eba33c449de821": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 3 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "5d190a836b4ccf7bc010990e": {
+    "page": "p. 297",
+    "description": "All Characters within 4 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts."
+  },
+  "5cdb074a2218c71f3493c08f": {
+    "page": "p. 293",
+    "description": "A failed Test with this item receives −1 SL. Double any penalties for wearing Unreliable armour."
+  },
+  "5cdb08122218c71f3493c090": {
+    "page": "p. 297",
+    "description": "The target must pass an Average (+20) Cool Test or take a Broken Condition, even if the shot misses."
+  },
+  "5cdb084c2218c71f3493c091": {
+    "page": "p. 297",
+    "description": "All Characters within 1 yard of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts."
+  },
+  "5c7c44f787021912184422d8": {
+    "page": "p. 300",
+    "description": "A Critical Hit from a weapon with Impale ignores this armour’s APs."
+  },
+  "5c48f193bc0ede3b9cffe87a": {
+    "page": "p. 299",
+    "description": "All APs are doubled against Undamaging weapons. The weapon does not automatically inflict a minimum of 1 Wound on a successful hit in combat."
+  },
+  "5cdb07252218c71f3493c08e": {
+    "page": "p. 292",
+    "description": "The item breaks when used in any failed Test rolling a double. Similarly, Shoddy armour breaks if any Critical Hit is sustained to a Hit Location it protects."
+  },
+  "5cdb0fe72218c71f3493c097": {
+    "page": "p. 298",
+    "description": "On a successful hit, add the units die of the attack roll to Damage. Undamaging overrides Impact."
+  },
+  "5cec1cb8494e843e34d7dbde": {
+    "page": "p. 298",
+    "description": "The weapon holds 4 shots, automatically reloading each time after firing. After all shots are fired, the weapon must be reloaded using standard rules."
+  },
+  "5cdb0b292218c71f3493c095": {
+    "page": "p. 298",
+    "description": "Choose when to attack in the Initiative sequence. Melee Tests to defend with a weapon lacking Fast suffer −10. Two opponents with Fast weapons act in normal Initiative order relative to each other. Slow overrides Fast."
+  },
+  "5cdc7efabec5e61f602c6d71": {
+    "page": "p. 299",
+    "description": "The wielder strikes last in the Round regardless of Initiative. Opponents gain +1 SL to any Test to defend against a Slow weapon."
+  },
+  "5cebd5a2e1eba33c449de81f": {
+    "page": "p. 297",
+    "description": "All Characters within 2 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts."
+  },
+  "5cdc7e74bec5e61f602c6d70": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 1 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "5cdb0baf2218c71f3493c096": {
+    "page": "p. 298",
+    "description": "A hit also deals 1 Damage to a piece of armour or a shield at the struck location."
+  },
+  "5cdb23abbec5e61f602c6d65": {
+    "page": "p. 298",
+    "description": "This weapon can be used to attack in Close Combat."
+  },
+  "5cebcc43e1eba33c449de814": {
+    "page": "p. 298",
+    "description": "When opposing an attack with this shield, gain 3 AP on every Hit Location. You may also oppose missile shots in your Line of Sight."
+  },
+  "5cebd572e1eba33c449de81d": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 2 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "5d18fb92eeb0ed74f060f69a": {
+    "page": "p. 297",
+    "description": "All Characters within 5 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts."
+  },
+  "5c4d83eb64ba1e2dbc5174c3": {
+    "page": "p. 297-298",
+    "description": "On a successful hit, use the higher of the units die or the SL to determine Damage. Undamaging takes precedence over Damaging."
+  },
+  "5c7c43a0a6b0763368407519": {
+    "page": "p. 298",
+    "description": "A successful combat Test scores a Critical Hit on doubles or a multiple of 10. Each lodged projectile prevents 1 Wound from healing. Arrows and bolts require a successful Challenging (+0) Heal Test to remove; bullets require a surgeon."
+  },
+  "5cdb02db2218c71f3493c08b": {
+    "page": "p. 292",
+    "description": "Reduce Encumbrance points by 1."
+  },
+  "5cdb030d2218c71f3493c08c": {
+    "page": "p. 292",
+    "description": "A failed test using this item receives +1 SL. If the item is a piece of armour, any penalties for wearing it are reduced by one level, for example from -30 to -20."
+  },
+  "5cdc7c51bec5e61f602c6d6b": {
+    "page": "p. 298",
+    "description": "On a Critical while defending against a bladed weapon, you can forgo the Critical Hit to trap the blade. Make an Opposed Strength Test, adding the SL from your previous Melee Test. On a win the opponent drops the blade. An Astounding Success also breaks it unless it is Unbreakable. On failure the blade is freed."
+  },
+  "5cdc7c7dbec5e61f602c6d6c": {
+    "page": "p. 298",
+    "description": "This weapon does not break, corrode, or lose its edge."
+  },
+  "5cdc7d01bec5e61f602c6d6e": {
+    "page": "p. 299",
+    "description": "A failed Test with a 9 on either the tens die or the units die results in a Fumble."
+  },
+  "5cdb2c87bec5e61f602c6d6a": {
+    "page": "p. 298",
+    "description": "When opposing an attack with this shield, gain 2 AP on every Hit Location. You may also oppose missile shots in your Line of Sight."
+  },
+  "5cdc7cd6bec5e61f602c6d6d": {
+    "page": "p. 299",
+    "description": "Melee Tests opposing an attack from a Wrap weapon suffer a penalty of -1 SL."
+  },
+  "5c44dce24e09bc1980c8b024": {
+    "page": "p. 292",
+    "description": "The item can take +1 Damage point before it suffers any negatives and gains a saving throw of 9+ on a 1d10 roll against instant breakage."
+  },
+  "5cdb0a042218c71f3493c092": {
+    "page": "p. 298",
+    "description": "Gains a bonus of +1 SL to any Melee Test when opposing an incoming attack."
+  },
+  "5cdb2443bec5e61f602c6d66": {
+    "page": "p. 298",
+    "description": "The attacker gains a +1 SL bonus to any successful Test when attacking with this weapon."
+  },
+  "5cdb0a7f2218c71f3493c094": {
+    "page": "p. 298",
+    "description": "On a successful hit, the target gains an Entangled Condition with Strength equal to yours. You cannot attack with the weapon while it holds the target. You may end the effect at any time."
+  },
+  "5c3b3bf9e274765500371903": {
+    "page": "p. 292",
+    "description": "Meticulously crafted to please the eye. This Quality is a sign of social status and can be taken multiple times. The higher the quality, the more impressive it seems."
+  },
+  "5c4cd8f34426e04f44f8d0c2": {
+    "page": "p. 297",
+    "description": "Gains a bonus of +10 to any Test when firing this weapon."
+  },
+  "5cdb25c0bec5e61f602c6d68": {
+    "page": "p. 298",
+    "description": "The weapon holds 2 shots, automatically reloading each time after firing. After all shots are fired, the weapon must be reloaded using standard rules."
+  },
+  "5cdc80cdbec5e61f602c6d74": {
+    "page": "p. 300",
+    "description": "All Critical Wounds caused by an odd number to hit are ignored."
+  },
+  "5cdc8122bec5e61f602c6d75": {
+    "page": "p. 300",
+    "description": "An opponent that rolls an even number to hit, or rolls a Critical Hit, ignores the partial armour's APs."
+  },
+  "5cebd592e1eba33c449de81e": {
+    "page": "p. 297",
+    "description": "All Characters within 3 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts."
+  },
+  "5cdb24fabec5e61f602c6d67": {
+    "page": "p. 298",
+    "description": "After a Head hit, make an Opposed Strength/Endurance Test against the target. If you win, the target gains 1 Stunned Condition."
+  },
+  "5cdb2c4cbec5e61f602c6d69": {
+    "page": "p. 298",
+    "description": "When opposing an attack with this shield, gain 1 AP on every Hit Location."
+  },
+  "5cdc802abec5e61f602c6d72": {
+    "page": "p. 299",
+    "description": "The wielder only benefits from Impact and Damaging on a Turn in which they Charge."
+  },
+  "5cdc8099bec5e61f602c6d73": {
+    "page": "p. 300",
+    "description": "Flexible armour may be worn under non-Flexible armour. Add the APs of both layers."
+  },
+  "5cdb0a372218c71f3493c093": {
+    "page": "p. 298",
+    "description": "Instead of causing Damage, a successful attack with a Distracting weapon can force an opponent back 1 yard per SL by which you win the Opposed Test."
+  },
+  "5cec1eb3494e843e34d7dbdf": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 4 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "5cdb2390bec5e61f602c6d64": {
+    "page": "p. 298",
+    "description": "Non-metal APs are ignored, and the first point of all other armour is ignored."
+  },
+  "5cdc7d83bec5e61f602c6d6f": {
+    "page": "p. 299",
+    "description": "Attacks with this weapon suffer −1 SL. Imprecise overrides Precise."
+  },
+  "5cdb03382218c71f3493c08d": {
+    "page": "p. 292",
+    "description": "The item attracts negative attention. Related Fellowship Tests may suffer a −10 penalty."
+  },
+  "5cec1c85494e843e34d7dbdd": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 5 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "63ad8d69422d37bd985bdc7d": {
+    "page": "p. 298",
+    "description": "When opposing an attack with this shield, gain 4 AP on every Hit Location. You may also oppose missile shots in your Line of Sight."
+  },
+  "63ad8d75422d37bd985bdc7e": {
+    "page": "p. 298",
+    "description": "When opposing an attack with this shield, gain 5 AP on every Hit Location. You may also oppose missile shots in your Line of Sight."
+  },
+  "63b2c55553d94cdc98c7d260": {
+    "page": "p. 299",
+    "description": "An unloaded weapon with this flaw requires an Extended Ranged Test for the appropriate Weapon Group scoring 6 SL to reload. If interrupted, reloading must be started from the beginning."
+  },
+  "63b331ed53d94cdc98c7d270": {
+    "page": "p. 340",
+    "description": "A living opponent who loses Wounds from this attack must pass an Easy (+40) Endurance Test or contract a Festering Wound."
+  },
+  "63b3585f53d94cdc98c7d276": {
+    "page": "p. 295",
+    "description": "Each affected target gains 1 + SL Ablaze Conditions."
+  },
+  "63b49aee76bd2da2010c5f74": {
+    "page": "p. 293",
+    "description": "Increase Encumbrance by +1 (small objects cannot normally have this flaw). Bulky clothing and armour are Enc 1 even when worn, and Fatigue penalties for armour are doubled."
+  },
+  "67180ded49960d0001f4573e": {
+    "page": "p. 292",
+    "description": "The item can take +4 Damage points before it suffers any negatives and gains a saving throw of 6+ on a 1d10 roll against instant breakage."
+  },
+  "671c0fc449960d0001e00233": {
+    "page": "p. 298",
+    "description": "The weapon holds 3 shots, automatically reloading each time after firing. After all shots are fired, the weapon must be reloaded using standard rules."
+  },
+  "67dda2aa49960d0001be2d0c": {
+    "page": "p. 292",
+    "description": "Meticulously crafted to please the eye. This Quality is a sign of social status and can be taken multiple times. The higher the quality, the more impressive it seems."
+  },
+  "67dda2b749960d0001be2d0d": {
+    "page": "p. 292",
+    "description": "Meticulously crafted to please the eye. This Quality is a sign of social status and can be taken multiple times. The higher the quality, the more impressive it seems."
+  },
+  "67dda2d749960d0001be2d0f": {
+    "page": "p. 292",
+    "description": "The item can take +2 Damage points before it suffers any negatives and gains a saving throw of 8+ on a 1d10 roll against instant breakage."
+  },
+  "67dda2e349960d0001be2d10": {
+    "page": "p. 292",
+    "description": "The item can take +3 Damage points before it suffers any negatives and gains a saving throw of 7+ on a 1d10 roll against instant breakage."
+  },
+  "67ddedfb49960d0001be2d28": {
+    "page": "p. 292",
+    "description": "Meticulously crafted to please the eye. This Quality is a sign of social status and can be taken multiple times. The higher the quality, the more impressive it seems."
+  }
+}

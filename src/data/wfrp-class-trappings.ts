@@ -3,13 +3,42 @@
 // come from a character's CLASS (derived from their career), not their race — so these are
 // granted when a career is selected (see CareerPicker), keyed by the career's class index.
 import data from './wfrp-class-trappings.json';
+import { findReference, localizeReference } from './wfrp-content/references';
+import type { Locale } from '@/i18n/types';
 
-export type ClassTrappingItem = { name: string; qty: number; enc: number; notes?: string };
+export type ClassTrappingItem = {
+  name: string; qty: number; enc: number; notes?: string;
+  contentId?: string; description?: string; page?: string;
+};
+
+const bookNames: Record<string, string> = {
+  Rations: 'Rations - 1 day', Candles: 'Candle', Matches: 'Match',
+};
+const spanishNotes: Record<string, string> = {
+  '1 day(s) rations': 'Raciones para 1 día', 'choose one': 'Elige uno',
+};
 
 /** Trappings for a career's `class` index (0–7), or [] if out of range. */
-export function classTrappingsForClass(classIndex: number | undefined): ClassTrappingItem[] {
+export function classTrappingsForClass(classIndex: number | undefined, locale: Locale = 'en'): ClassTrappingItem[] {
   if (classIndex == null) return [];
   const key = data.classKeys[classIndex];
   if (!key) return [];
-  return ((data.byClass as Record<string, ClassTrappingItem[]>)[key]) ?? [];
+  const items = (data.byClass as Record<string, ClassTrappingItem[]>)[key] ?? [];
+  return items.map(item => {
+    const notes = locale === 'es' && item.notes ? spanishNotes[item.notes] ?? item.notes : item.notes;
+    if (item.name === 'Hood or Mask') {
+      return {
+        ...item, notes, contentId: 'class:hood-or-mask', page: 'p. 37',
+        name: locale === 'es' ? 'Capucha o máscara' : item.name,
+        description: locale === 'es' ? 'Como pícaro, elige una capucha o una máscara.' : 'As a Rogue, choose a hood or a mask.',
+      };
+    }
+    const base = findReference('trapping', bookNames[item.name] ?? item.name);
+    if (!base) return item;
+    const record = localizeReference(base, locale);
+    return {
+      ...item, notes, name: locale === 'es' ? record.name : item.name,
+      contentId: record.id, description: record.description, page: record.page,
+    };
+  });
 }

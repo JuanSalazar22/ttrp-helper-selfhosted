@@ -1,179 +1,2688 @@
 [
-  {"id":"5ce1c0d284577f3a58e9b5de","name":"Mercader"},
-  {"id":"5d06832548a38f3b4c12ef5d","name":"Forajido"},
-  {"id":"5d188a2723353e73dca2ec70","name":"Bruja rural"},
-  {"id":"5d153e67a5ec9b6f484a2ef2","name":"Guardia"},
-  {"id":"5ce8248fb51ee94b1c1dd828","name":"Duelista"},
-  {"id":"5ce9e3fb0573c70904e29443","name":"Ladrón"},
-  {"id":"5cec547b0e6e5834986ea456","name":"Espía"},
-  {"id":"5d17eaf76dcd9568649b11d9","name":"Mensajero"},
-  {"id":"5cfabaed6cae6e5698164c4b","name":"Investigador"},
-  {"id":"5d14fbdb2407427648a7654c","name":"Bruja"},
-  {"id":"5d16ad5c9ae1c87a18017579","name":"Alguacil"},
-  {"id":"5d17e63b6dcd9568649b11d5","name":"Cochero"},
-  {"id":"5d0f3b13a6b5ad5d006b21f1","name":"Minero"},
-  {"id":"5d169757339d63247c167c8d","name":"Médico"},
-  {"id":"5d16a6e69ae1c87a18017577","name":"Mendigo"},
-  {"id":"5d18d4dacce7347958f03028","name":"Flagelante"},
-  {"id":"5d1690d2339d63247c167c85","name":"Monja"},
-  {"id":"5d16a8ad9ae1c87a18017578","name":"Asesor"},
-  {"id":"5d1892a323353e73dca2ec78","name":"Erudito"},
-  {"id":"5d06733848a38f3b4c12ef59","name":"Marinero"},
-  {"id":"5d189ff123353e73dca2ec81","name":"Artesano"},
-  {"id":"5d0eb32ac773f26d50fcc95c","name":"Abogado"},
-  {"id":"5cfbf74cf85c764dd8a5e90b","name":"Explorador"},
-  {"id":"5d188d7923353e73dca2ec74","name":"Burgués"},
-  {"id":"5d0f32eda6b5ad5d006b21e9","name":"Enviado"},
-  {"id":"5d18994523353e73dca2ec7b","name":"Hechicero"},
-  {"id":"5d187f8423353e73dca2ec65","name":"Mujer del río"},
-  {"id":"5d18ba157209656444284f45","name":"Noble"},
-  {"id":"5d18f0caeeb0ed74f060f68a","name":"Perista"},
-  {"id":"5d18f8fdeeb0ed74f060f695","name":"Sacerdote guerrero"},
-  {"id":"5cf98653c611a9288474f5ce","name":"Ingeniero"},
-  {"id":"5ce869e1e0055a4d2822cb35","name":"Cazador"},
-  {"id":"5cadc3ac5ad738101ce25013","name":"Boticario"},
-  {"id":"5ce9bdd6c831083940ff5852","name":"Guardia fluvial"},
-  {"id":"5cea68cc1fe52f242cc2887f","name":"Caballero de caballería"},
-  {"id":"5d0fc3fdff5ffa6a34fd1586","name":"Saqueador de tumbas"},
-  {"id":"5d188c0323353e73dca2ec73","name":"Artista"},
-  {"id":"5d18bb887209656444284f46","name":"Sirviente"},
-  {"id":"5d18c5977209656444284f50","name":"Animador"},
-  {"id":"5d0f2ef7a6b5ad5d006b21e7","name":"Agitador"},
-  {"id":"5d14ff382407427648a7654d","name":"Saqueador de naufragios"},
-  {"id":"5d15230f7562294528084969","name":"Aldeano"},
-  {"id":"5d17f3be6dcd9568649b11e3","name":"Caballero"},
-  {"id":"5d188f4723353e73dca2ec75","name":"Sacerdote"},
-  {"id":"5d18ed3beeb0ed74f060f685","name":"Contrabandista"},
-  {"id":"5ce97f671140dc340416969f","name":"Cazador de brujas"},
-  {"id":"5d06a11bbbde575820bf30a4","name":"Gladiador"},
-  {"id":"5d0fbfecff5ffa6a34fd1582","name":"Barquero"},
-  {"id":"5d0ff18d8332bf4c94ed6ea1","name":"Soldado"},
-  {"id":"5d18b74f7209656444284f42","name":"Cazarratas"},
-  {"id":"5d18be867209656444284f48","name":"Herborista"},
-  {"id":"5d18eee8eeb0ed74f060f688","name":"Estibador"},
-  {"id":"5d0fcbc3ff5ffa6a34fd158d","name":"Guardia"},
-  {"id":"5d15017d2407427648a7654f","name":"Guardacaminos"},
-  {"id":"5d1526ca756229452808496c","name":"Guardabosques"},
-  {"id":"5d17ef976dcd9568649b11df","name":"Práctico"},
-  {"id":"5d17f0cd6dcd9568649b11e0","name":"Alcahuete"},
-  {"id":"5d1872ef23353e73dca2ec58","name":"Espadachín"},
-  {"id":"5d18859523353e73dca2ec69","name":"Buhonero"},
-  {"id":"5d18f2deeeb0ed74f060f68e","name":"Extorsionador"},
-  {"id":"5d18c1a17209656444284f4e","name":"Místico"},
-  {"id":"5d18f716eeb0ed74f060f694","name":"Matador"},
-  {"id":"5d0fb3427cdabd5a64f9b77c","name":"Cazarrecompensas"},
-  {"id":"5d18774b23353e73dca2ec5b","name":"Charlatán"},
-  {"id":"637166180c40139be515b00a","name":"Ghost Strider"},
-  {"id":"63716b040c40139be515b00b","name":"Fieldwarden"},
-  {"id":"63716fc00c40139be515b00e","name":"Karak Ranger"},
-  {"id":"637173850c40139be515b010","name":"Badger Rider"},
-  {"id":"63b5d1ebd059011ad48a8646","name":"Arquero"},
-  {"id":"63b5d6fc841671a97ecfb410","name":"Mandoble"},
-  {"id":"63b6068fd059011ad48a864e","name":"Alabardero"},
-  {"id":"63b609a3d059011ad48a8650","name":"Arcabucero"},
-  {"id":"63b750b9d059011ad48a8663","name":"Artillero"},
-  {"id":"63b89b9bd059011ad48a867a","name":"Seguidor del campamento"},
-  {"id":"63b8a512d059011ad48a867f","name":"Cartógrafo"},
-  {"id":"63b8aa93d059011ad48a8681","name":"Mercenario"},
-  {"id":"63b98138a3311c4aae1e98f7","name":"Caballero del Sol Ardiente"},
-  {"id":"63b9c8bd65b8644b8e8ca68c","name":"Caballero del Lobo Blanco"},
-  {"id":"63b9cba66b8788597fb6de11","name":"Caballero Pantera"},
-  {"id":"63b9f09c4a012bd3a878aa4a","name":"Caballería ligera"},
-  {"id":"63bad6ca4a012bd3a878aa4e","name":"Especialista en asedios"},
-  {"id":"63badf984a012bd3a878aa51","name":"Piquero"},
-  {"id":"63baedee4a012bd3a878aa56","name":"Sacerdote guerrero de Myrmidia"},
-  {"id":"63e5764cbba799094ae641b4","name":"Alguacil menor"},
-  {"id":"63e57addbba799094ae641b5","name":"Alquimista mundano (Humano)"},
-  {"id":"63e57ba1a88313c12cb0aa5d","name":"Alquimista mundano (Enano, Mediano)"},
-  {"id":"63e57e0fbba799094ae641b7","name":"Magister Vigilant"},
-  {"id":"63e57fd1bba799094ae641b8","name":"Agorero"},
-  {"id":"63e6c3ec566464f71c3fb23d","name":"Hierofante"},
-  {"id":"63e6c62c566464f71c3fb23e","name":"Alquimista"},
-  {"id":"63e6d14d566464f71c3fb24a","name":"Druida"},
-  {"id":"63e6d379566464f71c3fb24b","name":"Astrómante"},
-  {"id":"63e8b7875bf3063683c1610d","name":"Shadowmancer"},
-  {"id":"63e8f2885bf3063683c1610f","name":"Espiritista"},
-  {"id":"63e8f4d65bf3063683c16111","name":"Piromante"},
-  {"id":"63e8f8ad5bf3063683c16112","name":"Chamán"},
-  {"id":"63eeb120c24e72a9f05a00b8","name":"Maneater"},
-  {"id":"63eeb617c24e72a9f05a00b9","name":"Pastor de Rhinox"},
-  {"id":"63eeb823c24e72a9f05a00ba","name":"Carnicero Ogro"},
-  {"id":"640495bae64c81ef6236884f","name":"Sacerdote de Handrich"},
-  {"id":"640498920e60990d0fd50d92","name":"Sacerdote de Solkan"},
-  {"id":"6404a2b1e64c81ef62368850","name":"Sacerdotisas de Rhya"},
-  {"id":"6443c3621474dc011058d113","name":"Wolf Kin"},
-  {"id":"6443e5e1299189654234bd06","name":"Owler"},
-  {"id":"6443fd77299189654234bd0b","name":"Buscador de playas"},
-  {"id":"6443fe7b299189654234bd0c","name":"Cantante de barco"},
-  {"id":"64441482299189654234bd15","name":"Práctico (Mar)"},
-  {"id":"64442b02299189654234bd17","name":"Oficial"},
-  {"id":"64444c63299189654234bd29","name":"Marinero"},
-  {"id":"64444e95299189654234bd2b","name":"Marinero-sacerdote de Manann"},
-  {"id":"6444566b299189654234bd31","name":"Artillero de barco"},
-  {"id":"644456c1299189654234bd35","name":"Artillero de barco (Alto Elfo)"},
-  {"id":"6444ebc7299189654234bd63","name":"Saqueador de naufragios (Mar)"},
-  {"id":"6444f1a7299189654234bd66","name":"Sacerdotes de Stromfel"},
-  {"id":"64e3cd1049960d0001be47e9","name":"Intérprete"},
-  {"id":"64e3cf7049960d0001be47ee","name":"Oráculo"},
-  {"id":"64e3d57a49960d0001be47ef","name":"Superviviente"},
-  {"id":"64e3d77849960d0001be47f0","name":"Explorador de caminos"},
-  {"id":"64ecab3349960d0001e67a84","name":"Mago del Culto de Tzeentch"},
-  {"id":"64f4d0a149960d00010ac369","name":"Guerrero de Tzeentch"},
-  {"id":"651b294349960d00010e7ec1","name":"Irrompibles"},
-  {"id":"651eb03149960d00017c94f0","name":"Bruja rural - Veterinaria"},
-  {"id":"6722a47349960d000187f1d7","name":"Ingeniero Enano - Ingeniero Gremial"},
-  {"id":"6722a5de49960d000187f1d9","name":"Ingeniero Enano - Ingeniero Proscrito"},
-  {"id":"6722a6d849960d000187f1da","name":"Ingeniero Enano - Piloto del Cielo"},
-  {"id":"6722a7a449960d000187f1db","name":"Artillero Enano - Ingeniero Gremial"},
-  {"id":"6722a87049960d000187f1dc","name":"Artillero Enano - Ingeniero Proscrito"},
-  {"id":"6722a9ec49960d000187f1dd","name":"Abogado Enano - Recaudador"},
-  {"id":"6722ab4549960d000187f1df","name":"Abogado Enano - Maestro de Agravios"},
-  {"id":"672550ac49960d00013b8a6f","name":"Artesano Enano"},
-  {"id":"6725526249960d00013b8a70","name":"Minero Enano - Minero de Karak"},
-  {"id":"672553a649960d00013b8a71","name":"Minero Enano - Buscavetas"},
-  {"id":"672554d149960d00013b8a73","name":"Mensajero Enano"},
-  {"id":"6725f15549960d00019d2e8d","name":"Matador - Hermano de Grimnir"},
-  {"id":"6725f33249960d00019d2e90","name":"Matador - Buscador del Destino"},
-  {"id":"6725f3d649960d00019d2e91","name":"Matador - Endechador de Guerra"},
-  {"id":"6725f49749960d00019d2e92","name":"Soldado Enano - Hachazo"},
-  {"id":"6725f52a49960d00019d2e93","name":"Soldado Enano - Ballestero"},
-  {"id":"6725f5e049960d00019d2e94","name":"Soldado Enano - Tronador"},
-  {"id":"6725f71649960d00019d2e95","name":"Arcabucero Enano - Tronador"},
-  {"id":"6726806a49960d00011f3259","name":"Cervecero"},
-  {"id":"6727d15849960d00013447af","name":"Sacerdote del Destino"},
-  {"id":"6727d5c449960d00013447b4","name":"Sacerdote de la Forja"},
-  {"id":"6728048a49960d00013b5c49","name":"Sacerdote del Hogar"},
-  {"id":"672aa1cd49960d000118ac4a","name":"Martillero"},
-  {"id":"672aa47149960d000118ac4d","name":"Irrompible"},
-  {"id":"672b3e8049960d00011c7871","name":"Karak Ranger - v2"},
-  {"id":"672b41c049960d00011c7873","name":"Escriba de Runas"},
-  {"id":"672b484149960d00010a3d32","name":"Herrero de Runas"},
-  {"id":"672b491449960d00010a3d33","name":"Thane"},
-  {"id":"6771867c49960d0001c9556d","name":"Sacerdote-ladrón"},
-  {"id":"6771869e49960d0001c9556e","name":"Sacerdote de Ranald"},
-  {"id":"67718d7449960d0001c95572","name":"Sacerdote-jugador"},
-  {"id":"6771902c49960d0001c95574","name":"Sacerdote-embaucador"},
-  {"id":"6771b04a49960d00019506cb","name":"Sacerdote-libertador"},
-  {"id":"6771b50f49960d00019506d1","name":"Falsificador"},
-  {"id":"6771b7b549960d00019506d2","name":"Sacerdote-explorador"},
-  {"id":"6771ba6949960d00019506d4","name":"Arriero"},
-  {"id":"677254ff49960d00012259ca","name":"Guardabosques de caza"},
-  {"id":"677257f149960d00012259cc","name":"Cazador furtivo"},
-  {"id":"67f0d50b49960d0001cd2527","name":"Artesano Alto Elfo"},
-  {"id":"67f0d6fd49960d0001cd2528","name":"Artillero Alto Elfo"},
-  {"id":"67f0d8d249960d0001cd252a","name":"Caballero de caballería Alto Elfo"},
-  {"id":"67f0d9c149960d0001cd252b","name":"Caballería ligera Alto Elfo"},
-  {"id":"67f3fc9749960d00015a0149","name":"Gladiador Alto Elfo"},
-  {"id":"67f4de5649960d0001cbdc06","name":"Mercader"},
-  {"id":"67f4dedf49960d0001cbdc07","name":"Animador Alto Elfo"},
-  {"id":"67f5476549960d0001cbdc0d","name":"Marinero Alto Elfo"},
-  {"id":"67f54f9f49960d0001cbdc15","name":"Guardia marina"},
-  {"id":"67f65b7149960d0001cbdc29","name":"Maestro de la espada"},
-  {"id":"67f6610649960d0001cbdc2c","name":"Guerrero de las Sombras"},
-  {"id":"67f6652249960d0001cbdc30","name":"Mercader aventurero"},
-  {"id":"67f6891749960d0001cbdc36","name":"Esteticista"},
-  {"id":"6801622749960d0001615c71","name":"Mago"},
-  {"id":"68016a9249960d0001615c73","name":"Sacerdote-herrero de Vaul"},
-  {"id":"68016cd549960d0001615c74","name":"Tejedor de Tormentas"},
-  {"id":"68016e0549960d0001615c75","name":"Archimago de Hoeth"}
+  {
+    "id": "5ce1c0d284577f3a58e9b5de",
+    "name": "Mercader",
+    "description": "Astuto y hábil para la aritmética, compras barato para vender caro, ganando más dinero del que la mayoría de gente verá jamás.\n\nLa mayoría de mercaderes comercian con mercancías simples como alcohol, textiles, artesanía en madera y alfarería. Para los ambiciosos, los objetos raros y exóticos como el gromril enano o las especias orientales arrojan mayores beneficios, pero exigen arriesgarse por rutas de transporte más largas y requieren buenos contactos en el extranjero. Los mercaderes no pueden vender en la mayoría de poblaciones sin la aprobación (previo pago) de un Gremio de Mercaderes, poderosas instituciones que rivalizan en influencia política con las cortes de los nobles. El comercio local lo dirigen comerciantes que mueven mercancías entre los poblados de las zonas rurales y las poblaciones más cercanas.\n\nLos comerciantes pueden ingresar en los gremios como aprendices a las órdenes de los maestros mercaderes, en calidad de socios comerciales menores. Los poderosos príncipes mercaderes que poseen almacenes y oficinas comerciales en múltiples ciudades disfrutan del mismo estatus que los nobles menores. Además del comercio, algunos mercaderes también se diversifican en banca, prestamismo e inversiones.",
+    "page": "p. 67",
+    "levelNames": [
+      "Comerciante",
+      "Mercader",
+      "Maestro mercader",
+      "Príncipe mercader"
+    ],
+    "levelItems": [
+      "ábaco, 3d10 chelines de plata, lona de tela, mula y carreta",
+      "bote fluvial o 2 carromatos, licencia del gremio, 20 coronas de oro",
+      "almacén, casa en la ciudad con sirvientes, 100 coronas de oro",
+      "2 barcos fluviales o bien 2 almacenes, 4 carretas, casa grande en la ciudad, 1.000 coronas de oro, ropas de calidad"
+    ]
+  },
+  {
+    "id": "5d06832548a38f3b4c12ef5d",
+    "name": "Forajido",
+    "description": "Abusas de los viajeros, exigiendo peaje a los vulnerables y a los ignorantes.\n\nLos forajidos recorren los caminos del Viejo Mundo en busca de viajeros vulnerables y de caravanas mercantiles. Llevan vidas peligrosas y a menudo miserables. Muchos no se ven a sí mismos como delincuentes, sino como miembros de grupos oprimidos intentando vivir su vida libres de restricciones. Muchos elfos silvanos forajidos encajan en esta descripción, resistiendo a los humanos que proliferan en los linderos de los bosques, más dispuestos que otros de su especie a llevar a cabo acciones drásticas. Los forajidos particularmente espabilados y brutales pueden formar bandas, uniendo incluso varias de ellas bajo un solo estandarte. Estos reyes de los bandidos son temidos y vilipendiados tanto por los nobles como por los campesinos. Aunque pocos forajidos discriminan a la hora de elegir sus presas, algunos afirman proteger a la gente del común. Estos fariseos centran sus actividades delictivas en los nobles avariciosos y, a cambio, los lugareños les pueden proporcionar comida, información y cobijo seguro.",
+    "page": "p. 96",
+    "levelNames": [
+      "Bandolero",
+      "Forajido",
+      "Jefe de forajidos",
+      "Rey de los bandidos"
+    ],
+    "levelItems": [
+      "arma de mano, chaleco de cuero, saco de dormir, yesquero",
+      "arco con 10 flechas, escudo, tienda de campaña",
+      "banda de forajidos, caballo de monta con silla y arreos, camisote de malla con mangas, casco",
+      "‘feudo’ de jefes de forajidos, guarida"
+    ]
+  },
+  {
+    "id": "5d188a2723353e73dca2ec70",
+    "name": "Adivino",
+    "description": "Sabio y reservado, guías a tu comunidad utilizando antigua magia transmitida durante generaciones.\n\nLos cazadores de brujas utilizan el término ‘adivino’ para cualquier hechicero ilegal, pero esto no siempre fue así. Antaño, los adivinos eran miembros respetables de las comunidades rurales, que practicaban una magia más antigua que los propios bosques. Pero décadas de persecución desde que se fundaron los Colegios de Magia han dejado a los pocos adivinos supervivientes dispersos y quebrantados. Se ocultan en los rincones más tranquilos del Viejo Mundo, donde sus humeantes cabañas y sus desvencijadas chabolas se alzan a caballo entre la civilización y los yermos sin sendas. La mayoría de adivinos son solitarios para protegerse de los extraños inquisitivos, pero a menudo los lugareños saben de sus talentos. Su conocimiento acerca de cómo protegerse del mal suele quedar en secreto, pero sus conocimientos sobre hierbas, su ayuda en partos y sus artes curativas son rápidamente buscados en tiempo de necesidad.",
+    "page": "p. 69",
+    "levelNames": [
+      "Aprendiz de adivino",
+      "Adivino",
+      "Maestro adivino",
+      "Sabio adivino"
+    ],
+    "levelItems": [
+      "1d10 amuletos de buena suerte, bastón, mochila",
+      "contravenenos, emplasto curativo, herramientas del oficio (herbolario)",
+      "aprendiz, cabaña aislada",
+      "capa y guirnalda ceremoniales, surtido de calaveras de animales"
+    ],
+    "aliases": [
+      "Bruja rural"
+    ]
+  },
+  {
+    "id": "5d153e67a5ec9b6f484a2ef2",
+    "name": "Vigilante",
+    "description": "Mantienes la paz y mantienes a raya al populacho para que tu población no caiga en la anarquía.\n\nLos vigilantes están a sueldo de las autoridades locales para patrullar las calles de todo el Imperio. La mayoría hace poco más que mantener la paz y pocos de ellos conocen las leyes por cuyo cumplimiento se supone que deben velar. La corrupción impera y muchos vigilantes se alistan meramente para disponer de autoridad con la que hacer daño a la gente o para apoyar a bandas criminales locales. Algunos pueden triplicar su salario simplemente haciendo la vista gorda.\n\nSólo unas pocas poblaciones y ciudades tienen vigilantes profesionales a quienes se paga para entender y hacer cumplir la ley; en su lugar, la Paz del Emperador la suele mantener el Ejército Estatal local, que defiende los muros, protege las puertas y patrulla por las calles de acuerdo con las instrucciones de sus superiores.",
+    "page": "p. 68",
+    "levelNames": [
+      "Recluta de la guardia",
+      "Vigilante",
+      "Sargento de la guardia",
+      "Capitán de la guardia"
+    ],
+    "levelItems": [
+      "arma de mano, chaqueta de cuero, uniforme",
+      "aceite para lámpara, insignia de cobre, linterna y pértiga",
+      "coraza, símbolo de su rango, yelmo",
+      "arma de mano de calidad, caballo de monta con silla de montar y arreos, símbolo de su rango de calidad, sombrero de calidad"
+    ],
+    "aliases": [
+      "Guardia"
+    ]
+  },
+  {
+    "id": "5ce8248fb51ee94b1c1dd828",
+    "name": "Duelista",
+    "description": "Tu espada es un instrumento de justicia, vinculado por una larga tradición y empleado con precisión letal.\n\nLos duelistas luchan por cuenta de otros (arreglando asuntos de honor entre organizaciones o individuos) o como sustitutos para la ley, representando al acusado o al acusador en los juicios por combate. Para algunos duelistas el acto de la lucha es recompensa suficiente para los considerables riesgos a los que se enfrentan. El entrenamiento es peligroso, y deja a algunos aprendices tullidos o desfigurados de por vida. Quienes viven lo suficiente como para aprender de sus errores pueden aspirar a la fama de un maestro de la espada, enseñando sus técnicas a alumnos ansiosos. Los campeones judiciales se enfrentan en duelos por cuenta de gobiernos y de nobles y sus espadas pueden determinar el destino de naciones enteras. Algunos duelistas modernos, especialmente alumnos exaltados de Altdorf, prefieren las pistolas. Las generaciones precedentes ven este comportamiento como deshonroso y temerario.",
+    "page": "p. 79",
+    "levelNames": [
+      "Esgrimista",
+      "Duelista",
+      "Maestro duelista",
+      "Campeón judicial"
+    ],
+    "levelItems": [
+      "arma básica o espada ropera, bandolera conteniendo ropa y 1d10 vendas",
+      "daga de guardamano o rompeespadas, pistola con pólvora y munición",
+      "espada ropera de calidad, arma de mano, padrino de confianza, 2 espadas de entrenamiento de madera",
+      "2 armas de calidad"
+    ]
+  },
+  {
+    "id": "5ce9e3fb0573c70904e29443",
+    "name": "Ladrón",
+    "description": "Robas a los demás para llenarte los bolsillos, y eres bastante bueno en ello.\n\nLos ladrones roban todo tipo de riquezas y objetos valiosos de sus semejantes. Desde los más humildes salteadores de caminos hasta los rateros más astutos, pensar en un día de trabajo honesto a cambio de un salario respetable es poco más que un mal chiste. Los ladrones a menudo se organizan en bandas, junto con charlatanes, pandilleros y peristas para promover el beneficio mutuo. Se sabe que ha habido amargos agravios entre este tipo de organizaciones ilícitas que han durado años o incluso décadas. Los ladrones de más baja estofa toman como objetivo a los individuos, vaciando bolsillos o atracando a sus víctimas en callejones infestados de ratas. Los rateros evitan toda confrontación entrando sigilosamente en negocios y viviendas, llevándose los objetos de valor que puedan transportar. Los ladrones más ambiciosos estudian a sus objetivos durante días o semanas, llegando incluso a infiltrarse en las ubicaciones de los propios objetivos para conseguir una idea más precisa de la configuración del terreno. Trabajando con otros rateros profesionales, expertos de este calibre pueden organizar robos en los que sus colegas menores tan sólo pueden soñar.",
+    "page": "p. 97",
+    "levelNames": [
+      "Merodeador",
+      "Ladrón",
+      "Maestro ladrón",
+      "Ratero"
+    ],
+    "levelItems": [
+      "chaleco de cuero, palanqueta, saco",
+      "herramientas del oficio (ladrón), soga",
+      "pistola-ballesta con 10 virotes",
+      "garfio de escalada, máscara o antifaces, ropas oscuras"
+    ]
+  },
+  {
+    "id": "5cec547b0e6e5834986ea456",
+    "name": "Espía",
+    "description": "Eres los ojos y los oídos de otro, exponiendo secretos y divulgando mentiras.\n\nLos espías son individuos valientes (o temerarios) que reúnen en secreto información para sus clientes. Un espía bien colocado es un activo para quien busca conocer las actividades de un oponente. Muchos tardan meses, e incluso años, en cultivar una identidad poco notable, con vínculos a uno o más grupos o individuos. Sus acciones son arriesgadas. Si se les captura, a los espías raramente se les ejecuta rápidamente, sino que a menudo se les tortura mucho tiempo. Muchos informadores se ven obligados a espiar mediante el chantaje u otras amenazas. Un espía hábil se gana bien la vida, pero salirse de semejante actividad puede resultar más peligroso que la propia actividad. Dado que los espías evitan llamar la atención de forma indebida, no se les suele conocer por su reputación a menos que dicha reputación sea tan anónima como ellos.",
+    "page": "p. 81",
+    "levelNames": [
+      "Informador",
+      "Espía",
+      "Agente",
+      "Maestro de espías"
+    ],
+    "levelItems": [
+      "bandolera conteniendo 2 tipos diferentes de ropas y capa con capucha, carboncillo",
+      "arma de mano, círculo de informadores, equipo para disfraces, informador, telescopio",
+      "cálamo y tinta, círculo de espías e informadores, libro (criptografía), palomar",
+      "despacho y personal, gran círculo de agentes, espías e informadores"
+    ]
+  },
+  {
+    "id": "5d17eaf76dcd9568649b11d9",
+    "name": "Mensajero",
+    "description": "Rápido y de pies seguros, nada impide que entregues tus mensajes a tiempo.\n\nCuando el servicio postal es inseguro o demasiado lento, la gente envía un mensajero. Diversas compañías de mensajeros proporcionan servicios exprés, compitiendo para demostrar que son los más rápidos y los más seguros. La mayoría de mensajeros se toma muy en serio sus deberes, protegiendo sus paquetes con su vida. Algunas compañías de mensajeros tienen acuerdos con casas de postas que permiten a sus mensajeros intercambiar caballos cansados por caballos frescos para mejorar la velocidad de las entregas.\n\nPara llevar mensajes urgentes en las ciudades se utiliza a los corredores. Muchos asentamientos de buen tamaño llevan a cabo competiciones para celebrar quién es el más rápido, y los ganadores obtienen premios y contratos de trabajo muy lucrativos. También se puede encontrar mensajeros trabajando para los militares, las casas nobles, las grandes casas mercantiles y las bandas de delincuentes que buscan mantener su anonimato.",
+    "page": "p. 115",
+    "levelNames": [
+      "Corredor",
+      "Mensajero",
+      "Correo",
+      "Capitán de correos"
+    ],
+    "levelItems": [
+      "estuche para pergaminos",
+      "arma de mano, caballo de monta con silla y arreos, chaqueta de cuero",
+      "alforjas, escudo, mochila",
+      "camisote de malla, correos, material de escritura"
+    ]
+  },
+  {
+    "id": "5cfabaed6cae6e5698164c4b",
+    "name": "Investigador",
+    "description": "Perceptivo y suspicaz, sondeas profundamente el corazón de cualquier delito, y encuentras respuestas.\n\nLa mayoría de investigadores persiguen casos que tienen que ver con propiedades robadas, personas desaparecidas o asesinatos, aunque algunos investigan relatos para los emergentes boletines, o incluso chantajean a sospechosos de delitos para no delatarles. Las técnicas de investigación incluyen seguir huellas de pisadas, llevar a cabo contrainterrogatorios, razonamientos deductivos y (si es necesario) allanamiento de moradas. Si bien los investigadores seglares operan al borde de la ley o para una institución como la guardia de una casa mercantil, los investigadores religiosos (los más comunes son los que sirven a Sigmar y Verena) siguen códigos éticos más estrictos.\n\nAlgunos investigadores expertos cultivan un aire de sofisticación y de indiferencia para mejorar su credibilidad. Algunos investigadores maestros a menudo se presentan como ‘especialistas en observación’ y poseedores de habilidades que afirman que no se pueden aprender. Hace falta una autopromoción considerable para convertirse en uno de los famosos detectives que reciben ofertas de trabajo de todo el Viejo Mundo.",
+    "page": "p. 65",
+    "levelNames": [
+      "Sabueso",
+      "Investigador",
+      "Maestro investigador",
+      "Detective"
+    ],
+    "levelItems": [
+      "aceite de lámpara, diario, linterna, pluma y tinta",
+      "arma de mano, chaqueta de cuero, ganzúa, lupa",
+      "ayudante, despacho",
+      "catalejo, red de informadores"
+    ]
+  },
+  {
+    "id": "5d14fbdb2407427648a7654c",
+    "name": "Brujo",
+    "description": "Terco y ambicioso, aspiras a dominar la magia sin una licencia oficialmente sancionada que te ampare.\n\nTodo aquel que disponga del raro talento de hacer magia deberá, por ley, ser entrenado por los magisters del Colegio de Magia. No todo el mundo acepta semejante destino; algunos ocultan sus poderes o huyen. A estas personas se les denomina brujos. Se arriesgan a la locura y a la condenación al arder la magia a través de ellos sin una tutela correcta, y raramente entienden la naturaleza de las fuerzas con las que se aventuran. Otros abrazan por completo sus incipientes poderes, aceptando los riesgos. Hay muchas variedades de brujos, y el talento de hacer magia tiene pocos favoritos. Algunos son figuras benignas que simplemente buscan la libertad. Otros son nobles que rehúsan aceptar que son brujos, puesto que hacerlo representa ser desheredado. Y hay todavía otros que se aterran al descubrir en qué se han convertido, y por lo tanto huyen. Sea cual sea el caso, pocos admiten lo que son, puesto que todos ellos se arriesgan a ser quemados vivos debido a un exceso de celo por parte de los sigmaritas.",
+    "page": "p. 93",
+    "levelNames": [
+      "Maldecidor",
+      "Brujo",
+      "Fatídico",
+      "Nigromante"
+    ],
+    "levelItems": [
+      "agujas, muñeca, tiza, velas",
+      "bastón, herramientas del oficio (herbolario), saco, selección de hierbas",
+      "amuleto de la suerte, capa con varios bolsillos, mochila",
+      "calavera, ropajes"
+    ],
+    "aliases": [
+      "Bruja"
+    ]
+  },
+  {
+    "id": "5d16ad5c9ae1c87a18017579",
+    "name": "Alguacil",
+    "description": "Eres un funcionario que tiene la confianza de los gobernantes locales para que administre sus tierras de forma eficaz y firme.\n\nLos nobles confían a los alguaciles la recaudación de impuestos en sus tierras. Algunos son respetados y honorables, y forman parte de la multitud que acude cada semana al templo de Sigmar. Otros son unos matones, a quienes les encanta recalcar mediante amenazas y violencia los derechos de su señor sobre su propiedad y sus posesiones. Los alguaciles con muchos años de servicio a menudo se convierten en servidores de confianza de la familia noble local y disfrutan de considerables prerrogativas. Los comisarios tienen un alcance mayor y mayores responsabilidades. Mantienen el orden y cuidan de los límites de las tierras de su señor, resolviendo disputas con las haciendas limítrofes.\n\nAlgunos magistrados son miembros laicos del culto de Verena, buscando orientación y sabiduría de la ciega Justicia en los casos difíciles que les toca juzgar. Sin embargo, la mayor parte de los magistrados provinciales simplemente tienen que arbitrar una serie de disputas mezquinas sobre el ganado y los límites de las tierras de labranza.",
+    "page": "p. 71",
+    "levelNames": [
+      "Recaudador de impuestos",
+      "Alguacil",
+      "Comisario",
+      "Magistrado"
+    ],
+    "levelItems": [
+      "arma de mano, caja fuerte pequeña",
+      "chaqueta de cuero, 3 recaudadores de impuestos",
+      "alguacil, caballo con silla y arreos, coraza",
+      "biblioteca (Derecho), ropa de calidad, sello oficial"
+    ]
+  },
+  {
+    "id": "5d17e63b6dcd9568649b11d5",
+    "name": "Cochero",
+    "description": "Determinado y resistente, conduces con seguridad una diligencia a pesar de los peligros diarios a los que te enfrentas.\n\nPara muchos, la diligencia es la única forma de ir de una población a otra. Los lugares salvajes entre unas y otras bullen de hombres bestia, bandidos y cosas aún peores, pero con tan sólo un tiro de caballos descansados y un trabuco, los valerosos y trabajadores cocheros hacen posibles los viajes. Para evadir aún más el peligro, la mayor parte de las compañías de diligencias persiguen la velocidad de forma implacable, y sus empleados tienen la reputación de ser implacables para con los demás viajeros de las carreteras, sin confiar jamás en nadie. Los cocheros a menudo empiezan como postillones, montando el caballo delantero del tiro, haga viento o llueva. En lugar de transportar pasajeros, algunos cocheros transportan el correo, trabajan como chóferes para nobles, conducen calesas o carromatos de mercancías o los grandes omnibuses de las grandes ciudades, o incluso se convierten en conductores fugados.",
+    "page": "p. 112",
+    "levelNames": [
+      "Postillón",
+      "Cochero",
+      "Maestro de diligencias",
+      "Maestro de la ruta"
+    ],
+    "levelItems": [
+      "abrigo cálido y guantes, látigo",
+      "chaqueta de cuero, cuerno de diligencia, sombrero, trabuco y munición para 10 disparos",
+      "camisote de malla, capa de calidad",
+      "flota de diligencias y caballos, mapas"
+    ]
+  },
+  {
+    "id": "5d0f3b13a6b5ad5d006b21f1",
+    "name": "Minero",
+    "description": "Eres un artesano de la piedra, que lleva a cabo una labor agotadora en las profundidades más oscuras del mundo.\n\nMuchos prospectores se ven tentados por historias acerca de que hay oro en las colinas Skaag, pero la minería de verdad consiste en trabajo duro en las profundidades de túneles oscuros y peligrosos. Hábiles en construir soportes y en tasar vetas de mineral según su valor, los mineros están siempre alerta ante peligros inesperados, desde gases explosivos hasta pieles verdes que excavan túneles, y son notoriamente duros, tanto física como mentalmente. Los prospectores suelen trabajar a comisión, con una licencia para buscar a cambio de compartir los hallazgos con el señor local. La fortuna de algunas casas nobles se basa en las ricas minas que hay en sus tierras, y a menudo los mineros que trabajan en dichos pozos son delincuentes o deudores a quienes se obliga a trabajar para pagar su deuda. Quienes trabajan en las canteras a cielo abierto tienen un trabajo ostensiblemente más seguro que quienes trabajan bajo tierra, pero los accidentes son comunes y existe el peligro omnipresente de un ataque de los hombres bestia procedentes del bosque.",
+    "page": "p. 75",
+    "levelNames": [
+      "Prospector",
+      "Minero",
+      "Maestro minero",
+      "Capataz de mina"
+    ],
+    "levelItems": [
+      "carboncillo, cedazo, mapa tosco, pala",
+      "aceite para lámpara, arma de mano (pico), chaqueta de cuero, lámpara de davrich",
+      "arma grande (pico a dos manos), casco, herramientas del oficio (ingeniero)",
+      "grupo de mineros, material de escritura"
+    ]
+  },
+  {
+    "id": "5d169757339d63247c167c8d",
+    "name": "Físico",
+    "description": "Con un estómago recio y una mano firme, practicas el arte de la medicina, luchando por salvar vidas.\n\nLos físicos estudian los síntomas de los pacientes, y prescriben tanto remedios como intervenciones quirúrgicas. Si bien las artes curativas son antiguas, y muchas derivan de prácticas de los elfos, la ciencia formal de la medicina es relativamente nueva y no se confía en ella por entero. Debido a los problemas del Imperio con la nigromancia y las salvaguardas impuestas por el Culto de Morr, estudiar cadáveres está prohibido, haciendo difícil el aprendizaje de la anatomía. La reputación de la medicina también ha sufrido debido a los charlatanes que venden ‘curas milagrosas’ que no hacen nada o en realidad son dañinas. Los físicos aprenden su profesión en una universidad o trabajando como aprendices de un físico del gremio. La mayor parte de la cirugía barata la llevan a cabo físicos clandestinos conocidos como barberos, cuyo entrenamiento es informal. Los ejércitos estatales siempre necesitan médicos entrenados y con el estómago fuerte. Los físicos más famosos atienden de forma casi exclusiva a los mercaderes ricos y a la nobleza.",
+    "page": "p. 56",
+    "levelNames": [
+      "Aprendiz de físico",
+      "Físico",
+      "Doktor",
+      "Físico de la corte"
+    ],
+    "levelItems": [
+      "poción curativa, vendas",
+      "herramientas del oficio (Medicina), libro (Medicina), licencia del gremio",
+      "aprendiz, taller (medicina)",
+      "atuendo cortesano, carta de nombramiento"
+    ],
+    "aliases": [
+      "Médico"
+    ]
+  },
+  {
+    "id": "5d16a6e69ae1c87a18017577",
+    "name": "Mendigo",
+    "description": "Con mucha calle a tus espaldas, te ganas la vida gracias a la caridad de los demás utilizando la persuasión y el encanto.\n\nLos rumores que corren por el campo de que las calles de Altdorf están ribeteadas de oro son una cruel provocación para sus mendigos. Confían en la generosidad de los extraños y en las migajas recogidas del fango y los detritos de la vida ciudadana, aunque los petimetres amantes de comportarse pretenciosamente se desprenderán alegremente de unos cuantos pfennigs para hacer que se vayan. La ley les proporciona poca protección y la guardia no tiene simpatía alguna por los vagos.\n\nLos pobres a menudo aterrizan en las calles como huérfanos y se pasan toda la vida entrando y saliendo de casas de misericordia. Una vez aprenden las aptitudes básicas de rebuscar y pedir limosna, los mendigos pueden avanzar sus técnicas utilizando disfraces y engaños para provocar la simpatía. Otros pobres no están tan desamparados, sino que simplemente están empleados en algunas de las peores ocupaciones, en el peldaño más bajo de la escala social, como los recogedores de excrementos, los osamenteros y los ropavejeros.",
+    "page": "p. 66",
+    "levelNames": [
+      "Pobre",
+      "Mendigo",
+      "Maestro mendigo",
+      "Rey de los mendigos"
+    ],
+    "levelItems": [
+      "taza, manta de mala calidad",
+      "cuenco, muleta",
+      "escondrijo, material de disfraces, seguidor pobre",
+      "grupo grande de seguidores mendigos, guarida"
+    ]
+  },
+  {
+    "id": "5d18d4dacce7347958f03028",
+    "name": "Flagelante",
+    "description": "¡Cuando ya habías abandonado toda esperanza, tu sufrimiento y la justicia de Sigmar te salvaron!\n\nEl perdón no llega fácilmente, y se consigue a base de lucha, dolor y servicio a la voluntad de Sigmar. Los flagelantes recorren el Imperio, azotándose en penitencia por sus pecados y por los pecados de otros. Están determinados a servir a Sigmar hasta el fin del mundo, algo que creen inminente. De la buena gente se espera que les den la bienvenida, les ayuden y les alimenten, a la vez que rezan con ellos.\n\nLa mayoría de los flagelantes viajan en grandes grupos, guiados por un profeta de la perdición que interpreta la voluntad de Sigmar. Algunos siguen a los ejércitos, azotándose hasta el frenesí al empezar la batalla y luchando sin pensar ni un momento en su propia seguridad. Otros viajan solos, creyendo que la mejor forma de servir a Sigmar es corrigiendo los desafueros hacia los que él les guía.",
+    "page": "p. 113",
+    "levelNames": [
+      "Zelote",
+      "Flagelante",
+      "Penitente",
+      "Profeta de la perdición"
+    ],
+    "levelItems": [
+      "mayal, ropas andrajosas",
+      "honda, pancarta, símbolo religioso",
+      "reliquia religiosa",
+      "libro (religión), seguidores (incluyendo penitentes, flagelantes y zelotes)"
+    ]
+  },
+  {
+    "id": "5d1690d2339d63247c167c85",
+    "name": "Monja",
+    "description": "Estás dedicada al servicio de tu dios, habiendo hecho votos de entrega vitalicia.\n\nLas monjas son miembros de órdenes religiosas, normalmente recluidas en una abadía, convento o monasterio. La mayoría de ellas se levantan antes de que salga el sol para llevar a cabo las plegarias matinales antes de trabajar en los campos, atender a los enfermos o conservar importantes manuscritos. Los votos de peregrinaje hacen que algunas de ellas recorran el Imperio, mientras que otras prestan juramento de servicio a la comunidad, moviéndose entre la gente y atendiendo a sus necesidades espirituales. La gente del Imperio también suele catalogar como ‘monjas’ o ‘monjes’ a los ermitaños y a quienes atienden los santuarios. Muchas monjas aprenden oficios valiosos como el de vinatera, cervecera o calígrafa. Las abadesas utilizan estas actividades para atraer donativos y patrocinio por parte de la nobleza local. Los líderes de Ordenes particularmente grandes o marciales pueden gozar de una influencia significativa tanto en su propio culto como entre la clase gobernante de una provincia. Para más acerca de la religión y las diferentes Órdenes, consulta el Capítulo 7: Religión y creencias.",
+    "page": "p. 59",
+    "levelNames": [
+      "Novicia",
+      "Monja",
+      "Abadesa",
+      "Priora general"
+    ],
+    "levelItems": [
+      "ropajes, símbolo religioso",
+      "herramientas del oficio (cualquiera), libro (religión), reliquia religiosa",
+      "abadía, biblioteca (Teología)",
+      "orden religiosa"
+    ]
+  },
+  {
+    "id": "5d16a8ad9ae1c87a18017578",
+    "name": "Asesor",
+    "description": "Sabio y bien informado, proporcionas guía y consejo para que tu patrón prospere.\n\nLos asesores ayudan con sus consejos a quienes sirven. Bien versados en las condiciones sociales y políticas del dominio de su patrón, tienen acceso a información confidencial y delicada. Si bien muchos asesores nacen ya en su cargo, otros buscan activamente el patrocinio de los nobles, como vía a la riqueza y el poder. Algunos jóvenes de la realeza eligen a amigos suyos de la infancia o de la universidad como su primer asistente, confiando en que ellos les dirán lo que nadie osaría decirles.\n\nLargos años en la corte o al servicio de un noble menor sientan las bases que llevan a las alturas mayores de su carrera. Muchos asesores no sirven a la nobleza, sino que prestan sus extensas habilidades a delincuentes, señores de la guerra, mercaderes, cultos o gremios.",
+    "page": "p. 78",
+    "levelNames": [
+      "Asistente",
+      "Asesor",
+      "Consejero",
+      "Canciller"
+    ],
+    "levelItems": [
+      "material de escritura",
+      "librea",
+      "ayuda de campo, ropa de calidad",
+      "caballo de monta con silla y arreos, equipo de asesores y asistentes, ropajes cortesanos de calidad"
+    ]
+  },
+  {
+    "id": "5d1892a323353e73dca2ec78",
+    "name": "Erudito",
+    "description": "Dedicas tu vida a la persecución y el estudio del conocimiento, dondequiera que ello te lleva.\n\nLos eruditos suelen estudiar en una de las instituciones de enseñanza del Viejo Mundo, la más importante de las cuales es la Universidad de Altdorf. La mayoría se especializan en uno o dos temas, y muchos aprenden lo suficiente como para que su carrera les sea útil, o les dé algo de que hablar en las cenas de gala. Los eruditos más pobres trabajan como escribanos, leyendo y escribiendo notas para otros, puesto que la mayor parte de los habitantes del Imperio son analfabetos. Otros se convierten en tutores, que educan a los ricos.\n\nA los más dotados se les invita a ingresar en una universidad, donde profesores de renombre dictan clases populares a centenares de alumnos. Es poco probable que los enanos y los altos elfos consigan empleo en una institución Imperial, pero pueden dar la vuelta al Imperio en busca de conocimientos esotéricos.",
+    "page": "p. 55",
+    "levelNames": [
+      "Alumno",
+      "Erudito",
+      "Miembro",
+      "Profesor"
+    ],
+    "levelItems": [
+      "alcohol, libro, opiniones, material de escritura",
+      "acceso a una biblioteca, grado académico",
+      "birrete, ropajes",
+      "estudio"
+    ]
+  },
+  {
+    "id": "5d06733848a38f3b4c12ef59",
+    "name": "Marino",
+    "description": "La vida en el océano te llama, aunque muchos marinos reiklandeses nunca llegan a ver el mar.\n\nLos marinos recorren alta mar en la Marina Imperial o por cuenta de una de las casas mercantiles. Reikland puede no tener costa, pero el río Reik desde las Tierras Desoladas hasta Altdorf tiene bastantes millas de ancho y está lleno de navíos de gran calado. La Primera Flota Imperial que patrulla estas aguas raramente sale a mar abierto, puesto que las tasas aplicadas para que un navío de guerra atraviese Marienburgo son exorbitantes.\n\nLos marinos siempre pueden encontrar trabajo, ya sea como personal de cabina en un buque de guerra imperial o en la tripulación de un pequeño balandro de comercio. Algunos marinos viajan por el mundo trabajando para pagarse el pasaje. El Reik también alberga muchas ‘misiones’, edificios proporcionados por la Marina Imperial para su personal, gran parte del cual consiste en marinos.",
+    "page": "p. 105",
+    "levelNames": [
+      "Marinero de tierra",
+      "Marino",
+      "Contramaestre",
+      "Capitán de navío"
+    ],
+    "levelItems": [
+      "cepillo, cubo, fregona",
+      "arma de mano (bichero), chaleco de cuero",
+      "herramientas del oficio (carpintero)",
+      "cartas de navegación, catalejo, sextante, velero con su tripulación"
+    ],
+    "aliases": [
+      "Marinero"
+    ]
+  },
+  {
+    "id": "5d189ff123353e73dca2ec81",
+    "name": "Artesano",
+    "description": "Un artesano hábil, que se enorgullece de su trabajo, creando productos para su venta y por encargo.\n\nLos artesanos fabrican objetos, que van desde las necesidades de diario que venden los panaderos y los tenderos, hasta las armas y los bajeles fluviales creados por los armeros y los carpinteros de navío. Las poblaciones grandes y las ciudades del Imperio tienen gremios para proteger de los estafadores a los artesanos locales, puesto que todo el sustento del artesano se puede ver comprometido si competidores poco hábiles empiezan a vender mercancía barata y de baja calidad. Los artesanos que pertenecen a un gremio observan estrictos estándares de calidad, quienes no los alcanzan son excluidos del mismo y se les prohíbe ejercer su oficio localmente.\n\nLos artesanos trabajan en todos los niveles de la sociedad, no tan sólo fabricando objetos sino también reparándolos. Los emplean las armadas para llevar a cabo el mantenimiento de sus navíos, los ejércitos para gestionar sus máquinas de guerra y de asedio y las casas mercantiles de todos los tamaños para transformar materias primas en mercancías vendibles.",
+    "page": "p. 62",
+    "levelNames": [
+      "Aprendiz de artesano",
+      "Artesano",
+      "Maestro artesano",
+      "Maestro del gremio"
+    ],
+    "levelItems": [
+      "jubón de cuero, tiza, 1d10 trapos",
+      "herramientas del oficio, licencia del gremio",
+      "aprendiz, taller",
+      "gremio, ropas de calidad"
+    ]
+  },
+  {
+    "id": "5d0eb32ac773f26d50fcc95c",
+    "name": "Abogado",
+    "description": "Navegas por los traicioneros sistemas legales, defendiendo a tus clientes y acusando a los culpables.\n\nLos abogados proporcionan consejo legal, interpretan la ley y discuten ante las cortes de justicia por cuenta de sus clientes. A menudo son especialistas en las leyes de la provincia en la que practican o en la ley eclesiástica. La mayor parte están educados en la Universidad y, por lo tanto, son ricos y están bien conectados aunque a veces se acepta como aprendices a individuos de baja cuna, pero de gran potencial. Los abogados de los cultos aprenden de sus venerables pares, y los que tienen mejor reputación son los entrenados por los Cultos de Verena y de Sigmar. Algunos abogados son contratados como mediadores, resolviendo disputas informales fuera de los caros tribunales, una práctica grata para los halflings. Otros trabajan para bandas de delincuentes, explotando lagunas en la legislación para liberar a sus siempre culpables clientes. En el extremo superior de la sociedad, los juristas son los únicos a quienes se permite dirigirse a los tribunales superiores de apelación de las ciudades-estado, cobrando precios exorbitantes por sus servicios.",
+    "page": "p. 53",
+    "levelNames": [
+      "Alumno de abogacía",
+      "Abogado",
+      "Jurista",
+      "Juez"
+    ],
+    "levelItems": [
+      "libro (Derecho), lupa",
+      "licencia del gremio, material de escritura, ropa de cortesano",
+      "ayudante (alumno o sirviente), oficina",
+      "martillo, peluca ostentosa"
+    ]
+  },
+  {
+    "id": "5cfbf74cf85c764dd8a5e90b",
+    "name": "Explorador",
+    "description": "Intrépido y lleno de recursos, guías a los demás a través de las peligrosas tierras salvajes del Viejo Mundo.\n\nEntre un populacho analfabeto para el que los mapas son cosas raras, el conocimiento local puede representar la diferencia entre la vida y la muerte para unos viajeros. Los exploradores son expertos en encontrar caminos seguros a través de las zonas aisladas y las carreteras fangosas del Imperio. Los guías locales acompañan a sus clientes, previniéndoles de los peligros a los que se acercan, compartiendo cotilleos de la zona o mostrando los mejores lugares para forrajear. Los exploradores expertos apenas serán vistos por quienes les emplean mientras exploran el camino por delante y mantienen los ojos abiertos en busca de peligros ocultos. Si bien la mayoría de exploradores se ciñen al terreno que les es familiar, algunos se especializan en orientarse de forma segura por terrenos no cartografiados. Los exploradores podrían incluso aventurarse aún más en territorios traicioneros y hostiles, rellenando los espacios en blanco de sus mapas. La mayoría de exploradores no se ocupan por sí mismos de los peligros, prefiriendo regresar en silencio para prevenir a sus compañeros y así permitir que quienes les emplean eviten por completo los peligros potenciales.",
+    "page": "p. 73",
+    "levelNames": [
+      "Guía",
+      "Explorador",
+      "Batidor",
+      "Expedicionario"
+    ],
+    "levelItems": [
+      "arma de mano, botas recias y capa, chaqueta de cuero, soga",
+      "arco y 10 flechas, camisote de malla",
+      "alforjas con raciones para dos semanas, caballo de monta con silla y arreos, mapa, tienda de campaña",
+      "herramientas del oficio (cartógrafo), selección de mapas"
+    ]
+  },
+  {
+    "id": "5d188d7923353e73dca2ec74",
+    "name": "Ciudadano",
+    "description": "Ambicioso y socialmente móvil, eres la argamasa que, con su dura labor, mantiene unida la sociedad urbana.\n\nLos ciudadanos cubren la demanda de trabajadores de los pujantes centros de actividad comercial. Llevan a cabo diversos papeles, tanto para los artesanos privados como para los concejos municipales: empleados de banca, oficinistas, buhoneros, posaderos, vendedores de periódicos, mozos de cuadra, cobradores de peaje, lavanderos y muchas cosas más. Su nivel de salario es variable; algunos pueden regatear en busca de comisiones adicionales, mientras que los empleados públicos, como por ejemplo los faroleros y los cobradores de peaje, tienen un sueldo fijo. Hay pocas oportunidades de promoción, pero quienes son determinados, espabilados y afortunados podrían acabar como propietarios de un negocio.\n\nLos ciudadanos de más éxito son llamados a menudo a formar parte de los consejos locales que supervisan los asuntos públicos, con los burgomaestres (los líderes municipales más importantes) disfrutando a menudo del mismo estatus social que los príncipes mercaderes y los maestres de gremios.",
+    "page": "p. 64",
+    "levelNames": [
+      "Oficinista",
+      "Ciudadano",
+      "Concejal",
+      "Burgomaestre"
+    ],
+    "levelItems": [
+      "botas recias, alojamiento",
+      "cálamo y tinta, casa modesta, sirviente",
+      "carruaje y cochero, casa",
+      "carruaje y lacayo, casa grande con jardines y sirvientes, collar de librea, ropa de calidad"
+    ],
+    "aliases": [
+      "Burgués"
+    ]
+  },
+  {
+    "id": "5d0f32eda6b5ad5d006b21e9",
+    "name": "Emisario",
+    "description": "Como persona elocuente que eres, recorres grandes distancias negociando pactos y tratados favorables.\n\nExpertos en la negociación y en la interacción social, los emisarios actúan como agentes que sirven a los intereses del Imperio, de un estado regional, de una entidad extranjera o de una casa mercantil. En los círculos palaciegos abunda la intriga y semejante elección de carrera es una proposición arriesgada que se vuelve aún más peligrosa en los niveles superiores del gobierno. Incluso si se les concede algún tipo de inmunidad contra las leyes o las costumbres extranjeras, los embajadores deben andarse con cuidado.\n\nLos emisarios deben primero demostrar sus capacidades en un nivel menor como heraldos, ayudando a los diplomáticos a forjar las tediosas minucias de los acuerdos, o representando a mercaderes, gremios o cultos, construyendo su reputación a cada pacto que cierran. Algunos emisarios buscan trabajo en las compañías de mercenarios; los mejores de ellos pueden conseguir beneficios para sus patrones sin derramar una gota de sangre.",
+    "page": "p. 80",
+    "levelNames": [
+      "Heraldo",
+      "Emisario",
+      "Diplomático",
+      "Embajador"
+    ],
+    "levelItems": [
+      "chaqueta de cuero, librea, estuche para pergaminos",
+      "cálamo y tinta, 10 hojas de pergamino",
+      "ayudante, ropa de calidad, mapa",
+      "ayudante, ropas de la mejor calidad, equipo de diplomáticos, heraldo"
+    ],
+    "aliases": [
+      "Enviado"
+    ]
+  },
+  {
+    "id": "5d18994523353e73dca2ec7b",
+    "name": "Hechicero",
+    "description": "Temido e inspirador de recelo por parte de los ciudadanos del Imperio, empuñas una magia potente y peligrosa de forma legal.\n\nLos hechiceros canalizan uno de los ocho ‘Vientos de la Magia’, que sólo ellos perciben, para lanzar potentes hechizos. Para practicar la magia en el Imperio de forma legal, un humano debe seguir los estatutos de la Magia Imperial y pertenecer a uno de los ocho Colegios de Magia de Altdorf; cada uno de ellos dedicado a un viento específico, puesto que los magisters tan sólo pueden canalizar uno con seguridad. Después de la graduación, los aprendices se convierten en magisters y sirven al Imperio. Los magisters estudian y practican de forma cuidadosa su arte, el cual, según los Estatutos, sólo pueden utilizar fuera de sus colegios en defensa de su propia vida o contra los enemigos del Imperio. Muchos magisters están asignados a los Ejércitos Estatales del Imperio y, aunque se les trata con cuidadosa sospecha, nadie puede negar su efectividad en el campo de batalla.",
+    "page": "p. 57",
+    "levelNames": [
+      "Aprendiz de hechicero",
+      "Hechicero",
+      "Maestro hechicero",
+      "Señor de los hechiceros"
+    ],
+    "levelItems": [
+      "bastón, grimorio",
+      "licencia mágica",
+      "aprendiz, caballo de guerra ligero, objeto mágico",
+      "aprendiz, biblioteca (magia), taller (magia)"
+    ]
+  },
+  {
+    "id": "5d187f8423353e73dca2ec65",
+    "name": "Mujer del río",
+    "description": "Los ríos transportan la mayor parte del tráfico del Viejo Mundo, y tú estás en el centro de toda esa excitación.\n\nLas fértiles orillas de los grandes ríos del Imperio están densamente pobladas, y la gente que trabaja un día y otro en las aguas y en las marismas cercanas proporciona gran parte del pescado fresco, de las anguilas y de los crustáceos que alimentan a las poblaciones y a las ciudades. A diferencia de las poblaciones del interior, las de los grandes ríos acogen frecuentemente forasteros para comerciar y reabastecerse, lo que significa que las mujeres del río son algo más abiertas y diversas y a menudo las primeras en enterarse de noticias de tierras distantes. Hay un gran número de trabajos diversos que se desarrollan a partir del río. Muchos se dedican a cosechar los regalos del Reik: pescadores (utilizando varas, lanzas o redes), cazadores de anguilas (utilizando trampas o cacharros) o gente que excava en busca de moluscos. Muchos viven en poblaciones a la orilla del río, llevando a cabo trabajos temporales, dragando o arrastrando y haciendo el mantenimiento de los miles de embarcaciones del Reik.",
+    "page": "p. 106",
+    "levelNames": [
+      "Bacaladilla",
+      "Mujer del río",
+      "Sabia del río",
+      "Anciana del río"
+    ],
+    "levelItems": [
+      "caña de pescar y cebo, cubo, polainas de cuero",
+      "chaleco de cuero, lanza corta, red, trampa para anguilas",
+      "bote de remos, quinqué y aceite",
+      "barcaza o cabaña"
+    ]
+  },
+  {
+    "id": "5d18ba157209656444284f45",
+    "name": "Noble",
+    "description": "Como vástago de un linaje noble, destacas orgulloso de la purria.\n\nLa sangre de sus antepasados de noble cuna corre por las venas de la nobleza, concediendo a los nobles el poder de gobernar, legislar y dispensar justicia. Los nobles suelen heredar enormes riquezas y posesiones, aunque sólo quienes tienen línea directa a la sucesión pueden aspirar al poder genuino. Muchos se pasan la vida consolidando su riqueza y su poder mediante los negocios, la política y la conquista. Quienes no disponen de una herencia sustancial deben buscar su propio camino en el mundo, alistándose en el Ejército Estatal o en la Marina como oficiales, o poniéndose al servicio de uno de los dioses. Es común encontrarse con nobles que trabajan para casas nobles aún más poderosas que la suya, enviando por ejemplo a sus hijas a servir como doncellas de la realeza.",
+    "page": "p. 83",
+    "levelNames": [
+      "Vástago",
+      "Noble",
+      "Magnate",
+      "Señor noble"
+    ],
+    "levelItems": [
+      "florete o espejo de mano, joyas por valor de 3d10 coronas de oro, ropa cortesana, sirviente personal",
+      "caballo de monta con silla y arreos o bien carruaje, daga de guardamano o capa de calidad, 4 domésticos, joyas por valor de 50 coronas de oro, ropajes cortesanos, ropajes cortesanos de calidad",
+      "anillo de sello, feudo, joyas por valor de 200 coronas de oro, 2 juegos de ropa cortesana de calidad, 200 coronas de oro",
+      "florete o espejo de mano, joyas por valor de 500 coronas de oro, 4 juegos de ropa cortesana de la mejor calidad, 500 coronas de oro, provincia"
+    ]
+  },
+  {
+    "id": "5d18f0caeeb0ed74f060f68a",
+    "name": "Perista",
+    "description": "Eres un astuto tasador de objetos valiosos y puedes comprar cualquier cosa, sea legal o no, y revenderla con un buen margen.\n\nUn perista compra objetos robados y los revende, a menudo a quienes ignoran el origen de los mismos. Los peristas de éxito a veces funcionan como prestamistas, importadores u otro tipo de mercaderes. Otros prefieren permanecer en movimiento, traficando sólo con objetos portátiles. Aunque el perista medio se ocupa de mercancías y objetos valiosos, también hay especialistas bien informados que se centran en la información y el conocimiento prohibido. Algunos peristas mueven objetos robados por todo el Imperio. Una pintura robada en Altdorf es más fácil de vender en Talabheim a una audiencia que ignora el robo. Cuando se desvanecen objetos de gran valor, los peristas son los primeros a quienes hay que consultar si alguien quiere adquirirlos. Algunos peristas incluso aceptan pedidos de sus clientes, poniéndoles en contacto con quienes pueden robar por encargo.",
+    "page": "p. 100",
+    "levelNames": [
+      "Receptador",
+      "Perista",
+      "Maestro perista",
+      "Estraperlista"
+    ],
+    "levelItems": [
+      "arma de mano, objetos robados por valor de 3d10 chelines de plata",
+      "gafas, herramientas del oficio (grabador), material de escritura",
+      "casa de empeños",
+      "almacén, músculo a sueldo, red de informantes"
+    ]
+  },
+  {
+    "id": "5d18f8fdeeb0ed74f060f695",
+    "name": "Sacerdote guerrero",
+    "description": "Aportas divinidad al fragor de la batalla, aniquilando con tu justa furia a los enemigos del Imperio.\n\nAlgunos cultos del Imperio disponen de clérigos entrenados para la guerra. En Reikland, los sacerdotes guerreros de Sigmar son el ejemplo más común, y la mayoría de ejércitos del Imperio van acompañados de sacerdotes que empuñan martillos de guerra, y que motivan a los soldados en nombre de Sigmar. Pero otros cultos, en especial los de Myrmidia, Ulric, Taal y Morr, disponen de sacerdotes guerreros propios, cada uno de los cuales aporta su propio punto de vista sobre cómo hay que hacer la guerra. Lejos del campo de batalla, se espera que los sacerdotes se cuiden del bienestar espiritual de los soldados, además de asegurarse de que la moral permanece alta y se mantiene la disciplina. Algunas órdenes de sacerdotes guerreros juran recorrer el Imperio, buscando la herejía allá donde se esconde, ayudando donde pueden. Otros prefieren, no unirse a un ejército, sino dirigirlo.",
+    "page": "p. 91",
+    "levelNames": [
+      "Novicio",
+      "Sacerdote guerrero",
+      "Sacerdote sargento",
+      "Sacerdote capitán"
+    ],
+    "levelItems": [
+      "arma (cualquiera cuerpo a cuerpo), chaleco de cuero, libro (religión), ropajes, símbolo religioso",
+      "arma (cualquiera), coraza",
+      "caballo de guerra ligero con silla y arreos",
+      "reliquia religiosa"
+    ]
+  },
+  {
+    "id": "5cf98653c611a9288474f5ce",
+    "name": "Ingeniero",
+    "description": "Creas máquinas y construcciones tanto útiles como extrañas, y, a menudo, directamente letales.\n\nLos ingenieros diseñan y construyen artilugios mecánicos o estructuras como puentes, canales o fortificaciones. La mayoría dispone de una educación formal, los enanos en el rígido Gremio de Ingenieros Enanos y los humanos en establecimientos de enseñanza tan avanzados como el Colegio Imperial de Ingenieros de Altdorf, aunque no es desconocida la existencia de prodigios autodidactas. Los ingenieros humanos valoran la innovación y el descubrimiento, mientras que los enanos prefieren diseños probados una y mil veces, y transmitidos a lo largo de generaciones. Los ingenieros de las compañías mineras están bien pagados; los del Ejército Estatal, que hacen el mantenimiento de las máquinas de guerra imperiales y actúan como zapadores y pontoneros, no tanto. Los ingenieros maestros a menudo dirigen equipos en ambiciosos proyectos de construcción. Los ingenieros certificados son los de más confianza del Imperio, y se les llama para diseñar, probar y construir encargos imperiales tan prestigiosos como las complejas esclusas de ruedas a vapor, que han revolucionado la velocidad de viaje por los canales de Vorbergland.",
+    "page": "p. 58",
+    "levelNames": [
+      "Alumno de ingeniería",
+      "Ingeniero",
+      "Maestro ingeniero",
+      "Ingeniero certificado"
+    ],
+    "levelItems": [
+      "libro (ingeniería), martillo y clavos",
+      "herramientas del oficio, licencia del gremio",
+      "taller",
+      "biblioteca (ingeniería), herramientas del oficio de calidad (ingeniero), licencia del gremio, taller grande (ingeniería)"
+    ]
+  },
+  {
+    "id": "5ce869e1e0055a4d2822cb35",
+    "name": "Cazador",
+    "description": "Asesinos duros e independientes que se ganan la vida con el pelaje y la carne de las criaturas salvajes.\n\nLa ‘recompensa de Taal’ es un saludo común en Hochland, donde los locales reclaman una orgullosa herencia de caza que se remonta a los tiempos de Sigmar. La mayoría de gente del Imperio caza como pasatiempo, como profesión o como necesidad, y muchos cazadores se convierten en furtivos cuando los tiempos son malos.\n\nUn cazador particularmente hábil podría ser empleado como montero mayor de un noble, lo que le concedería acceso a buenas armas, caballos y halcones. A los elfos y a los enanos les preocupan muy poco las fronteras trazadas por los humanos y de vez en cuando se pueden adentrar a gran profundidad en territorio humano persiguiendo a una presa desafiante. Los relatos de la Cacería Salvaje de los elfos silvanos petrifican a los niños de las Montañas Grises, y no sin motivo puesto que, si cualquier intruso se acerca demasiado a las tierras de los elfos, los cazadores se convierten rápidamente en cazados.",
+    "page": "p. 72",
+    "levelNames": [
+      "Trampero",
+      "Cazador",
+      "Rastreador",
+      "Montero mayor"
+    ],
+    "levelItems": [
+      "arma de mano, botas recias y capa, honda y 20 balas de piedra, selección de trampas para animales",
+      "arco con 10 flechas",
+      "mochila, saco de dormir, tienda de campaña",
+      "caballo de monta con silla y arreos, perrera con perros de caza"
+    ]
+  },
+  {
+    "id": "5cadc3ac5ad738101ce25013",
+    "name": "Boticario",
+    "description": "Hábil en la química y en los brebajes, creas y vendes medicinas de todo tipo.\n\nLos boticarios se especializan en preparar medicación farmacéutica (por lo general píldoras, pociones y ungüentos) para la venta tanto a los pacientes como a los doktors. Sus talleres están llenos de un mareante despliegue de alambiques burbujeantes, vasos de precipitados rebosantes, morteros y almireces desgastados y otra parafernalia para preparar formas físicas. Algunos boticarios refuerzan sus ingresos vendiendo sustancias ilícitas, desde estimulantes para los estudiantes desesperados, hasta la alucinógena raízextraña para los nobles aburridos, pasando por encargos sombríos de grupos aún más sombríos. Suministrar dichas sustancias resulta lucrativo, pero también peligroso. Los ingredientes especiales son caros, por lo que los boticarios suelen tener problemas de tesorería, en cuyo caso viajan a las tierras salvajes a recoger por sí mismos los ingredientes. Muchos trabajan de forma temporal con expediciones, mercenarios o militares para ganarse un dinerillo extra.",
+    "page": "p. 54",
+    "levelNames": [
+      "Aprendiz de boticario",
+      "Boticario",
+      "Boticario maestro",
+      "Boticario general"
+    ],
+    "levelItems": [
+      "jubón de cuero, libro (en blanco), mortero y mano de mortero, poción curativa",
+      "herramientas del oficio, licencia del gremio",
+      "aprendiz, libro (farmacia), taller",
+      "documentos del cargo, taller grande"
+    ]
+  },
+  {
+    "id": "5ce9bdd6c831083940ff5852",
+    "name": "Guardián del río",
+    "description": "De recia espalda y muy seguro, patrullas las vías fluviales persiguiendo delincuentes y gente problemática.\n\nUn toque de clarín por el río anuncia la llegada de la Patrulla Fluvial Imperial, una policía fluvial conocida tanto por sus matones acosadores como por su buen trabajo. La mayoría de poblaciones y posadas de ribera les dejan amarres libres, puesto que, sin ellos, delincuentes aún peores recorrerían las aguas. Las agobiadas patrullas se concentran en delitos indignantes, resolviendo las faltas menores con multas pagaderas en el acto. En las rutas comerciales principales, las patrullas disponen de navíos mayores tripulados por ‘espadas de a bordo’ entrenados para ocuparse de amenazas de mayor calado como pieles verdes o troles.\n\nAlgunos guardianes del río raramente ven el agua, guarneciendo en su lugar puestos de avanzada remotos que dominan aguas estratégicamente importantes. Otros tripulan botes fluviales rápidos encargados de interceptar por la noche a los contrabandistas. Los navíos mayores de los guardianes del río son buques de guerra capaces de navegar por mar abierto de forma efectiva, erizados de cañones y morteros y preparados para casi cualquier eventualidad.",
+    "page": "p. 104",
+    "levelNames": [
+      "Recluta fluvial",
+      "Guardián del río",
+      "Espada de a bordo",
+      "Maestro espada de a bordo"
+    ],
+    "levelItems": [
+      "arma de mano (espada), chaqueta de cuero, uniforme",
+      "escudo, linterna y aceite, pistola y munición para 10 disparos",
+      "garfio de abordaje, camisote de malla, yelmo",
+      "botes de patrulla con tripulación, símbolo de su rango"
+    ],
+    "aliases": [
+      "Guardia fluvial"
+    ]
+  },
+  {
+    "id": "5cea68cc1fe52f242cc2887f",
+    "name": "Reitre",
+    "description": "Eres un líder elegante e intrépido, que aporta velocidad, versatilidad y habilidad con las armas al campo de batalla.\n\nYa se trate de unidades de pistoleros, escoltas, lanceros, arqueros a caballo o similares, a los reitres se les despliega en pos de la máxima ventaja estratégica. En campaña, eso significa exploración, incursiones, hostigamiento de las tropas enemigas o defensa de los forrajeros. En el campo de batalla son particularmente versátiles, capaces de atacar rápidamente y luego retirarse. En cuanto a la velocidad de movimiento, la exploración, la versatilidad e ímpetu, no hay quien supere a los reitres. La mayor parte de ejércitos despliegan unidades rápidas de caballería ligera, incluyendo las de los cultos y bandas armadas menos formales, como los mercenarios o los ejércitos privados. Los ejércitos bretonianos utilizan hombres de armas montados, mientras que los jinetes del bosque de los elfos silvanos están considerados como una de las caballerías ligeras más temidas del Viejo Mundo.",
+    "page": "p. 90",
+    "levelNames": [
+      "Jinete",
+      "Reitre",
+      "Sargento de caballería",
+      "Oficial de caballería"
+    ],
+    "levelItems": [
+      "caballo de monta con sillas y arreos, chaqueta de cuero",
+      "caballo de guerra ligero con silla y arreos, coraza, escudo, pistola y munición para 10 disparos, yelmo",
+      "fajín",
+      "baraja, ropa de calidad"
+    ],
+    "aliases": [
+      "Caballero de caballería"
+    ]
+  },
+  {
+    "id": "5d0fc3fdff5ffa6a34fd1586",
+    "name": "Ladrón de tumbas",
+    "description": "Te arriesgas a la amenaza de la nigromancia, robando a los muertos para llenarte los bolsillos.\n\nTraficar con cadáveres y partes de cadáver es un negocio lucrativo, con una elevada demanda de cuerpos frescos por parte de las universidades y de los físicos. Además del mercado de los eruditos, se pueden encontrar cadáveres enterrados con todo tipo de objetos valiosos bajo las lápidas en las tumbas de los Jardines de Morr. Como quiera que su trabajo es obvio, ilegal y sacrílego, los ladrones de tumbas suelen trabajar al amparo de la oscuridad. Se sabe que algunos ladrones de cuerpos tiran por la calle de en medio y se llevan mendigos y otros desafortunados directamente de las calles. Los ladrones de tumbas evitan los peligros legales de saquear a los recientemente fallecidos y en su lugar viajan a antiguas ruinas y túmulos, arriesgándose a chocar, tanto contra los muertos sin descanso, como contra los bandoleros. Por peculiar que parezca, algunos buscadores de tesoros de éxito son homenajeados como héroes, y sus tesoros son vendidos a la aristocracia, que los exhibe sin pudor alguno. Se rumorea incluso que la gran riqueza de una de las Órdenes de Caballería procede del saqueo de una tumba extranjera por parte de un grupo de sus miembros.",
+    "page": "p. 98",
+    "levelNames": [
+      "Ladrón de cuerpos",
+      "Ladrón de tumbas",
+      "Ladrón de sepulturas",
+      "Buscador de tesoros"
+    ],
+    "levelItems": [
+      "capa con capucha, carretilla, lona, palanqueta",
+      "arma de mano, mochila, pala, quinqué y aceite",
+      "arma de mano (pico), caballo y carreta, chaqueta de cuero, herramientas del oficio (ladrón), soga",
+      "herramientas del oficio (ingeniero), mapas, material de escritura, saco de dormir, tienda de campaña"
+    ],
+    "aliases": [
+      "Saqueador de tumbas"
+    ]
+  },
+  {
+    "id": "5d188c0323353e73dca2ec73",
+    "name": "Artista",
+    "description": "Tienes un don para el arte que transciende la vida diaria y eleva las almas de los demás.\n\nLos artistas utilizan su talento (para la pintura, la escultura, la escritura y cosas similares) para crear obras de bellas artes. A menudo su carrera empieza como aprendices de maestros muy experimentados, aunque otros empiezan como niños prodigio. Los mejores de ellos pueden atraer el patrocinio de algún mecenas, y algunos pueden acabar dando clases, formando sus propias escuelas de arte y atrayendo a los benefactores más ricos a sus modernos salones.\n\nTristemente, la mayoría de artistas pasan su vida en un vano intento de demostrar su valor a una sociedad que raramente les aprecia. Algunos consiguen llegar a final de mes por métodos diferentes: satirizando a los nobles y a los políticos en tiras cómicas para los periódicos, dibujando retratos de presuntos sospechosos para los capitanes de la guardia, escribiendo comentarios sociales o incluso falsificando las obras de artistas de más renombre.",
+    "page": "p. 77",
+    "levelNames": [
+      "Aprendiz de artista",
+      "Artista",
+      "Artista magistral",
+      "Maestro"
+    ],
+    "levelItems": [
+      "cálamo o bien cincel o bien pincel",
+      "bandolera conteniendo las herramientas del oficio (artista)",
+      "aprendiz, mecenas, taller (artista)",
+      "3 aprendices, biblioteca (arte), taller grande (artista)"
+    ]
+  },
+  {
+    "id": "5d18bb887209656444284f46",
+    "name": "Sirviente",
+    "description": "Sirves a los grandes y a los poderosos, llevando a cabo tareas para tu patrón.\n\nLa mayoría de quienes sirven a la nobleza son de origen rural y se muestran agradecidos por poder huir de entre las atribuladas masas que atienden los campos. A los sirvientes se les enseña a comportarse, además de las habilidades necesarias para cocinar, limpiar, ejercer la mayordomía y acicalar, en favor de sus superiores. Se les proporcionan alojamiento, manutención y un salario, pero la calidad de vida de un sirviente depende de lo bien que se le trata. Algunos sirvientes ayudan a vestirse a sus patrones, cocinan o sirven comidas, gestionan almacenes de vino u otros consumibles o atienden los terrenos de una mansión.\n\nLos sirvientes expertos pueden aspirar al rol de asistente personal o incluso al de mayordomo, gestionando los asuntos domésticos de su patrón y supervisando a los demás sirvientes. Quienes sirven directamente a la realeza a menudo proceden de la nobleza menor en lugar del campesinado.",
+    "page": "p. 84",
+    "levelNames": [
+      "Doméstico",
+      "Sirviente",
+      "Empleado",
+      "Mayordomo"
+    ],
+    "levelItems": [
+      "escoba",
+      "librea",
+      "aceite para lámpara, librea de calidad, quinqué, yesquero",
+      "arma de mano, ropas elegantes, sirviente"
+    ]
+  },
+  {
+    "id": "5d18c5977209656444284f50",
+    "name": "Animador",
+    "description": "Ya seas de alta cuna o vulgar, distraes a la gente de la cruda realidad de la vida.\n\nLos animadores están esparcidos por todo el Viejo Mundo, y muchos recorren las carreteras de Reikland, ganándose el pan. Algunos permanecen fijos en un solo teatro, otros trabajan solos y otros forman parte de una troupe. Los peores son poco más que mendigos itinerantes, y los mejores son aplaudidos y gozan de la compañía de condes y de príncipes. No es una vida fácil y la gente no tolera actuaciones mediocres, echándoles de la ciudad cubiertos de verduras podridas.\n\nLos animadores más comunes son los que complacen a las multitudes siempre, como por ejemplo los bufones, los cantantes, los actores, los músicos, los acróbatas, los bailarines y los malabaristas, pero el Viejo Mundo también alberga actuaciones más oscuras y extrañas.",
+    "page": "p. 109",
+    "levelNames": [
+      "Músico callejero",
+      "Animador",
+      "Trovador",
+      "Líder de troupe"
+    ],
+    "levelItems": [
+      "bol, instrumento",
+      "armas arrojadizas, disfraz, instrumento, selección de libretos (que aún no puede leer)",
+      "animal entrenado, material de escritura",
+      "caballos de tiro y carromato (escenario), guardarropa de disfraces y accesorios, troupe de animadores"
+    ]
+  },
+  {
+    "id": "5d0f2ef7a6b5ad5d006b21e7",
+    "name": "Alborotador",
+    "description": "Carismático y de verbo fácil, eres un campeón de tu causa frente a la oposición del poder establecido.\n\nLos alborotadores abogan en favor de causas políticas utilizando la letra impresa, la protesta y los discursos en público. Recogen la simpatía y el apoyo del pisoteado populacho, pero deben estar muy al tanto de no atraer la atención de los sigmaritas ni de los enanos interesados en mantener las tradiciones establecidas. Los alborotadores más peligrosos han conseguido desestabilizar el gobierno de algunos nobles, algunas poblaciones e incluso provincias enteras. Los panfleteros clavan carteles en los tablones de anuncios o los distribuyen en las plazas de mercado, aunque a menudo aquellos a los que buscan convencer no saben leer.\n\nLos alborotadores religiosos se pueden ganar bien la vida como predicadores callejeros, obteniendo donativos de los devotos piadosos y atrayendo flagelantes y zelotes como seguidores. Los alborotadores que sobreviven lo suficiente como para llegar a demagogos, a menudo son apoyados por aliados poderosos y ocultos que buscan el cambio por motivos propios.",
+    "page": "p. 61",
+    "levelNames": [
+      "Panfletero",
+      "Alborotador",
+      "Amotinador",
+      "Demagogo"
+    ],
+    "levelItems": [
+      "fajo de octavillas, martillo y clavos, material de escritura",
+      "chaqueta de cuero",
+      "arma de mano, panfletero",
+      "imprenta, mecenas, 3 panfleteros, sombrero impresionante"
+    ],
+    "aliases": [
+      "Agitador"
+    ]
+  },
+  {
+    "id": "5d14ff382407427648a7654d",
+    "name": "Raquero",
+    "description": "Atraes a los navíos a una perdición acuática y te llevas su cargamento.\n\nA veces los dioses envían a los ribereños un regalo inesperado cuando las mercancías de un barco hundido aparecen en la orilla. A veces los dioses necesitan ayuda: aquí es donde intervienen los raqueros. Tendiendo ingeniosas trampas y enviando señales desorientadoras, los raqueros atraen tráfico fluvial incauto hasta bancos de arena y rocas, y después saquean la embarcación, proteste lo que proteste la tripulación superviviente.\n\nAlgunos raqueros se enorgullecen de sus astutas trampas, haciendo que cualquier naufragio parezca un accidente y manteniendo una distancia cautelar de quienes llevan a cabo el saqueo. Algunos abordan naves por la fuerza y arrojan por la borda a su tripulación, siendo expertos en deducir qué embarcaciones van poco protegidas y llevan cargas valiosas. Estos piratas del río son perseguidos por los guardas de caminos y los fluviales, y se mueven de forma constante para evadir a las autoridades.",
+    "page": "p. 108",
+    "levelNames": [
+      "Carroñero",
+      "Raquero",
+      "Pirata fluvial",
+      "Capitán de raqueros"
+    ],
+    "levelItems": [
+      "guantes de trabajo, palanqueta, saco de gran tamaño",
+      "arma de mano (bichero), chaqueta de cuero, quinqué y aceite",
+      "ballesta con 10 virotes, garfio de abordaje y soga, barcaza",
+      "barril de cerveza, flotilla de barcazas y tripulación de raqueros, grilletes"
+    ],
+    "aliases": [
+      "Saqueador de naufragios"
+    ]
+  },
+  {
+    "id": "5d15230f7562294528084969",
+    "name": "Aldeano",
+    "description": "Eres el corazón de la vida rural, trabajando en el campo para alimentar a la civilización.\n\nEl benévolo Imperio de Sigmar proporciona cosechas abundantes, una buena cantidad de ganado y otras mercancías, por lo que en el campo siempre hay gran cantidad de trabajo que llevar a cabo. Los aldeanos conforman la mayor parte de la población del Imperio y llevan a cabo una gran variedad de papeles valiosos, incluyendo granjeros, quemadores de carbón, leñadores, molineros, pastores y muchos más. La mayoría de aldeas se encuentran bajo el dominio de una familia noble y la administración diaria de la propiedad la supervisa un alguacil. Los asuntos de la aldea los suele gestionar un concejo de comerciantes locales y de granjeros dirigidos por un anciano. Un concejal o anciano de una aldea puede detentar una influencia local significativa supervisando gran parte de las decisiones que conciernen a las tierras circundantes.",
+    "page": "p. 70",
+    "levelNames": [
+      "Lugareño",
+      "Aldeano",
+      "Edil",
+      "Anciano del poblado"
+    ],
+    "levelItems": [
+      "ninguno",
+      "arma de mano (hacha), chaleco de cuero, herramientas del oficio (según oficio)",
+      "hogar y taller en la aldea, mula y carreta",
+      "el respeto del poblado"
+    ]
+  },
+  {
+    "id": "5d17f3be6dcd9568649b11e3",
+    "name": "Caballero",
+    "description": "Entras en combate como un trueno sobre un caballo de guerra pesado y dominas el campo de batalla, sembrando el miedo a tu paso.\n\nMuchos creen que quienes componen la caballería pesada son los guerreros más preeminentes del Viejo Mundo. Una carga en masa es una visión impresionante, pero incluso un caballero solo parece un ejército de un solo hombre. En el Imperio hay muchas órdenes de caballería, las más famosas de entre ellas la Reiksguard, los Lobos Blancos, los Caballeros Pantera y los Caballeros del Grifo, cada uno de los cuales tiene su propia historia gloriosa y sus héroes poderosos. La mayoría de caballeros del Imperio pertenece a órdenes de caballería seculares, en parte porque entrenar lanceros pesados resulta prohibitivamente caro para la mayoría de nobles. Las órdenes de templarios, las dedicadas al servicio de un solo dios, son igual de comunes, pero algo más independientes. Junto a ellos, hay un número inestimable de independientes, caballeros mercenarios y caballeros caídos en desgracia, la mayoría de los cuales alquilan su lanza al mejor postor.",
+    "page": "p. 85",
+    "levelNames": [
+      "Escudero",
+      "Caballero",
+      "Primer caballero",
+      "Caballero del Círculo Interior"
+    ],
+    "levelItems": [
+      "caballo de monta con silla y arreos, camisote de malla, chaqueta de cuero, escudo, herramientas del oficio (herrador)",
+      "arma cuerpo a cuerpo (cualquiera), armadura completa y yelmo, destrero con silla y arreos, lanza de caballería",
+      "bardas, pequeña unidad de caballeros",
+      "escudero, gran unidad de caballeros o diversas pequeñas unidades de caballeros, gran yelmo con penacho"
+    ]
+  },
+  {
+    "id": "5d188f4723353e73dca2ec75",
+    "name": "Sacerdote",
+    "description": "Llevas la palabra de tu dios, atendiendo a las necesidades espirituales de las masas.\n\nLos sacerdotes atienden a las congregaciones de los fieles por todo el Viejo Mundo. Si bien muchos están asignados a un templo específico, otros eligen una vida errante para llegar a los adoradores que no pueden, o no quieren, acudir a un templo. Se espera que ejemplifiquen las creencias de su religión, que varían grandemente dependiendo del dios al que sirven. Los sumos sacerdotes son responsables de un templo, de su clero y de sus miembros laicos. Junto con los lectores, a menudo se les llama para dar consejo a las clases gobernantes, y muchos son activos en la política local. Los sacerdotes tienen muchos deberes relacionados con su dios, como por ejemplo la responsabilidad de los sacerdotes de Manann de consagrar nuevas embarcaciones o el deber de un shallyano de atender a los enfermos y a los heridos, por lo que tienen impacto en la mayor parte de los aspectos del Imperio. Para más acerca de la religión y las diferentes Órdenes, consulta el Capítulo 7: Religión y creencias.",
+    "page": "p. 60",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote",
+      "Sumo Sacerdote",
+      "Lector"
+    ],
+    "levelItems": [
+      "ropajes, símbolo religioso",
+      "libro (religión), ropajes ceremoniales",
+      "reliquia religiosa, ropajes de calidad, sacerdotes subordinados, templo",
+      "biblioteca (Teología), sumos sacerdotes subordinados"
+    ]
+  },
+  {
+    "id": "5d18ed3beeb0ed74f060f685",
+    "name": "Contrabandista",
+    "description": "Pasas cargamento de contrabando, evitando impuestos y arriesgándote a las inspecciones de los guardianes del río para asegurarte el máximo de beneficios.\n\nLa mayor parte del comercio está sujeto a impuestos legales por parte de los señores locales, y además está ilegalmente tasado por bandidos y bandas que venden ‘protección’. Los contrabandistas se ven a sí mismos como ayudantes caritativos: los mercaderes sacan mayores beneficios, los clientes pagan menos dinero, los guardianes del río de moral flexible se llevan su tajada, se evita a los forajidos y muchas cosas más. Hacen falta experiencia e ingenio para evitar a todos los alguaciles, oficiales de aduanas, recaudadores de impuestos y demás entrometidos que intentan detenerles, pero los contrabandistas corren esos riesgos para alimentarse a sí mismos y a sus familias.\n\nHay muchos tipos de contrabandistas, quizá transportando mercancías de gran valor para los nobles, o grandes cargamentos para mercaderes turbios. Algunos de ellos también se ocupan de mercancías ilícitas, un delito que acarrea repercusiones más significativas que un dedo quemado o una marca de contrabandista.",
+    "page": "p. 102",
+    "levelNames": [
+      "Traficante",
+      "Contrabandista",
+      "Maestro contrabandista",
+      "Rey de los contrabandistas"
+    ],
+    "levelItems": [
+      "máscara o antifaces, quinqué y aceite, saco grande, yesquero",
+      "arma de mano, 2 barriles, bote de remos, chaqueta de cuero",
+      "barcaza rápida, traficante",
+      "material para disfraces, pequeña flota de barcazas fluviales"
+    ]
+  },
+  {
+    "id": "5ce97f671140dc340416969f",
+    "name": "Cazador de brujas",
+    "description": "Persigues por cualquier medio necesario a los brujos ilegales que constituyen una plaga para el Imperio.\n\nPocas personas hay tan temidas y respetadas como un cazador de brujas, y se les concede una flexibilidad extraordinaria para llevar a cabo su labor. Armados típicamente con espadas plateadas y un par de pistolas (porque el plomo es más difícil de dispersar que un hechizo) acechan por todos los rincones del Viejo Mundo, preparados para dispensar su juicio sobre cualquier brujo al que encuentran o sobre cualquiera que le da cobijo. La mayoría de cazadores de brujas del Imperio están afiliados al Culto de Sigmar. Los cazadores de brujas seculares a veces trabajan a sueldo del gobierno provincial, aunque en este caso son poco más que cazarrecompensas especializados. Los Colegios de Magia también disponen de sus propios cazadores de brujas, llamados magisters vigilantes, que persiguen a los hechiceros rebeldes, a los nigromantes y a los demonólogos, porque creen que lo más sabio es poner a un brujo a perseguir a otro.",
+    "page": "p. 110",
+    "levelNames": [
+      "Interrogador",
+      "Cazador de brujas",
+      "Inquisidor",
+      "Cazador de brujas general"
+    ],
+    "levelItems": [
+      "arma de mano, instrumentos de tortura",
+      "caballo de monta con montura y arreos, chaqueta de cuero, espada plateada, pistola-ballesta o pistola, soga, sombrero (hennin)",
+      "interrogadores subordinados, ropas de calidad",
+      "cazadores de brujas subordinados, ropa cortesana de la mejor calidad"
+    ]
+  },
+  {
+    "id": "5d06a11bbbde575820bf30a4",
+    "name": "Guerrero de foso",
+    "description": "Peleas por dinero, por gloria y para entretener a las masas.\n\nContemplar peleas es un pasatiempo popular. En las ciudades, cada noche tienen lugar peleas organizadas. Se puede ganar dinero cobrando entrada a los espectadores, e incluso más apostando sobre el resultado. Los ganadores consiguen un buen dinero y son considerados héroes locales. Los perdedores salen mal parados y, a veces, acaban muertos. Como quiera que las peleas de foso están oficialmente mal vistas, a menudo las controlan bandas de delincuentes, pero a los ricos les encanta recorrer los suburbios de vez en cuando, especialmente si implica un poquito de derramamiento de sangre. Los gladiadores de Tilea son los guerreros de foso de más renombre, aunque los luchadores con cadenas de Marienburgo y los luchadores contra osos de Kislev atraen muchedumbres. Los pugilistas y los practicantes de la lucha libre podrían trabajar en una feria itinerante, desafiando al público a aguantarles tres minutos en el ring, o bien podrían luchar contra un oponente célebre frente a multitudes que les aplauden. Cuchillos, garrotes, cadenas, boxeo, lucha libre, hay una variación aparentemente inacabable de estilos y de códigos que podría adoptar un luchador de foso.",
+    "page": "p. 87",
+    "levelNames": [
+      "Pugilista",
+      "Guerrero de foso",
+      "Campeón de foso",
+      "Leyenda de los fosos"
+    ],
+    "levelItems": [
+      "chaqueta de cuero, puño americano, vendajes",
+      "arma de mano, escudo o rodela, mangual o gran arma, red o látigo",
+      "casco, coraza",
+      "casco de calidad"
+    ],
+    "aliases": [
+      "Gladiador"
+    ]
+  },
+  {
+    "id": "5d0fbfecff5ffa6a34fd1582",
+    "name": "Barquero",
+    "description": "Recorres las peligrosas aguas del Viejo Mundo, transportando gente, mercancías y las últimas noticias.\n\nLos botes y las gabarras recorren las vías fluviales del Imperio, llevando mercancías desde los rincones más remotos de las provincias hasta las grandes ciudades. Estas embarcaciones de escaso calado pueden recorrer mucho más terreno río arriba que los navíos mayores, y una extensa red de canales amplía su alcance. Los capitanes de barcaza son navegantes fluviales expertos, que tienen un conocimiento exhaustivo de los ríos que recorren. Un botero es poco más que un recadero, pero aprenderá el oficio rápidamente. Los barqueros tripulan barcazas mercantes llevando y trayendo mercancías de los mercados y trabajando, o bien por sí mismos, o bien para una casa mercantil mayor. Muchos barqueros también hacen funcionar transbordadores, llevando pasajeros de un lado a otro de un río o bien de una población a otra. En las grandes poblaciones, otros tripulan taxis fluviales, hacen navegar embarcaciones de placer o en general pilotan embarcaciones por cuenta de otros.",
+    "page": "p. 101",
+    "levelNames": [
+      "Botero",
+      "Barquero",
+      "Contramaestre",
+      "Capitán de barcaza"
+    ],
+    "levelItems": [
+      "arma de mano (bichero), chaqueta de cuero, pértiga",
+      "bote de remos, soga",
+      "herramientas del oficio (carpintero), mochila",
+      "barcaza con tripulación, sombrero"
+    ]
+  },
+  {
+    "id": "5d0ff18d8332bf4c94ed6ea1",
+    "name": "Soldado",
+    "description": "Te pagan para adiestrarte, ser disciplinado y, cuando surge la necesidad, ir a la guerra.\n\nPor orden del emperador Magnus el Piadoso después de la Gran Guerra contra el Caos, todas las provincias del Imperio tienen que disponer de un Ejército Estatal permanente. Los soldados son la columna vertebral de dichos ejércitos, adiestrados para luchar formando parte de un grupo mayor, cuya habilidad individual la suplementa la fuerza de los números. Dado que raramente se les anima a pensar por sí mismos, los soldados son famosos por su estoico fatalismo cuando se les ordena ir de un lado a otro al servicio de sus superiores. Los soldados pueden ser arqueros, ballesteros, alabarderos, pistoleros, espadachines o piqueros, y eso simplemente en un regimiento estatal típico. Los enanos emplean soldados como martilladores y atronadores, mientras que los soldados rasos de los elfos suelen ser arqueros y piqueros. Hay muchos otros tipos de soldados, como los mercenarios, las milicias locales (que son raramente mejores que los reclutas), los ejércitos privados, las fuerzas de los cultos y más.",
+    "page": "p. 92",
+    "levelNames": [
+      "Recluta",
+      "Soldado",
+      "Sargento",
+      "Oficial"
+    ],
+    "levelItems": [
+      "coraza de cuero, daga, uniforme",
+      "arma (cualquiera), casco, coraza",
+      "símbolo del rango, unidad de tropas",
+      "caballo ligero con silla y arreos, mapa, nombramiento de oficial, órdenes, símbolo del rango, unidad de soldados, uniforme de calidad"
+    ]
+  },
+  {
+    "id": "5d18b74f7209656444284f42",
+    "name": "Cazarratas",
+    "description": "Evitas que la civilización sea arrasada por las ratas con la ayuda de tu fiel compañero canino.\n\nLos cazarratas patrullan por pueblos y ciudades, y con motivo. Las calles del Imperio están a rebosar de restos de comida y de suciedad, lo que constituye un caldo de cultivo espléndido para las alimañas. Los cazarratas se ganan la vida matando dichas ratas, limpiando de sus nidos los sótanos y excavando en los sistemas de alcantarillado del Imperio, que están irremediablemente infestados por ellas... si se atreven a enfrentarse a las demás cosas que hay por allí. Cuando son aprendices, los cazarratas suelen adoptar a un cachorro perdido al que entrenan para la caza. Los cazarratas más duros son contratados por las poblaciones como expertos en alcantarillas para cazar ratas gigantes y otros seres desagradables. En casos extremos, poblaciones enteras son invadidas y después recuperadas con la ayuda de los exterminadores.",
+    "page": "p. 63",
+    "levelNames": [
+      "Atrapador de ratas",
+      "Cazarratas",
+      "Alcantarillero",
+      "Exterminador"
+    ],
+    "levelItems": [
+      "honda con munición, perro pequeño pero feroz, saco",
+      "pértiga para ratas muertas, trampas para animales",
+      "arma de mano, chaqueta de cuero, lámpara de Davrich",
+      "asistente, perro grande y feroz, saco con cebo envenenado (10 dosis de rompecorazones)"
+    ]
+  },
+  {
+    "id": "5d18be867209656444284f48",
+    "name": "Herbolario",
+    "description": "Hábiles botánicos, que utilizan los dones de Rhya a fin de crear curas para muchas enfermedades.\n\nLas medicinas de los boticarios suelen resultar caras y raramente están disponibles en el interior de Reikland, por lo cual los campesinos confían en el poder curativo de las plantas recolectadas, preparadas y administradas por los herbolarios. El saber de la mayoría de los herbolarios se transmite verbalmente de maestro a aprendiz y por ello los nombres, tanto de las enfermedades como de los tratamientos, a menudo varían de un poblado a otro. Los sabios de las hierbas más expertos suelen ser llamados en casos de enfermedades misteriosas o rebeldes. Los herbolarios dedican su tiempo a visitar a los enfermos, diagnosticar sus enfermedades y buscar las hierbas necesarias para tratarlas. Algunos herbolarios se dedican a un comercio más oscuro, buscado por quienes pueden pagar un alto precio por las sustancias ilícitas que ofrecen. Aunque es un estereotipo alejado de la realidad, en el oficio es una broma habitual decir que los herbolarios halflings sólo están interesados en la hierba para pipa y en la raízextraña.",
+    "page": "p. 74",
+    "levelNames": [
+      "Recolector de hierbas",
+      "Herbolario",
+      "Maestro de las hierbas",
+      "Sabio de las hierbas"
+    ],
+    "levelItems": [
+      "bandolera conteniendo un surtido de hierbas, botas, capa",
+      "arma de mano (hoz), emplasto curativo, herramientas del oficio (herbolario)",
+      "3 emplastos curativos, poción curativa, recolector de hierbas, taller (herbolario)",
+      "poni y carreta"
+    ],
+    "aliases": [
+      "Herborista"
+    ]
+  },
+  {
+    "id": "5d18eee8eeb0ed74f060f688",
+    "name": "Estibador",
+    "description": "Oficialmente puedes transportar carga por dinero, pero todo mundo sabe que los estibadores son quienes gobiernan los muelles.\n\nCon su derecho único a cargar y descargar navíos, los gremios de estibadores pueden lentificar o incluso paralizar el comercio. Esto concede poder y muchas zonas portuarias están gobernadas de forma efectiva por dichos gremios En las poblaciones mayores, varias bandas podrían competir de forma violenta por la supremacía. Los capataces de ceño fruncido se ocupan de los asuntos del gremio y hacen sonar el silbato para sacar a su gente de las tabernas portuarias, o bien para empezar un nuevo trabajo o bien para defender su territorio.\n\nUn estibador podría trabajar él solo en un poblado a orillas del río, o en una gran banda en los caóticos muelles de una ciudad pujante. A veces, podría formar parte de una banda de delincuentes que, aparte de su negocio normal, mueve mercancías para cubrir su rastro. Algunos estibadores son simples sicarios, que se aseguran de todos los demás trabajan duro.",
+    "page": "p. 103",
+    "levelNames": [
+      "Cargador",
+      "Estibador",
+      "Capataz",
+      "Maestro de los muelles"
+    ],
+    "levelItems": [
+      "arma de mano (bichero), guantes de trabajo",
+      "chaleco de cuero, gorra de porteador, licencia del gremio, pipa y tabaco",
+      "banda de estibadores, silbato",
+      "despacho y personal, material de escritura"
+    ]
+  },
+  {
+    "id": "5d0fcbc3ff5ffa6a34fd158d",
+    "name": "Guardia",
+    "description": "Tu trabajo es sencillo: mantener alejados a los indeseables.\n\nLa mejor forma de mantener algo seguro es destacar un guardia. Hacer de guardia parece bastante sencillo, en general basta con estar en un lugar haciendo poca cosa. Los guardias viven y mueren (de forma bastante literal) según como se comportan durante ese único momento en el que se les requiere entrar en acción. Los mejores pueden ganar un buen salario y se les confía la vida de los personajes más importantes del Imperio y la custodia de los objetos más valiosos. Hay guardias por todas partes, desde los del Palacio Imperial hasta los porteros que hay a las puertas de las tabernas toda la noche, para echar a la calle a los borrachos. También incluyen los guardias de sepulturas (los que defienden los Jardines de Morr en mitad de la noche de los ladrones de tumbas) y los guardias de los templos, que defienden los lugares sagrados y protegen a los sacerdotes importantes. Los mercaderes a menudo emplean muchos guardias para proteger su mercancía. Algunos afirman que los guardaespaldas son los que lo tienen mejor porque suelen permanecen cerca de sus estimados patrones y a menudo comparten una vida mucho mejor que la que su estatus normalmente les permitiría.",
+    "page": "p. 86",
+    "levelNames": [
+      "Centinela",
+      "Guardia",
+      "Guardia de honor",
+      "Oficial de la guardia"
+    ],
+    "levelItems": [
+      "chaleco de cuero, quinqué y aceite, rodela",
+      "arco con 10 flechas, camisote de malla con mangas, escudo, lanza corta",
+      "arma de gran tamaño o alabarda, uniforme, yelmo",
+      "coraza"
+    ]
+  },
+  {
+    "id": "5d15017d2407427648a7654f",
+    "name": "Guarda de caminos",
+    "description": "Con el ojo avizor y el arma preparada, recorres las carreteras del Imperio haciendo cumplir la ley.\n\nLos guardas de caminos protegen a los viajeros de los bandidos, de los pieles verdes, de los hombres bestia y de otros peligros que amenazan las rutas del Imperio. Los guardas se sustentan mediante un sistema de peajes, tasas que a menudo recaudan personalmente. Los guardas de caminos de éxito son bien recibidos y muy respetados, y a menudo se les proporciona alojamiento en todas las posadas a lo largo de su ruta. La mayoría de guardas de los caminos principales forman parte del Ejército Estatal, patrullando las vías importantes en tiempo de paz, por lo que están bien entrenados y resplandecen en pulcros uniformes. Los caminos menos frecuentados se tienen que conformar con los equivalentes locales, algunos de los cuales sacan partido en beneficio propio de su posición y de la falta de supervisión. Algunos guardas prefieren permanecer sentados en sus seguras y fortificadas cabinas de peaje a recorrer los caminos, pero los viajeros a menudo se resisten a entregar su dinero si los caminos son peligrosos y están en mal estado.",
+    "page": "p. 114",
+    "levelNames": [
+      "Peajero",
+      "Guarda de caminos",
+      "Sargento de caminos",
+      "Capitán de caminos"
+    ],
+    "levelItems": [
+      "ballesta con 10 virotes, chaqueta de cuero",
+      "arma de mano, caballo de monta con silla y arneses, camisote de malla, soga",
+      "escuadra de guardas de caminos, escudo, pistola y munición para 10 disparos, símbolo de su rango",
+      "caballo de guerra ligero, pistola y munición para 10 disparos, sombrero y capa de calidad, unidad de guardas de caminos"
+    ],
+    "aliases": [
+      "Guardacaminos"
+    ]
+  },
+  {
+    "id": "5d1526ca756229452808496c",
+    "name": "Guarda",
+    "description": "Vigilas el territorio de otro, asegurando que se encuentra correctamente mantenido y, si es necesario, protegido.\n\nLos guardas se ocupan del cuidado y de la protección de las posesiones de sus patrones. Fracasar en la mejora (o por lo menos en el mantenimiento) de las tierras o las provisiones de un patrón suele acarrear la caída en desgracia. En algunos casos, múltiples guardas trabajan juntos para mantener en un orden correcto la hacienda de su patrón.\n\nLa supervisión de un guarda puede cubrir una gran variedad de deberes: asegurar el mantenimiento de una gran mansión, supervisar los terrenos de caza de un señor o cuidar de una casa de vacaciones raramente visitada. Los guardas pueden vigilar terrenos de bosque o tierras de labranza, o bien ocuparse del mantenimiento de lagos, ríos o estanques. Quienes están al servicio de los más ricos y poderosos pueden a su vez escalar a posiciones inmensamente poderosas.",
+    "page": "p. 82",
+    "levelNames": [
+      "Custodio",
+      "Guarda",
+      "Senescal",
+      "Gobernador"
+    ],
+    "levelItems": [
+      "aceite para lámpara, librea, linterna, llaves",
+      "arma de mano o arco con 10 flechas, caballo de monta con silla y arreos, chaqueta de cuero",
+      "coraza, equipo de guardas y custodios, vara de mando ceremonial",
+      "asistente, residencia de gobernador, sirviente"
+    ],
+    "aliases": [
+      "Guardabosques"
+    ]
+  },
+  {
+    "id": "5d17ef976dcd9568649b11df",
+    "name": "Práctico",
+    "description": "Pilotas navíos y botes por las aguas más traicioneras del Viejo Mundo.\n\nLos prácticos son guías fluviales especializados, con un conocimiento experto de los sistemas fluviales locales. Son una visión común cerca de los tramos más peligrosos de los ríos del Imperio y pueden demandar un salario significativo por lo que muchos ven como un trabajo fácil. Otros lo ven barato comparado con el coste potencial de las mercancías perdidas.\n\nMuchos prácticos se especializan en un solo tramo fluvial especialmente notorio, mientras que otros trabajan sólo en ciertas épocas del año, en que las aguas son más peligrosas. Otros prácticos tienen un conocimiento más amplio y guían a los bajeles durante todo su viaje, actuando de forma efectiva como navegantes. Esto es especialmente cierto en el caso de los navíos mercantes con cargamentos particularmente valiosos en momentos difíciles del año.",
+    "page": "p. 107",
+    "levelNames": [
+      "Guía fluvial",
+      "Práctico",
+      "Piloto",
+      "Maestro piloto"
+    ],
+    "levelItems": [
+      "arma de mano (bichero), quinqué y aceite",
+      "bote de remos, chaleco de cuero, soga",
+      "pértiga, quinqué y aceite",
+      "bote fluvial pequeño, botero"
+    ]
+  },
+  {
+    "id": "5d17f0cd6dcd9568649b11e0",
+    "name": "Chalán",
+    "description": "Con mucha calle y de vocación mercenaria, te ganas la vida vendiendo mercancías ilícitas en el lado más sórdido de las poblaciones.\n\nLos chalanes guían a la gente a los establecimientos que ofrecen una gran variedad de servicios ilegales e inmorales. Aunque muchos enanos y humanos muestran serias objeciones a semejantes actividades, la mayoría de halflings y altos elfos actúan de forma bastante realista acerca de los asuntos de droga, los burdeles u otros lugares de vicio.\n\nLos chalanes incluyen a los traficantes de drogas, las bailarinas, los embaucadores y los modelos para artistas. Muchas famosas obras de arte de la era moderna han tenido como modelo a algún chalán sacado de la calle. Los ejércitos, cuando viajan, suelen ser seguidos por los soldaderos, entre los cuales hay chalanes buscando hacer dinero por cualquier medio posible. Los cabecillas, propietarios de los establecimientos en donde se reúnen los chalanes, pueden crear imperios significativos proporcionando servicios a todo tipo de pícaros, desde los peristas que necesitan un acceso discreto a clientes ricos, hasta escondrijos seguros para los jefes de las bandas y los señores del crimen.",
+    "page": "p. 94",
+    "levelNames": [
+      "Embaucador",
+      "Chalán",
+      "Procurador",
+      "Cabecilla"
+    ],
+    "levelItems": [
+      "petaca de licor",
+      "dosis de raízextraña, ropas de calidad",
+      "círculo de embaucadores",
+      "casa en la población con una entrada trasera discreta, círculo de chalanes"
+    ],
+    "aliases": [
+      "Alcahuete"
+    ]
+  },
+  {
+    "id": "5d1872ef23353e73dca2ec58",
+    "name": "Protagonista",
+    "description": "Con un brazo fuerte de alquiler, intimidas, luchas y quizá probablemente también matas por dinero.\n\nLos protagonistas viven de su ingenio y de sus músculos y no suelen ser demasiado escrupulosos acerca de los trabajos que aceptan. Un mercader podría querer asustar a un rival de negocios. Un patrón podría decidir que sus empleados necesitan un incentivo para que la labor se lleve a cabo de forma más rápida. Un noble podría querer que alguien asustara al indeseable pretendiente de su hija. Para estas cosas se recurre a los protagonistas, y quienes gozan de la peor reputación son los que se llevan los mejores trabajos. Un protagonista podría ser el matón del bar local, que todos saben que intimida para sacar dinero, o que tiene la reputación de aplicar impávidamente la violencia. Algunos protagonistas tienen su propio código sobre lo que pueden o no pueden hacer; otros no se preocupan más que por el dinero. Algunos son simples matones que recurren a buscar discusiones y peleas con objetivos que les parecen adecuados para ver si pueden sacar dinero de la situación.",
+    "page": "p. 89",
+    "levelNames": [
+      "Fanfarrón",
+      "Protagonista",
+      "Sicario",
+      "Asesino"
+    ],
+    "levelItems": [
+      "capucha o máscara, chaqueta de cuero, puño americano",
+      "arma de mano, caballo de monta con silla y arreos, camisote de malla, escudo",
+      "capa, cuchillos arrojadizos, garrote, veneno",
+      "ballesta con 10 virotes, material de disfraz"
+    ],
+    "aliases": [
+      "Espadachín"
+    ]
+  },
+  {
+    "id": "5d18859523353e73dca2ec69",
+    "name": "Vendedor ambulante",
+    "description": "Eres un hombre de mundo libre de interferencias, que merodea por el Imperio vendiendo su género donde le parece.\n\nLos vendedores ambulantes van de los poblados a las aldeas, vendiendo mercancías y servicios como el afilado de cuchillos, los arreglos de ropa y las reparaciones de cacharros de cocina. La mayoría lleva consigo género barato fácil de encontrar en ciudades mayores, incluyendo pequeños lujos como cintas y agujas para el pelo. Los vendedores ambulantes siempre son bienvenidos porque incluso la gente sospechosa gusta de regalarse con baratijas y chucherías.\n\nAlgunos de ellos también aceptan trabajo como mensajeros; otros actúan como pregoneros locales, llevando noticias y cotilleos hasta los rincones más tranquilos del Imperio a cambio de alojamiento y manutención. Dados los peligros del camino, algunos de ellos prefieren tener un puesto fijo en el mercado habitual de una población. También es común encontrárselos en las rutas que recorren los peregrinos, ganándose la vida con la venta de reliquias a los devotos.",
+    "page": "p. 116",
+    "levelNames": [
+      "Vagabundo",
+      "Vendedor ambulante",
+      "Maestro vendedor ambulante",
+      "Mercader ambulante"
+    ],
+    "levelItems": [
+      "mochila, mercancía por valor de 2d10 peniques de bronce, saco de dormir, tienda de campaña",
+      "herramientas del oficio (manitas), mercancía por valor de 2d10 chelines de plata, mula y alforjas, selección de sartenes y perolas",
+      "carreta, mercancía por valor de por lo menos 2d10 coronas de oro",
+      "caballo de tiro y carromato, 50 chelines de plata en monedas, mercancía por valor de por lo menos 5d10 coronas de oro"
+    ],
+    "aliases": [
+      "Buhonero"
+    ]
+  },
+  {
+    "id": "5d18f2deeeb0ed74f060f68e",
+    "name": "Pandillero",
+    "description": "Formas parte de una banda de delincuencia organizada, recaudando deudas y extorsionando a los débiles por dinero.\n\nLos pandilleros extorsionan a los ciudadanos respetuosos de la ley y a los mercaderes, proporcionándoles ‘protección’ o algún otro ‘servicio’ fraudulento. Si la ‘tarifa’ no se paga a tiempo, las víctimas, sus familias y sus medios de vida corren un riesgo considerable. Las bandas mayores sobornan o intimidan a las autoridades locales para que ignoren sus actividades; sus matones siempre están dispuestos a matar (o cosas aún peores) para mantener el negocio funcionando como la seda. A los matones se les emplea para recaudar deudas de todo tipo, especialmente las generadas al perder en el juego o derivadas de préstamos a elevado tipo de interés. En un mundo en el que abunda la pobreza, la promesa de hacerse rico fácilmente es un atractivo que incontables mentecatos son incapaces de ignorar. Cuanto más organizado es el tejemaneje, mayores y más complejas se vuelven las organizaciones que lo dirigen. Mientras que los chanchullos más pequeños los dirigen pequeñas bandas con un territorio limitado a uno o dos edificios, las mayores pueden abarcar ciudades o incluso provincias enteras, y los señores del crimen que los dirigen pueden disponer de un poder considerable.",
+    "page": "p. 99",
+    "levelNames": [
+      "Matón",
+      "Pandillero",
+      "Jefe de banda",
+      "Señor del crimen"
+    ],
+    "levelItems": [
+      "chaqueta de cuero, puño americano",
+      "arma de mano, camisote de malla, sombrero",
+      "banda de matones y pandilleros, guarida, pistola- ballesta con 10 virotes",
+      "jefes de banda subordinados, red de informadores, ropas y sombrero de calidad"
+    ],
+    "aliases": [
+      "Extorsionador"
+    ]
+  },
+  {
+    "id": "5d18c1a17209656444284f4e",
+    "name": "Místico",
+    "description": "Tienes talento para adivinar el futuro, o para convencer a otros de que puedes hacerlo...\n\nBuscando el significado de las cosas en un mundo peligroso, la gente confía en los místicos en busca de un atisbo de su futuro. Las caravanas ambulantes de striganos son una visión común en Reikland, y los lugareños reúnen dinero para oír cómo les predicen el futuro, y para comprar amuletos y pociones amorosas. La mayoría de místicos son perceptivos e intuitivos, capaces de adivinar las esperanzas y los temores de sus clientes, emitiendo después vaticinios lo suficientemente específicos como para ser creíbles. Los místicos deben tener cuidado, puesto que recorren una delgada línea entre las acusaciones de estafa y de brujería herética. Los místicos demuestran su talento en una gran variedad de formas: los quiromantes y los echadores de cartas son comunes entre los striganos, mientras que un elfo silvano es más probable que sepa interpretar los signos y los símbolos que se encuentran a su alrededor en la Naturaleza, o ser inspirado por sueños y visiones. Muchos cultos también disponen de sus propios videntes y sabios, cada uno de los cuales profetiza el futuro a través del paradigma de sus creencias.",
+    "page": "p. 76",
+    "levelNames": [
+      "Pitoniso",
+      "Místico",
+      "Sabio",
+      "Vidente"
+    ],
+    "levelItems": [
+      "baraja o juego de dados, joyas baratas",
+      "selección de amuletos",
+      "herramientas del oficio (escribir)",
+      "herramientas del oficio (Astrología)"
+    ]
+  },
+  {
+    "id": "5d18f716eeb0ed74f060f694",
+    "name": "Matador",
+    "description": "Eres la furia y la vergüenza personificadas, buscando una muerte honorable para reclamar tu perdido honor.\n\nCuando los enanos sufren una vergüenza inaceptable y pierden su honor, prestan el Juramento del Matador y recorren la senda de Grimnir, su ancestral dios de los guerreros. Cubriendo su cuerpo de tatuajes, afeitándose los lados de la cabeza, tiñendo el resto de su cabello de un color naranja brillante y poniéndolo tieso con grasa animal salen al mundo, hacha en mano, en busca de una muerte gloriosa.\n\nLos matadores recorren el Viejo Mundo cazando bestias letales, como troles, gigantes o dragones. Debido a la vergüenza que padecen, muchos sufren brotes de depresión, atiborrándose de comida, alcohol o estimulantes más fuertes. Cuanto a más enemigos se enfrentan los matadores (y sobreviven), más peligrosos y enloquecidos se vuelven, cazando criaturas progresivamente más mortíferas, con la esperanza de encontrar algo que pueda matarlos a ellos.",
+    "page": "p. 88",
+    "levelNames": [
+      "Matatroles",
+      "Matagigantes",
+      "Matadragones",
+      "Matademonios"
+    ],
+    "levelItems": [
+      "frasco de licor, hacha, tatuajes, vergüenza",
+      "cabeza de trol, gran hacha, joyas",
+      "cabeza de gigante, hachas arrojadizas",
+      "cabeza de dragón"
+    ]
+  },
+  {
+    "id": "5d0fb3427cdabd5a64f9b77c",
+    "name": "Cazarrecompensas",
+    "description": "Implacable y determinado, persigues a tu presa hasta el amargo final: por justicia, o por dinero.\n\nLos cazarrecompensas persiguen fugitivos y bandoleros por dinero. La mayoría son nombrados legalmente por los tribunales provinciales y detentan poderes que les permiten apresar, e incluso a veces matar a sus objetivos. Si bien algunos están motivados por la justicia de Verena, a la mayoría tan sólo les preocupa la recompensa, encontrando a menudo que la palabra ‘muerto’ en la frase ‘vivo o muerto’ es la ruta más conveniente a la fortuna. Muchos cazarrecompensas empiezan como cazaladrones, y les suele contratar la víctima de un delito para recuperar mercancías perdidas. Al cabo del tiempo, aquellos que disfrutan de una reputación establecida pueden encontrar trabajo permanente por parte de un mercader o casa noble, gremio o culto, o pueden crear una compañía de cazarrecompensas, que trabaja en grupo para cobrar las recompensas mayores.",
+    "page": "p. 111",
+    "levelNames": [
+      "Cazaladrones",
+      "Cazarrecompensas",
+      "Cazarrecompensas maestro",
+      "Cazarrecompensas general"
+    ],
+    "levelItems": [
+      "arma de mano, chaleco de cuero, soga",
+      "ballesta y 10 virotes, casco de cuero, grilletes, órdenes de búsqueda y captura, red",
+      "caballo de monta y silla, camisote de malla",
+      "caballo de tiro y carreta, camisote de malla, 4 pares de grilletes"
+    ]
+  },
+  {
+    "id": "5d18774b23353e73dca2ec5b",
+    "name": "Charlatán",
+    "description": "Poco escrupuloso y encantador, separas a los tontos de su dinero; por suerte, los tontos no escasean...\n\nUn charlatán trafica con la confianza, pero saca provecho de la traición. Depredando sobre las emociones y las debilidades psicológicas, los charlatanes ofrecen a sus víctimas una recompensa demasiado buena para ser verdad. Los privilegios sociales no proporcionan protección alguna e incluso los ciudadanos de más alto copete pueden ser víctimas de un charlatán hábil. Además de tener facilidad para la mentira, la falta de conciencia también resulta beneficiosa para los charlatanes.\n\nLos charlatanes incluyen a los timadores, los estafadores, los jugadores y otros canallas que buscan aprovecharse de la gente crédula. Los halflings a menudo llevan a cabo estafas de distracción en pequeños grupos familiares. Los altos elfos jóvenes, cuando se mezclan con los humanos en los suburbios, tratan sus estafas como un gran juego, no motivado por el beneficio, sino para demostrar su superioridad. Algunos charlatanes experimentados, trabajan codo con codo con artistas que falsifican documentación a cambio de una parte de los beneficios.",
+    "page": "p. 95",
+    "levelNames": [
+      "Timador",
+      "Charlatán",
+      "Estafador",
+      "Canalla"
+    ],
+    "levelItems": [
+      "baraja, dados, mochila, 2 mudas de ropa",
+      "1 documento falsificado, 2 mudas de ropa de calidad, selección de baratijas y amuletos, selección de polvillos de colores y agua",
+      "ganzúas, múltiples documentos falsificados, material para disfrazarse",
+      "material de escritura, sello falsificado"
+    ]
+  },
+  {
+    "id": "637166180c40139be515b00a",
+    "name": "Caminante fantasmal",
+    "levelNames": [
+      "Guardabosques",
+      "Caminante fantasmal",
+      "Espectro del viento",
+      "Ira del bosque"
+    ],
+    "description": "Eres un arquero consumado y el último defensor del bosque. Das caza a todo cuanto amenaza el mundo natural.",
+    "aliases": [
+      "Ghost Strider"
+    ]
+  },
+  {
+    "id": "63716b040c40139be515b00b",
+    "name": "Guarda de los campos",
+    "levelNames": [
+      "Guarda novato",
+      "Guarda de los campos",
+      "Sargento de los guardas",
+      "Capitán de los guardas"
+    ],
+    "description": "Conoces cada palmo del terreno y, gracias a tu astucia y a las tácticas de guerrilla, disuades a los visitantes indeseados.",
+    "aliases": [
+      "Fieldwarden"
+    ]
+  },
+  {
+    "id": "63716fc00c40139be515b00e",
+    "name": "Explorador de karak",
+    "levelNames": [
+      "Corredor de la fortaleza",
+      "Explorador de karak",
+      "Guardián de las sendas del karak",
+      "Caminante de las montañas"
+    ],
+    "description": "Tu deber es patrullar los oscuros túneles ancestrales y los pasos secretos de montaña.",
+    "aliases": [
+      "Karak Ranger"
+    ]
+  },
+  {
+    "id": "637173850c40139be515b010",
+    "name": "Jinete de tejón",
+    "levelNames": [
+      "Incordio de tejones",
+      "Jinete de tejón",
+      "Sargento de tejones",
+      "Maestro de tejones"
+    ],
+    "description": "Recorres la Asamblea como un caballero andante, aunque bastante más bajo y rechoncho.",
+    "aliases": [
+      "Badger Rider"
+    ]
+  },
+  {
+    "id": "63b5d1ebd059011ad48a8646",
+    "name": "Arquero",
+    "levelNames": [
+      "Tirador",
+      "Arquero",
+      "Sargento de arqueros",
+      "Capitán de arqueros"
+    ],
+    "description": "Combinas fuerza y destreza a partes iguales para aportar precisión y elegancia al campo de batalla."
+  },
+  {
+    "id": "63b5d6fc841671a97ecfb410",
+    "name": "Gran espada",
+    "levelNames": [
+      "Cadete de grandes espadas",
+      "Gran espada",
+      "Sargento de grandes espadas",
+      "Capitán de grandes espadas"
+    ],
+    "description": "Tu dominio del temible mandoble te distingue entre los mejores soldados de infantería del Imperio.",
+    "aliases": [
+      "Mandoble"
+    ]
+  },
+  {
+    "id": "63b6068fd059011ad48a864e",
+    "name": "Alabardero",
+    "levelNames": [
+      "Recluta de alabarderos",
+      "Alabardero",
+      "Sargento de alabarderos",
+      "Capitán de alabarderos"
+    ],
+    "description": "Tu fiabilidad es legendaria. Eres un pilar de la infantería y nadie debería tomarte a la ligera."
+  },
+  {
+    "id": "63b609a3d059011ad48a8650",
+    "name": "Arcabucero",
+    "levelNames": [
+      "Recluta de arcabuceros",
+      "Arcabucero",
+      "Sargento de arcabuceros",
+      "Capitán de arcabuceros"
+    ],
+    "description": "Desde lejos siembras la muerte entre los enemigos del Imperio o, cuando menos, les infundes el temor de Sigmar."
+  },
+  {
+    "id": "63b750b9d059011ad48a8663",
+    "name": "Artillero",
+    "levelNames": [
+      "Aprendiz de artillero",
+      "Artillero",
+      "Capitán de artillería",
+      "Maestro artillero"
+    ],
+    "description": "Tu especialidad es la artillería pesada. El ejército cuenta contigo para atender sus piezas y aprovechar la pólvora negra en batalla."
+  },
+  {
+    "id": "63b89b9bd059011ad48a867a",
+    "name": "Seguidor del campamento",
+    "levelNames": [
+      "Pícaro",
+      "Seguidor del campamento",
+      "Buscavidas veterano",
+      "Jefe del campamento"
+    ],
+    "description": "Acompañas a los ejércitos en campaña en busca de aventuras, protección o, sencillamente, una oportunidad de sacar provecho."
+  },
+  {
+    "id": "63b8a512d059011ad48a867f",
+    "name": "Cartógrafo",
+    "levelNames": [
+      "Agrimensor",
+      "Cartógrafo",
+      "Cartógrafo colegiado",
+      "Maestro cartógrafo"
+    ],
+    "description": "Te contratan para explorar y cartografiar parajes remotos. Cuanto más necesaria sea una carta de la región, más peligroso suele ser el encargo."
+  },
+  {
+    "id": "63b8aa93d059011ad48a8681",
+    "name": "Caballero mercenario",
+    "levelNames": [
+      "Escudero",
+      "Caballero mercenario",
+      "Capitán mercenario",
+      "Caballero comandante"
+    ],
+    "description": "Llevas la vida de un caballero sin las obligaciones de una orden de caballería, pero tampoco cuentas con su protección.",
+    "aliases": [
+      "Mercenario"
+    ]
+  },
+  {
+    "id": "63b98138a3311c4aae1e98f7",
+    "name": "Caballero del Sol Llameante",
+    "levelNames": [
+      "Novicio",
+      "Caballero",
+      "Gran maestre",
+      "Caballero del Círculo Interior"
+    ],
+    "description": "Encarnas los valores de Myrmidia y cabalgas a la vanguardia de sus caballeros templarios.",
+    "aliases": [
+      "Caballero del Sol Ardiente"
+    ]
+  },
+  {
+    "id": "63b9c8bd65b8644b8e8ca68c",
+    "name": "Caballero del Lobo Blanco",
+    "levelNames": [
+      "Novicio",
+      "Caballero",
+      "Sargento templario",
+      "Comandante de compañía"
+    ],
+    "description": "Encarnas la ferocidad y la fuerza del dios de las batallas, los lobos y el invierno."
+  },
+  {
+    "id": "63b9cba66b8788597fb6de11",
+    "name": "Caballero Pantera",
+    "levelNames": [
+      "Escudero",
+      "Caballero",
+      "Primer caballero",
+      "Comandante de compañía del Círculo Interior"
+    ],
+    "description": "Te consagras a mantener la lealtad al Imperio y a defenderlo del Caos."
+  },
+  {
+    "id": "63b9f09c4a012bd3a878aa4a",
+    "name": "Caballería ligera",
+    "levelNames": [
+      "Incursor",
+      "Jinete de caballería ligera",
+      "Lanza",
+      "Capitán"
+    ],
+    "description": "Confías en la velocidad para localizar al enemigo, ocultar a tus aliados de sus exploradores y aparecer por sorpresa donde menos se te espera."
+  },
+  {
+    "id": "63bad6ca4a012bd3a878aa4e",
+    "name": "Especialista en asedios",
+    "levelNames": [
+      "Ballestero",
+      "Especialista en asedios",
+      "Zapador",
+      "Maestro de asedios"
+    ],
+    "description": "Tu oficio consiste tanto en derribar las murallas de los castillos como en evitar que otros lo hagan. Dejas el asalto a los insensatos mientras les das cobertura o buscas otra entrada."
+  },
+  {
+    "id": "63badf984a012bd3a878aa51",
+    "name": "Piquero",
+    "levelNames": [
+      "Recluta",
+      "Piquero",
+      "Jefe de fila",
+      "Capitán de bandera"
+    ],
+    "description": "Disciplina y entrenamiento. Mientras mantengáis la cabeza fría y al enemigo de frente, ni la caballería pesada imperial podrá detener vuestra falange de piqueros."
+  },
+  {
+    "id": "63baedee4a012bd3a878aa56",
+    "name": "Sacerdote guerrero de Myrmidia",
+    "levelNames": [
+      "Primera águila",
+      "Sacerdote guerrero",
+      "Sacerdote sargento",
+      "Sacerdote capitán"
+    ],
+    "description": "Siguiendo el ejemplo de tu patrona Myrmidia, valoras el honor, la obediencia y la pericia táctica en combate."
+  },
+  {
+    "id": "63e5764cbba799094ae641b4",
+    "name": "Bedel",
+    "levelNames": [
+      "Ayudante de laboratorio",
+      "Bedel",
+      "Encargado del recinto",
+      "Terror del claustro"
+    ],
+    "description": "Como guarda especializado combinas la vigilancia y la fuerza con la dignidad que exige la institución que proteges.",
+    "aliases": [
+      "Alguacil menor"
+    ]
+  },
+  {
+    "id": "63e57addbba799094ae641b5",
+    "name": "Alquimista mundano (humano)",
+    "levelNames": [
+      "Inventor",
+      "Alquimista",
+      "Maestro alquimista",
+      "Transmutador"
+    ],
+    "description": "Investigas las propiedades de la materia en la vanguardia del conocimiento y combinas ciencia y magia con excelentes resultados.",
+    "aliases": [
+      "Alquimista mundano (Humano)"
+    ]
+  },
+  {
+    "id": "63e57ba1a88313c12cb0aa5d",
+    "name": "Alquimista mundano (enano, halfling)",
+    "levelNames": [
+      "Inventor",
+      "Alquimista",
+      "Maestro alquimista",
+      "Transmutador"
+    ],
+    "description": "Investigas las propiedades de la materia en la vanguardia del conocimiento y combinas ciencia y magia con excelentes resultados.",
+    "aliases": [
+      "Alquimista mundano (Enano, Mediano)"
+    ]
+  },
+  {
+    "id": "63e57e0fbba799094ae641b7",
+    "name": "Magíster vigilante",
+    "levelNames": [
+      "Aprendiz de vigilante",
+      "Magíster vigilante",
+      "Magíster inquisidor",
+      "Señor vigilante"
+    ],
+    "description": "Proteges la reputación de los Colegios dando caza a los hechiceros renegados y acabando con ellos.",
+    "aliases": [
+      "Magister Vigilant"
+    ]
+  },
+  {
+    "id": "63e57fd1bba799094ae641b8",
+    "name": "Adivino psicométrico",
+    "levelNames": [
+      "Atormentado",
+      "Adivino psicométrico",
+      "Psicómetra",
+      "Lector del pasado"
+    ],
+    "description": "Posees el raro don de averiguar hechos del pasado mediante el contacto con una persona, un objeto o un lugar.",
+    "aliases": [
+      "Agorero"
+    ]
+  },
+  {
+    "id": "63e6c3ec566464f71c3fb23d",
+    "name": "Hierofante",
+    "levelNames": [
+      "Acólito de la Orden de la Luz",
+      "Hierofante",
+      "Maestro hierofante",
+      "Guardián de la Orden de la Luz"
+    ],
+    "description": "Perteneces a la Orden de la Luz, respetada por la dificultad de sus prácticas y considerada exótica y austera."
+  },
+  {
+    "id": "63e6c62c566464f71c3fb23e",
+    "name": "Alquimista",
+    "levelNames": [
+      "Aprendiz de alquimista",
+      "Alquimista",
+      "Maestro alquimista",
+      "Señor alquimista"
+    ],
+    "description": "Perteneces a la Orden Dorada, cuyos miembros gozan de amplio reconocimiento como maestros de la manipulación de la materia."
+  },
+  {
+    "id": "63e6d14d566464f71c3fb24a",
+    "name": "Druida",
+    "levelNames": [
+      "Aprendiz de druida",
+      "Druida",
+      "Maestro druida",
+      "Señor druida"
+    ],
+    "description": "Canalizas la vitalidad de la tierra y la fuerza de la naturaleza para transformar el mundo natural mediante tu magia."
+  },
+  {
+    "id": "63e6d379566464f71c3fb24b",
+    "name": "Astromante",
+    "levelNames": [
+      "Acólito celestial",
+      "Astromante",
+      "Gran astromante",
+      "Señor celestial"
+    ],
+    "description": "Escrutas los cielos e invocas el viento de Azyr para doblegar los elementos a tu voluntad y manipular el destino mismo.",
+    "aliases": [
+      "Astrómante"
+    ]
+  },
+  {
+    "id": "63e8b7875bf3063683c1610d",
+    "name": "Umbramante",
+    "levelNames": [
+      "Aprendiz de embaucador",
+      "Umbramante",
+      "Guardián gris",
+      "Señor gris"
+    ],
+    "description": "Con sigilo y engaños, combinas las aptitudes del hechicero y del espía.",
+    "aliases": [
+      "Shadowmancer"
+    ]
+  },
+  {
+    "id": "63e8f2885bf3063683c1610f",
+    "name": "Espiritista",
+    "levelNames": [
+      "Aprendiz de espiritista",
+      "Espiritista",
+      "Maestro espiritista",
+      "Señor espiritista"
+    ],
+    "description": "Perteneces a la Orden Amatista. Tu familiaridad con la muerte inspira tanto temor como respeto."
+  },
+  {
+    "id": "63e8f4d65bf3063683c16111",
+    "name": "Piromante",
+    "levelNames": [
+      "Aprendiz de piromante",
+      "Piromante",
+      "Maestro piromante",
+      "Señor piromante"
+    ],
+    "description": "Te alimentas de tus pasiones y de tu energía emocional para desatar el fuego mágico en el campo de batalla."
+  },
+  {
+    "id": "63e8f8ad5bf3063683c16112",
+    "name": "Chamán",
+    "levelNames": [
+      "Aprendiz de chamán",
+      "Chamán",
+      "Maestro chamán",
+      "Señor de los chamanes"
+    ],
+    "description": "Tu afinidad mágica te gobierna y te atrae de forma instintiva hacia los parajes salvajes y sus grandes bestias."
+  },
+  {
+    "id": "63eeb120c24e72a9f05a00b8",
+    "name": "Comehombres",
+    "levelNames": [
+      "Carne fresca",
+      "Comehombres",
+      "Aplastador comehombres",
+      "Capitán comehombres"
+    ],
+    "description": "Los comehombres son los ogros que más suelen encontrarse los habitantes del Imperio. Estos guerreros errantes abandonan sus tribus para recorrer el Viejo Mundo en busca de nuevos enemigos con los que luchar y nuevos manjares que devorar.",
+    "aliases": [
+      "Maneater"
+    ]
+  },
+  {
+    "id": "63eeb617c24e72a9f05a00b9",
+    "name": "Pastor de rinobueyes",
+    "levelNames": [
+      "Cuatrero de rinobueyes",
+      "Pastor de rinobueyes",
+      "Domador de rinobueyes",
+      "Maestro de rinobueyes"
+    ],
+    "description": "Eres de los pocos ogros capaces de pensar en el mañana mientras se llenan la panza hoy. Crías y cuidas a los animales, y mantienes a raya a los ogros hambrientos que se acercan demasiado a los cercados y pastos.",
+    "aliases": [
+      "Pastor de Rhinox"
+    ]
+  },
+  {
+    "id": "63eeb823c24e72a9f05a00ba",
+    "name": "Carnicero ogro",
+    "levelNames": [
+      "Recogesobras",
+      "Carnicero",
+      "Sabio de las Grandes Fauces",
+      "Maestro matarife"
+    ],
+    "description": "Entre los ogros de las Montañas de los Lamentos, el carnicero ocupa un lugar a medio camino entre el sacerdote y el místico. Practica su fe preparando carne.",
+    "aliases": [
+      "Carnicero Ogro"
+    ]
+  },
+  {
+    "id": "640495bae64c81ef6236884f",
+    "name": "Sacerdote de Handrich",
+    "levelNames": [
+      "Escribiente",
+      "Comerciante itinerante",
+      "Oficiante",
+      "Profeta del beneficio"
+    ],
+    "description": "Sigues los preceptos de Handrich. Siempre buscas el mejor trato en tu búsqueda trascendental del beneficio."
+  },
+  {
+    "id": "640498920e60990d0fd50d92",
+    "name": "Sacerdote de Solkan",
+    "levelNames": [
+      "Acólito",
+      "Sacerdote",
+      "Inquisidor",
+      "Gran inquisidor"
+    ],
+    "description": "Vives para cumplir la voluntad divina de Solkan y devolver el orden puro a un mundo irremediablemente corrupto."
+  },
+  {
+    "id": "6404a2b1e64c81ef62368850",
+    "name": "Sacerdotisa de Rhya",
+    "levelNames": [
+      "Iniciada",
+      "Sacerdotisa",
+      "Suma sacerdotisa",
+      "Vigía verde"
+    ],
+    "description": "Transmites los deseos y las bendiciones de la Madre Tierra a los mortales que dependen de su bondad para hallar consuelo y sobrevivir.",
+    "aliases": [
+      "Sacerdotisas de Rhya"
+    ]
+  },
+  {
+    "id": "6443c3621474dc011058d113",
+    "name": "Pariente del lobo",
+    "levelNames": [
+      "Superviviente",
+      "Lobezno",
+      "Pariente del lobo",
+      "Hermano lobo"
+    ],
+    "description": "Inspirándote en Ulric, has decidido afrontar las dificultades de la vida practicando una autosuficiencia extrema.",
+    "aliases": [
+      "Wolf Kin"
+    ]
+  },
+  {
+    "id": "6443e5e1299189654234bd06",
+    "name": "Contrabandista terrestre",
+    "levelNames": [
+      "Porteador",
+      "Contrabandista terrestre",
+      "Maestro contrabandista terrestre",
+      "Rey del contrabando terrestre"
+    ],
+    "description": "Como tus colegas de los ríos, te especializas en trasladar mercancías de un lugar a otro sin preocuparte por minucias como los impuestos.",
+    "aliases": [
+      "Owler"
+    ]
+  },
+  {
+    "id": "6443fd77299189654234bd0b",
+    "name": "Buscador de playas",
+    "levelNames": [
+      "Carroñero",
+      "Buscador de playas",
+      "Vagabundo",
+      "Señor de la playa"
+    ],
+    "description": "Peinas las playas de la zona en busca de objetos de valor, siempre pendiente de alguna joya oculta o hallazgo afortunado."
+  },
+  {
+    "id": "6443fe7b299189654234bd0c",
+    "name": "Cantor de a bordo",
+    "levelNames": [
+      "Cantante",
+      "Cantor de a bordo",
+      "Capitán de cantores",
+      "Maestro de cantores"
+    ],
+    "description": "Con canciones enérgicas coordinas el trabajo de la tripulación de tu barco, marcas el ritmo de sus tareas y le levantas el ánimo.",
+    "aliases": [
+      "Cantante de barco"
+    ]
+  },
+  {
+    "id": "64441482299189654234bd15",
+    "name": "Práctico de mar",
+    "levelNames": [
+      "Guía portuario",
+      "Práctico",
+      "Piloto",
+      "Maestro piloto"
+    ],
+    "description": "Guías los barcos por las aguas más traicioneras de los mares del mundo.",
+    "aliases": [
+      "Práctico (Mar)"
+    ]
+  },
+  {
+    "id": "64442b02299189654234bd17",
+    "name": "Oficial naval",
+    "levelNames": [
+      "Guardiamarina",
+      "Oficial",
+      "Capitán",
+      "Almirante"
+    ],
+    "description": "Mandas un navío y debes inspirar a los tripulantes la confianza necesaria para poner sus vidas en tus manos.",
+    "aliases": [
+      "Oficial"
+    ]
+  },
+  {
+    "id": "64444c63299189654234bd29",
+    "name": "Marinero",
+    "levelNames": [
+      "Marinero de tierra",
+      "Marinero",
+      "Contramaestre",
+      "Capitán de navío"
+    ],
+    "description": "Trabajas a bordo de un barco, manteniendo limpias las cubiertas y bien ajustadas las velas."
+  },
+  {
+    "id": "64444e95299189654234bd2b",
+    "name": "Sacerdote marinero de Manann",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote marinero",
+      "Sacerdote capitán",
+      "Señor de las olas"
+    ],
+    "description": "Transmites la voluntad de Manann a sus fieles e intercedes por ellos para conseguir su favor y evitar su ira.",
+    "aliases": [
+      "Marinero-sacerdote de Manann"
+    ]
+  },
+  {
+    "id": "6444566b299189654234bd31",
+    "name": "Artillero de a bordo",
+    "levelNames": [
+      "Grumete de pólvora",
+      "Artillero de a bordo",
+      "Capitán de artillería",
+      "Maestro artillero"
+    ],
+    "description": "Eres el especialista al que la tripulación confía la artillería del barco y su cuidado.",
+    "aliases": [
+      "Artillero de barco"
+    ]
+  },
+  {
+    "id": "644456c1299189654234bd35",
+    "name": "Artillero de a bordo (alto elfo)",
+    "levelNames": [
+      "Grumete de pólvora",
+      "Artillero de a bordo",
+      "Capitán de artillería",
+      "Maestro artillero"
+    ],
+    "description": "Eres el especialista al que la tripulación confía la artillería del barco y su cuidado.",
+    "aliases": [
+      "Artillero de barco (Alto Elfo)"
+    ]
+  },
+  {
+    "id": "6444ebc7299189654234bd63",
+    "name": "Raquero de mar",
+    "levelNames": [
+      "Carroñero de cargamentos",
+      "Raquero",
+      "Pirata",
+      "Capitán pirata"
+    ],
+    "description": "Atraes navíos a su perdición bajo las aguas y te llevas sus valiosos cargamentos.",
+    "aliases": [
+      "Saqueador de naufragios (Mar)"
+    ]
+  },
+  {
+    "id": "6444f1a7299189654234bd66",
+    "name": "Sacerdote de Stromfels",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote de Stromfels",
+      "Sacerdote pirata",
+      "Sacerdote capitán"
+    ],
+    "description": "Predicas el derecho de los fuertes a aprovecharse de los débiles e invocas a Stromfels para que te ayude en tus depredaciones.",
+    "aliases": [
+      "Sacerdotes de Stromfel"
+    ]
+  },
+  {
+    "id": "64e3cd1049960d0001be47e9",
+    "name": "Intérprete",
+    "levelNames": [
+      "Traductor",
+      "Intérprete",
+      "Políglota",
+      "Erudito universal"
+    ],
+    "description": "Aprovechas tu dominio de varias lenguas para negociar con los lugareños y descifrar las advertencias de los antiguos."
+  },
+  {
+    "id": "64e3cf7049960d0001be47ee",
+    "name": "Oráculo",
+    "levelNames": [
+      "Visionario",
+      "Oráculo",
+      "Sacerdote de los Ancestrales",
+      "Voluntad de los Ancestrales"
+    ],
+    "description": "Recibes visiones de un poder antiquísimo y ajeno a este mundo que te impulsan a investigar las transgresiones del Gran Plan."
+  },
+  {
+    "id": "64e3d57a49960d0001be47ef",
+    "name": "Superviviente",
+    "levelNames": [
+      "Subsistente",
+      "Superviviente",
+      "Susurrador de la naturaleza",
+      "Instructor de supervivencia"
+    ],
+    "description": "La amarga experiencia te ha enseñado a sobrevivir a lo peor que pueden depararte la naturaleza y sus peligros."
+  },
+  {
+    "id": "64e3d77849960d0001be47f0",
+    "name": "Abrecaminos",
+    "levelNames": [
+      "Pionero",
+      "Abrecaminos",
+      "Guía de vanguardia",
+      "Jefe de expedición"
+    ],
+    "description": "Abres camino por tierras indómitas en expediciones de descubrimiento.",
+    "aliases": [
+      "Explorador de caminos"
+    ]
+  },
+  {
+    "id": "64ecab3349960d0001e67a84",
+    "name": "Mago del culto de Tzeentch",
+    "levelNames": [
+      "Acólito del culto",
+      "Mago del culto",
+      "Elegido de Tzeentch",
+      "Maestro del culto"
+    ],
+    "description": "Intrigante, manipulador, maestro del engaño y de las hechicerías más abyectas, te has entregado a Tzeentch y has envilecido tu alma sobre su altar.",
+    "aliases": [
+      "Mago del Culto de Tzeentch"
+    ]
+  },
+  {
+    "id": "64f4d0a149960d00010ac369",
+    "name": "Guerrero de Tzeentch",
+    "levelNames": [
+      "Iniciado de los misterios",
+      "Predilecto de Tzeentch",
+      "Guerrero de Tzeentch",
+      "Elegido de Tzeentch"
+    ],
+    "description": "Tzeentch es el Arquitecto del Destino, el Gran Conspirador. Su dominio es el cambio mismo, al que te has entregado en cuerpo, mente y alma."
+  },
+  {
+    "id": "651b294349960d00010e7ec1",
+    "name": "Rompehierros",
+    "levelNames": [
+      "Combatiente de túneles",
+      "Rompehierros",
+      "Barbahierro",
+      "Vieja guardia"
+    ],
+    "description": "¡Un dawi y su escudo se mantienen firmes!",
+    "aliases": [
+      "Irrompibles"
+    ]
+  },
+  {
+    "id": "651eb03149960d00017c94f0",
+    "name": "Adivino: sanador de animales",
+    "levelNames": [
+      "Aprendiz de adivino",
+      "Adivino",
+      "Maestro adivino",
+      "Sabio adivino"
+    ],
+    "description": "Profesión de referencia: Adivino (manual básico, p. 69).\n\nSabio y reservado, guías a tu comunidad utilizando antigua magia transmitida durante generaciones.\n\nLos cazadores de brujas utilizan el término ‘adivino’ para cualquier hechicero ilegal, pero esto no siempre fue así. Antaño, los adivinos eran miembros respetables de las comunidades rurales, que practicaban una magia más antigua que los propios bosques. Pero décadas de persecución desde que se fundaron los Colegios de Magia han dejado a los pocos adivinos supervivientes dispersos y quebrantados. Se ocultan en los rincones más tranquilos del Viejo Mundo, donde sus humeantes cabañas y sus desvencijadas chabolas se alzan a caballo entre la civilización y los yermos sin sendas. La mayoría de adivinos son solitarios para protegerse de los extraños inquisitivos, pero a menudo los lugareños saben de sus talentos. Su conocimiento acerca de cómo protegerse del mal suele quedar en secreto, pero sus conocimientos sobre hierbas, su ayuda en partos y sus artes curativas son rápidamente buscados en tiempo de necesidad.",
+    "aliases": [
+      "Bruja rural - Veterinaria"
+    ]
+  },
+  {
+    "id": "6722a47349960d000187f1d7",
+    "name": "Ingeniero enano: ingeniero gremial",
+    "levelNames": [
+      "Alumno de ingeniería",
+      "Ingeniero gremial",
+      "Maestro ingeniero",
+      "Ingeniero certificado"
+    ],
+    "description": "Profesión de referencia: Ingeniero (manual básico, p. 58).\n\nCreas máquinas y construcciones tanto útiles como extrañas, y, a menudo, directamente letales.\n\nLos ingenieros diseñan y construyen artilugios mecánicos o estructuras como puentes, canales o fortificaciones. La mayoría dispone de una educación formal, los enanos en el rígido Gremio de Ingenieros Enanos y los humanos en establecimientos de enseñanza tan avanzados como el Colegio Imperial de Ingenieros de Altdorf, aunque no es desconocida la existencia de prodigios autodidactas. Los ingenieros humanos valoran la innovación y el descubrimiento, mientras que los enanos prefieren diseños probados una y mil veces, y transmitidos a lo largo de generaciones. Los ingenieros de las compañías mineras están bien pagados; los del Ejército Estatal, que hacen el mantenimiento de las máquinas de guerra imperiales y actúan como zapadores y pontoneros, no tanto. Los ingenieros maestros a menudo dirigen equipos en ambiciosos proyectos de construcción. Los ingenieros certificados son los de más confianza del Imperio, y se les llama para diseñar, probar y construir encargos imperiales tan prestigiosos como las complejas esclusas de ruedas a vapor, que han revolucionado la velocidad de viaje por los canales de Vorbergland.",
+    "aliases": [
+      "Ingeniero Enano - Ingeniero Gremial"
+    ]
+  },
+  {
+    "id": "6722a5de49960d000187f1d9",
+    "name": "Ingeniero enano: ingeniero proscrito",
+    "levelNames": [
+      "Alumno de ingeniería",
+      "Ingeniero",
+      "Ingeniero proscrito",
+      "Ingeniero certificado"
+    ],
+    "description": "Profesión de referencia: Ingeniero (manual básico, p. 58).\n\nCreas máquinas y construcciones tanto útiles como extrañas, y, a menudo, directamente letales.\n\nLos ingenieros diseñan y construyen artilugios mecánicos o estructuras como puentes, canales o fortificaciones. La mayoría dispone de una educación formal, los enanos en el rígido Gremio de Ingenieros Enanos y los humanos en establecimientos de enseñanza tan avanzados como el Colegio Imperial de Ingenieros de Altdorf, aunque no es desconocida la existencia de prodigios autodidactas. Los ingenieros humanos valoran la innovación y el descubrimiento, mientras que los enanos prefieren diseños probados una y mil veces, y transmitidos a lo largo de generaciones. Los ingenieros de las compañías mineras están bien pagados; los del Ejército Estatal, que hacen el mantenimiento de las máquinas de guerra imperiales y actúan como zapadores y pontoneros, no tanto. Los ingenieros maestros a menudo dirigen equipos en ambiciosos proyectos de construcción. Los ingenieros certificados son los de más confianza del Imperio, y se les llama para diseñar, probar y construir encargos imperiales tan prestigiosos como las complejas esclusas de ruedas a vapor, que han revolucionado la velocidad de viaje por los canales de Vorbergland.",
+    "aliases": [
+      "Ingeniero Enano - Ingeniero Proscrito"
+    ]
+  },
+  {
+    "id": "6722a6d849960d000187f1da",
+    "name": "Ingeniero enano: piloto del cielo",
+    "levelNames": [
+      "Alumno de ingeniería",
+      "Ingeniero",
+      "Piloto del cielo",
+      "Ingeniero certificado"
+    ],
+    "description": "Profesión de referencia: Ingeniero (manual básico, p. 58).\n\nCreas máquinas y construcciones tanto útiles como extrañas, y, a menudo, directamente letales.\n\nLos ingenieros diseñan y construyen artilugios mecánicos o estructuras como puentes, canales o fortificaciones. La mayoría dispone de una educación formal, los enanos en el rígido Gremio de Ingenieros Enanos y los humanos en establecimientos de enseñanza tan avanzados como el Colegio Imperial de Ingenieros de Altdorf, aunque no es desconocida la existencia de prodigios autodidactas. Los ingenieros humanos valoran la innovación y el descubrimiento, mientras que los enanos prefieren diseños probados una y mil veces, y transmitidos a lo largo de generaciones. Los ingenieros de las compañías mineras están bien pagados; los del Ejército Estatal, que hacen el mantenimiento de las máquinas de guerra imperiales y actúan como zapadores y pontoneros, no tanto. Los ingenieros maestros a menudo dirigen equipos en ambiciosos proyectos de construcción. Los ingenieros certificados son los de más confianza del Imperio, y se les llama para diseñar, probar y construir encargos imperiales tan prestigiosos como las complejas esclusas de ruedas a vapor, que han revolucionado la velocidad de viaje por los canales de Vorbergland.",
+    "aliases": [
+      "Ingeniero Enano - Piloto del Cielo"
+    ]
+  },
+  {
+    "id": "6722a7a449960d000187f1db",
+    "name": "Artillero enano: ingeniero gremial",
+    "levelNames": [
+      "Aprendiz de artillero",
+      "Ingeniero gremial",
+      "Capitán de artillería",
+      "Maestro artillero"
+    ],
+    "description": "Tu especialidad es la artillería pesada. El ejército cuenta contigo para atender sus piezas y aprovechar la pólvora negra en batalla.",
+    "aliases": [
+      "Artillero Enano - Ingeniero Gremial"
+    ]
+  },
+  {
+    "id": "6722a87049960d000187f1dc",
+    "name": "Artillero enano: ingeniero proscrito",
+    "levelNames": [
+      "Aprendiz de artillero",
+      "Artillero",
+      "Ingeniero proscrito",
+      "Maestro artillero"
+    ],
+    "description": "Tu especialidad es la artillería pesada. El ejército cuenta contigo para atender sus piezas y aprovechar la pólvora negra en batalla.",
+    "aliases": [
+      "Artillero Enano - Ingeniero Proscrito"
+    ]
+  },
+  {
+    "id": "6722a9ec49960d000187f1dd",
+    "name": "Abogado enano: tasador",
+    "levelNames": [
+      "Alumno de abogacía",
+      "Tasador",
+      "Jurista",
+      "Juez"
+    ],
+    "description": "Profesión de referencia: Abogado (manual básico, p. 53).\n\nNavegas por los traicioneros sistemas legales, defendiendo a tus clientes y acusando a los culpables.\n\nLos abogados proporcionan consejo legal, interpretan la ley y discuten ante las cortes de justicia por cuenta de sus clientes. A menudo son especialistas en las leyes de la provincia en la que practican o en la ley eclesiástica. La mayor parte están educados en la Universidad y, por lo tanto, son ricos y están bien conectados aunque a veces se acepta como aprendices a individuos de baja cuna, pero de gran potencial. Los abogados de los cultos aprenden de sus venerables pares, y los que tienen mejor reputación son los entrenados por los Cultos de Verena y de Sigmar. Algunos abogados son contratados como mediadores, resolviendo disputas informales fuera de los caros tribunales, una práctica grata para los halflings. Otros trabajan para bandas de delincuentes, explotando lagunas en la legislación para liberar a sus siempre culpables clientes. En el extremo superior de la sociedad, los juristas son los únicos a quienes se permite dirigirse a los tribunales superiores de apelación de las ciudades-estado, cobrando precios exorbitantes por sus servicios.",
+    "aliases": [
+      "Abogado Enano - Recaudador"
+    ]
+  },
+  {
+    "id": "6722ab4549960d000187f1df",
+    "name": "Abogado enano: maestro de agravios",
+    "levelNames": [
+      "Alumno de abogacía",
+      "Abogado",
+      "Maestro de agravios",
+      "Juez"
+    ],
+    "description": "Profesión de referencia: Abogado (manual básico, p. 53).\n\nNavegas por los traicioneros sistemas legales, defendiendo a tus clientes y acusando a los culpables.\n\nLos abogados proporcionan consejo legal, interpretan la ley y discuten ante las cortes de justicia por cuenta de sus clientes. A menudo son especialistas en las leyes de la provincia en la que practican o en la ley eclesiástica. La mayor parte están educados en la Universidad y, por lo tanto, son ricos y están bien conectados aunque a veces se acepta como aprendices a individuos de baja cuna, pero de gran potencial. Los abogados de los cultos aprenden de sus venerables pares, y los que tienen mejor reputación son los entrenados por los Cultos de Verena y de Sigmar. Algunos abogados son contratados como mediadores, resolviendo disputas informales fuera de los caros tribunales, una práctica grata para los halflings. Otros trabajan para bandas de delincuentes, explotando lagunas en la legislación para liberar a sus siempre culpables clientes. En el extremo superior de la sociedad, los juristas son los únicos a quienes se permite dirigirse a los tribunales superiores de apelación de las ciudades-estado, cobrando precios exorbitantes por sus servicios.",
+    "aliases": [
+      "Abogado Enano - Maestro de Agravios"
+    ]
+  },
+  {
+    "id": "672550ac49960d00013b8a6f",
+    "name": "Artesano enano",
+    "levelNames": [
+      "Aprendiz de artesano",
+      "Tallador de piedra",
+      "Maestro artesano",
+      "Maestro del gremio"
+    ],
+    "description": "Profesión de referencia: Artesano (manual básico, p. 62).\n\nUn artesano hábil, que se enorgullece de su trabajo, creando productos para su venta y por encargo.\n\nLos artesanos fabrican objetos, que van desde las necesidades de diario que venden los panaderos y los tenderos, hasta las armas y los bajeles fluviales creados por los armeros y los carpinteros de navío. Las poblaciones grandes y las ciudades del Imperio tienen gremios para proteger de los estafadores a los artesanos locales, puesto que todo el sustento del artesano se puede ver comprometido si competidores poco hábiles empiezan a vender mercancía barata y de baja calidad. Los artesanos que pertenecen a un gremio observan estrictos estándares de calidad, quienes no los alcanzan son excluidos del mismo y se les prohíbe ejercer su oficio localmente.\n\nLos artesanos trabajan en todos los niveles de la sociedad, no tan sólo fabricando objetos sino también reparándolos. Los emplean las armadas para llevar a cabo el mantenimiento de sus navíos, los ejércitos para gestionar sus máquinas de guerra y de asedio y las casas mercantiles de todos los tamaños para transformar materias primas en mercancías vendibles.",
+    "aliases": [
+      "Artesano Enano"
+    ]
+  },
+  {
+    "id": "6725526249960d00013b8a70",
+    "name": "Minero enano: minero de karak",
+    "levelNames": [
+      "Prospector",
+      "Minero de karak",
+      "Maestro minero",
+      "Capataz de mina"
+    ],
+    "description": "Profesión de referencia: Minero (manual básico, p. 75).\n\nEres un artesano de la piedra, que lleva a cabo una labor agotadora en las profundidades más oscuras del mundo.\n\nMuchos prospectores se ven tentados por historias acerca de que hay oro en las colinas Skaag, pero la minería de verdad consiste en trabajo duro en las profundidades de túneles oscuros y peligrosos. Hábiles en construir soportes y en tasar vetas de mineral según su valor, los mineros están siempre alerta ante peligros inesperados, desde gases explosivos hasta pieles verdes que excavan túneles, y son notoriamente duros, tanto física como mentalmente. Los prospectores suelen trabajar a comisión, con una licencia para buscar a cambio de compartir los hallazgos con el señor local. La fortuna de algunas casas nobles se basa en las ricas minas que hay en sus tierras, y a menudo los mineros que trabajan en dichos pozos son delincuentes o deudores a quienes se obliga a trabajar para pagar su deuda. Quienes trabajan en las canteras a cielo abierto tienen un trabajo ostensiblemente más seguro que quienes trabajan bajo tierra, pero los accidentes son comunes y existe el peligro omnipresente de un ataque de los hombres bestia procedentes del bosque.",
+    "aliases": [
+      "Minero Enano - Minero de Karak"
+    ]
+  },
+  {
+    "id": "672553a649960d00013b8a71",
+    "name": "Minero enano: buscavetas",
+    "levelNames": [
+      "Prospector",
+      "Minero",
+      "Buscavetas",
+      "Capataz de mina"
+    ],
+    "description": "Profesión de referencia: Minero (manual básico, p. 75).\n\nEres un artesano de la piedra, que lleva a cabo una labor agotadora en las profundidades más oscuras del mundo.\n\nMuchos prospectores se ven tentados por historias acerca de que hay oro en las colinas Skaag, pero la minería de verdad consiste en trabajo duro en las profundidades de túneles oscuros y peligrosos. Hábiles en construir soportes y en tasar vetas de mineral según su valor, los mineros están siempre alerta ante peligros inesperados, desde gases explosivos hasta pieles verdes que excavan túneles, y son notoriamente duros, tanto física como mentalmente. Los prospectores suelen trabajar a comisión, con una licencia para buscar a cambio de compartir los hallazgos con el señor local. La fortuna de algunas casas nobles se basa en las ricas minas que hay en sus tierras, y a menudo los mineros que trabajan en dichos pozos son delincuentes o deudores a quienes se obliga a trabajar para pagar su deuda. Quienes trabajan en las canteras a cielo abierto tienen un trabajo ostensiblemente más seguro que quienes trabajan bajo tierra, pero los accidentes son comunes y existe el peligro omnipresente de un ataque de los hombres bestia procedentes del bosque.",
+    "aliases": [
+      "Minero Enano - Buscavetas"
+    ]
+  },
+  {
+    "id": "672554d149960d00013b8a73",
+    "name": "Mensajero enano",
+    "levelNames": [
+      "Corredor",
+      "Portador de runas",
+      "Correo",
+      "Capitán de correos"
+    ],
+    "description": "Profesión de referencia: Mensajero (manual básico, p. 115).\n\nRápido y de pies seguros, nada impide que entregues tus mensajes a tiempo.\n\nCuando el servicio postal es inseguro o demasiado lento, la gente envía un mensajero. Diversas compañías de mensajeros proporcionan servicios exprés, compitiendo para demostrar que son los más rápidos y los más seguros. La mayoría de mensajeros se toma muy en serio sus deberes, protegiendo sus paquetes con su vida. Algunas compañías de mensajeros tienen acuerdos con casas de postas que permiten a sus mensajeros intercambiar caballos cansados por caballos frescos para mejorar la velocidad de las entregas.\n\nPara llevar mensajes urgentes en las ciudades se utiliza a los corredores. Muchos asentamientos de buen tamaño llevan a cabo competiciones para celebrar quién es el más rápido, y los ganadores obtienen premios y contratos de trabajo muy lucrativos. También se puede encontrar mensajeros trabajando para los militares, las casas nobles, las grandes casas mercantiles y las bandas de delincuentes que buscan mantener su anonimato.",
+    "aliases": [
+      "Mensajero Enano"
+    ]
+  },
+  {
+    "id": "6725f15549960d00019d2e8d",
+    "name": "Matador: hermano de Grimnir",
+    "levelNames": [
+      "Matatroles",
+      "Hermano de Grimnir",
+      "Matadragones",
+      "Matademonios"
+    ],
+    "description": "Profesión de referencia: Matador (manual básico, p. 88).\n\nEres la furia y la vergüenza personificadas, buscando una muerte honorable para reclamar tu perdido honor.\n\nCuando los enanos sufren una vergüenza inaceptable y pierden su honor, prestan el Juramento del Matador y recorren la senda de Grimnir, su ancestral dios de los guerreros. Cubriendo su cuerpo de tatuajes, afeitándose los lados de la cabeza, tiñendo el resto de su cabello de un color naranja brillante y poniéndolo tieso con grasa animal salen al mundo, hacha en mano, en busca de una muerte gloriosa.\n\nLos matadores recorren el Viejo Mundo cazando bestias letales, como troles, gigantes o dragones. Debido a la vergüenza que padecen, muchos sufren brotes de depresión, atiborrándose de comida, alcohol o estimulantes más fuertes. Cuanto a más enemigos se enfrentan los matadores (y sobreviven), más peligrosos y enloquecidos se vuelven, cazando criaturas progresivamente más mortíferas, con la esperanza de encontrar algo que pueda matarlos a ellos.",
+    "aliases": [
+      "Matador - Hermano de Grimnir"
+    ]
+  },
+  {
+    "id": "6725f33249960d00019d2e90",
+    "name": "Matador: buscador de la perdición",
+    "levelNames": [
+      "Matatroles",
+      "Matagigantes",
+      "Buscador de la perdición",
+      "Matademonios"
+    ],
+    "description": "Profesión de referencia: Matador (manual básico, p. 88).\n\nEres la furia y la vergüenza personificadas, buscando una muerte honorable para reclamar tu perdido honor.\n\nCuando los enanos sufren una vergüenza inaceptable y pierden su honor, prestan el Juramento del Matador y recorren la senda de Grimnir, su ancestral dios de los guerreros. Cubriendo su cuerpo de tatuajes, afeitándose los lados de la cabeza, tiñendo el resto de su cabello de un color naranja brillante y poniéndolo tieso con grasa animal salen al mundo, hacha en mano, en busca de una muerte gloriosa.\n\nLos matadores recorren el Viejo Mundo cazando bestias letales, como troles, gigantes o dragones. Debido a la vergüenza que padecen, muchos sufren brotes de depresión, atiborrándose de comida, alcohol o estimulantes más fuertes. Cuanto a más enemigos se enfrentan los matadores (y sobreviven), más peligrosos y enloquecidos se vuelven, cazando criaturas progresivamente más mortíferas, con la esperanza de encontrar algo que pueda matarlos a ellos.",
+    "aliases": [
+      "Matador - Buscador del Destino"
+    ]
+  },
+  {
+    "id": "6725f3d649960d00019d2e91",
+    "name": "Matador: plañidero de guerra",
+    "levelNames": [
+      "Matatroles",
+      "Matagigantes",
+      "Matadragones",
+      "Plañidero de guerra"
+    ],
+    "description": "Profesión de referencia: Matador (manual básico, p. 88).\n\nEres la furia y la vergüenza personificadas, buscando una muerte honorable para reclamar tu perdido honor.\n\nCuando los enanos sufren una vergüenza inaceptable y pierden su honor, prestan el Juramento del Matador y recorren la senda de Grimnir, su ancestral dios de los guerreros. Cubriendo su cuerpo de tatuajes, afeitándose los lados de la cabeza, tiñendo el resto de su cabello de un color naranja brillante y poniéndolo tieso con grasa animal salen al mundo, hacha en mano, en busca de una muerte gloriosa.\n\nLos matadores recorren el Viejo Mundo cazando bestias letales, como troles, gigantes o dragones. Debido a la vergüenza que padecen, muchos sufren brotes de depresión, atiborrándose de comida, alcohol o estimulantes más fuertes. Cuanto a más enemigos se enfrentan los matadores (y sobreviven), más peligrosos y enloquecidos se vuelven, cazando criaturas progresivamente más mortíferas, con la esperanza de encontrar algo que pueda matarlos a ellos.",
+    "aliases": [
+      "Matador - Endechador de Guerra"
+    ]
+  },
+  {
+    "id": "6725f49749960d00019d2e92",
+    "name": "Soldado enano: hachero",
+    "levelNames": [
+      "Recluta",
+      "Hachero",
+      "Sargento",
+      "Oficial"
+    ],
+    "description": "Profesión de referencia: Soldado (manual básico, p. 92).\n\nTe pagan para adiestrarte, ser disciplinado y, cuando surge la necesidad, ir a la guerra.\n\nPor orden del emperador Magnus el Piadoso después de la Gran Guerra contra el Caos, todas las provincias del Imperio tienen que disponer de un Ejército Estatal permanente. Los soldados son la columna vertebral de dichos ejércitos, adiestrados para luchar formando parte de un grupo mayor, cuya habilidad individual la suplementa la fuerza de los números. Dado que raramente se les anima a pensar por sí mismos, los soldados son famosos por su estoico fatalismo cuando se les ordena ir de un lado a otro al servicio de sus superiores. Los soldados pueden ser arqueros, ballesteros, alabarderos, pistoleros, espadachines o piqueros, y eso simplemente en un regimiento estatal típico. Los enanos emplean soldados como martilladores y atronadores, mientras que los soldados rasos de los elfos suelen ser arqueros y piqueros. Hay muchos otros tipos de soldados, como los mercenarios, las milicias locales (que son raramente mejores que los reclutas), los ejércitos privados, las fuerzas de los cultos y más.",
+    "aliases": [
+      "Soldado Enano - Hachazo"
+    ]
+  },
+  {
+    "id": "6725f52a49960d00019d2e93",
+    "name": "Soldado enano: ballestero",
+    "levelNames": [
+      "Recluta",
+      "Ballestero",
+      "Sargento",
+      "Oficial"
+    ],
+    "description": "Profesión de referencia: Soldado (manual básico, p. 92).\n\nTe pagan para adiestrarte, ser disciplinado y, cuando surge la necesidad, ir a la guerra.\n\nPor orden del emperador Magnus el Piadoso después de la Gran Guerra contra el Caos, todas las provincias del Imperio tienen que disponer de un Ejército Estatal permanente. Los soldados son la columna vertebral de dichos ejércitos, adiestrados para luchar formando parte de un grupo mayor, cuya habilidad individual la suplementa la fuerza de los números. Dado que raramente se les anima a pensar por sí mismos, los soldados son famosos por su estoico fatalismo cuando se les ordena ir de un lado a otro al servicio de sus superiores. Los soldados pueden ser arqueros, ballesteros, alabarderos, pistoleros, espadachines o piqueros, y eso simplemente en un regimiento estatal típico. Los enanos emplean soldados como martilladores y atronadores, mientras que los soldados rasos de los elfos suelen ser arqueros y piqueros. Hay muchos otros tipos de soldados, como los mercenarios, las milicias locales (que son raramente mejores que los reclutas), los ejércitos privados, las fuerzas de los cultos y más.",
+    "aliases": [
+      "Soldado Enano - Ballestero"
+    ]
+  },
+  {
+    "id": "6725f5e049960d00019d2e94",
+    "name": "Soldado enano: atronador",
+    "levelNames": [
+      "Recluta",
+      "Atronador",
+      "Sargento",
+      "Oficial"
+    ],
+    "description": "Profesión de referencia: Soldado (manual básico, p. 92).\n\nTe pagan para adiestrarte, ser disciplinado y, cuando surge la necesidad, ir a la guerra.\n\nPor orden del emperador Magnus el Piadoso después de la Gran Guerra contra el Caos, todas las provincias del Imperio tienen que disponer de un Ejército Estatal permanente. Los soldados son la columna vertebral de dichos ejércitos, adiestrados para luchar formando parte de un grupo mayor, cuya habilidad individual la suplementa la fuerza de los números. Dado que raramente se les anima a pensar por sí mismos, los soldados son famosos por su estoico fatalismo cuando se les ordena ir de un lado a otro al servicio de sus superiores. Los soldados pueden ser arqueros, ballesteros, alabarderos, pistoleros, espadachines o piqueros, y eso simplemente en un regimiento estatal típico. Los enanos emplean soldados como martilladores y atronadores, mientras que los soldados rasos de los elfos suelen ser arqueros y piqueros. Hay muchos otros tipos de soldados, como los mercenarios, las milicias locales (que son raramente mejores que los reclutas), los ejércitos privados, las fuerzas de los cultos y más.",
+    "aliases": [
+      "Soldado Enano - Tronador"
+    ]
+  },
+  {
+    "id": "6725f71649960d00019d2e95",
+    "name": "Arcabucero enano: atronador",
+    "levelNames": [
+      "Recluta de arcabuceros",
+      "Atronador",
+      "Sargento de arcabuceros",
+      "Capitán de arcabuceros"
+    ],
+    "description": "Desde lejos siembras la muerte entre los enemigos del Imperio o, cuando menos, les infundes el temor de Sigmar.",
+    "aliases": [
+      "Arcabucero Enano - Tronador"
+    ]
+  },
+  {
+    "id": "6726806a49960d00011f3259",
+    "name": "Cervecero",
+    "levelNames": [
+      "Aprendiz de cervecero",
+      "Cervecero",
+      "Maestro cervecero",
+      "Intendente jefe"
+    ],
+    "description": "Preparas bebidas alcohólicas de tal fuerza y calidad que ningún enano puede dejar de apreciarlas."
+  },
+  {
+    "id": "6727d15849960d00013447af",
+    "name": "Sacerdote de la perdición",
+    "levelNames": [
+      "Glorificador",
+      "Sacerdote de la perdición",
+      "Sacerdote bersérker",
+      "Sellador de puertas"
+    ],
+    "description": "Ensalzas a los grandes antepasados guerreros de tu pueblo y animas a los enanos jóvenes a seguir su ejemplo.",
+    "aliases": [
+      "Sacerdote del Destino"
+    ]
+  },
+  {
+    "id": "6727d5c449960d00013447b4",
+    "name": "Sacerdote de la forja",
+    "levelNames": [
+      "Iniciado de la forja",
+      "Sacerdote de la forja",
+      "Maestro de la forja",
+      "Señor de la forja"
+    ],
+    "description": "Conservas y restauras las muestras más antiguas de la artesanía enana para honrar a los maestros constructores que te precedieron.",
+    "aliases": [
+      "Sacerdote de la Forja"
+    ]
+  },
+  {
+    "id": "6728048a49960d00013b5c49",
+    "name": "Sacerdote del hogar",
+    "levelNames": [
+      "Iniciado del hogar",
+      "Sacerdote del hogar",
+      "Maestro del hogar",
+      "Vidente del hogar"
+    ],
+    "description": "Guías y proteges a tu familia como esperan los Dioses Ancestros: con bálsamos curativos, palabras alentadoras y buena cerveza.",
+    "aliases": [
+      "Sacerdote del Hogar"
+    ]
+  },
+  {
+    "id": "672aa1cd49960d000118ac4a",
+    "name": "Martillador",
+    "levelNames": [
+      "Juramentado",
+      "Martillador",
+      "Guardián de la puerta",
+      "Portaescudos"
+    ],
+    "description": "Eres un guardaespaldas profesional y un guerrero de élite que ocupa un lugar de honor en cualquier ejército enano.",
+    "aliases": [
+      "Martillero"
+    ]
+  },
+  {
+    "id": "672aa47149960d000118ac4d",
+    "name": "Rompehierros",
+    "levelNames": [
+      "Rompeescudos",
+      "Rompehierros",
+      "Dracohierro",
+      "Barbahierro"
+    ],
+    "description": "Te especializas en la lucha en túneles. El gromril casi indestructible que te protege te permite soportar los horrores del mundo subterráneo sin sol.",
+    "aliases": [
+      "Irrompible"
+    ]
+  },
+  {
+    "id": "672b3e8049960d00011c7871",
+    "name": "Explorador de karak (segunda variante)",
+    "levelNames": [
+      "Montañero",
+      "Explorador de karak",
+      "Ojo de águila",
+      "Capitán de exploradores"
+    ],
+    "description": "Recorres la superficie como un nómada, vives de lo que te ofrece la tierra y vigilas con cautela a los enemigos de tu pueblo.",
+    "aliases": [
+      "Karak Ranger - v2"
+    ]
+  },
+  {
+    "id": "672b41c049960d00011c7873",
+    "name": "Escriba rúnico",
+    "levelNames": [
+      "Aprendiz de escriba rúnico",
+      "Escriba rúnico",
+      "Custodio del saber",
+      "Maestro del saber"
+    ],
+    "description": "Llevas registros con esmero y grabas la información esencial en piedra para que perdure mucho después de tu muerte.",
+    "aliases": [
+      "Escriba de Runas"
+    ]
+  },
+  {
+    "id": "672b484149960d00010a3d32",
+    "name": "Herrero rúnico",
+    "levelNames": [
+      "Aprendiz de herrero rúnico",
+      "Herrero rúnico",
+      "Maestro de las runas",
+      "Señor de las runas"
+    ],
+    "description": "Practicas la magia rúnica y vinculas los Vientos de la Magia a objetos físicos mediante la artesanía ritual.",
+    "aliases": [
+      "Herrero de Runas"
+    ]
+  },
+  {
+    "id": "672b491449960d00010a3d33",
+    "name": "Señor de clan",
+    "levelNames": [
+      "Heredero",
+      "Señor de clan",
+      "Jefe de la hueste",
+      "Señor del karak"
+    ],
+    "description": "Diriges un clan enano o estás a punto de heredar el cargo.",
+    "aliases": [
+      "Thane"
+    ]
+  },
+  {
+    "id": "6771867c49960d0001c9556d",
+    "name": "Sacerdote ladrón",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote ladrón",
+      "Sumo sacerdote",
+      "Acechador de sombras"
+    ],
+    "description": "Inspiras a los bajos fondos para que empleen su astucia e ingenio en robar en nombre de Ranald.",
+    "aliases": [
+      "Sacerdote-ladrón"
+    ]
+  },
+  {
+    "id": "6771869e49960d0001c9556e",
+    "name": "Sacerdote de Ranald",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote",
+      "Sumo Sacerdote",
+      "Lector"
+    ],
+    "description": "Difundes la palabra de Ranald y atiendes las necesidades espirituales del pueblo. Esta variante encarna todos los aspectos del dios. Consulta Deft Steps, Light Fingers, p. 13 (EN)."
+  },
+  {
+    "id": "67718d7449960d0001c95572",
+    "name": "Sacerdote jugador",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote jugador",
+      "Sumo sacerdote",
+      "Maestro del azar"
+    ],
+    "description": "Veneras el papel del azar en el mundo y llevas las bendiciones de Ranald el Jugador a quienes desean beneficiarse de su suerte divina.",
+    "aliases": [
+      "Sacerdote-jugador"
+    ]
+  },
+  {
+    "id": "6771902c49960d0001c95574",
+    "name": "Sacerdote embaucador",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote embaucador",
+      "Sumo sacerdote",
+      "Señor del desgobierno"
+    ],
+    "description": "Encarnas la esencia misma de Ranald, el embaucador divino, y bendices al mundo con sus mentiras, ilusiones y bromas.",
+    "aliases": [
+      "Sacerdote-embaucador"
+    ]
+  },
+  {
+    "id": "6771b04a49960d00019506cb",
+    "name": "Sacerdote libertador",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote libertador",
+      "Sumo sacerdote",
+      "Campeón del pueblo"
+    ],
+    "description": "Defiendes a los indefensos en nombre de Ranald el Protector.",
+    "aliases": [
+      "Sacerdote-libertador"
+    ]
+  },
+  {
+    "id": "6771b50f49960d00019506d1",
+    "name": "Falsificador",
+    "levelNames": [
+      "Defraudador",
+      "Falsificador",
+      "Falsificador de moneda",
+      "Maestro falsificador"
+    ],
+    "description": "Posees el don artístico de imitar el talento de otros con una precisión convincente."
+  },
+  {
+    "id": "6771b7b549960d00019506d2",
+    "name": "Sacerdote explorador",
+    "levelNames": [
+      "Iniciado",
+      "Sacerdote explorador",
+      "Sumo sacerdote",
+      "Vicejerarca"
+    ],
+    "description": "Recorres las tierras salvajes, llevando las bendiciones de Taal a quienes buscan su favor y su juicio a quienes maltratan o corrompen la naturaleza.",
+    "aliases": [
+      "Sacerdote-explorador"
+    ]
+  },
+  {
+    "id": "6771ba6949960d00019506d4",
+    "name": "Arriero",
+    "levelNames": [
+      "Conductor",
+      "Arriero",
+      "Guía de caravanas",
+      "Maestro de caravanas"
+    ],
+    "description": "Tu mano con los animales y tu conocimiento del terreno te permiten entregar la carga sana y salva sin descuidar la salud de las bestias."
+  },
+  {
+    "id": "677254ff49960d00012259ca",
+    "name": "Guarda de caza",
+    "levelNames": [
+      "Ayudante del guarda",
+      "Guarda de caza",
+      "Guarda mayor",
+      "Maestro de caza"
+    ],
+    "description": "Mantienes las tierras de tu patrón en condiciones para la caza, con abundancia de piezas, y las defiendes de los depredadores y los furtivos.",
+    "aliases": [
+      "Guardabosques de caza"
+    ]
+  },
+  {
+    "id": "677257f149960d00012259cc",
+    "name": "Cazador furtivo",
+    "levelNames": [
+      "Ladrón de fruta",
+      "Cazador furtivo",
+      "Maestro furtivo",
+      "Campeón de los furtivos"
+    ],
+    "description": "Cazas y pones trampas para alimentarte en un duelo de ingenio con tus presas y las autoridades."
+  },
+  {
+    "id": "67f0d50b49960d0001cd2527",
+    "name": "Artesano alto elfo",
+    "levelNames": [
+      "Aprendiz de artesano",
+      "Artesano",
+      "Maestro artesano",
+      "Artífice excelso"
+    ],
+    "description": "Profesión de referencia: Artesano (manual básico, p. 62).\n\nUn artesano hábil, que se enorgullece de su trabajo, creando productos para su venta y por encargo.\n\nLos artesanos fabrican objetos, que van desde las necesidades de diario que venden los panaderos y los tenderos, hasta las armas y los bajeles fluviales creados por los armeros y los carpinteros de navío. Las poblaciones grandes y las ciudades del Imperio tienen gremios para proteger de los estafadores a los artesanos locales, puesto que todo el sustento del artesano se puede ver comprometido si competidores poco hábiles empiezan a vender mercancía barata y de baja calidad. Los artesanos que pertenecen a un gremio observan estrictos estándares de calidad, quienes no los alcanzan son excluidos del mismo y se les prohíbe ejercer su oficio localmente.\n\nLos artesanos trabajan en todos los niveles de la sociedad, no tan sólo fabricando objetos sino también reparándolos. Los emplean las armadas para llevar a cabo el mantenimiento de sus navíos, los ejércitos para gestionar sus máquinas de guerra y de asedio y las casas mercantiles de todos los tamaños para transformar materias primas en mercancías vendibles.",
+    "aliases": [
+      "Artesano Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f0d6fd49960d0001cd2528",
+    "name": "Artillero alto elfo",
+    "levelNames": [
+      "Aprendiz de artillero",
+      "Artillero",
+      "Capitán de artillería",
+      "Maestro artillero"
+    ],
+    "description": "Tu especialidad es la artillería pesada. El ejército cuenta contigo para atender sus piezas y aprovechar la pólvora negra en batalla.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Artillero Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f0d8d249960d0001cd252a",
+    "name": "Reitre alto elfo",
+    "levelNames": [
+      "Jinete",
+      "Reitre",
+      "Sargento de caballería",
+      "Oficial de caballería"
+    ],
+    "description": "Profesión de referencia: Reitre (manual básico, p. 90).\n\nEres un líder elegante e intrépido, que aporta velocidad, versatilidad y habilidad con las armas al campo de batalla.\n\nYa se trate de unidades de pistoleros, escoltas, lanceros, arqueros a caballo o similares, a los reitres se les despliega en pos de la máxima ventaja estratégica. En campaña, eso significa exploración, incursiones, hostigamiento de las tropas enemigas o defensa de los forrajeros. En el campo de batalla son particularmente versátiles, capaces de atacar rápidamente y luego retirarse. En cuanto a la velocidad de movimiento, la exploración, la versatilidad e ímpetu, no hay quien supere a los reitres. La mayor parte de ejércitos despliegan unidades rápidas de caballería ligera, incluyendo las de los cultos y bandas armadas menos formales, como los mercenarios o los ejércitos privados. Los ejércitos bretonianos utilizan hombres de armas montados, mientras que los jinetes del bosque de los elfos silvanos están considerados como una de las caballerías ligeras más temidas del Viejo Mundo.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Caballero de caballería Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f0d9c149960d0001cd252b",
+    "name": "Caballería ligera de los altos elfos",
+    "levelNames": [
+      "Incursor",
+      "Jinete de caballería ligera",
+      "Lanza",
+      "Capitán"
+    ],
+    "description": "Confías en la velocidad para localizar al enemigo, ocultar a tus aliados de sus exploradores y aparecer por sorpresa donde menos se te espera.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Caballería ligera Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f3fc9749960d00015a0149",
+    "name": "Guerrero de foso alto elfo",
+    "levelNames": [
+      "Pugilista",
+      "Guerrero de foso",
+      "Campeón de foso",
+      "Leyenda de los fosos"
+    ],
+    "description": "Profesión de referencia: Guerrero de foso (manual básico, p. 87).\n\nPeleas por dinero, por gloria y para entretener a las masas.\n\nContemplar peleas es un pasatiempo popular. En las ciudades, cada noche tienen lugar peleas organizadas. Se puede ganar dinero cobrando entrada a los espectadores, e incluso más apostando sobre el resultado. Los ganadores consiguen un buen dinero y son considerados héroes locales. Los perdedores salen mal parados y, a veces, acaban muertos. Como quiera que las peleas de foso están oficialmente mal vistas, a menudo las controlan bandas de delincuentes, pero a los ricos les encanta recorrer los suburbios de vez en cuando, especialmente si implica un poquito de derramamiento de sangre. Los gladiadores de Tilea son los guerreros de foso de más renombre, aunque los luchadores con cadenas de Marienburgo y los luchadores contra osos de Kislev atraen muchedumbres. Los pugilistas y los practicantes de la lucha libre podrían trabajar en una feria itinerante, desafiando al público a aguantarles tres minutos en el ring, o bien podrían luchar contra un oponente célebre frente a multitudes que les aplauden. Cuchillos, garrotes, cadenas, boxeo, lucha libre, hay una variación aparentemente inacabable de estilos y de códigos que podría adoptar un luchador de foso.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Gladiador Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f4de5649960d0001cbdc06",
+    "name": "Mercader alto elfo",
+    "levelNames": [
+      "Comerciante",
+      "Mercader",
+      "Maestro mercader",
+      "Príncipe mercader"
+    ],
+    "description": "Profesión de referencia: Mercader (manual básico, p. 67).\n\nAstuto y hábil para la aritmética, compras barato para vender caro, ganando más dinero del que la mayoría de gente verá jamás.\n\nLa mayoría de mercaderes comercian con mercancías simples como alcohol, textiles, artesanía en madera y alfarería. Para los ambiciosos, los objetos raros y exóticos como el gromril enano o las especias orientales arrojan mayores beneficios, pero exigen arriesgarse por rutas de transporte más largas y requieren buenos contactos en el extranjero. Los mercaderes no pueden vender en la mayoría de poblaciones sin la aprobación (previo pago) de un Gremio de Mercaderes, poderosas instituciones que rivalizan en influencia política con las cortes de los nobles. El comercio local lo dirigen comerciantes que mueven mercancías entre los poblados de las zonas rurales y las poblaciones más cercanas.\n\nLos comerciantes pueden ingresar en los gremios como aprendices a las órdenes de los maestros mercaderes, en calidad de socios comerciales menores. Los poderosos príncipes mercaderes que poseen almacenes y oficinas comerciales en múltiples ciudades disfrutan del mismo estatus que los nobles menores. Además del comercio, algunos mercaderes también se diversifican en banca, prestamismo e inversiones.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Mercader"
+    ]
+  },
+  {
+    "id": "67f4dedf49960d0001cbdc07",
+    "name": "Animador alto elfo",
+    "levelNames": [
+      "Músico callejero",
+      "Animador",
+      "Trovador",
+      "Líder de troupe"
+    ],
+    "description": "Profesión de referencia: Animador (manual básico, p. 109).\n\nYa seas de alta cuna o vulgar, distraes a la gente de la cruda realidad de la vida.\n\nLos animadores están esparcidos por todo el Viejo Mundo, y muchos recorren las carreteras de Reikland, ganándose el pan. Algunos permanecen fijos en un solo teatro, otros trabajan solos y otros forman parte de una troupe. Los peores son poco más que mendigos itinerantes, y los mejores son aplaudidos y gozan de la compañía de condes y de príncipes. No es una vida fácil y la gente no tolera actuaciones mediocres, echándoles de la ciudad cubiertos de verduras podridas.\n\nLos animadores más comunes son los que complacen a las multitudes siempre, como por ejemplo los bufones, los cantantes, los actores, los músicos, los acróbatas, los bailarines y los malabaristas, pero el Viejo Mundo también alberga actuaciones más oscuras y extrañas.\n\nVariante de los altos elfos de Ulthuan.",
+    "aliases": [
+      "Animador Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f5476549960d0001cbdc0d",
+    "name": "Marino alto elfo",
+    "levelNames": [
+      "Marinero de tierra",
+      "Marino",
+      "Contramaestre",
+      "Capitán de navío"
+    ],
+    "description": "Los marineros elfos se cuentan entre los más diestros del mundo y superan con creces a los de las demás especies.",
+    "aliases": [
+      "Marinero Alto Elfo"
+    ]
+  },
+  {
+    "id": "67f54f9f49960d0001cbdc15",
+    "name": "Guardia del mar",
+    "levelNames": [
+      "Vigía del mar",
+      "Guardia del mar",
+      "Maestro del mar",
+      "Yelmo del mar"
+    ],
+    "description": "Eres un guerrero naval muy adiestrado, capaz de combatir tanto a distancia como cuerpo a cuerpo.",
+    "aliases": [
+      "Guardia marina"
+    ]
+  },
+  {
+    "id": "67f65b7149960d0001cbdc29",
+    "name": "Maestro de la espada",
+    "levelNames": [
+      "Guardián de la espada",
+      "Maestro de la espada",
+      "Maestro del filo",
+      "Señor del filo"
+    ],
+    "description": "Por tu juramento de buscar el conocimiento recorres el mundo en pos de la iluminación como adepto de la Orden de los Maestros de la Espada."
+  },
+  {
+    "id": "67f6610649960d0001cbdc2c",
+    "name": "Guerrero sombrío",
+    "levelNames": [
+      "Novicio de las sombras",
+      "Guerrero sombrío",
+      "Maestro de las sombras",
+      "Caminante de las sombras"
+    ],
+    "description": "Eres una sombra vengadora dispuesta a todo para desbaratar las perversas maquinaciones de los druchii.",
+    "aliases": [
+      "Guerrero de las Sombras"
+    ]
+  },
+  {
+    "id": "67f6652249960d0001cbdc30",
+    "name": "Mercader aventurero",
+    "levelNames": [
+      "Mensajero del mar",
+      "Mercader aventurero",
+      "Explorador del mar",
+      "Cazador de monstruos marinos"
+    ],
+    "description": "Ardes en deseos de recorrer el mundo en busca de fortuna y gloria, saqueando los mares y comerciando con sus riquezas."
+  },
+  {
+    "id": "67f6891749960d0001cbdc36",
+    "name": "Esteta",
+    "levelNames": [
+      "Ataviante",
+      "Esteta",
+      "Árbitro del gusto",
+      "Maestro de la armonía"
+    ],
+    "description": "Frecuentas los círculos sociales de los elfos y les aconsejas en cuestiones estéticas para favorecer una armonía espiritual saludable.",
+    "aliases": [
+      "Esteticista"
+    ]
+  },
+  {
+    "id": "6801622749960d0001615c71",
+    "name": "Mago",
+    "levelNames": [
+      "Novicio",
+      "Estudiante de magia",
+      "Mago",
+      "Alto mago"
+    ],
+    "description": "Estudias con los maestros del saber de la Torre Blanca de Hoeth y practicas las artes esotéricas de la magia élfica."
+  },
+  {
+    "id": "68016a9249960d0001615c73",
+    "name": "Sacerdote herrero de Vaul",
+    "levelNames": [
+      "Sacerdote herrero",
+      "Maestro sacerdote herrero"
+    ],
+    "description": "Aspiras a combinar el poder de la Alta Magia, el talento del herrero y la inspiración del ejemplo divino de Vaul para convertirte en un artífice sin igual de objetos mágicos y mundanos.",
+    "aliases": [
+      "Sacerdote-herrero de Vaul"
+    ]
+  },
+  {
+    "id": "68016cd549960d0001615c74",
+    "name": "Tejedor de tormentas",
+    "levelNames": [
+      "Mago de la niebla",
+      "Tejedor de tormentas"
+    ],
+    "description": "Dominas el reino de Mathlann y prestas ayuda a los barcos y sus tripulaciones gracias a tu dominio de las artes mágicas marinas de los elfos.",
+    "aliases": [
+      "Tejedor de Tormentas"
+    ]
+  },
+  {
+    "id": "68016e0549960d0001615c75",
+    "name": "Maestro del saber de Hoeth",
+    "levelNames": [
+      "Maestro del saber",
+      "Gran maestro del saber"
+    ],
+    "description": "Eres mago, guerrero y erudito. Buscas ampliar la biblioteca de la Torre Blanca y derrotar a los cultos prohibidos que asolan Ulthuan.",
+    "aliases": [
+      "Archimago de Hoeth"
+    ]
+  }
 ]

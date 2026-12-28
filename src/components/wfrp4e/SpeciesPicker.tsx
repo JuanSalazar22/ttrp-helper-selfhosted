@@ -11,12 +11,11 @@ import { applySpecies, upsertByName, mergeGrantedTalents, type GrantedTalent } f
 import { BASE_RACES } from '@/data/wfrp-races';
 import { rollRandomTalents } from '@/lib/randomTalents';
 import { roll } from '@/dice/engine';
-import { getContentByNames } from '@/db/queries';
+import { bookSkills, talentLookup } from './bookGrants';
 import { hoverTitle } from '@/lib/a11y';
 import type { SQLiteDatabase } from 'expo-sqlite';
 import type { Locale } from '@/i18n';
 import type { Wfrp4eCharacter, WfrpSpeciesDef } from '@/types/wfrp4e';
-import type { ContentRecord } from '@/data/wfrp-content';
 
 type Props = {
   visible: boolean;
@@ -28,14 +27,6 @@ type Props = {
 const roll2d10 = () => roll('2d10').total;
 const rollD100 = () => roll('1d100').total;
 
-/** Build a name → enriched-talent lookup from content records. */
-function buildTalentLookup(records: ContentRecord[]): Map<string, GrantedTalent> {
-  return new Map(records.map(r => [
-    r.name.toLowerCase(),
-    { name: r.name, description: r.description as string | undefined, tests: r.tests as string | undefined },
-  ]));
-}
-
 // Apply a race, then roll its random starting talents (deduped against the granted ones).
 // Both the fixed race talents AND the rolled random ones are enriched with book
 // descriptions when the names match content_library entries.
@@ -45,15 +36,16 @@ async function applyRaceWithRandomTalents(
   character: Wfrp4eCharacter,
   def: WfrpSpeciesDef,
 ): Promise<Partial<Wfrp4eCharacter>> {
-  const fixedRecords = await getContentByNames(db, 'talent', def.talents ?? [], locale);
-  const lookup = buildTalentLookup(fixedRecords);
-  const patch = applySpecies(character, def, uuidv4, roll2d10, lookup);
+  const [lookup, skills] = await Promise.all([
+    talentLookup(db, def.talents ?? [], locale),
+    bookSkills(db, def.skills ?? [], locale),
+  ]);
+  const patch = applySpecies(character, { ...def, skills }, uuidv4, roll2d10, lookup);
 
   const granted = patch.talents ?? character.talents;
   const randomNames = rollRandomTalents(def.randomTalents ?? 0, rollD100, granted.map(t => t.name));
   if (randomNames.length > 0) {
-    const randomRecords = await getContentByNames(db, 'talent', randomNames, locale);
-    const randomLookup = buildTalentLookup(randomRecords);
+    const randomLookup = await talentLookup(db, randomNames, locale);
     const enrichedRandom: GrantedTalent[] = randomNames.map(name =>
       randomLookup.get(name.toLowerCase()) ?? { name }
     );

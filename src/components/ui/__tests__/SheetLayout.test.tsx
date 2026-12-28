@@ -90,12 +90,11 @@ test('D&D summary uses current HP without temporary HP, AC and signed Dexterity 
   expect(screen.root.findByProps({ accessibilityLabel: 'Initiative: -1' })).toBeTruthy();
 });
 
-test('WFRP keeps its portrait and editors mounted when switching groups', async () => {
+test('WFRP keeps its reference book and mounted editors when switching groups', async () => {
   await act(async () => {
     screen = create(<LocaleProvider><Wfrp4eSheet {...props} character={defaultWfrp4eCharacter('Marta')} /></LocaleProvider>);
   });
   expect(tab('Combat').props.accessibilityState.selected).toBe(true);
-  const portrait = screen.root.findByType(CharacterPortrait);
   const map = panel('combat').findByType(ArmourBodyMap);
   expect(titles('combat')).toEqual(['Weapons', 'Armour', 'Resources', 'Critical Wounds']);
   expect(titles('overview')).toEqual(expect.arrayContaining(['Experience', 'Characteristics', 'Buffs & Debuffs']));
@@ -106,7 +105,7 @@ test('WFRP keeps its portrait and editors mounted when switching groups', async 
   expect(tab('Notes').props.accessibilityState.selected).toBe(true);
   expect(panel('notes').findByType(CharacterDetails)).toBeTruthy();
   expect(StyleSheet.flatten(panel('combat').props.style).display).toBe('none');
-  expect(screen.root.findByType(CharacterPortrait)).toBe(portrait);
+  expect(screen.root.findByProps({ accessibilityLabel: 'WFRP reference' })).toBeTruthy();
   await act(async () => { tab('Combat').props.onPress(); });
   expect(panel('combat').findByType(ArmourBodyMap)).toBe(map);
 });

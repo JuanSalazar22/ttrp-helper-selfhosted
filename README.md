@@ -54,9 +54,9 @@ Backlog, known issues, and deferred work live in [TODO.md](TODO.md).
 - Corruption (threshold derived from TB + WB + mod) & Sin trackers
 - Armour by 6 locations + shield, editable AP grid with auto-fill from equipped armour
 - Equippable weapons / armour / trappings; equipped items count −1 encumbrance
-- Magic — spells / prayers (free-text)
+- Magic — spells / prayers from the library or free text
 - Character details panel (lore / description / relations)
-- Wiki popup — tap a talent/skill/spell to read its (user-entered) description
+- Tap the book icon beside the character’s name to browse all 11 reference categories without changing the sheet. Search by English or Spanish name, including profession ranks. In a picker, tap the info icon to preview an entry.
 - "Search the book" autocomplete for skills / talents / spells / prayers / trappings / careers
 
 **Dice**
@@ -72,7 +72,7 @@ Backlog, known issues, and deferred work live in [TODO.md](TODO.md).
 - Self-hosted (Docker) web deploy
 - Light / dark / system theme, haptics toggle
 - Landscape / wide-layout responsive columns with character portrait
-- Internationalization — full EN/ES UI + Spanish WFRP content names
+- Internationalization — EN/ES UI and WFRP descriptions, profession ranks, talent tests and spell/prayer fields
 - Readability pass — WCAG AA contrast tokens + semantic text roles
 
 **Cloud sync & accounts** *(optional — app works fully offline without signing in)*
@@ -123,6 +123,10 @@ src/
 docs/superpowers/        design specs (specs/) + implementation plans (plans/)
 json_book_information/   raw content source (pre-processed into src/data/wfrp-content)
 ```
+
+**WFRP book references.** Pages refer to printed editions, not PDF positions. English and Spanish entries are paired by ID, not by page offset: Merchant is on p. 65, Mercader on p. 67. `Grupo` marks the general skill rule when a specialization has no separate description in the Spanish book. Supplement entries use translations of the existing catalog; no Spanish source page is inferred from the English one. Citations marked `(EN)` refer to English supplements. The books themselves are not needed at runtime.
+
+To update the library, edit the keyed English corrections under `json_book_information/core_reference/` and run `node scripts/build-wfrp-content.mjs`. Edit Spanish display fields in `src/data/wfrp-content/es/` with the same IDs. Bump the corresponding seed version in each changed catalog’s `index.ts` and run `npm test -- --runInBand`. Ranks are ordered like the base career's levels; skills and talents stay linked by ID. Reseeding updates the reference library without rewriting saved character sheets.
 
 **WFRP derived-state flow.** Stored characteristic advances → `baseCharacteristicBonus` → `encumbranceMaxValue` → `encumbranceLevel` → `encumberedBuff` (synthetic) → `displayBuffs` → `buffTotal` → `characteristicBonus` and `effectiveMovement` → Resources / Combat UI. The `baseCharacteristicBonus` step reads only stored buffs, which is what breaks the otherwise-circular derivation.
 

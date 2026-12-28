@@ -437,6 +437,14 @@ export const es: DeepPartial<Messages> = {
       truncatedHint: 'Mostrando los primeros {n} resultados — sigue escribiendo para acotar.',
     },
     wiki: {
+      title: 'Biblioteca de WFRP',
+      infoFor: 'Consultar {name}',
+      empty: 'Sin resultados en esta categoría.',
+      categories: {
+        skill: 'Habilidades', talent: 'Talentos', career: 'Profesiones', spell: 'Hechizos', prayer: 'Plegarias',
+        trapping: 'Accesorios', quality: 'Cualidades y defectos', mutation: 'Mutaciones',
+        creature_trait: 'Rasgos de criaturas', rune: 'Runas', critical_wound: 'Heridas críticas',
+      },
       closeA11y: 'Cerrar',
       noDescription: 'Sin descripción todavía. Toca la fila para editarla y añadir una.',
     },

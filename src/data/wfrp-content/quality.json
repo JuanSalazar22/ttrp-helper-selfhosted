@@ -17,7 +17,7 @@
       1,
       2
     ],
-    "description": "All Characters within 4 yard of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
+    "description": "All Characters within 4 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
     "page": "p. 297"
   },
   {
@@ -32,7 +32,7 @@
       4,
       5
     ],
-    "description": "Failed test using this item receives -1 SL. Further, penalties for wearing Unreliable armour are doubled.",
+    "description": "A failed Test with this item receives −1 SL. Double any penalties for wearing Unreliable armour.",
     "page": "p. 293"
   },
   {
@@ -63,7 +63,7 @@
     "applicableTo": [
       3
     ],
-    "description": "If the attacker has a weapon with the Impale Quality and scores a Critical, the APs of the armour are ignored.",
+    "description": "A Critical Hit from a weapon with Impale ignores this armour’s APs.",
     "page": "p. 300"
   },
   {
@@ -102,7 +102,7 @@
       1,
       2
     ],
-    "description": "On a successful hit, add the result of the units\ndie of the attack roll to any Damage caused by an Impact weapon. An Undamaging weapon can never also have Impact. Undamaging takes precedent.",
+    "description": "On a successful hit, add the units die of the attack roll to Damage. Undamaging overrides Impact.",
     "page": "p. 298"
   },
   {
@@ -124,7 +124,7 @@
       1,
       2
     ],
-    "description": "The wielder of a Fast weapon can choose to attack with the Fast weapon outside of the normal Initiative sequence, either striking first, last, or somewhere in between as desired.\nAll Melee Tests to defend against Fast weapons suffer a penalty of -10 if the target is using a weapon without the Fast Quality. Two opponents with Fast weapons fight in Initiative order (relative to each other) as normal. A Fast weapon may never also be Slow. Slow takes precedent.",
+    "description": "Choose when to attack in the Initiative sequence. Melee Tests to defend with a weapon lacking Fast suffer −10. Two opponents with Fast weapons act in normal Initiative order relative to each other. Slow overrides Fast.",
     "page": "p. 298"
   },
   {
@@ -135,7 +135,7 @@
       0,
       1
     ],
-    "description": "Person using Slow weapon always strike the last in a Round, regardless of Initiative order. All opponents gain a bonus of +1 SL to any Test to defend against a Slow weapon.",
+    "description": "The wielder strikes last in the Round regardless of Initiative. Opponents gain +1 SL to any Test to defend against a Slow weapon.",
     "page": "p. 299"
   },
   {
@@ -146,7 +146,7 @@
       1,
       2
     ],
-    "description": "All Characters within 2 yard of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
+    "description": "All Characters within 2 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
     "page": "p. 297"
   },
   {
@@ -168,7 +168,7 @@
       1,
       2
     ],
-    "description": "Target hit by weapon with Hack, takes 1 Damage to a struck piece of armour or shield in addition to regular wounds.",
+    "description": "A hit also deals 1 Damage to a piece of armour or a shield at the struck location.",
     "page": "p. 298"
   },
   {
@@ -189,7 +189,7 @@
       0,
       1
     ],
-    "description": "Any time you are opposing an incoming attack (even with your melee weapon and not the shield), you get 3 AP on all locations of your body. \nYou can also use it to Oppose incoming missile shots in the Line of Sight.",
+    "description": "When opposing an attack with this shield, gain 3 AP on every Hit Location. You may also oppose missile shots in your Line of Sight.",
     "page": "p. 298"
   },
   {
@@ -210,7 +210,7 @@
       1,
       2
     ],
-    "description": "All Characters within 5 yard of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
+    "description": "All Characters within 5 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
     "page": "p. 297"
   },
   {
@@ -222,8 +222,8 @@
       1,
       2
     ],
-    "description": "A Damaging weapon can use the higher score from either the units die or the SL to determine the Damage caused from a successful hit. An Undamaging weapon can never also be Damaging (Undamaging takes precedent).",
-    "page": "p. 297"
+    "description": "On a successful hit, use the higher of the units die or the SL to determine Damage. Undamaging takes precedence over Damaging.",
+    "page": "p. 297-298"
   },
   {
     "id": "5c7c43a0a6b0763368407519",
@@ -234,7 +234,7 @@
       1,
       2
     ],
-    "description": "Causes a Critical Hit on any number divisible by 10 and on doubles rolled equal or under an appropriate Test in combat. Arrows and bolts require a successful Challenging (+0) Heal Test to remove. Bullets require a surgeon. Target cannot heal 1 of Wounds for each unremoved projectile.",
+    "description": "A successful combat Test scores a Critical Hit on doubles or a multiple of 10. Each lodged projectile prevents 1 Wound from healing. Arrows and bolts require a successful Challenging (+0) Heal Test to remove; bullets require a surgeon.",
     "page": "p. 298"
   },
   {
@@ -276,7 +276,7 @@
       0,
       1
     ],
-    "description": "When scoring Critical when defending against an attack from a bladed weapon, one can chose to trap the weapon instead of causing a Critical Hit. When trapping, the defenders makes a an Opposed Strength Test, adding SL from the previous Melee Test. If the defender succeeds, the opponent drops the blade.  If the defenders scores an Astounding Success, trapping breaks opponent's blade unless it has Unbreakable quality. If the defender fail the Test, the opponent frees the blade and can fight as normal.",
+    "description": "On a Critical while defending against a bladed weapon, you can forgo the Critical Hit to trap the blade. Make an Opposed Strength Test, adding the SL from your previous Melee Test. On a win the opponent drops the blade. An Astounding Success also breaks it unless it is Unbreakable. On failure the blade is freed.",
     "page": "p. 298"
   },
   {
@@ -301,7 +301,7 @@
       1,
       2
     ],
-    "description": "Any failed test including an 9 on either 10s or units die results in a Fumble.",
+    "description": "A failed Test with a 9 on either the tens die or the units die results in a Fumble.",
     "page": "p. 299"
   },
   {
@@ -312,7 +312,7 @@
       0,
       1
     ],
-    "description": "Any time you are opposing an incoming attack (even with your melee weapon and not the shield), you get 2 AP on all locations of your body. \nYou can also use it to Oppose incoming missile shots in the Line of Sight.",
+    "description": "When opposing an attack with this shield, gain 2 AP on every Hit Location. You may also oppose missile shots in your Line of Sight.",
     "page": "p. 298"
   },
   {
@@ -370,7 +370,7 @@
       1,
       2
     ],
-    "description": "Any successfully hit target gains the Entangled Condition with a Strength value equal to Strength Characteristic of the attacker. When Entangling a target, the attacker cannot otherwise use the weapon to hit. The attacker can end the Entangling at any time.",
+    "description": "On a successful hit, the target gains an Entangled Condition with Strength equal to yours. You cannot attack with the weapon while it holds the target. You may end the effect at any time.",
     "page": "p. 298"
   },
   {
@@ -438,7 +438,7 @@
       1,
       2
     ],
-    "description": "All Characters within 3 yard of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
+    "description": "All Characters within 3 yards of the struck target point take SL+Weapon Damage, and suffer any Conditions the weapon inflicts.",
     "page": "p. 297"
   },
   {
@@ -450,7 +450,7 @@
       1,
       2
     ],
-    "description": "After scoring a a Head hit with a Pummel weapon, the attacker makes Opposed Strength/Endurance test against the struck opponent. If the Test is a Success, the opponent gains a Stunned Condition.",
+    "description": "After a Head hit, make an Opposed Strength/Endurance Test against the target. If you win, the target gains 1 Stunned Condition.",
     "page": "p. 298"
   },
   {
@@ -461,7 +461,7 @@
       0,
       1
     ],
-    "description": "Any time you are opposing an incoming attack (even with your melee weapon and not the shield), you get 1 AP on all locations of your body.",
+    "description": "When opposing an attack with this shield, gain 1 AP on every Hit Location.",
     "page": "p. 298"
   },
   {
@@ -472,7 +472,7 @@
       0,
       1
     ],
-    "description": "The attacker can only gain the benefit of the Impact and Damaging Weapon Traits on a Turn he/she Charges.",
+    "description": "The wielder only benefits from Impact and Damaging on a Turn in which they Charge.",
     "page": "p. 299"
   },
   {
@@ -482,7 +482,7 @@
     "applicableTo": [
       3
     ],
-    "description": "Flexible armour can be worn under non-Flexible armour. Their AP add.",
+    "description": "Flexible armour may be worn under non-Flexible armour. Add the APs of both layers.",
     "page": "p. 300"
   },
   {
@@ -528,7 +528,7 @@
       1,
       2
     ],
-    "description": "The weapon suffers a penalty of  -1 SL when attacking. An Imprecise Weapon can never be Precise. Imprecise takes precedent.",
+    "description": "Attacks with this weapon suffer −1 SL. Imprecise overrides Precise.",
     "page": "p. 299"
   },
   {
@@ -544,7 +544,7 @@
       5,
       6
     ],
-    "description": "Attracts negative attention, and related Fellowship Tests might even suffer a  -10 penalty.",
+    "description": "The item attracts negative attention. Related Fellowship Tests may suffer a −10 penalty.",
     "page": "p. 292"
   },
   {
@@ -758,7 +758,7 @@
       0,
       1
     ],
-    "description": "Any time you are opposing an incoming attack (even with your melee weapon and not the shield), you get 4 AP on all locations of your body. \nYou can also use it to Oppose incoming missile shots in the Line of Sight.",
+    "description": "When opposing an attack with this shield, gain 4 AP on every Hit Location. You may also oppose missile shots in your Line of Sight.",
     "page": "p. 298"
   },
   {
@@ -769,7 +769,7 @@
       0,
       1
     ],
-    "description": "Any time you are opposing an incoming attack (even with your melee weapon and not the shield), you get 5 AP on all locations of your body. \nYou can also use it to Oppose incoming missile shots in the Line of Sight.",
+    "description": "When opposing an attack with this shield, gain 5 AP on every Hit Location. You may also oppose missile shots in your Line of Sight.",
     "page": "p. 298"
   },
   {
@@ -815,7 +815,7 @@
       2,
       1
     ],
-    "description": "Damage causes infection. If it causes a living opponent to lose Wounds, it must pass an Easy (+40) Endurance Test or contract a Festering Wound.",
+    "description": "A living opponent who loses Wounds from this attack must pass an Easy (+40) Endurance Test or contract a Festering Wound.",
     "page": "p. 340"
   },
   {
@@ -827,7 +827,7 @@
       1,
       2
     ],
-    "description": "Gives every affected target 1+SL Ablaze Conditions.",
+    "description": "Each affected target gains 1 + SL Ablaze Conditions.",
     "page": "p. 295"
   },
   {
@@ -1143,7 +1143,7 @@
       1,
       3
     ],
-    "description": "The item can take +4 Damage point before it suffers any negatives and gains a saving throw of 6+ on a 1d10 roll against instant breakage.",
+    "description": "The item can take +4 Damage points before it suffers any negatives and gains a saving throw of 6+ on a 1d10 roll against instant breakage.",
     "page": "p. 292"
   },
   {
@@ -1197,7 +1197,7 @@
       1,
       3
     ],
-    "description": "The item can take +2 Damage point before it suffers any negatives and gains a saving throw of 8+ on a 1d10 roll against instant breakage.",
+    "description": "The item can take +2 Damage points before it suffers any negatives and gains a saving throw of 8+ on a 1d10 roll against instant breakage.",
     "page": "p. 292"
   },
   {
@@ -1209,7 +1209,7 @@
       1,
       3
     ],
-    "description": "The item can take +3 Damage point before it suffers any negatives and gains a saving throw of 7+ on a 1d10 roll against instant breakage.",
+    "description": "The item can take +3 Damage points before it suffers any negatives and gains a saving throw of 7+ on a 1d10 roll against instant breakage.",
     "page": "p. 292"
   },
   {

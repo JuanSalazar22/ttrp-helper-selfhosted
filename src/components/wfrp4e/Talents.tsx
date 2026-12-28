@@ -15,7 +15,8 @@ import { WikiModal } from '@/components/wfrp4e/WikiModal';
 import { experienceCurrent, mergeGrantedTalents, type GrantedTalent } from '@/types/wfrp4e';
 import { rollRandomTalents } from '@/lib/randomTalents';
 import { roll } from '@/dice/engine';
-import { getContentByNames } from '@/db/queries';
+import { displayGrant } from '@/data/wfrp-content/references';
+import { bookTalent, talentLookup } from './bookGrants';
 import { confirmRemove } from '@/lib/confirm';
 import { hoverTitle } from '@/lib/a11y';
 import type { Wfrp4eCharacter } from '@/types/wfrp4e';
@@ -41,12 +42,13 @@ export function Talents({ character, onChange }: Props) {
   const [picking, setPicking] = useState(false);
   const [wikiId, setWikiId] = useState<string | null>(null);
   const [sortBy, setSortBy] = useState<'name' | 'added'>('name');
-  const wikiTalent = wikiId ? character.talents.find(x => x.id === wikiId) ?? null : null;
+  const talents = character.talents.map(tal => displayGrant('talent', tal, locale));
+  const wikiTalent = wikiId ? talents.find(x => x.id === wikiId) ?? null : null;
 
   // Display-only — sorting never changes character.talents itself or its stored order.
   const sortedTalents = sortBy === 'name'
-    ? [...character.talents].sort((a, b) => a.name.localeCompare(b.name, locale))
-    : character.talents;
+    ? talents.sort((a, b) => a.name.localeCompare(b.name, locale))
+    : talents;
 
   // Buy/sell talent ranks (N×100 per rank) and charge XP against `spent`.
   function applyRank(id: string, next: number, cost: number) {
@@ -55,16 +57,12 @@ export function Talents({ character, onChange }: Props) {
       experience: { ...character.experience, spent: character.experience.spent + cost },
     });
   }
-  const calcTalent = calcId ? character.talents.find(x => x.id === calcId) ?? null : null;
+  const calcTalent = calcId ? talents.find(x => x.id === calcId) ?? null : null;
 
   async function rollRandom() {
-    const names = rollRandomTalents(1, () => roll('1d100').total, character.talents.map(t => t.name));
+    const names = rollRandomTalents(1, () => roll('1d100').total, character.talents.map(t => displayGrant('talent', t, 'en').name));
     if (!names.length) return;
-    const records = await getContentByNames(db, 'talent', names, locale);
-    const lookup = new Map<string, GrantedTalent>(records.map(r => [
-      r.name.toLowerCase(),
-      { name: r.name, description: r.description as string | undefined, tests: r.tests as string | undefined },
-    ]));
+    const lookup = await talentLookup(db, names, locale);
     const enriched: GrantedTalent[] = names.map(name => lookup.get(name.toLowerCase()) ?? { name });
     onChange({ talents: mergeGrantedTalents(character.talents, enriched, uuidv4) });
   }
@@ -226,7 +224,7 @@ export function Talents({ character, onChange }: Props) {
         title={tr('wfrp.talents.title')}
         subtitle={(r) => (r.tests as string) || (r.description as string) || ''}
         onSelect={(r) => setDraft({
-          name: r.name,
+          ...bookTalent(r),
           timesTaken: 1,
           description: (r.description as string) ?? '',
           tests: (r.tests as string) ?? '',

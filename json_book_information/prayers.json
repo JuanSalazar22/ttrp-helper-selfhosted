@@ -1508,7 +1508,7 @@
       "canEdit": false,
       "id": "63f9d60dcebb017ae9e75a08",
       "object": {
-        "description": "Miracle of Solkan. A wave of cleansing fire deals 1d0 Wounds (ignores TB and AP) to anyone with: Undead, Daemon, or Spellcaster Traits, any Sin or Corruption Points, Arcane Magic, Chaos Magic, or Petty Magic Talent.",
+        "description": "Miracle of Solkan. A wave of cleansing fire deals 1d10 Wounds (ignores TB and AP) to anyone with: Undead, Daemon, or Spellcaster Traits, any Sin or Corruption Points, Arcane Magic, Chaos Magic, or Petty Magic Talent.",
         "duration": "Instant",
         "name": "Absolute Purity",
         "range": "You",
